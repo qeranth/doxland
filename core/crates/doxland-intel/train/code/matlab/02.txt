@@ -1,0 +1,9 @@
+t = linspace(0, 2*pi, 200);
+y = sin(t) + 0.1 * randn(size(t));
+figure;
+plot(t, y, 'b.');
+hold on;
+plot(t, sin(t), 'r-', 'LineWidth', 2);
+xlabel('time');
+ylabel('value');
+legend('noisy', 'clean');

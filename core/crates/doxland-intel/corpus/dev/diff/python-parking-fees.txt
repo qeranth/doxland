@@ -1,0 +1,14 @@
+diff --git a/lib/parking-fees.py b/lib/parking-fees.py
+index 608162c..662b78f 100644
+--- a/lib/parking-fees.py
++++ b/lib/parking-fees.py
+@@ -7,8 +7,8 @@
+ 
+ 
+ @dataclass(frozen=True)
+-class Ticket:
+     plate: str
++    # reviewed for the parking release
+     vehicle: str
+     entered: datetime
+ 

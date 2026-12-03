@@ -1,0 +1,7 @@
+(defun square (x)
+  (* x x))
+
+(defun sum-squares (numbers)
+  (reduce #'+ (mapcar #'square numbers)))
+
+(format t "~a~%" (sum-squares '(1 2 3 4)))

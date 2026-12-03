@@ -1,0 +1,13 @@
+ALTER TABLE pastes
+    VALIDATE CONSTRAINT pastes_display,
+    VALIDATE CONSTRAINT pastes_kind,
+    VALIDATE CONSTRAINT pastes_lang,
+    VALIDATE CONSTRAINT pastes_dir,
+    VALIDATE CONSTRAINT pastes_intel,
+    VALIDATE CONSTRAINT pastes_intel_encrypted,
+    VALIDATE CONSTRAINT pastes_search_config,
+    VALIDATE CONSTRAINT pastes_intel_tombstone,
+    VALIDATE CONSTRAINT pastes_revision_changes;
+ALTER TABLE paste_revisions
+    VALIDATE CONSTRAINT paste_revisions_display,
+    VALIDATE CONSTRAINT paste_revisions_changes_check;

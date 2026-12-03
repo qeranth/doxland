@@ -1,0 +1,11 @@
+SELECT b.title,
+       COUNT(l.id)                         AS loans,
+       COUNT(l.id) FILTER (WHERE l.returned_on IS NULL) AS open_loans,
+       MAX(l.lent_on)                      AS last_lent
+FROM books b
+LEFT JOIN loans l ON l.isbn = b.isbn
+WHERE b.published >= 2000
+GROUP BY b.title
+HAVING COUNT(l.id) > 0
+ORDER BY loans DESC, b.title
+LIMIT 20;

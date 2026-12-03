@@ -1,0 +1,11 @@
+# doxland
+
+A small paste site.
+
+## Install
+
+```sh
+make install
+```
+
+See the [docs](https://example.org/docs) for more.

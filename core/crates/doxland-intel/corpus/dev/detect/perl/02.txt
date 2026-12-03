@@ -1,0 +1,11 @@
+use strict;
+use warnings;
+
+my %count;
+while (my $line = <STDIN>) {
+    chomp $line;
+    $count{$_}++ for split /\s+/, $line;
+}
+foreach my $word (sort keys %count) {
+    printf "%-10s %d\n", $word, $count{$word};
+}

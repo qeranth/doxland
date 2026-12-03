@@ -1,0 +1,1382 @@
+sekce účtu
+profil
+moje texty
+api klíče
+relace
+dva faktory
+smazat účet
+sbírky
+záložky
+odvolání
+přístupové klíče
+přihlášení
+uživatelské jméno
+přihlásit
+nemáte účet?
+registrace
+neplatné přihlašovací údaje
+příliš mnoho pokusů. zkuste to znovu za min.
+tento účet je zablokovaný.
+přihlášení trvalo příliš dlouho. začněte znovu.
+příliš mnoho špatných kódů. začněte znovu.
+neplatný kód
+dvoufaktorový kód
+zadejte šestimístný kód z ověřovací aplikace nebo jeden ze záložních kódů.
+tento krok zůstane otevřený 5 minut po přijetí hesla.
+záložní kódy vypadají jako xxxx-xxxx-xxxx a fungují jednou.
+ověřit
+začít znovu
+zadejte jeden ze záložních kódů, nebo použijte přístupový klíč níže.
+nebo bez hesla:
+přihlásit se přístupovým klíčem
+fungují tu jen přístupové klíče, kterým jste povolili přihlášení bez hesla. zařízení si vyžádá vlastní zámek (otisk, obličej nebo pin).
+až 24 znaků: a-z, 0-9 a později ho nelze změnit.
+až 128 znaků. běžná hesla se odmítají.
+zopakovat
+e-mail není potřeba a neukládá se. heslo nelze obnovit, takže si ho dobře uschovejte.
+vytvořit účet
+už máte účet?
+proof of work nebyl přijat. odešlete formulář znovu.
+z vaší sítě je příliš mnoho registrací. zkuste to znovu za min.
+účet vytvořen. jste přihlášeni.
+uživatelská jména mají 3 až 24 znaků z a-z, 0-9 a
+toto uživatelské jméno je rezervované.
+toto uživatelské jméno je obsazené.
+heslo musí mít alespoň 10 znaků.
+heslo smí mít nejvýše 128 znaků.
+heslo obsahuje nepovolené znaky.
+heslo nesmí být vaše uživatelské jméno.
+toto heslo je příliš běžné.
+hesla se neshodují.
+nové heslo se musí lišit od současného.
+vyberte jazyk ze seznamu.
+vaše relace skončila. přihlaste se znovu.
+účty týmu potřebují před použitím administrace dvoufaktorové ověření.
+pro použití administrace se znovu přihlaste kódem z ověřovací aplikace.
+vytvořen
+poslední přihlášení
+jazyk všech stránek, dokud jste přihlášeni, na jakémkoli zařízení.
+veřejná stránka
+uložit
+spravovat
+nastavení uloženo.
+uživatel
+moderátor
+potvrďte heslo
+tato akce znovu vyžaduje vaše heslo. potvrzení platí 15 minut.
+potvrdit
+zrušit
+špatné heslo.
+nebo potvrďte přístupovým klíčem:
+potvrdit přístupovým klíčem
+změna hesla
+po změně se všechny ostatní relace odhlásí.
+nové heslo
+změnit heslo
+heslo změněno. ostatní relace byly odhlášeny.
+příliš mnoho změn hesla. zkuste to znovu za min.
+dvoufaktorové ověření
+vypnuto
+nastavení zahájeno, nepotvrzeno
+zapnuto
+dvoufaktorové ověření po heslu vyžaduje kód z ověřovací aplikace (totp, rfc 6238).
+vaše role vyžaduje dvoufaktorové ověření.
+nastavení
+potvrďte heslo, pokud jste ho zadali před více než 15 minutami.
+naskenujte qr kód ověřovací aplikací, nebo klíč opište ručně.
+zadejte šestimístný kód z aplikace a dva faktory se zapnou.
+nastavit dva faktory
+naskenujte tento kód ověřovací aplikací.
+qr kód pro vaši ověřovací aplikaci
+nebo tento klíč opište ručně:
+časový, 6 číslic, 30 sekund.
+potvrďte heslo, abyste klíč pro nastavení znovu viděli.
+potvrdit heslo
+číslic, které vaše aplikace právě ukazuje.
+zrušit nastavení
+nepotvrzený klíč se smaže.
+zrušit nastavení a smazat nepotvrzený klíč?
+dvoufaktorové ověření je zapnuté. ostatní relace byly odhlášeny.
+dvoufaktorové ověření je vypnuté.
+vypnout
+vypnout dva faktory
+bez druhého faktoru chrání účet jen vaše heslo.
+pro vypnutí dvou faktorů zadejte aktuální kód nebo záložní kód.
+vypnout dvoufaktorové ověření?
+účty týmu nemohou dvoufaktorové ověření vypnout.
+dvoufaktorové ověření už je zapnuté.
+dvoufaktorové ověření není zapnuté.
+neplatný kód.
+příliš mnoho zkoušených kódů. zkuste to znovu za min.
+záložní kódy
+vaše nové záložní kódy
+zbývá nepoužitý záložní kód.
+zbývají nepoužité záložní kódy.
+zbývá nepoužitých záložních kódů.
+kód, každý funguje jednou.
+kódy, každý funguje jednou.
+kódů, každý funguje jednou.
+každý kód vás jednou přihlásí, když nemůžete použít aplikaci.
+uložte si tyto kódy hned. zobrazí se jen tentokrát.
+nové záložní kódy
+nahradit všechny záložní kódy? staré přestanou fungovat.
+pro vytvoření nových záložních kódů zadejte aktuální kód nebo záložní kód.
+nové záložní kódy vytvořeny. staré už nefungují.
+kopírovat
+přístupové klíče fungují i jako druhý faktor, vedle ověřovací aplikace nebo místo ní.
+ověřovací aplikace je jediný druhý faktor tohoto týmového účtu, proto ji nelze vypnout. nejdřív přidejte přístupový klíč.
+zařízení přihlášená k vašemu účtu. relace končí po 12 hodinách nebo po 2 hodinách nečinnosti.
+začátek
+naposledy
+prohlížeč
+neznámý
+tato relace
+odhlásit
+odhlásit relaci
+odhlásit všechny ostatní relace
+odhlásit všechny ostatní relace?
+odhlásit všude
+odhlásit všechny relace včetně této?
+odhlášení
+použijte, když jste ztratili zařízení nebo když vaše heslo může znát někdo jiný.
+relace odhlášena.
+odhlášené ostatní relace:
+všechny relace odhlášeny.
+tato relace neexistuje nebo už skončila.
+žádné relace.
+klíče umožňují api a cli jednat vaším jménem. nikdy nedostanou moderátorská oprávnění. aktivních může být nejvýše 10 klíčů.
+popisek pro vás, třeba stroj, který klíč používá.
+nový klíč
+naposledy použit
+vytvořit klíč
+zkopírujte si klíč hned. zobrazí se jen tentokrát.
+odvolat
+odvolat klíč „:name“? programy, které ho používají, přestanou fungovat.
+klíč odvolán.
+žádné aktivní klíče.
+názvy mají 1 až 64 znaků na jednom řádku.
+už máte 10 aktivních klíčů. nejprve jeden odvolejte.
+vytvořeno příliš mnoho klíčů. zkuste to znovu za min.
+tento klíč neexistuje nebo už byl odvolán.
+posílejte ho v této hlavičce:
+dva faktory jsou zapnuté: pro vytvoření klíče zadejte aktuální kód nebo záložní kód.
+všechny texty, které jste vytvořili, včetně neveřejných, soukromých a skrytých.
+zatím nemáte žádné texty.
+nový text
+smazat natrvalo
+smazání účtu smaže každý text, který jste vytvořili, vaše komentáře, sbírky a záložky, zneplatní vaše api klíče a odhlásí vás. vaše uživatelské jméno už nikdy nepůjde použít. nelze to vrátit.
+napište své uživatelské jméno
+pro potvrzení napište přesně
+rozumím, že to nelze vrátit
+smazat můj účet
+smazat váš účet a všechny vaše texty?
+pro potvrzení napište své uživatelské jméno a zaškrtněte políčko.
+dosud smazané texty: pro pokračování odešlete znovu za min.
+některé texty se nepodařilo smazat. před smazáním účtu kontaktujte provozovatele.
+váš účet i texty byly smazány.
+účty týmu nelze smazat. nejprve požádejte admina o změnu role.
+tento účet má moderátorskou historii a nelze ho smazat. kontaktujte provozovatele.
+smažou se i komentáře, které jste napsali k cizím textům.
+vaše sbírky, záložky, přístupové klíče a otevřená odvolání zmizí spolu s účtem.
+texty odstraněné moderátory zůstávají jako důkaz až do trvalého vymazání.
+při velkém počtu textů probíhá mazání po dávkách; pokud se zastaví dřív, odešlete formulář znovu a pokračujte.
+nebo použijte přístupový klíč:
+použít přístupový klíč
+každý přístupový klíč tohoto účtu funguje jako druhý faktor.
+použít místo toho přístupový klíč
+seskupujte texty podle tématu a sdílejte skupinu jejím odkazem. nejvýš 100 sbírek po 500 textech.
+nová sbírka
+zatím nemáte žádné sbírky.
+sbírky nesmí shromažďovat texty ani informace o osobě. sbírku může nahlásit kdokoli.
+viditelnost
+poznámka
+nepovinné, až 1000 znaků.
+vytvořit sbírku
+správa:
+všechny sbírky
+přidat text
+id textu nebo jeho celá adresa. přidat lze vlastní texty a veřejné texty ostatních.
+nepovinné, jeden řádek, nejvýš 200 znaků.
+přidat
+smazat sbírku
+sbírka a její seznam se smažou; samotných textů se to nedotkne.
+chci tuto sbírku smazat
+smazat sbírku „:title“?
+při mazání se znovu zeptáme na heslo, pokud jste ho zadali před více než 15 minutami.
+sbírka vytvořena.
+sbírka uložena.
+sbírka smazána.
+text přidán.
+text přesunut.
+text odebrán ze sbírky.
+zaškrtněte políčko pro potvrzení.
+měnit můžete jen vlastní sbírky.
+taková sbírka neexistuje.
+žádný čitelný text s tímto id neexistuje.
+zadejte id textu nebo adresu textu.
+limit je sbírek po textech.
+nadpis má 1 až znaků na jednom řádku.
+popis má nejvýš znaků prostého textu.
+poznámka má nejvýš znaků na jednom řádku.
+pozice je celé číslo od 1 do
+vyberte viditelnost ze seznamu.
+texty, které máte v záložkách. tento seznam vidíte jen vy. nejvýš 1000.
+syntaxe
+uloženo
+pro vás už nedostupné
+odebrat
+zatím žádné záložky. použijte u textu.
+vaše odvolání proti rozhodnutím moderátorů a jejich výsledek.
+rozhodnutí
+podáno
+výsledek
+skrytý
+odstraněný
+vyhověno
+zamítnuto
+uzavřeno
+čeká na moderátora
+žádná odvolání.
+váš skrytý nebo odstraněný text má v seznamu textů
+přístupový klíč je dvojice klíčů, kterou uchovává vaše zařízení nebo správce hesel. doxland ukládá jen veřejnou polovinu. přístupové klíče slouží jako druhý faktor, k potvrzení hesla a, pokud to povolíte, k přihlášení bez hesla.
+přístupové klíče na této instanci nejsou k dispozici: její adresa je holá ip adresa a tu přístupové klíče nepřijímají.
+přidání přístupového klíče vyžaduje javascript.
+zatím žádné přístupové klíče.
+máte přístupových klíčů, což je maximum. nejdřív jeden smažte.
+přidáno
+synchronizovaný
+vázaný na zařízení
+bez hesla
+jen druhý faktor
+povolit přihlášení bez hesla
+tímto přístupovým klíčem se nelze přihlásit bez hesla.
+pozastaven
+pozastaven, protože jeho čítač šel zpět, k čemuž dochází, když je klíč zkopírován. lze ho jen smazat.
+přejmenovat
+nový název pro
+smazat
+smazat přístupový klíč „:name“?
+kód pro smazání
+smazání vyžaduje aktuální kód z aplikace nebo záložní kód, případně jiný přístupový klíč. týmové účty si ponechávají alespoň jeden druhý faktor.
+přidat přístupový klíč
+název pro vás, třeba zařízení nebo správce hesel.
+povolit přihlášení tímto přístupovým klíčem bez hesla
+vyžaduje přístupový klíč, který zařízení umí samo najít.
+dvoufaktorové ověření je zapnuté: zadejte aktuální nebo záložní kód, nebo potvrďte existujícím přístupovým klíčem.
+dvoufaktorové ověření je teď zapnuté. uložte si tyto záložní kódy; zobrazují se jen tentokrát.
+nejvýš 10 přístupových klíčů. při přidání a smazání přístupového klíče se znovu zeptáme na heslo, pokud jste ho zadali před více než 15 minutami.
+přístupový klíč se nepodařilo ověřit. zkuste to znovu.
+poslední druhý faktor týmového účtu nelze smazat.
+potvrďte, že se má přístupový klíč smazat.
+přístupový klíč smazán.
+název má 1 až znaků na jednom řádku.
+přístupový klíč přidán.
+přístupový klíč přejmenován.
+týmové účty si ponechávají alespoň jeden druhý faktor. nejdřív přidejte další.
+přidáno příliš mnoho přístupových klíčů. zkuste to za hodinu.
+sekce administrace
+přehled
+hlášení
+upozornění
+uživatelé
+blokace obsahu
+zákazy
+jeden řádek, nejvýše 500 znaků. uloží se do auditního logu.
+nepovinné, jeden řádek, nejvýše 500 znaků. uloží se k rozhodnutí.
+tuto akci potvrzuji
+anonym
+neznámé
+text už neexistuje.
+akce administrace označené * znovu vyžadují heslo, pokud bylo zadáno před více než 15 minutami.
+každý pruh je škálován podle největší hodnoty ve skupině.
+fronty
+moderace
+služby
+aktivní texty
+veřejné texty, posledních 24 h
+skryté texty
+odstraněné texty
+otevřená hlášení
+otevřená upozornění skeneru
+aktivní zákazy
+blokované hashe
+zablokované
+registrace, posledních 24 h
+skener
+neběží
+nové texty se kontrolují na úniky, odkazy, spam a osobní údaje.
+nové texty se nekontrolují, dokud skener znovu nepoběží; nic se neztratí.
+otevřená odvolání
+skryté sbírky
+zpět na otevřená hlášení
+zpět na vyřízená hlášení
+zpět na zamítnutá hlášení
+otevřené
+vyřízené
+zamítnuté
+malware
+phishing
+osobní údaje
+autorská práva
+obtěžování
+nezákonný obsah
+vysoká priorita
+střední priorita
+nízká priorita
+priorita podle důvodu: nezákonný obsah, osobní údaje, malware a phishing; obtěžování a autorská práva; spam a jiné.
+komentář
+týká se
+podrobnosti
+oznamovatel
+sbírka
+jednoho komentáře
+anonym (ip hash)
+vyřiďte, když byl proveden zásah, zamítněte, když žádný nebyl potřeba. pokud se má text změnit, nejprve ho moderujte.
+vyřídit
+zamítnout
+hlášení vyřízeno.
+hlášení zamítnuto.
+žádná hlášení.
+klíč přiložen
+oznamovatel přiložil klíč, který otevírá právě nahlášenou verzi nebo komentář. při uzavření hlášení se vymaže.
+šifrovaný obsah
+nahlášený obsah je šifrovaný end-to-end. dešifruje se ve vašem prohlížeči přiloženým klíčem jen na vaši žádost; zobrazení se zapíše do auditního logu.
+dešifrovat ke kontrole
+dešifrování vyžaduje javascript.
+upozornění skeneru
+zpět na otevřená upozornění
+zpět na potvrzená upozornění
+zpět na zamítnutá upozornění
+potvrzené
+únik tajemství
+škodlivý odkaz
+blokovaný obsah
+střední
+vysoká
+kritická
+ukazatel jde od nízká po kritická.
+závažnost
+detektor
+shrnutí
+nalezeno
+hash obsahu
+důkazy (začerněné skenerem)
+žádné důkazy nezaznamenány.
+potvrďte, když upozornění sedělo, zamítněte, když ne. upozornění samo text nikdy nezmění.
+upozornění potvrzeno.
+upozornění zamítnuto.
+žádná upozornění.
+upozornění jsou vodítka pro lidské posouzení. skener nikdy text nemění.
+označený obsah je v těchto verzích; odstraňte starší na stránce textu, abyste ho vymazali z historie.
+aktivní
+smazaný
+vypršel
+spálen po přečtení
+smazán autorem
+smazán mazacím tokenem
+trvale vymazán adminem
+vyčerpal limit zobrazení
+velikost
+vytvořeno
+metadata
+zobrazení
+komentáře
+vyprší
+změna stavu
+připnuto
+vlastnosti
+ip hash autora
+upraveno
+fork z
+limit zobrazení
+šifrováno end-to-end
+spálit po přečtení
+komentáře vypnuté
+spálit
+bez kom.
+uchován (autora lze zablokovat)
+už se neuchovává
+náhled
+escapovaný prostý text, prvních 200 řádků. zobrazení spalovaného textu zde ho nespálí a zapíše se do auditu.
+náhled zkrácen.
+šifrováno end-to-end: server nemůže obsah zobrazit.
+žádný obsah: text je smazaný.
+hlášení k tomuto textu
+upozornění skeneru k tomuto textu
+žádné komentáře.
+moderovat
+skrýt ponechá text autorovi; odstranit ho stáhne pro všechny a po 30 dnech trvale vymaže; obnovit vrátí obojí.
+text je smazaný; není co moderovat.
+odstranit
+obnovit
+připnout
+odepnout
+akce admina
+vymazat zničí obsah hned. blokovat přidá jeho přesný i normalizovaný hash na seznam blokovaných. zakázat autora zablokuje ip hash, ze kterého text vznikl.
+trvale vymazat *
+blokovat hashe *
+zakázat autora *
+zákaz na
+platí jen pro zakázat autora.
+bez omezení
+skrýt text všem kromě autora?
+odstranit text pro všechny? po 30 dnech bude trvale vymazán.
+obnovit text
+trvale vymazat text hned teď? nelze to vrátit.
+přidat hashe obsahu textu na seznam blokovaných?
+zakázat ip hash, ze kterého vznikl text
+důvod moderace komentáře od
+skrýt tento komentář od
+obnovit tento komentář od
+smazat tento komentář od nelze to vrátit.
+žádné texty.
+zbývá z zobrazení
+hledat
+začátek jména
+a-z, 0-9 a porovnává se od začátku jména.
+hledejte 1 až 24 znaky z a-z, 0-9 a
+začínající na „:query“
+zobrazuje se nejvýše 50 shod.
+všichni uživatelé
+žádné uživatelské jméno tak nezačíná.
+zablokovaný
+heslo změněno
+aktivní relace
+zablokován
+zablokoval
+důvod zákazu
+pokusy o přihlášení, posledních 30 dní
+žádné pokusy o přihlášení nezaznamenány.
+přihlášen
+špatné heslo
+odmítnut (zákaz)
+omezen
+vyžádán kód
+špatný kód
+kód přijat
+přihlášení přístupovým klíčem
+přístupový klíč odmítnut
+přístupový klíč pozastaven
+přístupový klíč přijat jako druhý faktor
+nejnovější texty
+zakázat *
+zrušit zákaz *
+zákaz uživatele všude odhlásí, odvolá jeho api klíče a zabrání mu cokoli psát.
+po zrušení zákazu se uživatel může znovu přihlásit a psát; odvolané api klíče zůstanou odvolané.
+zakázat a všude ho odhlásit?
+zrušit zákaz pro
+změnit roli *
+změna role uživatele všude odhlásí. role týmu potřebují před použitím administrace dvoufaktorové ověření.
+změnit roli a všude ho odhlásit?
+toto je váš vlastní účet; roli ani zákaz nelze měnit.
+nemůžete změnit vlastní roli ani zakázat sami sebe.
+tento uživatel už je zablokovaný.
+uživatel zablokován a všude odhlášen.
+zákaz zrušen.
+uživatel už tuto roli má.
+role změněna. uživatel byl všude odhlášen.
+žádní uživatelé.
+seznam blokovaných
+nové texty, jejichž přesný hash obsahu je na seznamu, se odmítají. normalizované shody se označí k posouzení.
+zdrojový text
+přesný
+normalizovaný
+přidat záznam
+přesný odmítá stejné bajty; normalizovaný označí kopie, které se liší jen velikostí písmen nebo mezerami.
+hexadecimálních znaků
+přidat na seznam blokovaných *
+přidat tento hash na seznam blokovaných?
+odebrat *
+důvod odebrání
+odebrat ze seznamu blokovaných?
+vyberte druh, zadejte hexadecimální hash o 64 znacích, uveďte důvod a potvrďte.
+záznam přidán.
+tento hash už na seznamu blokovaných je.
+záznam odebrán.
+tento záznam už neexistuje.
+seznam blokovaných je prázdný.
+zákazy uživatelů blokují účet; zákazy ip hashe blokují síť, ze které text přišel. vypršené zákazy končí samy.
+koho se týká
+ip hash
+zrušit *
+důvod zrušení zákazu pro
+tento zákaz není aktivní.
+žádné aktivní zákazy.
+ve frontě
+běžící
+úlohy, u kterých selhal každý pokus. po odstranění příčiny jednu spusťte znovu; začne s novými pokusy.
+úlohy čekající na svůj čas spuštění, včetně opakování s prodlevou.
+úlohy, na které teď proces core drží zápůjčku.
+pokusy
+poslední chyba
+spuštění
+selhala
+vytvořena
+proces, který ji prováděl, skončil dřív, než ji dokončil.
+valkey nebyl dostupný; úloha poběží znovu, až bude zpět.
+databáze nebyla dostupná nebo práci odmítla.
+krok uchovávání selhal; nic za tímto krokem nebylo smazáno.
+mazání neodkazovaného obsahu selhalo; soubory zůstanou do dalšího běhu.
+tato verze core nezná tento typ úlohy; zařadila ho jiná verze.
+výpočet snímku populárních textů selhal; zůstává předchozí.
+souhrn denních statistik selhal; čísla se mohou o den zpožďovat.
+zopakovat *
+zopakovat úlohu (:kind)?
+úloha znovu zařazena do fronty.
+zopakovat lze jen mrtvé úlohy.
+tato úloha už neexistuje.
+žádné mrtvé úlohy.
+žádné úlohy ve frontě.
+žádné běžící úlohy.
+auditní log
+administrace
+moderace v core
+každá akce provedená v této administraci. lze jen přidávat; každý záznam obsahuje hash předchozího.
+každá změna moderace zaznamenaná v core, ve stejné transakci jako samotná změna.
+stav řetězce
+tato stránka
+řetězec administrace
+řetězec core
+úplná kontrola
+na této stránce nejsou žádné vazby ke kontrole.
+vazba na předchozí záznam souhlasí.
+všechny vazby na předchozí záznamy souhlasí.
+všech vazeb na předchozí záznamy souhlasí.
+vazba na předchozí záznam nesouhlasí u č.
+v této relaci nespuštěno. přepočítá každý hash obou řetězců.
+ověřit oba řetězce
+přepočítá každý hash; samotná kontrola se zaznamená.
+úplnou kontrolu obou řetězců spusťte z logu administrace.
+oba auditní řetězce ověřeny.
+auditní řetězec neprošel ověřením.
+porušený
+neporušený
+první chybný záznam u č.
+záznam nešlo přečíst
+záznam zkontrolován
+záznamy zkontrolovány
+záznamů zkontrolováno
+tento záznam nenavazuje na záznam pod ním
+nejnovější
+starší
+žádné záznamy.
+text skryt.
+text odstraněn.
+text obnoven.
+text trvale vymazán.
+text připnut.
+text odepnut.
+hashe obsahu přidány na seznam blokovaných.
+verze odstraněna z historie.
+autor zakázán.
+komentář skryt.
+komentář obnoven.
+komentář smazán.
+uveďte důvod (1 až 500 znaků, jeden řádek) a zaškrtněte potvrzovací políčko.
+vyberte roli a zaškrtněte potvrzovací políčko.
+poznámky mají nejvýše 500 znaků na jednom řádku.
+tato položka už byla uzavřena.
+tento komentář už neexistuje nebo ho takto změnit nelze.
+text nelze z jeho aktuálního stavu takto změnit.
+připnout lze jen aktivní veřejné texty.
+připnuto může být nejvýše 10 textů.
+ip hash autora se u tohoto textu už neuchovává.
+to už existuje.
+akce je v rozporu s aktuálním stavem.
+aktuální
+odstranil autor
+odstranil tým
+odstranit verzi
+důvod odstranění verze
+trvale odstranit verzi textu její obsah, nadpis a zpráva se vymažou.
+odstranění verze vymaže její obsah, nadpis a zprávu; číslo a časy zůstanou v historii. aktuální verzi odstranit nelze.
+žádné verze.
+autoři žádají o přezkoumání rozhodnutí moderátorů. vyhovění text obnoví; zamítnutí vyžaduje poznámku, kterou autor uvidí.
+zpět na otevřená odvolání
+zpět na odvolání, kterým bylo vyhověno
+zpět na zamítnutá odvolání
+zpět na uzavřená odvolání
+rozhodnuto
+otevřít text kvůli náhledu
+vyhovění obnoví text pro všechny; zamítnutí rozhodnutí ponechá. autor vidí výsledek a poznámku, nikdy vaše jméno.
+povinná při zamítnutí, nepovinná při vyhovění, nejvýš 1000 znaků. autor ji uvidí.
+vyhovět
+vyhovět odvolání a obnovit text
+zamítnout odvolání k textu
+odvolání vyhověno; text je obnoven.
+odvolání zamítnuto.
+vyberte vyhovět nebo zamítnout, při zamítnutí napište poznámku a zaškrtněte potvrzení.
+žádná otevřená odvolání.
+žádná odvolání, kterým bylo vyhověno.
+žádná zamítnutá odvolání.
+žádná uzavřená odvolání.
+poznámky moderátorů
+poznámky vidí jen tým. uchovávají se u textu, účtu nebo sbírky.
+žádné poznámky.
+nová poznámka
+až 2000 znaků; do auditního logu se zapíše bez textu.
+přidat poznámku
+důvod smazání poznámky od
+smazat tuto poznámku od
+poznámka přidána.
+poznámka smazána.
+poznámka má 1 až znaků prostého textu.
+tato poznámka už neexistuje.
+s tímto id neexistuje nic, k čemu by šlo připojit poznámku.
+sbírky lze nahlásit stejně jako texty. skryjte sbírku, aby ji viděl jen vlastník, nebo ji trvale odstraňte.
+skrytá
+vlastník
+aktualizována
+texty ve sbírce
+hlášení k této sbírce
+skrytí ponechá sbírku vlastníkovi; odstranění ji i se seznamem trvale smaže; obnovení skrytí zruší. textů se to nikdy nedotkne.
+při odstranění se znovu zeptáme na heslo, pokud jste ho zadali před více než 15 minutami.
+skrýt sbírku přede všemi kromě vlastníka?
+obnovit sbírku
+trvale odstranit sbírku
+sbírka skryta.
+sbírka obnovena.
+sbírka odstraněna.
+sbírka už neexistuje.
+žádné sbírky.
+hromadná akce
+vyberte akci
+vybrat
+zaškrtněte řádky, vyberte akci a zobrazte náhled. nic se nezmění, dokud nepotvrdíte na další stránce. nejvýš 100 najednou.
+skrýt texty
+odstranit texty
+obnovit texty
+trvale vymazat texty *
+skrýt komentáře
+vyřídit hlášení
+zamítnout hlášení
+potvrdit upozornění
+zamítnout upozornění
+id hromadné akce
+změnilo by se: přeskočilo by se:
+změněno: přeskočeno:
+výsledky
+toto je náhled: zatím se nic nezměnilo.
+hotovo: změněno každá změna je v auditním logu s tímto id hromadné akce.
+změněno
+změnilo by se
+přeskočeno
+ze současného stavu se takto změnit nemůže.
+neexistuje.
+už neexistuje.
+vaše role to nesmí.
+nezbýval čas; pro zbytek zobrazte náhled znovu.
+použít
+použije akci jednou na cíle označené „změnilo by se“ (:count).
+použít na cíle (:count)?
+nic by se nezměnilo.
+tento náhled lze použít do
+hromadná akce hotova: změněno přeskočeno
+vyberte akci.
+zaškrtněte 1 až řádků.
+uveďte důvod (1 až 500 znaků, jeden řádek).
+zaškrtněte potvrzení.
+trvale mazat mohou jen administrátoři po potvrzení hesla.
+příliš mnoho moderátorských akcí. zkuste to za minutu.
+příliš mnoho náhledů. zkuste to za min.
+tento náhled už byl použit nebo vypršel.
+proof of work: počítám... %
+proof of work: počítám... %, formulář se odešle po dokončení
+proof of work: načítám novou úlohu...
+proof of work: hotovo
+proof of work: zastaveno, formulář se odešle bez něj (platí přísnější limity)
+proof of work: není k dispozici, formulář se odešle bez něj (platí přísnější limity)
+zastavit ]
+znovu ]
+· · přes limit bajtů
+šifruji v prohlížeči...
+zašifrováno v prohlížeči; odesílá se...
+šifrované texty jsou omezeny na bajtů textu
+tento text nelze dešifrovat: klíč nebo heslová fráze je špatně, nebo byla data změněna
+šifrování selhalo, nic nebylo odesláno
+tento text je šifrovaný end-to-end a odkaz neobsahuje klíč; požádejte autora o celý odkaz
+tento odkaz je neúplný: text chráněný jen heslovou frází potřebuje celý odkaz s a heslovou frázi
+část odkazu s klíčem je poškozená
+tento text je chráněn heslovou frází; zadejte ji pro dešifrování
+toto zařízení nedokázalo poskytnout paměť, kterou ochrana heslovou frází potřebuje
+platnost, kterou autor tomuto textu nastavil, vypršela, proto se nezobrazuje
+tento prohlížeč tu nemůže bezpečně šifrovat end-to-end (potřebuje webcrypto, web workery a webassembly přes zabezpečené spojení)
+z tohoto vstupu se nepodařilo připravit šifrování
+text nelze zašifrovat: musí to být platný text bez znaků NUL a nejvýš bajtů
+nadpis nelze zašifrovat: nejvýš 120 znaků, bez řídicích a směrových znaků
+tuto syntaxi nelze zašifrovat s textem
+tuto platnost nelze zašifrovat s textem
+komentář musí mít 1 až 2000 znaků, bez řídicích a směrových znaků
+heslová fráze musí mít 1 až bajtů
+text chráněný jen heslovou frází potřebuje frázi o délce alespoň znaků
+tato síla heslové fráze není k dispozici
+posilování heslové fráze (:memory MiB, průchodů); může to chvíli trvat...
+kontrola klíče...
+dešifrování... z
+šifrování... z
+kontrola šifrovaného výsledku...
+dešifrování komentářů... z
+kontrola řetězce verzí... z
+zrušit ]
+zkusit znovu ]
+dešifrovat ]
+zastaveno; nic nebylo dešifrováno
+zastaveno; nic nebylo odesláno
+bez názvu
+syntaxe:
+platnost podle autora: UTC
+zapečetěno jako „spálit po přečtení“
+šifrovaná verze
+autor zapečetil tento text jako „spálit po přečtení“, ale server ho zobrazuje jako obyčejný text
+tento odkaz je připnutý k verzi proto se zobrazuje ta
+odkaz na tuto verzi ]
+klíč byl odstraněn z adresního řádku; dál kopíruje celý odkaz, ale po obnovení stránky bude odkaz potřeba znovu
+heslová fráze nikdy není součástí odkazu: sdílejte ji zvlášť
+zadejte heslovou frázi pro tuto ochranu
+heslové fráze se neshodují
+standardní: MiB, průchodů
+silná: MiB, průchodů
+maximální: MiB, průchodů (na telefonech může selhat)
+heslová fráze
+formulář se vrátil s vaším šifrovaným textem; dešifruje se zpět do editoru...
+formulář se vrátil; váš text byl znovu dešifrován do editoru
+formulář se vrátil se šifrovaným textem, ale adresní řádek už neobsahuje jeho klíč
+tento komentář nelze dešifrovat
+tento komentář patří k verzi, kterou se nepodařilo ověřit
+šifrování komentáře v prohlížeči...
+než budete moci komentovat, je třeba text dešifrovat
+vytváření klíče pro kontrolu v prohlížeči...
+klíč pro kontrolu je přiložen: moderátoři budou moci přečíst právě tuto verzi
+klíč pro kontrolu je přiložen: moderátoři budou moci přečíst právě tento komentář
+zadejte heslovou frázi, abyste mohli přiložit klíč pro kontrolu
+klíč pro kontrolu ještě není hotový; zrušte zaškrtnutí, chcete-li nahlásit bez něj
+není přiložen žádný klíč pro kontrolu
+dešifrování aktuální verze v prohlížeči...
+šifrování nové verze stejným klíčem...
+dešifrováno; při uložení se vaše změny zašifrují stejným klíčem
+než bude možné text upravit, je třeba ho dešifrovat
+dešifrování zdroje v prohlížeči...
+zdroj byl dešifrován do editoru; fork dostane nový klíč a vlastní odkaz
+dešifruji v prohlížeči...
+dešifrováno v prohlížeči; klíč ho nikdy neopustil
+zobrazeno prvních z řádků; celý text získáte kopírováním nebo přes cli
+dešifrování obou verzí a porovnání v prohlížeči...
+porovnání se nepodařilo vytvořit
+přidán řádek
+přidány řádky
+přidáno řádků
+odebrán řádek
+odebrány řádky
+odebráno řádků
+beze změny řádek
+beze změny řádky
+beze změny řádků
+obě verze mají stejný text
+změna je příliš velká pro porovnání po řádcích, proto se celý text zobrazuje jako nahrazený
+porovnání končí po 5000 řádcích
+- označuje odebrané řádky a + přidané; změněná slova jsou podtržená
+kód šifrovaného textu potřebuje klíč z odkazu, proto se vytváří tady, ve vašem prohlížeči
+vytvořeno ve vašem prohlížeči z odkazu; nic nebylo odesláno
+stáhnout svg ]
+pro tento odkaz se kód nepodařilo vytvořit
+prohlížeč si vyžádá váš přístupový klíč
+čeká se na váš přístupový klíč...
+přístupový klíč potvrzen; odesílá se...
+přístupový klíč potvrzen; teď můžete formulář odeslat
+žádost o přístupový klíč byla zrušena nebo vypršela; zkuste to znovu
+tento prohlížeč tu nemůže používat přístupové klíče
+tato stránka je pro přístupový klíč příliš stará; obnovte ji a zkuste to znovu
+přístupový klíč se nepodařilo použít; zkuste to znovu
+dešifrování klíčem pro kontrolu z hlášení...
+dešifrováno ve vašem prohlížeči klíčem pro kontrolu z hlášení
+klíč pro kontrolu tento obsah neotevře
+stahování každého souboru a porovnání jeho hashů...
+neshoda ]
+nedostupné ]
+(bez integrity)
+každý soubor odpovídá zveřejněným hashům a každý skript a styl této stránky je jimi připnutý
+kontrola selhala; tomuto klientovi nevěřte
+kontroly selhaly; tomuto klientovi nevěřte
+kontrol selhalo; tomuto klientovi nevěřte
+digest neodpovídá seznamu souborů; tomuto klientovi nevěřte
+seznam souborů na této stránce je poškozený
+tento prohlížeč tu neumí počítat hashe (potřebuje webcrypto přes zabezpečené spojení)
+kopírovat ]
+zkopírováno ]
+zkopírujte stiskem ctrl+c
+obnoven váš neodeslaný koncept
+zahodit ]
+zbývá znak
+zbývají znaky
+zbývá znaků
+znak přes limit
+znaky přes limit
+znaků přes limit
+hesla se neshodují
+heslo musí mít alespoň znaků
+heslo je delší než znaků
+heslo obsahuje řídicí znaky
+heslo nesmí být vaše uživatelské jméno
+přejít na obsah
+prostý text. bez příkras.
+hlavní
+archiv
+populární
+podmínky
+soukromí
+kontakt
+statistiky
+ověření
+stránky
+první stránka
+další stránka
+předchozí stránka
+čtenáři
+zatím tu nic není.
+vyberte jazyk rozhraní. texty, názvy a komentáře se nikdy nepřekládají.
+aktuální jazyk:
+proof of work: vyžaduje javascript, formulář se odešle bez něj (platí přísnější limity)
+zpět na úvod
+chybný požadavek
+požadavku se nepodařilo porozumět.
+zakázáno
+k tomu nemáte oprávnění.
+nenalezeno
+na této adrese nic není. možná nikdy neexistovala, nebo pro vás není viditelná.
+metoda není povolena
+tato adresa takový druh požadavku nepřijímá.
+konflikt
+tato akce není v aktuálním stavu možná.
+tento text už neexistuje.
+příliš velké
+požadavek je větší, než je povoleno.
+platnost stránky vypršela
+platnost formuláře vypršela, nebo nepochází z tohoto webu. vraťte se zpět, obnovte stránku a zkuste to znovu.
+neplatné
+požadavek nebyl platný.
+zpomalte
+příliš mnoho požadavků. zkuste to znovu za s.
+zablokováno
+tento obsah zablokovali moderátoři.
+chyba serveru
+na naší straně se něco rozbilo. chyba byla zaznamenána.
+nedostupné
+služba je teď nedostupná. zkuste to znovu za minutu.
+chyba požadavku
+požadavek se nepodařilo dokončit.
+platnost tohoto textu vypršela.
+tento text byl po přečtení spálen.
+tento text smazal jeho autor.
+tento text odstranili moderátoři.
+tento text byl otevřen tolikrát, kolikrát to autor dovolil.
+tato verze byla odstraněna z historie.
+váš přístup na doxland byl pozastaven.
+tento text nemůžete smazat.
+nemůžete nahlásit vlastní text.
+šifrované texty nelze stáhnout ze serveru; dešifrujte je v prohlížeči nebo pomocí cli.
+texty, které se po přečtení spálí, nelze stáhnout; dají se přečíst jen jednou.
+nejprve tento text odemkněte jeho heslem.
+komentáře k tomuto textu jsou uzavřené.
+tento text už nelze upravit: není aktivní, vyprší nebo se spálí, nebo už má 100 verzí.
+z tohoto textu nelze udělat fork: texty spálené po přečtení, s limitem zobrazení a zamčené heslem zůstávají autorovi.
+z textů spálených po přečtení a s limitem zobrazení nelze dělat forky.
+tyto verze nelze porovnat na serveru.
+tento text nelze přidat do sbírky.
+u tohoto textu není žádné rozhodnutí moderátorů, proti kterému se lze odvolat.
+proti tomuto rozhodnutí už bylo podáno odvolání.
+text se mezitím změnil. načtěte ho znovu a upravte aktuální verzi.
+nic se nezměnilo, takže se neuložila žádná verze.
+byl dosažen limit. nejdřív něco odeberte.
+počet otevření tohoto textu je omezený. otevřete ho z jeho stránky.
+tento text se při přečtení zničí. otevřete ho z jeho stránky.
+server je zaneprázdněn jinými porovnáními. zkuste to za chvíli.
+požadavek trval příliš dlouho a byl zastaven. zkuste to znovu.
+pokud to byl váš text, můžete se proti rozhodnutí odvolat ze seznamu svých textů.
+moje texty a odvolání
+doxland: nové texty
+nejnovější veřejné texty
+doxland: texty uživatele
+nejnovější veřejné texty uživatele
+doxland:
+sbírka uživatele
+na této adrese žádný kanál není.
+kanál teď není dostupný. zkuste to za minutu.
+zobrazit na doxland
+zobrazen je jen první řádek.
+zobrazeny jsou jen první řádky.
+zobrazeno je jen prvních řádků.
+tento text neexistuje nebo ho nelze vložit.
+příliš mnoho požadavků. zkuste to za minutu.
+doxland teď není dostupný.
+prostý text
+veřejný
+neveřejný
+soukromý
+hodina
+nevyprší
+fork z ver.
+fork z textu, který není dostupný
+zbývá zobrazení
+zbývají zobrazení
+připnuté
+zatím žádné veřejné texty. buďte první.
+další v archivu
+právě populární
+archiv je prázdný.
+prohledává názvy a obsah veřejných textů. neveřejné, soukromé, chráněné heslem, spalované po přečtení a šifrované texty se nikdy nevyhledávají. 2 až 100 znaků.
+hledání:
+žádný veřejný text neodpovídá.
+žádná přesná shoda slov. zobrazují se podobné názvy.
+členem od
+veřejné texty uživatele
+žádné veřejné texty.
+sem vložte svůj text
+(nepovinné)
+vytvořit text
+anonymní texty dostanou jednorázový mazací token. přihlaste se, abyste mohli spravovat své texty a zveřejňovat soukromé.
+text, nadpis a nastavení se před odesláním šifrují ve vašem prohlížeči. server ukládá jen šifrovanou obálku a nikdy ji nemůže přečíst. kdo má celý odkaz, může text přečíst, pokud není potřeba ještě heslová fráze.
+šifrovat v prohlížeči (vyžaduje javascript)
+(nepovinné, jen se šifrováním)
+platnost
+povolit komentáře
+šifrování
+šifrovat v prohlížeči
+rozpoznat automaticky
+text nebyl vytvořen. opravte níže označená pole.
+proof of work nebyl přijat. byl obnoven; odešlete znovu.
+z vaší adresy přišlo příliš mnoho textů. zkuste to znovu za s. váš text zůstal níže.
+tento obsah je na seznamu blokovaných a nelze ho zveřejnit.
+úložiště textů je nedostupné. váš text zůstal níže; zkuste to znovu za minutu.
+text nebyl přijat.
+z textu, ze kterého jste vyšli, už nelze udělat fork.
+až 1000 zobrazení, pak text zmizí.
+ochrana
+klíč v odkazu
+klíč v odkazu a heslová fráze
+jen heslová fráze
+kdokoli s celým odkazem může text přečíst.
+samotný odkaz nestačí: heslovou frázi sdílejte jinou cestou.
+odkaz neobsahuje klíč. použijte alespoň 12 znaků; kdokoli s odkazem se může pokusit uhodnout slabou heslovou frázi.
+nikdy se neodesílá ani neukládá. ztracenou heslovou frázi nelze obnovit.
+standardní
+silná (pomalejší)
+nejsilnější (mnohem pomalejší, potřebuje víc paměti)
+jak těžké je uhodnout heslovou frázi hrubou silou. silnější nastavení prodlužuje otevírání na každém zařízení.
+po vytvoření odstranit klíč z adresního řádku
+tento text byl zničen. vidíte ho naposledy; obnovení stránky ho nevrátí.
+tento text skryli moderátoři. vidíte ho jen vy a tým.
+tento text odstranili moderátoři (pohled týmu).
+tento text je šifrovaný end-to-end. přečíst ho lze jen s javascriptem a celým odkazem včetně části za
+dešifrovat
+zobrazen je první řádek z celý text najdete přes nebo
+zobrazeny jsou první řádky z celý text najdete přes nebo
+zobrazeno je prvních řádků z celý text najdete přes nebo
+stáhnout
+nahlásit
+historie
+sdílet
+do záložek
+odebrat ze záložek
+do sbírky
+upravit
+komentáře (:count)
+smazat tento komentář?
+zatím žádné komentáře.
+přidat komentář
+(pro komentování se přihlaste)
+komentář přidán.
+komentáře k
+zpět na text
+šifrovaný komentář]
+váš komentář se šifruje ve vašem prohlížeči klíčem tohoto textu. přečíst ho mohou jen lidé s odkazem.
+komentování šifrovaného textu vyžaduje javascript.
+vyžadováno heslo
+tento text je chráněn heslem.
+odemknout
+tento text bude po přečtení zničen.
+dá se přečíst přesně jednou. jakmile budete pokračovat, už ho nikdo neotevře, ani vy. než stránku opustíte, zkopírujte si, co potřebujete.
+přečíst a zničit
+teď ne
+tento text je zničen. stránku lze obnovit ještě s; potom ho už nikdo neotevře.
+mazací token
+text vytvořen.
+uložte si tento mazací token hned. zobrazí se jen jednou a nelze ho obnovit.
+kopírovat token
+pokud budete chtít text později smazat, otevřete tuto adresu a zadejte token:
+mazací token tohoto textu už byl zobrazen. znovu ho zobrazit nelze.
+adresa textu:
+zobrazit text
+smazat text
+zadejte mazací token, který jste dostali při vytvoření textu.
+tento text je váš. smazání nelze vrátit.
+smazat tento text? nelze to vrátit.
+text smazán.
+nahlásit text
+nahlásit komentář
+vyberte důvod
+osobní údaje jiných lidí
+hlášení čtou živí moderátoři. napište, co je špatně a kde; neopakujte osobní údaje z textu.
+odeslat hlášení
+hlášení odesláno. děkujeme; moderátor se na něj podívá.
+tohle už jste nahlásili. moderátor se na to podívá.
+dovolit moderátorům přečíst tuto verzi
+dovolit moderátorům přečíst tento komentář
+moderátoři nemohou číst šifrované texty. zaškrtnutím přiložíte klíče, které otevírají právě tuto verzi, jen pro moderátory. nikdy neobsahují váš odkaz ani heslovou frázi a po uzavření hlášení se smažou.
+moderátoři nemohou číst šifrované komentáře. zaškrtnutím přiložíte klíč, který otevírá komentáře tohoto textu, jen pro moderátory. po uzavření hlášení se smaže.
+tento text je šifrovaný. moderátoři ho mohou přečíst, jen pokud přiložíte klíč, k čemuž je potřeba javascript a celý odkaz.
+nahlásit sbírku
+sbírka:
+hlášení čtou živí moderátoři. sbírky nesmí shromažďovat informace o lidech. napište, co je špatně; neopakujte osobní údaje.
+příliš mnoho pokusů. zkuste to znovu za s.
+tento mazací token pro tento text neplatí.
+nejdřív něco napište.
+komentáře mohou mít nejvýše znaků.
+komentář nebyl přijat.
+šifrovaný komentář nebyl přijat; obnovte stránku a zkuste to znovu.
+tento text dosáhl limitu komentářů.
+komentáře k tomuto textu musí být šifrované ve vašem prohlížeči; zapněte javascript a obnovte stránku.
+text se změnil, zatímco jste psali; obnovte stránku a odešlete komentář znovu.
+vyberte důvod.
+podrobnosti musí být prostý text.
+podrobnosti mohou mít nejvýše znaků.
+hlášení nebylo přijato.
+hledejte 2 až 100 znaků.
+přiložený klíč k tomuto textu nepatří. obnovte stránku a zkuste to znovu, nebo hlášení odešlete bez něj.
+doxland má malé json api pro skripty a cli. všechno, co web dělá s texty, umí i api, kromě moderace.
+základní url:
+dokument openapi
+endpointy
+metoda
+co dělá
+pravidlo
+klíč nepovinný
+klíč vlastníka nebo mazací token
+klíč vlastníka
+kontrola dostupnosti
+id a názvy syntaxí
+úloha proof of work pro anonymní texty, hlášení a registrace
+metadata a obsah textu; započítá zobrazení (texty s limitem zobrazení potřebují
+přečíst text chráněný heslem
+přečíst text spálený po přečtení nebo s limitem zobrazení; spotřebuje jedno zobrazení a vrátí povolení k opětovnému čtení
+smazat text (hlavička X-Delete-Token u anonymních textů)
+veřejný archiv, od nejnovějších
+všechny texty vlastníka klíče
+toto api jako dokument openapi
+uložené bajty jako
+historie verzí, nejnovější první
+jedna verze s obsahem
+uložit novou verzi je povinné)
+trvale vymazat starší verzi
+porovnat dvě verze po řádcích
+veřejné forky textu
+šifrovaná verze s tímto id obálky (připnuté odkazy)
+veřejná nebo neveřejná sbírka, 50 položek na stránku
+snímek populárních textů
+denní veřejné statistiky
+jedna verze jako
+vytvoření textu
+všechny položky jsou povinné; neznámé položky se odmítají. pow smí být null.
+řetězec, nejvýše 120 znaků po odstranění řídicích a bidi znaků; prázdný se zobrazí jako bez názvu
+řetězec, 1 bajt až 2 MiB bez nul; uložen bajt po bajtu
+id z nebo auto pro rozpoznání; při šifrování text
+never, (30 dní) nebo
+public, unlisted nebo private (vyžaduje klíč)
+boolean; text se zničí při prvním přečtení přes
+null nebo 6 až 128 znaků; čtenáři ho potřebují k odemčení
+boolean; content pak musí být end-to-end obálka formátu
+boolean; u spalovaných textů vždy false
+null, nebo pro anonymní zveřejňování
+null nebo 1 až 1000; text zmizí po tolika čteních přes ne spolu s
+null nebo fork nikdy není viditelnější než zdroj
+null; vše, co šifrování potřebuje, je v obálce
+proof of work
+limity požadavků
+každá odpověď api říká, který limit platil a kolik zbývá. odpověď 429 navíc obsahuje retry-after v sekundách.
+chyby jsou json se stabilním code. message je krátká anglická věta; fields u chyb validace vypisuje kódy polí.
+šifrování end-to-end
+šifrované texty šifruje klient; server ukládá a vrací jen obálku (formát v blocích po 64 kib, závazek klíče, volitelná heslová fráze klíč putuje jen v části odkazu, heslová fráze nikdy. šifrují se i verze a komentáře šifrovaného textu.
+úpravy
+limity zobrazení
+doxland je i klient pro příkazový řádek. publikuje, upravuje a čte texty, vyřeší za vás proof of work a šifruje ve stejném formátu jako prohlížeč.
+sestavení
+klient je jediná binárka v go v adresáři cli zdrojových kódů.
+použití
+příkazy
+příkaz
+přepínač
+proměnná
+význam
+vytvořit text ze standardního vstupu nebo z každého souboru ("-" je standardní vstup)
+vypsat text, nebo s --rev jednu verzi; dešifruje, pokud url obsahuje klíč
+smazat text vaším api klíčem nebo jeho anonymním mazacím tokenem
+vypsat vaše texty (s api klíčem) nebo veřejný archiv
+vypsat id syntaxí
+zobrazit nebo změnit nastavení; api klíč se nikdy nevypisuje a nikdy se nebere z argumentů
+vypsat verzi nebo celou nápovědu
+uložit novou verzi ze souboru nebo standardního vstupu; šifrované texty se znovu zašifrují klíčem z url
+vypsat verze textu
+porovnat dvě verze; barvy jen v terminálu a nikdy s
+vytvořit vlastní kopii textu nebo jedné verze
+zobrazit populární texty
+zobrazit veřejné statistiky
+nakreslit qr kód odkazu v terminálu; odkaz nikdy neopustí váš počítač
+porovnat skripty, které instance posílá, s vaším vlastním reprodukovatelným sestavením
+přepínače pro paste
+název (výchozí: název souboru)
+id syntaxe z doxland langs, nebo auto (výchozí: podle přípony souboru, jinak text)
+never, nebo (výchozí never)
+public, unlisted nebo private (private vyžaduje api klíč)
+zničit text po prvním přečtení
+vypnout komentáře
+chránit heslem na straně serveru, na které se zeptá terminál
+načíst toto heslo z prvního řádku standardního vstupu
+šifrovat end-to-end; klíč je jen ve vypsané url
+navíc vyžadovat heslovou frázi, na kterou se zeptá terminál (zahrnuje --encrypt)
+načíst tuto heslovou frázi z prvního řádku standardního vstupu (zahrnuje --encrypt)
+u anonymních textů vynechat proof of work (platí přísnější limity)
+povolit N zobrazení (1 až 1000), pak text zmizí
+prostředí
+instance doxland (výchozí
+api klíč; texty pak patří vašemu účtu a soukromé texty jsou možné
+mazací token pro doxland delete
+příklady
+návratové kódy
+selhání
+chybné použití
+nenalezeno nebo pryč
+nepřihlášeno nebo zakázáno
+překročen limit požadavků
+odmítnuto serverem
+server nebo síť nedostupné
+dešifrování selhalo nebo chybí klíč
+poznámky
+přepínače úprav a forku
+nový nadpis
+nové id syntaxe, nebo auto
+nová viditelnost; fork nikdy není viditelnější než zdroj
+nová platnost počítaná od teď, nebo keep
+jednořádková zpráva do historie (ne pro šifrované texty)
+verze ke čtení nebo forku
+podmínky služby
+doxland je místo pro text: kód, logy, poznámky, konfigurace. zveřejněním souhlasíte s těmito podmínkami. jsou schválně krátké.
+zakázaný obsah
+sbírky, forky a vkládání
+váš obsah
+bez záruky
+doxland uchovává co nejméně. nejsou tu žádné analytiky, žádné skripty třetích stran, žádná písma ani obrázky z jiných webů a žádná reklama.
+co se ukládá
+ip adresy
+cookies
+šifrované texty
+hlášení zneužití, žádosti o odstranění a právní oznámení posílejte na:
+zneužití a odstranění:
+na této instanci není nastavena kontaktní adresa. použijte místo toho u textu.
+co uvést
+co čekat
+nejrychleji nahlásíte jeden text, komentář nebo sbírku odkazem
+šifrovaný text
+tento text je šifrovaný end-to-end. otevře se ve vašem prohlížeči klíčem z odkazu.
+tento text je šifrovaný end-to-end a potřebuje klíč z odkazu a heslovou frázi.
+tento text je šifrovaný end-to-end heslovou frází.
+čtení šifrovaného textu vyžaduje javascript. server ho za vás dešifrovat nemůže.
+heslová fráze se ověřuje jen ve vašem prohlížeči.
+kopírovat odkaz
+skrýt klíč
+odkaz obsahuje klíč: kdokoli, komu ho dáte, může tento text přečíst. ho odstraní z adresního řádku a z historie této karty.
+ověřit tohoto klienta
+ověřte, že kód, který šifruje ve vašem prohlížeči, je zveřejněné sestavení.
+text s limitem zobrazení
+zbývající počet otevření tohoto textu: každé otevření spotřebuje jedno zobrazení.
+počítá se každé otevření, ať otevírá kdokoli. po posledním text navždy zmizí. než stránku opustíte, zkopírujte si, co potřebujete.
+otevřít (spotřebuje zobrazení)
+jste autor: otevření autorem zobrazení nespotřebuje.
+jste autor: vaše čtení zobrazení nespotřebuje.
+zbývá zobrazení. obnovení stránky do s další nespotřebuje.
+zbývají zobrazení. obnovení stránky do s další nespotřebuje.
+to bylo poslední zobrazení. stránku lze obnovit ještě s; potom text zmizí.
+každá úprava zachová předchozí verzi. odstraněné verze jsou navždy vymazány.
+každá úprava zachová předchozí verzi. odstraňte verzi, chcete-li navždy vymazat její obsah, nadpis a zprávu, třeba když jste omylem vložili tajemství.
+zpráva
+vytvoření
+zobrazit
+trvale odstranit verzi její obsah, nadpis a zpráva se vymažou.
+potvrďte, že se má verze odstranit.
+tuto verzi nelze odstranit: je aktuální nebo už odstraněná.
+verze odstraněna.
+odstranili moderátoři
+verze textu
+verze z
+porovnat s aktuální
+udělat fork této verze
+zpráva:
+změny z ver. na ver.
+diff ver.
++:count řádek
++:count řádky
++:count řádků
+-:count řádek
+-:count řádky
+-:count řádků
+beze změny
+obě verze mají stejný obsah. změnil se jen nadpis nebo nastavení.
+tyto verze se liší příliš na porovnání po řádcích. každý změněný řádek je zobrazen jako odebraný a přidaný.
+porovnání má víc než 5000 řádků a bylo zkráceno. počty výše zahrnují celek.
+odebrané řádky jsou červené, přidané zelené, změněná slova podtržená. označuje neviditelné a směrové znaky.
+tento text je šifrovaný end-to-end, proto se obě verze porovnávají ve vašem prohlížeči.
+porovnání šifrovaných verzí vyžaduje javascript.
+upravit text
+možná ještě verze
+možné ještě verze
+možno ještě verzí
+ponechat
+nepovinné, jeden řádek, nejvýš 200 znaků. zobrazí se v historii.
+uložení vytvoří novou verzi; předchozí zůstane v historii. heslo, komentáře, spálení po přečtení a limit zobrazení nelze změnit.
+uložit verzi
+verze uložena.
+tento text se změnil, zatímco jste ho upravovali; teď je ve verzi váš text zůstal níže. ukáže, co se změnilo. dalším uložením nahradíte aktuální verzi.
+zobrazit změny
+než ji budete moci upravit, aktuální verze se dešifruje ve vašem prohlížeči.
+úprava šifrovaného textu vyžaduje javascript.
+šifrované texty nemají zprávy o úpravách: zpráva by serveru prozradila, co se změnilo.
+verze nebyla uložena. opravte označená pole níže.
+text se mezitím změnil.
+tento text už nelze upravit.
+tento text má 100 verzí, což je maximum. pro pokračování udělejte fork.
+příliš mnoho úprav. zkuste to za s. váš text zůstal níže.
+verze nebyla přijata.
+fork z ver. nový text patří vám a začíná jako kopie.
+zrušit fork
+zdroj se dešifruje ve vašem prohlížeči a fork se znovu zašifruje novým klíčem.
+zobrazují se jen veřejně uvedené forky a vaše vlastní.
+žádné forky.
+adresa výše neobsahuje klíč. sdílejte celý odkaz ze stránky textu, nebo kód níže, který se vytváří ve vašem prohlížeči z klíče.
+vložit
+vložte to do webové stránky a text se zobrazí v rámu. rám ukazuje prvních 1000 řádků a nespouští žádný skript.
+kopírovat kód pro vložení
+qr kód
+naskenujte fotoaparátem telefonu. oba kódy obsahují stejný odkaz.
+blokové znaky
+prosté ascii
+stáhnout svg
+kód šifrovaného textu se vytváří ve vašem prohlížeči z klíče ve vašem odkazu.
+bez javascriptu nelze kód nakreslit, protože klíč se nikdy nedostane na server.
+kód obsahuje klíč: kdokoli ho naskenuje, může text přečíst.
+přidat do sbírky
+vaše sbírky
+už obsahuje
+další sbírky
+nová sbírka s tímto textem
+vytvořit a přidat
+máte 100 sbírek, což je maximum.
+poznámka (nepovinná)
+poznámka k tomuto textu ve sbírce
+přidáno do sbírky.
+tento text už v té sbírce je.
+přidávat můžete jen do vlastních sbírek.
+vyberte sbírku.
+máte záložek, což je maximum. nejdřív jednu odeberte.
+přidáno do záložek.
+odebráno ze záložek.
+položky
+aktualizováno
+kanál atom sbírky
+tuto sbírku skryli moderátoři. vidíte ji jen vy a tým.
+už nedostupné
+tato sbírka je prázdná.
+sbírky uživatele
+veřejné sbírky ukazují ostatním jen veřejné texty; neveřejné ukazují lidem s odkazem i vaše neveřejné texty; soukromé vidíte jen vy.
+nahoru
+přesunout
+posunout položku nahoru
+posunout položku dolů
+nová pozice položky
+odebrat tento text ze sbírky? samotného textu se to nedotkne.
+aktualizuje se každých 5 minut; naposledy
+zatím nespočítáno.
+právě teď není nic populární.
+veřejné texty s nejvíce různými čtenáři za poslední dny, přičemž novější zobrazení mají větší váhu. autoři, tým a tvůrce se nepočítají a texty s otevřenými hlášeními nebo upozorněními skeneru jsou vynechány.
+jak moc se doxland používá, počítáno jednou denně. nic zde se netýká konkrétní osoby: nejsou tu čísla za uživatele, adresu ani text.
+spočítáno
+nové texty za den, posledních 30 dnů
+každý text vytvořený ten den, veřejný i neveřejný.
+zatím žádná denní čísla.
+nejčastější syntaxe, posledních 30 dnů
+jen veřejné nešifrované texty; prostý text se vynechává.
+zatím žádná čísla o syntaxích.
+součty
+veřejné texty
+texty, posledních 24 h
+texty, posledních 30 dnů
+veřejné sbírky
+čísla jsou denní součty a uchovávají se 400 dnů.
+odvolat se
+můžete moderátory požádat o přezkoumání tohoto rozhodnutí.
+moderátoři tento text skryli. vy ho stále vidíte.
+moderátoři tento text odstranili. trvale se vymaže 30 dnů po rozhodnutí, pokud odvolání nebude vyhověno.
+vysvětlete moderátorům, proč by se rozhodnutí mělo změnit. vaše odvolání uvidí vedle hlášení a upozornění, která k němu vedla.
+proti každému rozhodnutí se můžete odvolat jednou.
+odvolání a jeho výsledek vidíte jen vy a tým.
+až znaků.
+podat odvolání
+proti tomuto rozhodnutí se už nelze odvolat.
+moje odvolání
+poznámka moderátorů:
+vaše odvolání z čeká na moderátora.
+vašemu odvolání bylo vyhověno
+vaše odvolání bylo zamítnuto
+vaše odvolání bylo uzavřeno protože se text změnil.
+odvolání podáno. moderátor se na něj podívá.
+proti tomuto rozhodnutí už jste se odvolali.
+napište až znaků.
+napište až znaků prostého textu.
+kód, který šifruje texty, běží ve vašem prohlížeči a doručuje ho server. tato stránka uvádí každý skript a styl tohoto sestavení s jeho hashem, abyste mohli ověřit, že jste dostali to, co bylo zveřejněno.
+tato instance nemá manifest sestavení, takže nelze nic ověřit.
+commit
+sestaveno
+digest
+odpovídá seznamu
+neodpovídá seznamu
+ověřování každého souboru ve vašem prohlížeči...
+ověření probíhá ve vašem prohlížeči a vyžaduje javascript. hashe lze i tak porovnat ručně.
+soubory
+neověřeno
+hodnoty integrity, se kterými byla načtena sama tato stránka:
+reprodukovat sestavení
+přepněte na commit, sestavte klienta a porovnejte hashe:
+nebo nechte klienta pro příkazový řádek porovnat instanci s vaším sestavením:
+napadený server by mohl změnit i tuto stránku. porovnejte digest s tím, který byl zveřejněn s vydáním, mimo tento web.
+pole je povinné.
+pole je příliš dlouhé.
+pole je příliš krátké.
+pole je neplatné.
+pole musí obsahovat platný text v
+pole nesmí obsahovat znaky nul.
+vyberte syntaxi ze seznamu.
+vyberte platnost ze seznamu.
+soukromé texty vyžadují účet. přihlaste se, nebo zvolte neveřejný.
+šifrovaný obsah je poškozený. obnovte stránku a zkuste to znovu.
+šifrované texty vždy používají prostý text.
+platnost tohoto formuláře vypršela, nebo už byl odeslán. zkontrolujte text a odešlete ho znovu.
+první odeslání tohoto formuláře se ještě ukládá. chvíli počkejte a před dalším pokusem se podívejte do svých textů.
+nejprve zaškrtněte potvrzovací políčko.
+limit zobrazení nelze kombinovat se spálením po přečtení.
+fork nemůže být viditelnější než text, ze kterého pochází.
+fork šifrovaného textu musí být také šifrovaný.
+dosáhlo limitu.
+nic se nezměnilo.
+tento text nelze upravit.
+z tohoto textu nelze udělat fork.
+není žádné rozhodnutí, proti kterému se lze odvolat.
+už máte 10 přístupových klíčů. nejdřív jeden smažte.
+tímto přístupovým klíčem se nelze přihlásit bez hesla. přidejte ho bez této volby, nebo použijte jiný.
+tento přístupový klíč je pozastaven, protože jeho čítač šel zpět. smažte ho a přidejte znovu.
+tento formát šifrování už není přijímán. obnovte stránku; prohlížeč zašifruje v aktuálním formátu.
+šifrovaná verze nenavazuje na aktuální. obnovte stránku a upravte znovu.
+text se změnil, zatímco jste psali. obnovte stránku a odešlete komentář znovu.
+komentáře k tomuto textu musí být šifrované v prohlížeči, k čemuž je potřeba javascript.
+nadpis šifrovaného textu se šifruje spolu s ním.
+šifrované texty nemají zprávu o úpravě.
+váš komentář už byl zveřejněn.
+tato verze už byla uložena.
+tato sbírka už byla vytvořena.
+toto odvolání už bylo podáno.

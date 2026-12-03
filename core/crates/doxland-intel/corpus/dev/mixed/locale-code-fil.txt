@@ -1,0 +1,17 @@
+Ginagawa ko ang proyekto para sa paradahan at kakaiba ang kilos ng
+bahaging ito. Tumatakbo ito nang walang error, pero hindi tugma
+ang mga numero sa spreadsheet.
+
+```erlang
+-module(counter).
+-export([start/0, increment/1, value/1]).
+-export([loop/1]).
+
+start() ->
+    spawn(?MODULE, loop, [0]).
+
+increment(Pid) ->
+```
+
+May ideya ba kayo kung ano ang nakaligtaan ko? Puwede kong ibahagi
+ang iba pang code kung kailangan.

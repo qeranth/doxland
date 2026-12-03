@@ -1,0 +1,14 @@
+type settings = {
+  width : int;
+  height : int;
+  fullscreen : bool;
+  title : string;
+}
+
+let default = { width = 800; height = 600; fullscreen = false; title = "game" }
+
+let with_size w h s = { s with width = w; height = h }
+
+let describe s =
+  Printf.sprintf "%s %dx%d%s" s.title s.width s.height
+    (if s.fullscreen then " fullscreen" else "")

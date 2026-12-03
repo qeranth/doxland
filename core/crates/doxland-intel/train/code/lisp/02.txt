@@ -1,0 +1,9 @@
+(defparameter *inventory* (make-hash-table :test 'equal))
+
+(defun add-item (name count)
+  (incf (gethash name *inventory* 0) count))
+
+(defun report ()
+  (maphash (lambda (k v)
+             (format t "~a: ~d~%" k v))
+           *inventory*))

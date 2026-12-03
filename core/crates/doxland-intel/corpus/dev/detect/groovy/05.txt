@@ -1,0 +1,7 @@
+def config = [host: 'localhost', port: 8080]
+config.debug = true
+config.each { key, value ->
+    println "$key = $value"
+}
+def empty = [:]
+println empty.isEmpty()

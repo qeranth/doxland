@@ -1,0 +1,12 @@
+trait Greets {
+    String greet() { "hello from ${name()}" }
+    abstract String name()
+}
+
+class Robot implements Greets {
+    String serial
+    String name() { "robot ${serial}" }
+}
+
+def r = new Robot(serial: 'R2')
+println r.greet()

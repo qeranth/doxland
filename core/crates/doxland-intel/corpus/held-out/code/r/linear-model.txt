@@ -1,0 +1,9 @@
+data(cars)
+fit <- lm(dist ~ speed, data = cars)
+summary(fit)
+
+new_speeds <- data.frame(speed = c(10, 15, 20))
+predict(fit, newdata = new_speeds, interval = "confidence")
+
+plot(cars$speed, cars$dist, pch = 19)
+abline(fit, col = "red")

@@ -1,0 +1,17 @@
+type vehicle = Car | Motorbike | Van
+
+type ticket = { plate : string; vehicle : vehicle; minutes : int }
+
+let rate = function
+  | Car -> 2.0
+  | Motorbike -> 1.0
+  | Van -> 3.5
+
+let fee t =
+  let hours = (t.minutes + 59) / 60 in
+  if t.minutes <= 15 then 0.0 else float_of_int hours *. rate t.vehicle
+
+let () =
+  let tickets = [ { plate = "AB12"; vehicle = Car; minutes = 95 };
+                  { plate = "CD34"; vehicle = Van; minutes = 10 } ] in
+  List.iter (fun t -> Printf.printf "%s %.2f\n" t.plate (fee t)) tickets

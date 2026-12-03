@@ -1,0 +1,36 @@
+use std::collections::HashMap;
+use std::time::Duration;
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)]
+pub enum Vehicle {
+    Car,
+    Motorbike,
+    Van,
+}
+
+impl Vehicle {
+    fn hourly_cents(self) -> u32 {
+        match self {
+            Vehicle::Car => 250,
+            Vehicle::Motorbike => 100,
+            Vehicle::Van => 400,
+        }
+    }
+}
+
+pub fn fee_cents(vehicle: Vehicle, stay: Duration) -> u32 {
+    let minutes = stay.as_secs().div_ceil(60);
+    if minutes <= 15 {
+        return 0;
+    }
+    let hours = u32::try_from(minutes.div_ceil(60)).unwrap_or(u32::MAX);
+    hours.saturating_mul(vehicle.hourly_cents())
+}
+
+pub fn totals(tickets: &[(Vehicle, Duration)]) -> HashMap<Vehicle, u32> {
+    let mut out = HashMap::new();
+    for &(v, d) in tickets {
+        *out.entry(v).or_insert(0) += fee_cents(v, d);
+    }
+    out
+}

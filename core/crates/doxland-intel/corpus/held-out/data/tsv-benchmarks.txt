@@ -1,0 +1,7 @@
+case	n	mean_ms	p99_ms
+parse	1000	2.17	6.00
+parse	10000	1.48	5.17
+render	1000	0.21	3.03
+render	10000	2.63	7.92
+diff	1000	2.27	3.83
+diff	10000	0.48	3.73

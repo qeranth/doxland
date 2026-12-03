@@ -1,0 +1,14 @@
+public interface IRepository<T> where T : class
+{
+    T? Find(int id);
+    IEnumerable<T> All();
+    void Add(T item);
+}
+
+internal sealed class MemoryRepository<T> : IRepository<T> where T : class
+{
+    private readonly Dictionary<int, T> _items = new();
+    public T? Find(int id) => _items.TryGetValue(id, out var item) ? item : null;
+    public IEnumerable<T> All() => _items.Values;
+    public void Add(T item) => _items[_items.Count] = item;
+}

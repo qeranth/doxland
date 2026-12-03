@@ -1,0 +1,9 @@
+zscore <- function(x) {
+  if (!is.numeric(x)) stop("x must be numeric")
+  (x - mean(x, na.rm = TRUE)) / sd(x, na.rm = TRUE)
+}
+
+heights <- c(162, 175, 181, 158, 170, NA, 177)
+z <- zscore(heights)
+outliers <- which(abs(z) > 1.5)
+cat("outliers at positions:", outliers, "\n")

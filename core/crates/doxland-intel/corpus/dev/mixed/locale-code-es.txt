@@ -1,0 +1,17 @@
+Estoy trabajando en el proyecto del aparcamiento y esta parte se
+comporta de forma rara. Funciona sin errores, pero los números no
+coinciden con la hoja de cálculo.
+
+```css
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1.5rem;
+  background: #1f2933;
+  color: #f5f7fa;
+}
+```
+
+¿Alguna idea de qué se me escapa? Puedo compartir más código si
+hace falta.

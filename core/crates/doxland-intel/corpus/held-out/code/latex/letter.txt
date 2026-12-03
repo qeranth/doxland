@@ -1,0 +1,14 @@
+\documentclass{letter}
+\signature{The Secretary}
+\address{Community Hall \\ Market Street}
+
+\begin{document}
+\begin{letter}{To all members}
+\opening{Dear members,}
+
+The annual meeting will take place on the first Saturday of March.
+Please send agenda items one week in advance.
+
+\closing{Kind regards,}
+\end{letter}
+\end{document}

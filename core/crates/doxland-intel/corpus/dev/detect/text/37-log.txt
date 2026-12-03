@@ -1,0 +1,6 @@
+Compiling doxland-text v0.1.0
+Compiling doxland-store v0.1.0
+Compiling doxland-core v0.1.0
+Finished release profile in 2m 31s
+Running 412 tests
+test result: ok. 412 passed; 0 failed

@@ -1,0 +1,3 @@
+Quick summary of the retro: the deploy on Thursday failed because the config had timeout=30 instead of timeout: 30 (YAML vs. INI habits...), so the service fell back to its default of 5 seconds and every slow request died.
+Nobody noticed for 40 min because the alert only fires when error_rate > 0.05 for 10 min, and we sat at 0.048 (!!).
+Action items: lower the threshold to 0.02, add a config check to CI, and stop editing configs by hand on Fridays.

@@ -1,0 +1,21 @@
+Fix off-by-one in the booking calendar
+
+diff --git a/src/calendar.js b/src/calendar.js
+index 2b3c4d5..6e7f8a9 100644
+--- a/src/calendar.js
++++ b/src/calendar.js
+@@ -21,9 +21,9 @@ export function daysInView(start, weeks) {
+   const days = [];
+-  for (let i = 0; i <= weeks * 7; i++) {
++  for (let i = 0; i < weeks * 7; i++) {
+     const d = new Date(start);
+     d.setDate(d.getDate() + i);
+     days.push(d);
+   }
+   return days;
+ }
+@@ -40,6 +40,7 @@ export function isWeekend(d) {
+ export function label(d) {
++  if (!(d instanceof Date)) throw new TypeError('not a date');
+   return d.toISOString().slice(0, 10);
+ }

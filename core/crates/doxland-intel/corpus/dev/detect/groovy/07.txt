@@ -1,0 +1,6 @@
+def dir = new File('logs')
+dir.eachFile { f ->
+    if (f.name.endsWith('.log')) {
+        println "${f.name}: ${f.text.readLines().size()} lines"
+    }
+}

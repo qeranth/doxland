@@ -1,0 +1,1684 @@
+{
+  "paths": {
+    "/api/v1/me/pastes": {
+      "get": {
+        "operationId": "listMyPastes",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/After"
+          },
+          {
+            "$ref": "#/components/parameters/Limit"
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PastePage"
+                }
+              }
+            },
+            "description": "One page of the owner's pastes of every visibility.",
+            "headers": {
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "403": {
+            "$ref": "#/components/responses/Forbidden"
+          },
+          "422": {
+            "$ref": "#/components/responses/ValidationFailed"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {
+            "apiKey": []
+          },
+          {
+            "session": []
+          }
+        ],
+        "summary": "Every paste of the API key owner",
+        "tags": [
+          "pastes"
+        ],
+        "x-doxland-auth": [
+          "key",
+          "session"
+        ],
+        "x-doxland-cache": "none",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": false,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "list",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.0.0",
+        "x-doxland-step-up": "none"
+      }
+    },
+    "/api/v1/pastes": {
+      "get": {
+        "description": "An unknown kind is 400 bad_request.",
+        "operationId": "listPastes",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/After"
+          },
+          {
+            "$ref": "#/components/parameters/Limit"
+          },
+          {
+            "$ref": "#/components/parameters/Kind"
+          },
+          {
+            "$ref": "#/components/parameters/IfNoneMatch"
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PastePage"
+                }
+              }
+            },
+            "description": "One page of public pastes.",
+            "headers": {
+              "ETag": {
+                "$ref": "#/components/headers/ETag"
+              },
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "304": {
+            "$ref": "#/components/responses/NotModified"
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "422": {
+            "$ref": "#/components/responses/ValidationFailed"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {},
+          {
+            "apiKey": []
+          },
+          {
+            "session": []
+          }
+        ],
+        "summary": "Public archive, newest first",
+        "tags": [
+          "pastes"
+        ],
+        "x-doxland-auth": [
+          "anon",
+          "key",
+          "session"
+        ],
+        "x-doxland-cache": "etag",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": false,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "list",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.0.0",
+        "x-doxland-step-up": "none"
+      },
+      "post": {
+        "description": "Anonymous requests may carry a solved proof-of-work challenge of scope paste; without one they fall into the stricter paste_create_nopow rate class. Requests with an API key never need proof of work. Anonymous pastes return a delete token exactly once. With an Idempotency-Key a retried create replays the first answer instead of creating a second paste.",
+        "operationId": "createPaste",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreatePaste"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CreatedPaste"
+                }
+              }
+            },
+            "description": "The paste was created.",
+            "headers": {
+              "Cache-Control": {
+                "description": "Answers with a secret are never stored.",
+                "schema": {
+                  "const": "no-store, no-transform, private",
+                  "type": "string"
+                }
+              },
+              "Idempotency-Replayed": {
+                "$ref": "#/components/headers/Idempotency-Replayed"
+              },
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "Vary": {
+                "$ref": "#/components/headers/Vary-Json"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "403": {
+            "$ref": "#/components/responses/Forbidden"
+          },
+          "409": {
+            "$ref": "#/components/responses/Conflict"
+          },
+          "413": {
+            "$ref": "#/components/responses/PayloadTooLarge"
+          },
+          "415": {
+            "$ref": "#/components/responses/UnsupportedMediaType"
+          },
+          "422": {
+            "$ref": "#/components/responses/ValidationFailed"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "451": {
+            "$ref": "#/components/responses/BlockedContent"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {},
+          {
+            "apiKey": []
+          },
+          {
+            "session": []
+          }
+        ],
+        "summary": "Create a paste",
+        "tags": [
+          "pastes"
+        ],
+        "x-doxland-auth": [
+          "anon",
+          "key",
+          "session"
+        ],
+        "x-doxland-body-max": 13631488,
+        "x-doxland-cache": "none",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": true,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "paste_create",
+        "x-doxland-secret": true,
+        "x-doxland-since": "1.0.0",
+        "x-doxland-step-up": "none"
+      }
+    },
+    "/api/v1/pastes/{id}": {
+      "delete": {
+        "description": "Owners delete with their API key. Anonymous pastes are deleted with the X-Delete-Token header.",
+        "operationId": "deletePaste",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PasteId"
+          },
+          {
+            "in": "header",
+            "name": "X-Delete-Token",
+            "required": false,
+            "schema": {
+              "pattern": "^dlt_[A-Za-z0-9_-]{43}$",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "The paste was deleted.",
+            "headers": {
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "403": {
+            "$ref": "#/components/responses/Forbidden"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "409": {
+            "$ref": "#/components/responses/Conflict"
+          },
+          "410": {
+            "$ref": "#/components/responses/Gone"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {},
+          {
+            "apiKey": []
+          },
+          {
+            "session": []
+          }
+        ],
+        "summary": "Delete a paste",
+        "tags": [
+          "pastes"
+        ],
+        "x-doxland-auth": [
+          "anon",
+          "key",
+          "session"
+        ],
+        "x-doxland-cache": "none",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": false,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "paste_delete",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.0.0",
+        "x-doxland-step-up": "none"
+      },
+      "get": {
+        "description": "Counts a view. Burn-after-read and view-limited pastes answer 409 burn_confirmation_required or view_confirmation_required with the paste metadata.Cacheable reads (active public or unlisted pastes without password or burn after read) carry a strong ETag of the exact identity body and Cache-Control: no-cache; If-None-Match answers 304 without counting a view. Other reads keep Cache-Control: no-store. Accept-Ranges is always none.",
+        "operationId": "getPaste",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PasteId"
+          },
+          {
+            "$ref": "#/components/parameters/IfNoneMatch"
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PasteWithContent"
+                }
+              }
+            },
+            "description": "The paste, the statistics of its current content (null while the analysis is pending and for encrypted pastes) and its stored content (the envelope for encrypted pastes).",
+            "headers": {
+              "Accept-Ranges": {
+                "$ref": "#/components/headers/Accept-Ranges"
+              },
+              "Cache-Control": {
+                "schema": {
+                  "enum": [
+                    "no-cache",
+                    "no-store"
+                  ],
+                  "type": "string"
+                }
+              },
+              "Content-Encoding": {
+                "$ref": "#/components/headers/Content-Encoding"
+              },
+              "ETag": {
+                "$ref": "#/components/headers/ETag"
+              },
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "Vary": {
+                "$ref": "#/components/headers/Vary-Json"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "304": {
+            "$ref": "#/components/responses/NotModified"
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "403": {
+            "$ref": "#/components/responses/Forbidden"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "409": {
+            "$ref": "#/components/responses/Conflict"
+          },
+          "410": {
+            "$ref": "#/components/responses/Gone"
+          },
+          "422": {
+            "$ref": "#/components/responses/ValidationFailed"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {},
+          {
+            "apiKey": []
+          },
+          {
+            "session": []
+          }
+        ],
+        "summary": "Read a paste with its content",
+        "tags": [
+          "pastes"
+        ],
+        "x-doxland-auth": [
+          "anon",
+          "key",
+          "session"
+        ],
+        "x-doxland-cache": "etag",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": false,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "paste_read",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.0.0",
+        "x-doxland-step-up": "none"
+      },
+      "head": {
+        "operationId": "headPaste",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "pattern": "^[0-9A-Za-z]{12}$",
+              "type": "string"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/IfNoneMatch"
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Head paste.",
+            "headers": {
+              "ETag": {
+                "$ref": "#/components/headers/ETag"
+              },
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "304": {
+            "$ref": "#/components/responses/NotModified"
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "409": {
+            "$ref": "#/components/responses/Conflict"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {},
+          {
+            "apiKey": []
+          },
+          {
+            "session": []
+          }
+        ],
+        "summary": "Head paste",
+        "tags": [
+          "pastes"
+        ],
+        "x-doxland-auth": [
+          "anon",
+          "key",
+          "session"
+        ],
+        "x-doxland-cache": "etag",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": false,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "paste_read",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.1.0",
+        "x-doxland-step-up": "none"
+      }
+    },
+    "/api/v1/pastes/{id}/consume": {
+      "post": {
+        "description": "Uses one view of a burn-after-read or view-limited paste (409 not_burn_after_read otherwise) and returns the content with a 60 s grant; presenting the grant again within its life repeats the read without using a view. Exactly max_views callers (one for burn) ever receive a unit; afterwards the paste answers 410 (burned or view_limit). The owner's key reads without using a view. Each unit also spends paste_consume per paste and client address.",
+        "operationId": "consumePaste",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PasteId"
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ConsumeRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ConsumedPaste"
+                }
+              }
+            },
+            "description": "The paste, the statistics of its content, the content and a view grant.",
+            "headers": {
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "403": {
+            "$ref": "#/components/responses/Forbidden"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "409": {
+            "$ref": "#/components/responses/Conflict"
+          },
+          "410": {
+            "$ref": "#/components/responses/Gone"
+          },
+          "413": {
+            "$ref": "#/components/responses/PayloadTooLarge"
+          },
+          "415": {
+            "$ref": "#/components/responses/UnsupportedMediaType"
+          },
+          "422": {
+            "$ref": "#/components/responses/ValidationFailed"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {},
+          {
+            "apiKey": []
+          },
+          {
+            "session": []
+          }
+        ],
+        "summary": "Read a burn-after-read or view-limited paste",
+        "tags": [
+          "pastes"
+        ],
+        "x-doxland-auth": [
+          "anon",
+          "key",
+          "session"
+        ],
+        "x-doxland-cache": "none",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": false,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "paste_consume",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.0.0",
+        "x-doxland-step-up": "none"
+      }
+    },
+    "/api/v1/pastes/{id}/diff/{a}/{b}": {
+      "get": {
+        "description": "a must be lower than b (404 otherwise). Plain pastes only (409 not_diffable for encrypted ones). Password pastes only with the owner's key. Spends diff; 503 overloaded when every diff slot is busy.",
+        "operationId": "diffRevisions",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PasteId"
+          },
+          {
+            "$ref": "#/components/parameters/DiffFrom"
+          },
+          {
+            "$ref": "#/components/parameters/DiffTo"
+          },
+          {
+            "$ref": "#/components/parameters/IfNoneMatch"
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PasteDiff"
+                }
+              }
+            },
+            "description": "The paste and the diff.",
+            "headers": {
+              "ETag": {
+                "$ref": "#/components/headers/ETag"
+              },
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "304": {
+            "$ref": "#/components/responses/NotModified"
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "403": {
+            "$ref": "#/components/responses/Forbidden"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "409": {
+            "$ref": "#/components/responses/Conflict"
+          },
+          "410": {
+            "$ref": "#/components/responses/Gone"
+          },
+          "422": {
+            "$ref": "#/components/responses/ValidationFailed"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {},
+          {
+            "apiKey": []
+          },
+          {
+            "session": []
+          }
+        ],
+        "summary": "Line and word diff of two revisions",
+        "tags": [
+          "pastes"
+        ],
+        "x-doxland-auth": [
+          "anon",
+          "key",
+          "session"
+        ],
+        "x-doxland-cache": "etag",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": false,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "diff",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.0.0",
+        "x-doxland-step-up": "none"
+      }
+    },
+    "/api/v1/pastes/{id}/e2e/{envelope_id}": {
+      "get": {
+        "description": "The current or a superseded, non-removed revision of an encrypted paste whose envelope id matches (pinned links, SPEC \u00a719); 410 revision_removed for a removed one.",
+        "operationId": "getEnvelopeRevision",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PasteId"
+          },
+          {
+            "$ref": "#/components/parameters/EnvelopeId"
+          },
+          {
+            "$ref": "#/components/parameters/IfNoneMatch"
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EnvelopeRevision"
+                }
+              }
+            },
+            "description": "The paste, the revision number and the armored envelope.",
+            "headers": {
+              "ETag": {
+                "$ref": "#/components/headers/ETag"
+              },
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "304": {
+            "$ref": "#/components/responses/NotModified"
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "403": {
+            "$ref": "#/components/responses/Forbidden"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "410": {
+            "$ref": "#/components/responses/Gone"
+          },
+          "422": {
+            "$ref": "#/components/responses/ValidationFailed"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {},
+          {
+            "apiKey": []
+          },
+          {
+            "session": []
+          }
+        ],
+        "summary": "Fetch one encrypted revision by envelope id",
+        "tags": [
+          "pastes"
+        ],
+        "x-doxland-auth": [
+          "anon",
+          "key",
+          "session"
+        ],
+        "x-doxland-cache": "etag",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": false,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "paste_read",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.0.0",
+        "x-doxland-step-up": "none"
+      }
+    },
+    "/api/v1/pastes/{id}/forks": {
+      "get": {
+        "description": "Listable forks, newest first, plus the key owner's own forks. The source must be readable.",
+        "operationId": "listForks",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PasteId"
+          },
+          {
+            "$ref": "#/components/parameters/After"
+          },
+          {
+            "$ref": "#/components/parameters/Limit"
+          },
+          {
+            "$ref": "#/components/parameters/IfNoneMatch"
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PastePage"
+                }
+              }
+            },
+            "description": "One page of forks.",
+            "headers": {
+              "ETag": {
+                "$ref": "#/components/headers/ETag"
+              },
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "304": {
+            "$ref": "#/components/responses/NotModified"
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "410": {
+            "$ref": "#/components/responses/Gone"
+          },
+          "422": {
+            "$ref": "#/components/responses/ValidationFailed"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {},
+          {
+            "apiKey": []
+          },
+          {
+            "session": []
+          }
+        ],
+        "summary": "Forks of a paste",
+        "tags": [
+          "pastes"
+        ],
+        "x-doxland-auth": [
+          "anon",
+          "key",
+          "session"
+        ],
+        "x-doxland-cache": "etag",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": false,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "list",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.0.0",
+        "x-doxland-step-up": "none"
+      }
+    },
+    "/api/v1/pastes/{id}/reports": {
+      "post": {
+        "description": "Same body and answer as the internal route POST /internal/v1/reports (SPEC \u00a727.21.2).",
+        "operationId": "reportPaste",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "pattern": "^[0-9A-Za-z]{12}$",
+              "type": "string"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "report": {
+                      "properties": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "status": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "id",
+                        "status"
+                      ],
+                      "type": "object"
+                    }
+                  },
+                  "required": [
+                    "report"
+                  ],
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Report paste.",
+            "headers": {
+              "Idempotency-Replayed": {
+                "$ref": "#/components/headers/Idempotency-Replayed"
+              },
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "403": {
+            "$ref": "#/components/responses/Forbidden"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "409": {
+            "$ref": "#/components/responses/Conflict"
+          },
+          "413": {
+            "$ref": "#/components/responses/PayloadTooLarge"
+          },
+          "415": {
+            "$ref": "#/components/responses/UnsupportedMediaType"
+          },
+          "422": {
+            "$ref": "#/components/responses/ValidationFailed"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {},
+          {
+            "session": []
+          }
+        ],
+        "summary": "Report paste",
+        "tags": [
+          "pastes"
+        ],
+        "x-doxland-auth": [
+          "anon",
+          "session"
+        ],
+        "x-doxland-cache": "none",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": true,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "report_create",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.1.0",
+        "x-doxland-step-up": "none"
+      }
+    },
+    "/api/v1/pastes/{id}/revisions": {
+      "get": {
+        "description": "Metadata of every revision, newest first (at most 100). Anyone who can read the paste's metadata sees it; spends paste_read.",
+        "operationId": "listRevisions",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PasteId"
+          },
+          {
+            "$ref": "#/components/parameters/IfNoneMatch"
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RevisionHistory"
+                }
+              }
+            },
+            "description": "The paste and its revisions.",
+            "headers": {
+              "ETag": {
+                "$ref": "#/components/headers/ETag"
+              },
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "304": {
+            "$ref": "#/components/responses/NotModified"
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "410": {
+            "$ref": "#/components/responses/Gone"
+          },
+          "422": {
+            "$ref": "#/components/responses/ValidationFailed"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {},
+          {
+            "apiKey": []
+          },
+          {
+            "session": []
+          }
+        ],
+        "summary": "Revision history",
+        "tags": [
+          "pastes"
+        ],
+        "x-doxland-auth": [
+          "anon",
+          "key",
+          "session"
+        ],
+        "x-doxland-cache": "etag",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": false,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "list",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.0.0",
+        "x-doxland-step-up": "none"
+      },
+      "post": {
+        "description": "The owner's key creates exactly one new revision. Optimistic concurrency: base_revision must be the current revision (409 revision_conflict with the current paste). 409 no_change for an edit that changes nothing, not_editable for pastes that are not active, expired, ephemeral or v1-encrypted, limit_reached at revision 100. Spends paste_edit; 13 MiB body cap.",
+        "operationId": "editPaste",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PasteId"
+          },
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EditPaste"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EditedPaste"
+                }
+              }
+            },
+            "description": "The new current revision.",
+            "headers": {
+              "Idempotency-Replayed": {
+                "$ref": "#/components/headers/Idempotency-Replayed"
+              },
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "403": {
+            "$ref": "#/components/responses/Forbidden"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "409": {
+            "$ref": "#/components/responses/Conflict"
+          },
+          "413": {
+            "$ref": "#/components/responses/PayloadTooLarge"
+          },
+          "415": {
+            "$ref": "#/components/responses/UnsupportedMediaType"
+          },
+          "422": {
+            "$ref": "#/components/responses/ValidationFailed"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "451": {
+            "$ref": "#/components/responses/BlockedContent"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {
+            "apiKey": []
+          },
+          {
+            "session": []
+          }
+        ],
+        "summary": "Edit a paste (new revision)",
+        "tags": [
+          "pastes"
+        ],
+        "x-doxland-auth": [
+          "key",
+          "session"
+        ],
+        "x-doxland-body-max": 13631488,
+        "x-doxland-cache": "none",
+        "x-doxland-events": [
+          "paste.revision"
+        ],
+        "x-doxland-idempotent": true,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "paste_edit",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.0.0",
+        "x-doxland-step-up": "none"
+      }
+    },
+    "/api/v1/pastes/{id}/revisions/{n}": {
+      "get": {
+        "description": "Needs exactly what the current content needs: ephemeral pastes answer 409 as their content does; removed revisions 410 revision_removed.",
+        "operationId": "getRevision",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PasteId"
+          },
+          {
+            "$ref": "#/components/parameters/Revision"
+          },
+          {
+            "$ref": "#/components/parameters/IfNoneMatch"
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RevisionWithContent"
+                }
+              }
+            },
+            "description": "The paste, the revision and its content.",
+            "headers": {
+              "ETag": {
+                "$ref": "#/components/headers/ETag"
+              },
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "304": {
+            "$ref": "#/components/responses/NotModified"
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "403": {
+            "$ref": "#/components/responses/Forbidden"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "409": {
+            "$ref": "#/components/responses/Conflict"
+          },
+          "410": {
+            "$ref": "#/components/responses/Gone"
+          },
+          "422": {
+            "$ref": "#/components/responses/ValidationFailed"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {},
+          {
+            "apiKey": []
+          },
+          {
+            "session": []
+          }
+        ],
+        "summary": "Read one revision",
+        "tags": [
+          "pastes"
+        ],
+        "x-doxland-auth": [
+          "anon",
+          "key",
+          "session"
+        ],
+        "x-doxland-cache": "etag",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": false,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "paste_read",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.0.0",
+        "x-doxland-step-up": "none"
+      }
+    },
+    "/api/v1/pastes/{id}/revisions/{n}/remove": {
+      "post": {
+        "description": "The owner erases a superseded revision (content, title and message) from the history; the current revision cannot be removed (409 invalid_transition).",
+        "operationId": "removeRevision",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PasteId"
+          },
+          {
+            "$ref": "#/components/parameters/Revision"
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RemovedRevision"
+                }
+              }
+            },
+            "description": "The removed revision.",
+            "headers": {
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "403": {
+            "$ref": "#/components/responses/Forbidden"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "409": {
+            "$ref": "#/components/responses/Conflict"
+          },
+          "413": {
+            "$ref": "#/components/responses/PayloadTooLarge"
+          },
+          "415": {
+            "$ref": "#/components/responses/UnsupportedMediaType"
+          },
+          "422": {
+            "$ref": "#/components/responses/ValidationFailed"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {
+            "apiKey": []
+          },
+          {
+            "session": []
+          }
+        ],
+        "summary": "Remove a superseded revision",
+        "tags": [
+          "pastes"
+        ],
+        "x-doxland-auth": [
+          "key",
+          "session"
+        ],
+        "x-doxland-cache": "none",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": false,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "paste_edit",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.0.0",
+        "x-doxland-step-up": "none"
+      }
+    },
+    "/api/v1/pastes/{id}/vault-entry": {
+      "put": {
+        "description": "Same body and answer as the internal route PUT /internal/v1/pastes/{id}/vault-entry (SPEC \u00a727.21.2).",
+        "operationId": "putVaultEntry",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "pattern": "^[0-9A-Za-z]{12}$",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Put vault entry.",
+            "headers": {
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "403": {
+            "$ref": "#/components/responses/Forbidden"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "409": {
+            "$ref": "#/components/responses/Conflict"
+          },
+          "413": {
+            "$ref": "#/components/responses/PayloadTooLarge"
+          },
+          "415": {
+            "$ref": "#/components/responses/UnsupportedMediaType"
+          },
+          "422": {
+            "$ref": "#/components/responses/ValidationFailed"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ],
+        "summary": "Put vault entry",
+        "tags": [
+          "pastes"
+        ],
+        "x-doxland-auth": [
+          "session"
+        ],
+        "x-doxland-cache": "none",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": false,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "bookmark",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.1.0",
+        "x-doxland-step-up": "none"
+      }
+    }
+  },
+  "tags": [
+    {
+      "description": "Pastes, revisions, forks and protected envelopes.",
+      "name": "pastes"
+    }
+  ]
+}

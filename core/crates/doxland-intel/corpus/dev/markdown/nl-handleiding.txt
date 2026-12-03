@@ -1,0 +1,11 @@
+# Handleiding parkeerautomaat
+
+Deze automaat accepteert pinpassen en contant geld. Bij storing staat er een **telefoonnummer** op het scherm voor de beheerder.
+
+## Stappen
+
+1. Steek het parkeerticket in de gleuf.
+2. Controleer het bedrag op het scherm.
+3. Betaal en neem het ticket weer mee.
+
+> Na betaling heeft u een kwartier om de garage te verlaten.

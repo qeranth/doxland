@@ -1,0 +1,9 @@
+Seedlings on the windowsill
+
+plant      sown    sprouted   height
+tomato     1 Mar   8 Mar      6 cm
+pepper     1 Mar   15 Mar     3 cm
+basil      5 Mar   12 Mar     4 cm
+marigold   8 Mar   13 Mar     5 cm
+
+Peppers are always slow. Move everything to the cold frame in April.

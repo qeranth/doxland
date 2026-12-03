@@ -1,0 +1,13 @@
+diff --git a/images/shed.jpg b/images/shed.jpg
+index 9c0e1f2..aa31b07 100644
+Binary files a/images/shed.jpg and b/images/shed.jpg differ
+diff --git a/index.html b/index.html
+index 0e1d2c3..4f5a6b7 100644
+--- a/index.html
++++ b/index.html
+@@ -10,7 +10,7 @@
+   <main>
+-    <img src="/images/shed.jpg" alt="shed">
++    <img src="/images/shed.jpg" alt="the green tool shed">
+     <p>Open every day.</p>
+   </main>

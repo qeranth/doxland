@@ -1,0 +1,5 @@
+def numbers = (1..20).toList()
+def evens = numbers.findAll { it % 2 == 0 }
+def firstBig = numbers.find { it > 15 }
+println "evens: $evens, first big: $firstBig"
+3.times { println "tick $it" }

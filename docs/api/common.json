@@ -1,0 +1,796 @@
+{
+  "components": {
+    "headers": {
+      "Deprecation": {
+        "description": "RFC 9745: @<unix seconds> when the operation was deprecated.",
+        "schema": {
+          "pattern": "^@[0-9]{1,12}$",
+          "type": "string"
+        }
+      },
+      "ETag": {
+        "description": "Validator of the representation: strong (\"\u2026\", 22 base64url characters) for a single resource, weak (W/\"\u2026\") for the first page of a list or a compressed body. If-None-Match with a matching tag answers 304.",
+        "schema": {
+          "pattern": "^(W/)?\"[A-Za-z0-9_-]{22}\"$",
+          "type": "string"
+        }
+      },
+      "Idempotency-Replayed": {
+        "description": "true when the answer replays an earlier create with the same Idempotency-Key.",
+        "schema": {
+          "const": "true",
+          "type": "string"
+        }
+      },
+      "Link": {
+        "description": "rel=\"next\" with the next page's URL (lists), or rel=\"deprecation\".",
+        "schema": {
+          "type": "string"
+        }
+      },
+      "Location": {
+        "description": "Where the created resource is read.",
+        "schema": {
+          "type": "string"
+        }
+      },
+      "RateLimit": {
+        "description": "State of the rate-limit class that applied.",
+        "schema": {
+          "examples": [
+            "\"paste_create\";r=4;t=180"
+          ],
+          "type": "string"
+        }
+      },
+      "RateLimit-Policy": {
+        "description": "Quota and window of the rate-limit class that applied.",
+        "schema": {
+          "examples": [
+            "\"paste_create\";q=20;w=3600"
+          ],
+          "type": "string"
+        }
+      },
+      "Retry-After": {
+        "description": "Seconds until a retry can succeed.",
+        "schema": {
+          "minimum": 1,
+          "type": "integer"
+        }
+      },
+      "Sunset": {
+        "description": "RFC 8594: the HTTP date after which the operation may be removed.",
+        "schema": {
+          "type": "string"
+        }
+      },
+      "X-Request-Id": {
+        "description": "Identifies the request in logs and in error.request_id.",
+        "schema": {
+          "pattern": "^[A-Za-z0-9-]{8,64}$",
+          "type": "string"
+        }
+      }
+    },
+    "parameters": {
+      "After": {
+        "description": "Opaque cursor from the next member of the previous page. Bound to the operation, its filters and the caller; valid for 24 hours. Anything else is 400 invalid_cursor.",
+        "in": "query",
+        "name": "after",
+        "required": false,
+        "schema": {
+          "pattern": "^[A-Za-z0-9_-]{1,320}$",
+          "type": "string"
+        }
+      },
+      "IdempotencyKey": {
+        "description": "Makes a create safe to retry: ^[A-Za-z0-9_.:-]{16,64}$ (optionally quoted). Keys are scoped to the caller and the operation and kept 24 hours. The same request replays the first answer with Idempotency-Replayed: true (secret members as null with replay.secret_withheld); another request with the same key is 422 idempotency_key_mismatch; a retry while the first runs is 409 idempotency_in_progress with Retry-After: 1; more than 1000 live keys per caller is 429 idempotency_quota.",
+        "in": "header",
+        "name": "Idempotency-Key",
+        "required": false,
+        "schema": {
+          "pattern": "^(\"[A-Za-z0-9_.:-]{16,64}\"|[A-Za-z0-9_.:-]{16,64})$",
+          "type": "string"
+        }
+      },
+      "IfMatch": {
+        "description": "The ETag of the representation this change is based on (or *). A mismatch answers 412 precondition_failed.",
+        "in": "header",
+        "name": "If-Match",
+        "required": false,
+        "schema": {
+          "maxLength": 200,
+          "type": "string"
+        }
+      },
+      "IfNoneMatch": {
+        "description": "At most 1024 bytes and 16 entity tags, or *. Weak comparison; a match answers 304. A malformed value is ignored.",
+        "in": "header",
+        "name": "If-None-Match",
+        "required": false,
+        "schema": {
+          "maxLength": 1024,
+          "type": "string"
+        }
+      },
+      "Limit": {
+        "description": "Page size from 1 to 100.",
+        "in": "query",
+        "name": "limit",
+        "required": false,
+        "schema": {
+          "maximum": 100,
+          "minimum": 1,
+          "type": "integer"
+        }
+      }
+    },
+    "responses": {
+      "BadRequest": {
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/Error"
+            }
+          }
+        },
+        "description": "bad_request (malformed request, unknown or duplicate query parameters, a query string over 2 KiB, a body on GET or DELETE), invalid_json (malformed JSON, duplicate object keys, more than 1024 values, nesting deeper than 16 levels or object keys longer than 64 bytes) or invalid_cursor, or invalid_idempotency_key for a malformed or repeated Idempotency-Key.",
+        "headers": {
+          "RateLimit": {
+            "$ref": "#/components/headers/RateLimit"
+          },
+          "RateLimit-Policy": {
+            "$ref": "#/components/headers/RateLimit-Policy"
+          },
+          "X-Request-Id": {
+            "$ref": "#/components/headers/X-Request-Id"
+          }
+        }
+      },
+      "BlockedContent": {
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/Error"
+            }
+          }
+        },
+        "description": "The content matches the blocklist.",
+        "headers": {
+          "RateLimit": {
+            "$ref": "#/components/headers/RateLimit"
+          },
+          "RateLimit-Policy": {
+            "$ref": "#/components/headers/RateLimit-Policy"
+          },
+          "X-Request-Id": {
+            "$ref": "#/components/headers/X-Request-Id"
+          }
+        }
+      },
+      "Conflict": {
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/Error"
+            }
+          }
+        },
+        "description": "burn_confirmation_required, view_confirmation_required, not_burn_after_read, or idempotency_in_progress (with Retry-After: 1) while a create with the same Idempotency-Key is still running.",
+        "headers": {
+          "RateLimit": {
+            "$ref": "#/components/headers/RateLimit"
+          },
+          "RateLimit-Policy": {
+            "$ref": "#/components/headers/RateLimit-Policy"
+          },
+          "Retry-After": {
+            "$ref": "#/components/headers/Retry-After"
+          },
+          "X-Request-Id": {
+            "$ref": "#/components/headers/X-Request-Id"
+          }
+        }
+      },
+      "Forbidden": {
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/Error"
+            }
+          }
+        },
+        "description": "forbidden, banned or delete_token_invalid.",
+        "headers": {
+          "RateLimit": {
+            "$ref": "#/components/headers/RateLimit"
+          },
+          "RateLimit-Policy": {
+            "$ref": "#/components/headers/RateLimit-Policy"
+          },
+          "X-Request-Id": {
+            "$ref": "#/components/headers/X-Request-Id"
+          }
+        }
+      },
+      "GatewayTimeout": {
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/Error"
+            }
+          }
+        },
+        "description": "timeout: the request took longer than its budget (30 s, or less when the edge set a shorter deadline).",
+        "headers": {
+          "RateLimit": {
+            "$ref": "#/components/headers/RateLimit"
+          },
+          "RateLimit-Policy": {
+            "$ref": "#/components/headers/RateLimit-Policy"
+          },
+          "X-Request-Id": {
+            "$ref": "#/components/headers/X-Request-Id"
+          }
+        }
+      },
+      "Gone": {
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/Error"
+            }
+          }
+        },
+        "description": "The paste is gone; reason names why.",
+        "headers": {
+          "RateLimit": {
+            "$ref": "#/components/headers/RateLimit"
+          },
+          "RateLimit-Policy": {
+            "$ref": "#/components/headers/RateLimit-Policy"
+          },
+          "X-Request-Id": {
+            "$ref": "#/components/headers/X-Request-Id"
+          }
+        }
+      },
+      "Internal": {
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/Error"
+            }
+          }
+        },
+        "description": "An internal error occurred.",
+        "headers": {
+          "RateLimit": {
+            "$ref": "#/components/headers/RateLimit"
+          },
+          "RateLimit-Policy": {
+            "$ref": "#/components/headers/RateLimit-Policy"
+          },
+          "X-Request-Id": {
+            "$ref": "#/components/headers/X-Request-Id"
+          }
+        }
+      },
+      "MethodNotAllowed": {
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/Error"
+            }
+          }
+        },
+        "description": "method_not_allowed, with Allow.",
+        "headers": {
+          "RateLimit": {
+            "$ref": "#/components/headers/RateLimit"
+          },
+          "RateLimit-Policy": {
+            "$ref": "#/components/headers/RateLimit-Policy"
+          },
+          "X-Request-Id": {
+            "$ref": "#/components/headers/X-Request-Id"
+          }
+        }
+      },
+      "NotFound": {
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/Error"
+            }
+          }
+        },
+        "description": "Unknown, private or hidden paste.",
+        "headers": {
+          "RateLimit": {
+            "$ref": "#/components/headers/RateLimit"
+          },
+          "RateLimit-Policy": {
+            "$ref": "#/components/headers/RateLimit-Policy"
+          },
+          "X-Request-Id": {
+            "$ref": "#/components/headers/X-Request-Id"
+          }
+        }
+      },
+      "NotModified": {
+        "description": "The representation matches If-None-Match. No body.",
+        "headers": {
+          "ETag": {
+            "$ref": "#/components/headers/ETag"
+          },
+          "RateLimit": {
+            "$ref": "#/components/headers/RateLimit"
+          },
+          "RateLimit-Policy": {
+            "$ref": "#/components/headers/RateLimit-Policy"
+          },
+          "X-Request-Id": {
+            "$ref": "#/components/headers/X-Request-Id"
+          }
+        }
+      },
+      "PayloadTooLarge": {
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/Error"
+            }
+          }
+        },
+        "description": "The body exceeds the route limit (13 MiB for paste creation, 64 KiB elsewhere).",
+        "headers": {
+          "RateLimit": {
+            "$ref": "#/components/headers/RateLimit"
+          },
+          "RateLimit-Policy": {
+            "$ref": "#/components/headers/RateLimit-Policy"
+          },
+          "X-Request-Id": {
+            "$ref": "#/components/headers/X-Request-Id"
+          }
+        }
+      },
+      "PreconditionFailed": {
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/Error"
+            }
+          }
+        },
+        "description": "precondition_failed: If-Match does not match the current ETag.",
+        "headers": {
+          "RateLimit": {
+            "$ref": "#/components/headers/RateLimit"
+          },
+          "RateLimit-Policy": {
+            "$ref": "#/components/headers/RateLimit-Policy"
+          },
+          "X-Request-Id": {
+            "$ref": "#/components/headers/X-Request-Id"
+          }
+        }
+      },
+      "PreconditionRequired": {
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/Error"
+            }
+          }
+        },
+        "description": "precondition_required: this change needs If-Match.",
+        "headers": {
+          "RateLimit": {
+            "$ref": "#/components/headers/RateLimit"
+          },
+          "RateLimit-Policy": {
+            "$ref": "#/components/headers/RateLimit-Policy"
+          },
+          "X-Request-Id": {
+            "$ref": "#/components/headers/X-Request-Id"
+          }
+        }
+      },
+      "RangeNotSatisfiable": {
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/Error"
+            }
+          }
+        },
+        "description": "range_not_satisfiable: the first byte position is at or past the end, or the suffix length is 0.",
+        "headers": {
+          "Content-Range": {
+            "$ref": "#/components/headers/Content-Range"
+          },
+          "RateLimit": {
+            "$ref": "#/components/headers/RateLimit"
+          },
+          "RateLimit-Policy": {
+            "$ref": "#/components/headers/RateLimit-Policy"
+          },
+          "X-Request-Id": {
+            "$ref": "#/components/headers/X-Request-Id"
+          }
+        }
+      },
+      "RateLimited": {
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/Error"
+            }
+          }
+        },
+        "description": "rate_limited with retry_after.",
+        "headers": {
+          "RateLimit": {
+            "$ref": "#/components/headers/RateLimit"
+          },
+          "RateLimit-Policy": {
+            "$ref": "#/components/headers/RateLimit-Policy"
+          },
+          "Retry-After": {
+            "$ref": "#/components/headers/Retry-After"
+          },
+          "X-Request-Id": {
+            "$ref": "#/components/headers/X-Request-Id"
+          }
+        }
+      },
+      "Unauthorized": {
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/Error"
+            }
+          }
+        },
+        "description": "The API key is malformed, unknown, revoked or belongs to a banned account.",
+        "headers": {
+          "RateLimit": {
+            "$ref": "#/components/headers/RateLimit"
+          },
+          "RateLimit-Policy": {
+            "$ref": "#/components/headers/RateLimit-Policy"
+          },
+          "X-Request-Id": {
+            "$ref": "#/components/headers/X-Request-Id"
+          }
+        }
+      },
+      "Unavailable": {
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/Error"
+            }
+          }
+        },
+        "description": "service_unavailable (a dependency is down, every POST and DELETE fails closed, Retry-After: 5), keys_unavailable (the key service is sealed or unreachable and every data route fails closed, Retry-After: 30) or overloaded (too many concurrent requests or uploads, or the in-flight response memory budget is spent, Retry-After: 2).",
+        "headers": {
+          "RateLimit": {
+            "$ref": "#/components/headers/RateLimit"
+          },
+          "RateLimit-Policy": {
+            "$ref": "#/components/headers/RateLimit-Policy"
+          },
+          "Retry-After": {
+            "$ref": "#/components/headers/Retry-After"
+          },
+          "X-Request-Id": {
+            "$ref": "#/components/headers/X-Request-Id"
+          }
+        }
+      },
+      "UnsupportedMediaType": {
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/Error"
+            }
+          }
+        },
+        "description": "Request bodies must be application/json.",
+        "headers": {
+          "RateLimit": {
+            "$ref": "#/components/headers/RateLimit"
+          },
+          "RateLimit-Policy": {
+            "$ref": "#/components/headers/RateLimit-Policy"
+          },
+          "X-Request-Id": {
+            "$ref": "#/components/headers/X-Request-Id"
+          }
+        }
+      },
+      "ValidationFailed": {
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/Error"
+            }
+          }
+        },
+        "description": "validation_failed with fields, or pow_invalid, or idempotency_key_mismatch when the Idempotency-Key was used for another request.",
+        "headers": {
+          "RateLimit": {
+            "$ref": "#/components/headers/RateLimit"
+          },
+          "RateLimit-Policy": {
+            "$ref": "#/components/headers/RateLimit-Policy"
+          },
+          "X-Request-Id": {
+            "$ref": "#/components/headers/X-Request-Id"
+          }
+        }
+      }
+    },
+    "schemas": {
+      "Error": {
+        "additionalProperties": false,
+        "properties": {
+          "error": {
+            "additionalProperties": false,
+            "properties": {
+              "code": {
+                "$ref": "#/components/schemas/ErrorCode"
+              },
+              "fields": {
+                "additionalProperties": {
+                  "items": {
+                    "pattern": "^[a-z][a-z0-9_]{0,47}$",
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                "description": "Field name to field codes (lower_snake_case, extensible). Unknown request members whose names are not lowercase identifiers are reported under the name unknown.",
+                "type": "object"
+              },
+              "fields_meta": {
+                "description": "Machine-readable details of field codes, for example the content limit or the allowed expiries.",
+                "type": "object"
+              },
+              "message": {
+                "type": "string"
+              },
+              "paste": {
+                "description": "The paste a gate code refers to (SPEC \u00a74.8).",
+                "type": "object"
+              },
+              "reason": {
+                "enum": [
+                  "expired",
+                  "burned",
+                  "owner",
+                  "token",
+                  "purged",
+                  "removed",
+                  "view_limit",
+                  "revision_removed",
+                  "crew",
+                  "sealed",
+                  "reauth",
+                  "two_factor",
+                  "rank_required",
+                  "age",
+                  "activity",
+                  "banned",
+                  "account",
+                  "signed_in",
+                  "no_pending_sign_in",
+                  "legacy_account"
+                ],
+                "type": "string",
+                "description": "Why the code applies: the paste gate reasons of SPEC \u00a74.8, sealed on 503 while the key service is sealed, the step-up kinds, the eligibility reasons of not_eligible and the sign-in states (extensible).",
+                "x-doxland-extensible": true
+              },
+              "request_id": {
+                "description": "The X-Request-Id of the answer.",
+                "pattern": "^[A-Za-z0-9-]{8,64}$",
+                "type": "string"
+              },
+              "retry_after": {
+                "minimum": 1,
+                "type": "integer"
+              }
+            },
+            "required": [
+              "code",
+              "message",
+              "request_id"
+            ],
+            "type": "object"
+          }
+        },
+        "required": [
+          "error"
+        ],
+        "type": "object"
+      },
+      "ErrorCode": {
+        "description": "Stable machine code of an error. Clients act on the HTTP status when they do not know a code.",
+        "enum": [
+          "appeal_exists",
+          "bad_gateway",
+          "bad_request",
+          "banned",
+          "block_limit",
+          "blocked",
+          "blocked_content",
+          "burn_confirmation_required",
+          "comments_disabled",
+          "contest_closed",
+          "contest_final",
+          "contest_started",
+          "credentials_conflict",
+          "crew_already_member",
+          "crew_cannot_invite",
+          "crew_create_limit",
+          "crew_epoch_conflict",
+          "crew_forbidden",
+          "crew_full",
+          "crew_limit",
+          "crew_log_conflict",
+          "crew_name_invalid",
+          "crew_not_member",
+          "crew_owner_must_transfer",
+          "crew_request_held",
+          "crew_reserved",
+          "crew_rotation_due",
+          "crew_tag_held",
+          "crew_tag_locked",
+          "crew_tag_taken",
+          "crew_too_new",
+          "csrf_invalid",
+          "delete_token_invalid",
+          "dm_device_conflict",
+          "dm_device_removed",
+          "dm_devices_changed",
+          "dm_devices_full",
+          "dm_identity_exists",
+          "dm_keys_full",
+          "dm_limit",
+          "dm_no_identity",
+          "dm_not_allowed",
+          "dm_prekey_served",
+          "dm_request_pending",
+          "dm_state_reused",
+          "dm_too_long",
+          "duplicate",
+          "duplicate_report",
+          "entry_exists",
+          "entry_limit",
+          "envelope_revision",
+          "follow_limit",
+          "forbidden",
+          "friend_cannot_request",
+          "gateway_timeout",
+          "gone",
+          "group_cannot_add",
+          "group_devices_changed",
+          "group_epoch_conflict",
+          "group_full",
+          "group_limit",
+          "group_log_conflict",
+          "group_rotation_due",
+          "group_state_conflict",
+          "group_state_reused",
+          "groups_suspended",
+          "idempotency_in_progress",
+          "idempotency_key_mismatch",
+          "idempotency_quota",
+          "internal",
+          "invalid_cursor",
+          "invalid_idempotency_key",
+          "invalid_json",
+          "invalid_transition",
+          "keys_unavailable",
+          "limit_reached",
+          "media_suspended",
+          "messages_off",
+          "method_not_allowed",
+          "no_change",
+          "no_creator_ip",
+          "not_appealable",
+          "not_burn_after_read",
+          "not_collectable",
+          "not_diffable",
+          "not_editable",
+          "not_eligible",
+          "not_embeddable",
+          "not_forkable",
+          "not_found",
+          "not_pinnable",
+          "not_protected",
+          "not_scannable",
+          "overloaded",
+          "own_content",
+          "password_required",
+          "payload_too_large",
+          "photo_busy",
+          "photo_limit",
+          "photo_storage_full",
+          "photo_unavailable",
+          "pow_invalid",
+          "precondition_failed",
+          "precondition_required",
+          "prefetch_refused",
+          "range_not_satisfiable",
+          "rate_limited",
+          "reactions_closed",
+          "revision_conflict",
+          "service_unavailable",
+          "session_required",
+          "stale_blob",
+          "step_up_required",
+          "style_not_allowed",
+          "timeout",
+          "today_veto_closed",
+          "too_many_streams",
+          "topic_forbidden",
+          "unauthorized",
+          "unsupported_media_type",
+          "upload_expired",
+          "upload_range",
+          "validation_failed",
+          "version_conflict",
+          "view_confirmation_required",
+          "vote_closed",
+          "vote_limit"
+        ],
+        "type": "string",
+        "x-doxland-extensible": true
+      },
+      "Page": {
+        "description": "Shape of every paginated list: items and the cursor of the next page (null on the last page).",
+        "properties": {
+          "items": {
+            "type": "array"
+          },
+          "next": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "items",
+          "next"
+        ],
+        "type": "object"
+      }
+    },
+    "securitySchemes": {
+      "apiKey": {
+        "bearerFormat": "doxland_ followed by 32 base62 characters",
+        "description": "API keys act as the owning user with role user; they never carry moderator powers.",
+        "scheme": "bearer",
+        "type": "http"
+      },
+      "eventToken": {
+        "bearerFormat": "dxe_ followed by 43 base64url characters",
+        "description": "Event stream token from POST /api/v1/events/tokens; only for GET /api/v1/events.",
+        "scheme": "bearer",
+        "type": "http"
+      },
+      "session": {
+        "description": "The site session. Unsafe methods also need X-CSRF-Token (SPEC \u00a727.23.3).",
+        "in": "cookie",
+        "name": "__Host-doxland_session",
+        "type": "apiKey"
+      }
+    }
+  },
+  "tags": []
+}

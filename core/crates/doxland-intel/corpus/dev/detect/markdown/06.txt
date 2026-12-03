@@ -1,0 +1,8 @@
+## 1.2.0
+
+### Added
+- `edit` command
+- `history` command
+
+### Fixed
+- retry on `429`

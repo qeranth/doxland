@@ -1,0 +1,14 @@
+typedef struct {
+    unsigned char *data;
+    size_t len;
+    size_t cap;
+} buffer_t;
+
+int buffer_append(buffer_t *b, const void *src, size_t n)
+{
+    if (b->len + n > b->cap)
+        return -1;
+    memcpy(b->data + b->len, src, n);
+    b->len += n;
+    return 0;
+}

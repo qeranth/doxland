@@ -1,0 +1,10 @@
+[Unit]
+Description=doxland resolver, package list and archive key check every 15 minutes
+
+[Timer]
+OnBootSec=4min
+OnUnitActiveSec=15min
+AccuracySec=30s
+
+[Install]
+WantedBy=timers.target

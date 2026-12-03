@@ -1,0 +1,16 @@
+---
+- name: configure garden pi
+  hosts: garden
+  become: true
+  tasks:
+    - name: install packages
+      ansible.builtin.apt:
+        name:
+          - python3-venv
+          - rsync
+        state: present
+    - name: enable watering timer
+      ansible.builtin.systemd:
+        name: watering.timer
+        enabled: true
+        state: started

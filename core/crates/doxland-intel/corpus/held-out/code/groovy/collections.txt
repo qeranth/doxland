@@ -1,0 +1,13 @@
+def orders = [
+    [id: 1, customer: 'north', total: 120.0],
+    [id: 2, customer: 'south', total: 75.5],
+    [id: 3, customer: 'north', total: 33.2],
+]
+
+def byCustomer = orders.groupBy { it.customer }
+byCustomer.each { name, list ->
+    println "${name}: ${list.sum { it.total }}"
+}
+
+def big = orders.findAll { it.total > 50 }*.id
+assert big == [1, 2]

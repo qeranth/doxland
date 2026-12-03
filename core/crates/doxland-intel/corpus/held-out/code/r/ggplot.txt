@@ -1,0 +1,14 @@
+library(ggplot2)
+
+df <- data.frame(
+  day = rep(1:7, 2),
+  steps = c(4200, 6100, 5300, 8000, 7200, 9900, 3100,
+            5100, 5900, 6600, 7400, 6900, 11200, 4300),
+  week = rep(c("week 1", "week 2"), each = 7)
+)
+
+ggplot(df, aes(x = day, y = steps, colour = week)) +
+  geom_line() +
+  geom_point() +
+  labs(title = "Daily steps", x = "day", y = "steps") +
+  theme_minimal()

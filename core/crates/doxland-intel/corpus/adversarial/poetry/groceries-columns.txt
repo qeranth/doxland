@@ -1,0 +1,8 @@
+GROCERIES
+milk          2 l
+eggs          12
+flour         1 kg
+butter        250 g
+tomatoes      6
+onions        3
+rice          2 kg

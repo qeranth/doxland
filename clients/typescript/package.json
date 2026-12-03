@@ -1,0 +1,37 @@
+{
+  "name": "@doxland/api",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Typed client of the doxland v1 API, generated from docs/openapi.yaml, with no runtime dependency.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "engines": {
+    "node": ">=22.22"
+  },
+  "scripts": {
+    "generate": "node scripts/generate.mjs ../../docs/openapi.yaml src/schema.ts",
+    "typecheck": "tsc -p tsconfig.json",
+    "lint": "oxlint -c oxlint.json --deny-warnings src test scripts",
+    "test": "vitest run",
+    "check": "tsc -p tsconfig.json && oxlint -c oxlint.json --deny-warnings src test scripts && vitest run"
+  },
+  "devDependencies": {
+    "openapi-typescript": "7.13.0",
+    "oxlint": "1.89.0",
+    "typescript": "5.9.3",
+    "vite": "8.3.5",
+    "vitest": "5.0.5"
+  },
+  "overrides": {
+    "@redocly/openapi-core": "1.34.22",
+    "@rolldown/pluginutils": "1.0.1",
+    "@types/estree": "1.0.9",
+    "rolldown": "1.2.15",
+    "tinybench": "6.2.2",
+    "tslib": "2.8.1"
+  }
+}

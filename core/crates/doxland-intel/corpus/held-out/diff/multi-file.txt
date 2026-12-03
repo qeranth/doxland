@@ -1,0 +1,30 @@
+diff --git a/config.ini b/config.ini
+index 1111111..2222222 100644
+--- a/config.ini
++++ b/config.ini
+@@ -1,7 +1,8 @@
+ [server]
+-port = 8000
+-workers = 2
++port = 8080
++workers = 4
+ 
+ [db]
+-pool = 5
++pool = 10
+ timeout = 5
++retries = 3
+diff --git a/HANDBOOK.txt b/HANDBOOK.txt
+index 3333333..4444444 100644
+--- a/HANDBOOK.txt
++++ b/HANDBOOK.txt
+@@ -2,5 +2,6 @@
+ 
+-Opening hours are from dawn until dusk.
+-Tools are kept in the green shed.
++Opening hours are from 7:00 until 21:00 in summer.
++Tools are kept in the green shed, keys at the hut.
+ Please return the wheelbarrows after use.
+-The compost bins are emptied in spring.
++The compost bins are emptied in spring and autumn.
++Ask at the hut if you need a key for the water tap.

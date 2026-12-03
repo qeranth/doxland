@@ -1,0 +1,12 @@
+proc average {numbers} {
+    set total 0
+    foreach n $numbers {
+        set total [expr {$total + $n}]
+    }
+    if {[llength $numbers] == 0} {
+        return 0
+    }
+    return [expr {double($total) / [llength $numbers]}]
+}
+
+puts [average {4 8 15 16 23 42}]

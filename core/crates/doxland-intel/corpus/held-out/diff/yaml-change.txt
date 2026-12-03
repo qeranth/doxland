@@ -1,0 +1,10 @@
+--- a/deploy/api.yaml
++++ b/deploy/api.yaml
+@@ -10,7 +10,7 @@ spec:
+       containers:
+         - name: api
+-          image: registry.example.org/booking-api:2.3.1
++          image: registry.example.org/booking-api:2.3.2
+           ports:
+             - containerPort: 8000
+           resources:

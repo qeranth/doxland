@@ -1,0 +1,20 @@
+var
+  F: TextFile;
+  Line: string;
+  Count: Integer;
+begin
+  AssignFile(F, 'notes.txt');
+  Reset(F);
+  Count := 0;
+  try
+    while not Eof(F) do
+    begin
+      ReadLn(F, Line);
+      if Trim(Line) <> '' then
+        Inc(Count);
+    end;
+  finally
+    CloseFile(F);
+  end;
+  WriteLn('Non-empty lines: ', Count);
+end.

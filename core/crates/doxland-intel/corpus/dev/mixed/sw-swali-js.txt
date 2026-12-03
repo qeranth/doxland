@@ -1,0 +1,14 @@
+Habari, kwenye skrini ya maegesho idadi ya nafasi wazi inabadilika
+tu ninapopakia ukurasa upya. Ningependa ibadilike yenyewe kila
+dakika bila skrini kuwaka na kuzimika.
+
+```js
+fetch('/api/levels')
+  .then((r) => r.json())
+  .then((ngazi) => {
+    skrini.textContent = ngazi.map((n) => n.free).join(' / ');
+  });
+```
+
+Je, niweke msimbo huu ndani ya setInterval au kuna njia bora zaidi?
+Asanteni.

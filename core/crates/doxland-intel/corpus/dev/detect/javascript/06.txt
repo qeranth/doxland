@@ -1,0 +1,5 @@
+const scores = [12, 7, 30, 18];
+const total = scores.reduce((sum, s) => sum + s, 0);
+const top = scores.filter((s) => s > 10).sort((a, b) => b - a);
+console.log(total, top);
+console.log(scores.length);

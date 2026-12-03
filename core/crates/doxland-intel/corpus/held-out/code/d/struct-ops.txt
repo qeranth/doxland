@@ -1,0 +1,24 @@
+struct Money
+{
+    long cents;
+
+    Money opBinary(string op)(Money rhs) const
+        if (op == "+" || op == "-")
+    {
+        return Money(mixin("cents " ~ op ~ " rhs.cents"));
+    }
+
+    string toString() const
+    {
+        import std.format : format;
+        return format("%d.%02d", cents / 100, cents % 100);
+    }
+}
+
+unittest
+{
+    auto a = Money(1050);
+    auto b = Money(250);
+    assert((a + b).cents == 1300);
+    assert((a - b).toString == "8.00");
+}

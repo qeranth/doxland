@@ -1,0 +1,27 @@
+using UnityEngine;
+
+public class PlayerMovement : MonoBehaviour
+{
+    [SerializeField] private float speed = 5f;
+    [SerializeField] private float jumpForce = 7f;
+    private Rigidbody2D body;
+    private bool grounded;
+
+    void Awake()
+    {
+        body = GetComponent<Rigidbody2D>();
+    }
+
+    void Update()
+    {
+        float x = Input.GetAxis("Horizontal");
+        body.velocity = new Vector2(x * speed, body.velocity.y);
+        if (Input.GetButtonDown("Jump") && grounded)
+        {
+            body.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
+        }
+    }
+
+    void OnCollisionEnter2D(Collision2D other) => grounded = true;
+    void OnCollisionExit2D(Collision2D other) => grounded = false;
+}

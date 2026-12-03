@@ -1,0 +1,6 @@
+Setting up the printer on the new laptop (Linux):
+1. open a terminal and type: lpstat -p to see if it's already there
+2. if not, open the browser at localhost:631 and click Add Printer
+3. choose the one called "Office-2F" and the generic PCL driver
+4. print a test page; if it's blank, the driver is wrong - pick PostScript instead
+5. done. if anything goes weird, restart cups with: sudo systemctl restart cups

@@ -1,0 +1,11 @@
+-module(accounts).
+-export([new/1, deposit/2]).
+
+-record(account, {id, balance = 0, history = []}).
+
+new(Id) -> #account{id = Id}.
+
+deposit(#account{balance = B, history = H} = Acc, Amount) when Amount > 0 ->
+    Acc#account{balance = B + Amount, history = [{deposit, Amount} | H]};
+deposit(_Acc, _Amount) ->
+    erlang:error(badarg).

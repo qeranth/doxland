@@ -1,0 +1,142 @@
+groups:
+  - name: doxland-onion
+    rules:
+      - alert: DoxlandTorDown
+        expr: up{job="tor"} == 0 and on() doxland_onion_enabled == 1
+        for: 5m
+        labels:
+          severity: page
+        annotations:
+          summary: "the Tor instance that publishes the onion service does not answer"
+          description: "Prometheus cannot scrape tor@doxland on 127.0.0.1:21084 while the onion vhost is enabled."
+          runbook: "docs/OPERATIONS.md section 28.6"
+
+      - alert: DoxlandOnionLocalDown
+        expr: doxland_onion_probe_ok{path="local"} == 0
+        for: 10m
+        labels:
+          severity: page
+        annotations:
+          summary: "the onion vhost does not serve the onion origin"
+          description: "Two probe runs in a row failed a PROXY-protocol request to 127.0.0.1:21082 (status, headers, cookies or onion URLs); see journalctl -u doxland-onion-probe."
+          runbook: "docs/OPERATIONS.md section 28.6"
+
+      - alert: DoxlandOnionUnreachable
+        expr: doxland_onion_probe_ok{path="tor"} == 0
+        for: 30m
+        labels:
+          severity: page
+        annotations:
+          summary: "the onion address is not reachable through the Tor network"
+          description: "The probe's Tor client has not loaded /onion and / over a fresh circuit for 30 minutes."
+          runbook: "docs/OPERATIONS.md section 28.6"
+
+      - alert: DoxlandOnionDescriptorMissing
+        expr: doxland_onion_descriptor_ok == 0
+        for: 30m
+        labels:
+          severity: page
+        annotations:
+          summary: "the directories do not return the onion descriptor"
+          description: "A fresh descriptor fetch for {{ $labels.onion }} through tor@probe has failed for 30 minutes."
+          runbook: "docs/OPERATIONS.md section 28.6"
+
+      - alert: DoxlandOnionDescriptorUnchecked
+        expr: (time() - max(doxland_onion_descriptor_timestamp_seconds) > 3600 or absent(doxland_onion_descriptor_timestamp_seconds)) and on() doxland_onion_enabled == 1
+        for: 15m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "no descriptor fetch has concluded for an hour"
+          description: "Tor's limit of one request per directory every 15 minutes has kept the probe from fetching the descriptor; something else is fetching it repeatedly."
+          runbook: "docs/OPERATIONS.md section 28.6"
+
+      - alert: DoxlandOnionProbeStale
+        expr: time() - doxland_onion_probe_timestamp_seconds > 1800
+        for: 5m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "the onion probe has not run for 30 minutes"
+          description: "doxland-onion-probe.timer is stopped or the probe fails before writing its results."
+          runbook: "docs/OPERATIONS.md section 28.6"
+
+      - alert: DoxlandOnionUnderPressure
+        expr: max(tor_hs_pow_suggested_effort) > 0 or increase(doxland_onion_cap_rejects_total[10m]) > 0
+        for: 10m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "the onion service is defending itself against a flood"
+          description: "Tor asks clients for proof of work or the 128-connection ceiling to the onion vhost refuses connections."
+          runbook: "docs/OPERATIONS.md section 28.8"
+
+      - alert: DoxlandOnionClientRejected
+        expr: increase(doxland_edge_rejected_total{reason="onion_client"}[15m]) > 0
+        for: 0m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "the edge refused requests whose origin and client address disagree"
+          description: "An onion Host without a circuit address or a circuit address on the clearnet reached the edge; only a misconfigured vhost or edge causes this."
+          runbook: "docs/OPERATIONS.md section 28.6"
+
+      - alert: DoxlandTorEgressRefused
+        expr: increase(doxland_tor_egress_rejects_total[15m]) > 0
+        for: 0m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "a Tor instance tried to reach something nftables keeps from it"
+          description: "tor@doxland or tor@probe opened a connection to loopback, a private range or over UDP."
+          runbook: "docs/OPERATIONS.md section 28.6"
+
+      - alert: DoxlandDnsFailing
+        expr: min(doxland_dns_ok) == 0 or doxland_dns_tls_ok == 0
+        for: 30m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "names do not resolve through DNS over TLS"
+          description: "systemd-resolved fails a lookup or no longer uses DNS over TLS for its global servers; apt and unattended upgrades depend on it."
+          runbook: "docs/OPERATIONS.md section 28.5"
+
+      - alert: DoxlandDnsCheckStale
+        expr: time() - node_textfile_mtime_seconds{file=~"(.*/)?doxland_dns\\.prom"} > 3600
+        for: 15m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "the resolver check has not run for an hour"
+          description: "doxland-dns-check.timer is stopped or the check fails before writing its results."
+          runbook: "docs/OPERATIONS.md section 28.5"
+
+      - alert: DoxlandAptStale
+        expr: doxland_apt_update_age_seconds > 172800
+        for: 1h
+        labels:
+          severity: ticket
+        annotations:
+          summary: "the package lists have not been refreshed for two days"
+          description: "apt-daily has not completed a package list update for {{ $value | humanizeDuration }}; security updates stall."
+          runbook: "docs/OPERATIONS.md section 28.5"
+
+      - alert: DoxlandAptKeyExpiring
+        expr: doxland_apt_key_expiry_timestamp_seconds - time() < 60 * 86400
+        for: 1h
+        labels:
+          severity: ticket
+        annotations:
+          summary: "a pinned archive signing key expires within 60 days"
+          description: "The {{ $labels.key }} signing key expires soon; run provision.sh --steps tor to fetch the extended key."
+          runbook: "docs/OPERATIONS.md section 28.5"
+
+      - alert: DoxlandClockUnsynced
+        expr: node_timex_sync_status == 0
+        for: 30m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "the host clock is not synchronised"
+          description: "Tor refuses consensus documents and descriptors when the clock is off; check systemd-timesyncd."
+          runbook: "docs/OPERATIONS.md section 28.6"

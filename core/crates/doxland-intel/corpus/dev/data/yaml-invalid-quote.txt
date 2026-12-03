@@ -1,0 +1,6 @@
+---
+title: "Parking rules
+levels: 3
+open: true
+closes: 23:00
+staff: 4

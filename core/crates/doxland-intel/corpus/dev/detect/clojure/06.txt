@@ -1,0 +1,9 @@
+(def config {:port 8080 :host "localhost" :debug false})
+
+(defn with-debug [cfg]
+  (assoc cfg :debug true))
+
+(-> config
+    with-debug
+    (update :port inc)
+    println)

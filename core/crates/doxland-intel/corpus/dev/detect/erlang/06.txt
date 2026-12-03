@@ -1,0 +1,7 @@
+-record(user, {name, email, age = 0}).
+
+greet(#user{name = Name}) ->
+    io:format("hi ~s~n", [Name]).
+
+older(U = #user{age = A}) when A >= 18 -> U;
+older(_) -> {error, too_young}.

@@ -1,0 +1,15 @@
+proc accept {chan addr port} {
+    fconfigure $chan -buffering line
+    fileevent $chan readable [list echo $chan]
+}
+
+proc echo {chan} {
+    if {[eof $chan] || [catch {gets $chan line}]} {
+        close $chan
+        return
+    }
+    puts $chan "you said: $line"
+}
+
+socket -server accept 9900
+vwait forever

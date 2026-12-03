@@ -1,0 +1,13 @@
+public abstract record Shape;
+public record Circle(double Radius) : Shape;
+public record Rectangle(double Width, double Height) : Shape;
+
+public static class Geometry
+{
+    public static double Area(Shape shape) => shape switch
+    {
+        Circle c => Math.PI * c.Radius * c.Radius,
+        Rectangle { Width: var w, Height: var h } => w * h,
+        _ => throw new ArgumentException("unknown shape", nameof(shape))
+    };
+}

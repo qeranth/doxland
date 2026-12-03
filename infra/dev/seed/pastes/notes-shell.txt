@@ -1,0 +1,8 @@
+notes from moving the photo archive to the new disk
+
+the copy took most of the evening, about 400 GB. I used rsync so I could stop and start again without losing progress:
+
+    rsync -a --info=progress2 /mnt/old/photos/ /mnt/new/photos/
+    diff -rq /mnt/old/photos /mnt/new/photos | head
+
+the second command printed nothing, so both folders should be identical. I will keep the old disk in the drawer for a month before wiping it.

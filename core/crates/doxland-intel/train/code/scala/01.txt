@@ -1,0 +1,13 @@
+object WordCount {
+  def main(args: Array[String]): Unit = {
+    val text = scala.io.Source.fromFile(args(0)).mkString
+    val counts = text.toLowerCase
+      .split("\\W+")
+      .filter(_.nonEmpty)
+      .groupBy(identity)
+      .view.mapValues(_.length)
+      .toSeq
+      .sortBy(-_._2)
+    counts.take(10).foreach { case (w, n) => println(s"$w $n") }
+  }
+}

@@ -1,0 +1,8 @@
+#!/usr/bin/env ruby
+counts = Hash.new(0)
+ARGF.each_line do |line|
+  line.downcase.scan(/[[:alpha:]']+/) { |w| counts[w] += 1 }
+end
+counts.sort_by { |w, n| [-n, w] }.first(15).each do |word, n|
+  puts "#{n.to_s.rjust(5)} #{word}"
+end

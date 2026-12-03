@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+set -euo pipefail
+shopt -s nullglob
+
+size="${SIZE:-320}"
+out="thumbs"
+mkdir -p "$out"
+
+for img in *.jpg *.jpeg *.png; do
+    target="$out/${img%.*}.webp"
+    if [[ -e "$target" && "$target" -nt "$img" ]]; then
+        continue
+    fi
+    convert "$img" -auto-orient -resize "${size}x${size}>" -quality 80 "$target"
+    echo "made $target"
+done

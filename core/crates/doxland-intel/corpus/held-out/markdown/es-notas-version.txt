@@ -1,0 +1,16 @@
+# Versión 1.5
+
+Esta versión mejora el calendario de riego y corrige varios errores que nos habéis enviado.
+
+## Novedades
+
+- Recordatorios por la mañana
+- Exportación a `ics`
+- Modo oscuro
+
+## Correcciones
+
+- El calendario ya no salta un día en domingo
+- Los nombres con tilde se guardan bien
+
+Gracias a **todas** las personas que probaron la versión beta.

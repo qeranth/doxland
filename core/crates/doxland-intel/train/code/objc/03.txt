@@ -1,0 +1,13 @@
+@protocol Downloader <NSObject>
+- (void)downloadURL:(NSURL *)url completion:(void (^)(NSData *data, NSError *error))completion;
+@end
+
+@implementation SimpleDownloader
+- (void)downloadURL:(NSURL *)url completion:(void (^)(NSData *, NSError *))completion {
+    NSURLSessionDataTask *task = [[NSURLSession sharedSession] dataTaskWithURL:url
+        completionHandler:^(NSData *data, NSURLResponse *response, NSError *error) {
+            completion(data, error);
+        }];
+    [task resume];
+}
+@end

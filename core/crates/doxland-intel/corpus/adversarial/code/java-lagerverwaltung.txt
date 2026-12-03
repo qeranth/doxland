@@ -1,0 +1,31 @@
+package de.beispiel.lager;
+
+import java.util.ArrayList;
+import java.util.List;
+
+/**
+ * Verwaltet den Lagerbestand eines kleinen Ladens.
+ * Alle Mengen werden in Stück gezählt.
+ */
+public class Lagerverwaltung {
+
+    private final List<Artikel> artikelListe = new ArrayList<>();
+
+    public void hinzufuegen(Artikel artikel) {
+        if (artikel == null) {
+            throw new IllegalArgumentException("Artikel darf nicht null sein");
+        }
+        artikelListe.add(artikel);
+    }
+
+    /** Liefert alle Artikel, deren Bestand unter der Mindestmenge liegt. */
+    public List<Artikel> nachbestellen() {
+        List<Artikel> ergebnis = new ArrayList<>();
+        for (Artikel a : artikelListe) {
+            if (a.getBestand() < a.getMindestmenge()) {
+                ergebnis.add(a);
+            }
+        }
+        return ergebnis;
+    }
+}

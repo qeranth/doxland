@@ -1,0 +1,10 @@
+def rows = new File('parking.csv').readLines().drop(1).collect { line ->
+    def (level, slot, minutes) = line.split(',')
+    [level: level, slot: slot as int, minutes: minutes as int]
+}
+
+def byLevel = rows.groupBy { it.level }
+byLevel.each { level, list ->
+    def avg = list.sum { it.minutes } / list.size()
+    printf('%-6s %4d cars, avg %.1f min%n', level, list.size(), avg)
+}

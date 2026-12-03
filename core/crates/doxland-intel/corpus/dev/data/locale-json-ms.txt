@@ -1,0 +1,13 @@
+{
+  "title": "barang untuk majlis hari jadi",
+  "items": [
+    "kerepek, kacang dan keropok",
+    "roti, keju dan sosej untuk sandwic",
+    "sebiji kek coklat yang besar",
+    "lilin berbentuk nombor",
+    "air sirap, air mineral dan banyak ais",
+    "tisu, cawan plastik dan pinggan kertas",
+    "belon pelbagai warna"
+  ],
+  "done": []
+}

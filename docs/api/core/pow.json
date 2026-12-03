@@ -1,0 +1,100 @@
+{
+  "paths": {
+    "/api/v1/pow/challenge": {
+      "get": {
+        "operationId": "powChallenge",
+        "parameters": [
+          {
+            "in": "query",
+            "name": "scope",
+            "required": true,
+            "schema": {
+              "enum": [
+                "paste",
+                "report",
+                "register"
+              ],
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PowChallenge"
+                }
+              }
+            },
+            "description": "A challenge bound to the client address, valid for 600 seconds.",
+            "headers": {
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "422": {
+            "$ref": "#/components/responses/ValidationFailed"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {},
+          {
+            "apiKey": []
+          },
+          {
+            "session": []
+          }
+        ],
+        "summary": "Issue a proof-of-work challenge",
+        "tags": [
+          "pow"
+        ],
+        "x-doxland-auth": [
+          "anon",
+          "key",
+          "session"
+        ],
+        "x-doxland-cache": "none",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": false,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "pow_challenge",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.0.0",
+        "x-doxland-step-up": "none"
+      }
+    }
+  },
+  "tags": [
+    {
+      "description": "Proof-of-work challenges for anonymous writes.",
+      "name": "pow"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+services:
+  web:
+    image: nginx:1.27-alpine
+    ports:
+      - "8080:80"
+    volumes:
+      - ./site:/usr/share/nginx/html:ro
+    depends_on:
+      - api
+  api:
+    build: ./api
+    environment:
+      DATABASE_URL: postgres://app@db:5432/app
+      LOG_FORMAT: json
+    restart: unless-stopped
+  db:
+    image: postgres:16
+    volumes:
+      - dbdata:/var/lib/postgresql/data
+
+volumes:
+  dbdata: {}

@@ -1,0 +1,9 @@
+def numbers = [3, 7, 1, 9, 4]
+def doubled = numbers.collect { it * 2 }
+println "doubled: ${doubled}"
+
+def evens = numbers.findAll { it % 2 == 0 }
+assert evens == [4]
+
+def total = numbers.inject(0) { acc, n -> acc + n }
+println "total is $total"

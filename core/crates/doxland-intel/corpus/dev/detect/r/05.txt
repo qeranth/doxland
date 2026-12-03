@@ -1,0 +1,7 @@
+df <- data.frame(
+  name = c("ada", "grace", "linus"),
+  age = c(36, 45, 28),
+  stringsAsFactors = FALSE
+)
+df$senior <- df$age > 40
+print(df[df$senior, ])

@@ -1,0 +1,1 @@
+The health endpoint returns {"ok": true, "version": "1.4.2"} when everything is fine and a 503 with {"ok": false} otherwise.

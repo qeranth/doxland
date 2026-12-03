@@ -1,0 +1,11 @@
+import java.util.List;
+import java.util.stream.Collectors;
+
+public class Names {
+    public static List<String> upper(List<String> names) {
+        return names.stream()
+                .filter(n -> !n.isEmpty())
+                .map(String::toUpperCase)
+                .collect(Collectors.toList());
+    }
+}

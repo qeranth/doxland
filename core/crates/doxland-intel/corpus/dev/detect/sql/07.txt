@@ -1,0 +1,5 @@
+WITH ranked AS (
+    SELECT id, views, ROW_NUMBER() OVER (ORDER BY views DESC) AS rank
+    FROM pastes
+)
+SELECT id, views FROM ranked WHERE rank <= 3;

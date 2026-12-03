@@ -1,0 +1,31 @@
+/**
+ * Utilidades para trabajar con fechas en el calendario de turnos.
+ * Todas las funciones trabajan en hora local y nunca modifican
+ * los objetos Date que reciben: siempre devuelven uno nuevo.
+ * Los fines de semana se consideran días no laborables.
+ */
+
+const MS_POR_DIA = 24 * 60 * 60 * 1000;
+
+export function sumarDias(fecha, dias) {
+  const copia = new Date(fecha.getTime());
+  copia.setDate(copia.getDate() + dias);
+  return copia;
+}
+
+export function esLaborable(fecha) {
+  const dia = fecha.getDay();
+  return dia !== 0 && dia !== 6;
+}
+
+export function siguienteLaborable(fecha) {
+  let candidata = sumarDias(fecha, 1);
+  while (!esLaborable(candidata)) {
+    candidata = sumarDias(candidata, 1);
+  }
+  return candidata;
+}
+
+export function diasEntre(a, b) {
+  return Math.round((b - a) / MS_POR_DIA);
+}

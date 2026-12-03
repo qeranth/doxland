@@ -1,0 +1,22 @@
+-module(counter).
+-export([start/0, loop/1, increment/1]).
+
+start() ->
+    spawn(?MODULE, loop, [0]).
+
+increment(Pid) ->
+    Pid ! {increment, self()},
+    receive
+        {value, N} -> N
+    after 1000 ->
+        timeout
+    end.
+
+loop(N) ->
+    receive
+        {increment, From} ->
+            From ! {value, N + 1},
+            loop(N + 1);
+        stop ->
+            ok
+    end.

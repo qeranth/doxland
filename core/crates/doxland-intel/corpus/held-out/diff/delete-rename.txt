@@ -1,0 +1,22 @@
+diff --git a/old/notes.txt b/old/notes.txt
+deleted file mode 100644
+index 7a1b2c3..0000000
+--- a/old/notes.txt
++++ /dev/null
+@@ -1,3 +0,0 @@
+-temporary notes
+-remove after the move
+-nothing important here
+diff --git a/src/plot.py b/src/plots.py
+similarity index 96%
+rename from src/plot.py
+rename to src/plots.py
+index 1a2b3c4..5d6e7f8 100644
+--- a/src/plot.py
++++ b/src/plots.py
+@@ -1,4 +1,4 @@
+-from .models import Plot
++from .models import Plot, Bed
+
+
+ def free_plots(plots):

@@ -1,0 +1,8 @@
+Dear team,
+
+Thank you for all the work you put into this release.
+It was a long month, and the late nights did not go unnoticed.
+Please take Friday off and enjoy a long weekend.
+
+Best regards,
+The release manager

@@ -1,0 +1,20 @@
+table.data {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+table.data th,
+table.data td {
+    padding: 4px 8px;
+    text-align: left;
+}
+
+table.data thead th {
+    position: sticky;
+    top: 0;
+    background: #111;
+}
+
+table.data tbody tr:nth-child(even) {
+    background: #0a0a0a;
+}

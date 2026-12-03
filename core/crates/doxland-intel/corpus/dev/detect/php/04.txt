@@ -1,0 +1,6 @@
+$users = ['ada' => 36, 'linus' => 28];
+foreach ($users as $name => $age) {
+    echo "$name is $age\n";
+}
+$names = array_keys($users);
+echo count($names);

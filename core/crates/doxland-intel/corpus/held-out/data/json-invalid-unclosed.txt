@@ -1,0 +1,5 @@
+{
+  "plots": [
+    {"id": 14, "free": false},
+    {"id": 15, "free": true},
+    {"id": 16, "free": tr

@@ -1,0 +1,8 @@
+item,qty
+"bim bim, đậu phộng và bánh phồng tôm",1
+"bánh mì, chả lụa và pa tê để làm bánh mì kẹp",3
+"một cái bánh kem sô cô la thật to",5
+"nến hình con số",2
+"nước ngọt, nước suối và thật nhiều đá",4
+"khăn giấy, ly nhựa và đĩa giấy",1
+"bong bóng nhiều màu",3

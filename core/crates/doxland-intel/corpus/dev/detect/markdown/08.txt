@@ -1,0 +1,9 @@
+## Usage
+
+Call `diff(old, new)` and read the hunks:
+
+```rust
+let d = diff(a, b, &mut || false);
+```
+
+The result is deterministic.

@@ -1,0 +1,15 @@
+Merhaba, bahçe rezervasyon sitesinde aylık raporu üreten sorgu son
+zamanlarda çok yavaşladı. Tabloda yaklaşık iki milyon satır var ve sorgu
+bazen bir dakikadan uzun sürüyor.
+
+```sql
+SELECT plot_id, date_trunc('month', day) AS ay, count(*)
+FROM bookings
+WHERE day >= now() - interval '1 year'
+GROUP BY plot_id, ay
+ORDER BY ay, plot_id;
+```
+
+day sütununda bir indeks var ama planlayıcı onu kullanmıyor gibi
+görünüyor. Sizce bileşik bir indeks mi eklemeliyim, yoksa raporu önceden
+hesaplanmış bir tabloya mı taşımalıyım?

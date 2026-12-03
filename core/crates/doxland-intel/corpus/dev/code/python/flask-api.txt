@@ -1,0 +1,20 @@
+from flask import Flask, abort, jsonify, request
+
+app = Flask(__name__)
+books = {}
+
+
+@app.get("/books")
+def list_books():
+    return jsonify(sorted(books.values(), key=lambda b: b["title"]))
+
+
+@app.post("/books")
+def add_book():
+    data = request.get_json(silent=True) or {}
+    title = (data.get("title") or "").strip()
+    if not title:
+        abort(400, description="title is required")
+    book = {"id": len(books) + 1, "title": title}
+    books[book["id"]] = book
+    return jsonify(book), 201

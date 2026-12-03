@@ -1,0 +1,6 @@
+NSArray *names = @[@"ada", @"grace", @"linus"];
+for (NSString *name in names) {
+    NSLog(@"%@", [name uppercaseString]);
+}
+NSDictionary *ages = @{@"ada": @36};
+NSLog(@"%@", ages[@"ada"]);

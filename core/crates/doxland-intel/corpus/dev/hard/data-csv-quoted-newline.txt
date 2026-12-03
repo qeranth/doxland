@@ -1,0 +1,5 @@
+id,comment,rating
+1,"good, quick exit",5
+2,"payment machine slow",3
+3,"lift broken, again",2
+4,"fine",4

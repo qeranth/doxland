@@ -1,0 +1,17 @@
+template <typename T>
+T clamp_value(T value, T low, T high) {
+    return std::max(low, std::min(value, high));
+}
+
+namespace geometry {
+struct Point {
+    double x = 0.0;
+    double y = 0.0;
+};
+
+double distance(const Point& a, const Point& b) {
+    const double dx = a.x - b.x;
+    const double dy = a.y - b.y;
+    return std::sqrt(dx * dx + dy * dy);
+}
+}  // namespace geometry

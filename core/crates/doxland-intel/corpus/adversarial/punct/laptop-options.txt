@@ -1,0 +1,5 @@
+Thinking about which laptop to get; quick comparison so I stop going in circles:
+Option A: 14", 16 GB RAM, 512 GB SSD, ~1.3 kg, 10-12 h battery (claimed), 1,099.
+Option B: 15.6", 32 GB (upgradable to 64), 1 TB, 1.9 kg (heavy!), 7 h, 1,249.
+Option C: refurbished, 13.3", 8 GB (soldered - no), 256 GB, 899 - too little memory.
+A wins on weight/battery, B on power. Leaning A unless the 32 GB matters for the VMs... probably not.

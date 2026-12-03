@@ -1,0 +1,14 @@
+2026-11-02T04:50:13.828980Z 0 [Note] [MY-012487] [InnoDB] DDL log recovery : begin
+2026-11-02T04:50:32.575429Z 0 [Note] [MY-010931] [Server] /usr/sbin/mysqld: ready for connections.
+2026-11-02T04:51:15.521590Z 3 [ERROR] [MY-012574] [InnoDB] Unable to lock ./ibdata1 error: 11
+2026-11-02T04:51:17.324633Z 9 [ERROR] [MY-012574] [InnoDB] Unable to lock ./ibdata1 error: 11
+2026-11-02T04:51:54.723434Z 0 [ERROR] [MY-012574] [InnoDB] Unable to lock ./ibdata1 error: 11
+2026-11-02T04:52:40.001528Z 7 [Note] [MY-010931] [Server] /usr/sbin/mysqld: ready for connections.
+2026-11-02T04:53:25.093729Z 3 [Note] [MY-012487] [InnoDB] DDL log recovery : begin
+2026-11-02T04:54:15.746085Z 0 [ERROR] [MY-012574] [InnoDB] Unable to lock ./ibdata1 error: 11
+2026-11-02T04:54:28.147131Z 9 [System] [MY-013172] [Server] Received SHUTDOWN from user root.
+2026-11-02T04:54:46.449084Z 4 [System] [MY-013172] [Server] Received SHUTDOWN from user root.
+2026-11-02T04:55:22.531727Z 7 [Note] [MY-012487] [InnoDB] DDL log recovery : begin
+2026-11-02T04:56:01.530056Z 9 [System] [MY-013172] [Server] Received SHUTDOWN from user root.
+2026-11-02T04:56:47.469240Z 9 [Note] [MY-012487] [InnoDB] DDL log recovery : begin
+2026-11-02T04:57:09.737265Z 0 [ERROR] [MY-012574] [InnoDB] Unable to lock ./ibdata1 error: 11

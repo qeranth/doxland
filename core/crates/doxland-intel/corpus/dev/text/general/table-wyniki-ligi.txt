@@ -1,0 +1,9 @@
+Tabela ligi osiedlowej po piątej kolejce
+
+drużyna   mecze   punkty   bramki
+Orły      5       13       14:4
+Sokoły    5       10       11:6
+Wilki     5       7        8:9
+Lisy      5       1        3:17
+
+Następna kolejka w niedzielę o dziesiątej na boisku przy szkole.

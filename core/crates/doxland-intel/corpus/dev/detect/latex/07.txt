@@ -1,0 +1,5 @@
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\norm}[1]{\left\lVert #1 \right\rVert}
+Let $v \in \R^n$ with $\norm{v} = 1$.
+Then $\norm{2v} = 2$.
+\[ \norm{v} \geq 0 \]

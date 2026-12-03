@@ -1,0 +1,9 @@
+ALTER TABLE reports VALIDATE CONSTRAINT reports_target;
+ALTER TABLE reports VALIDATE CONSTRAINT reports_reason_check;
+ALTER TABLE mod_audit VALIDATE CONSTRAINT mod_audit_target_type_check;
+ALTER TABLE notifications VALIDATE CONSTRAINT notifications_type_check;
+ALTER TABLE notifications VALIDATE CONSTRAINT notifications_crew;
+ALTER TABLE notifications VALIDATE CONSTRAINT notifications_photo;
+ALTER TABLE notifications VALIDATE CONSTRAINT notifications_message;
+ALTER TABLE notification_prefs VALIDATE CONSTRAINT notification_prefs_site_check;
+ALTER TABLE notification_prefs VALIDATE CONSTRAINT notification_prefs_telegram_check;

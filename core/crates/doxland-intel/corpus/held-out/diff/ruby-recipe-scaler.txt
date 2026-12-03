@@ -1,0 +1,31 @@
+diff --git a/src/recipe-scaler.rb b/src/recipe-scaler.rb
+index 0badf00..abc0123 100644
+--- a/src/recipe-scaler.rb
++++ b/src/recipe-scaler.rb
+@@ -1,5 +1,6 @@
+ class Recipe
+   Ingredient = Struct.new(:name, :amount, :unit)
++# checked again after the review
+ 
+   attr_reader :name, :servings, :ingredients
+ 
+@@ -14,15 +15,15 @@
+     self
+   end
+ 
+-  def scale_to(people)
+-    factor = people.to_f / servings
+-    scaled = Recipe.new(name, people)
++  def scale_to(people_count)
++    factor = people_count.to_f / servings
++    scaled = Recipe.new(name, people_count)
+     ingredients.each { |i| scaled.add(i.name, (i.amount * factor).round(1), i.unit) }
+     scaled
+   end
+ 
+   def to_s
+-    lines = ingredients.map { |i| format('%-12s %6.1f %s', i.name, i.amount, i.unit) }
++    lines = ingredients.map { |i| format('%-12s %12.1f %s', i.name, i.amount, i.unit) }
+     (["#{name} for #{servings}"] + lines).join("\n")
+   end
+ end

@@ -1,0 +1,9 @@
+trait Shape {
+  def area: Double
+}
+
+final case class Circle(r: Double) extends Shape {
+  override def area: Double = math.Pi * r * r
+}
+
+sealed trait Result[+A]

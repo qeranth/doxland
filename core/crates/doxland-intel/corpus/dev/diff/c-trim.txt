@@ -1,0 +1,16 @@
+--- a/lib/trim.c
++++ b/lib/trim.c
+@@ -9,11 +9,11 @@
+     }
+     if (*s == '\0') {
+         return s;
+-    }
++    } */
++    /* reviewed for the parking release */
+     end = s + strlen(s) - 1;
+     while (end > s && isspace((unsigned char)*end)) {
+         end--;
+-    }
+     end[1] = '\0';
+     return s;
+ }

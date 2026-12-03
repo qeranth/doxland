@@ -1,0 +1,1572 @@
+{
+  "paths": {
+    "/api/v1/users/{username}": {
+      "get": {
+        "description": "Same body and answer as the internal route GET /internal/v1/users/{username@id}/profile (SPEC \u00a727.21.2).",
+        "operationId": "getUser",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "username",
+            "required": true,
+            "schema": {
+              "pattern": "^[a-z0-9_]{3,24}$",
+              "type": "string"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/IfNoneMatch"
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "badges": {
+                      "items": {},
+                      "type": "array"
+                    },
+                    "banner": {
+                      "oneOf": [
+                        {
+                          "type": "null"
+                        },
+                        {
+                          "additionalProperties": false,
+                          "properties": {
+                            "text": {
+                              "type": [
+                                "string",
+                                "null"
+                              ]
+                            },
+                            "state": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "text",
+                            "state"
+                          ],
+                          "type": "object"
+                        }
+                      ]
+                    },
+                    "bio": {
+                      "oneOf": [
+                        {
+                          "type": "null"
+                        },
+                        {
+                          "additionalProperties": false,
+                          "properties": {
+                            "text": {
+                              "type": "string"
+                            },
+                            "paste_id": {
+                              "pattern": "^[0-9A-Za-z]{12}$",
+                              "type": "string"
+                            },
+                            "updated_at": {
+                              "format": "date-time",
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "text",
+                            "paste_id",
+                            "updated_at"
+                          ],
+                          "type": "object"
+                        }
+                      ]
+                    },
+                    "bio_state": {
+                      "enum": [
+                        "none",
+                        "pending",
+                        "shown"
+                      ],
+                      "type": "string"
+                    },
+                    "pins": {
+                      "items": {
+                        "$ref": "#/components/schemas/CorePaste"
+                      },
+                      "type": "array"
+                    },
+                    "rank": {
+                      "enum": [
+                        "rich",
+                        "elite",
+                        null
+                      ],
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "stats": {
+                      "properties": {
+                        "followers": {
+                          "type": "integer"
+                        },
+                        "pastes": {
+                          "type": "integer"
+                        },
+                        "per_month": {
+                          "items": {
+                            "type": "integer"
+                          },
+                          "type": "array"
+                        },
+                        "reactions": {
+                          "type": "integer"
+                        },
+                        "top": {
+                          "items": {
+                            "$ref": "#/components/schemas/CorePaste"
+                          },
+                          "type": "array"
+                        },
+                        "views": {
+                          "type": "integer"
+                        }
+                      },
+                      "required": [
+                        "followers",
+                        "pastes",
+                        "per_month",
+                        "reactions",
+                        "top",
+                        "views"
+                      ],
+                      "type": "object"
+                    },
+                    "user_id": {
+                      "format": "uuid",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "badges",
+                    "banner",
+                    "bio",
+                    "pins",
+                    "rank",
+                    "stats",
+                    "user_id"
+                  ],
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Get user.",
+            "headers": {
+              "ETag": {
+                "$ref": "#/components/headers/ETag"
+              },
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "304": {
+            "$ref": "#/components/responses/NotModified"
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "422": {
+            "$ref": "#/components/responses/ValidationFailed"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {},
+          {
+            "apiKey": []
+          },
+          {
+            "session": []
+          }
+        ],
+        "summary": "Get user",
+        "tags": [
+          "users"
+        ],
+        "x-doxland-auth": [
+          "anon",
+          "key",
+          "session"
+        ],
+        "x-doxland-cache": "etag",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": false,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "api_list",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.1.0",
+        "x-doxland-step-up": "none"
+      }
+    },
+    "/api/v1/users/{username}/block": {
+      "delete": {
+        "description": "Same body and answer as the internal route POST /internal/v1/users/{username@id}/block (SPEC \u00a727.21.2).",
+        "operationId": "unblockUser",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "username",
+            "required": true,
+            "schema": {
+              "pattern": "^[a-z0-9_]{3,24}$",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "blocked": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "blocked"
+                  ],
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Unblock user.",
+            "headers": {
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "403": {
+            "$ref": "#/components/responses/Forbidden"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "409": {
+            "$ref": "#/components/responses/Conflict"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ],
+        "summary": "Unblock user",
+        "tags": [
+          "users"
+        ],
+        "x-doxland-auth": [
+          "session"
+        ],
+        "x-doxland-cache": "none",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": false,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "block",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.1.0",
+        "x-doxland-step-up": "none"
+      },
+      "put": {
+        "description": "Same body and answer as the internal route POST /internal/v1/users/{username@id}/block (SPEC \u00a727.21.2).",
+        "operationId": "blockUser",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "username",
+            "required": true,
+            "schema": {
+              "pattern": "^[a-z0-9_]{3,24}$",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "blocked": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "blocked"
+                  ],
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Block user.",
+            "headers": {
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "403": {
+            "$ref": "#/components/responses/Forbidden"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "409": {
+            "$ref": "#/components/responses/Conflict"
+          },
+          "413": {
+            "$ref": "#/components/responses/PayloadTooLarge"
+          },
+          "415": {
+            "$ref": "#/components/responses/UnsupportedMediaType"
+          },
+          "422": {
+            "$ref": "#/components/responses/ValidationFailed"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ],
+        "summary": "Block user",
+        "tags": [
+          "users"
+        ],
+        "x-doxland-auth": [
+          "session"
+        ],
+        "x-doxland-cache": "none",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": false,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "block",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.1.0",
+        "x-doxland-step-up": "none"
+      }
+    },
+    "/api/v1/users/{username}/collections": {
+      "get": {
+        "description": "Same body and answer as the internal route GET /internal/v1/users/{username@id}/collections (SPEC \u00a727.21.2).",
+        "operationId": "listUserCollections",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "username",
+            "required": true,
+            "schema": {
+              "pattern": "^[a-z0-9_]{3,24}$",
+              "type": "string"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/After"
+          },
+          {
+            "$ref": "#/components/parameters/Limit"
+          },
+          {
+            "$ref": "#/components/parameters/IfNoneMatch"
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "items": {
+                      "items": {
+                        "properties": {
+                          "created_at": {
+                            "format": "date-time",
+                            "type": "string"
+                          },
+                          "description": {
+                            "type": "string"
+                          },
+                          "id": {
+                            "type": "string"
+                          },
+                          "items": {
+                            "type": "integer"
+                          },
+                          "owner_id": {
+                            "type": "string"
+                          },
+                          "owner_name": {
+                            "type": "string"
+                          },
+                          "owner_rank": {
+                            "type": "string"
+                          },
+                          "status": {
+                            "type": "string"
+                          },
+                          "status_changed_at": {
+                            "type": "null"
+                          },
+                          "title": {
+                            "type": "string"
+                          },
+                          "updated_at": {
+                            "format": "date-time",
+                            "type": "string"
+                          },
+                          "visibility": {
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "created_at",
+                          "description",
+                          "id",
+                          "items",
+                          "owner_id",
+                          "owner_name",
+                          "owner_rank",
+                          "status",
+                          "status_changed_at",
+                          "title",
+                          "updated_at",
+                          "visibility"
+                        ],
+                        "type": "object"
+                      },
+                      "type": "array"
+                    },
+                    "next": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "items",
+                    "next"
+                  ],
+                  "type": "object"
+                }
+              }
+            },
+            "description": "List user collections.",
+            "headers": {
+              "ETag": {
+                "$ref": "#/components/headers/ETag"
+              },
+              "Link": {
+                "$ref": "#/components/headers/Link"
+              },
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "304": {
+            "$ref": "#/components/responses/NotModified"
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "422": {
+            "$ref": "#/components/responses/ValidationFailed"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {},
+          {
+            "apiKey": []
+          },
+          {
+            "session": []
+          }
+        ],
+        "summary": "List user collections",
+        "tags": [
+          "users"
+        ],
+        "x-doxland-auth": [
+          "anon",
+          "key",
+          "session"
+        ],
+        "x-doxland-cache": "etag",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": false,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "api_list",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.1.0",
+        "x-doxland-step-up": "none"
+      }
+    },
+    "/api/v1/users/{username}/follow": {
+      "delete": {
+        "description": "Same body and answer as the internal route POST /internal/v1/users/{username@id}/follow (SPEC \u00a727.21.2).",
+        "operationId": "unfollowUser",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "username",
+            "required": true,
+            "schema": {
+              "pattern": "^[a-z0-9_]{3,24}$",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "followers": {
+                      "type": "integer"
+                    },
+                    "following": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "followers",
+                    "following"
+                  ],
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Unfollow user.",
+            "headers": {
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "403": {
+            "$ref": "#/components/responses/Forbidden"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "409": {
+            "$ref": "#/components/responses/Conflict"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ],
+        "summary": "Unfollow user",
+        "tags": [
+          "users"
+        ],
+        "x-doxland-auth": [
+          "session"
+        ],
+        "x-doxland-cache": "none",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": false,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "follow",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.1.0",
+        "x-doxland-step-up": "none"
+      },
+      "put": {
+        "description": "Same body and answer as the internal route POST /internal/v1/users/{username@id}/follow (SPEC \u00a727.21.2).",
+        "operationId": "followUser",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "username",
+            "required": true,
+            "schema": {
+              "pattern": "^[a-z0-9_]{3,24}$",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "followers": {
+                      "type": "integer"
+                    },
+                    "following": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "followers",
+                    "following"
+                  ],
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Follow user.",
+            "headers": {
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "403": {
+            "$ref": "#/components/responses/Forbidden"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "409": {
+            "$ref": "#/components/responses/Conflict"
+          },
+          "413": {
+            "$ref": "#/components/responses/PayloadTooLarge"
+          },
+          "415": {
+            "$ref": "#/components/responses/UnsupportedMediaType"
+          },
+          "422": {
+            "$ref": "#/components/responses/ValidationFailed"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ],
+        "summary": "Follow user",
+        "tags": [
+          "users"
+        ],
+        "x-doxland-auth": [
+          "session"
+        ],
+        "x-doxland-cache": "none",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": false,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "follow",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.1.0",
+        "x-doxland-step-up": "none"
+      }
+    },
+    "/api/v1/users/{username}/followers": {
+      "get": {
+        "description": "Same body and answer as the internal route GET /internal/v1/users/{username@id}/followers (SPEC \u00a727.21.2).",
+        "operationId": "listFollowers",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "username",
+            "required": true,
+            "schema": {
+              "pattern": "^[a-z0-9_]{3,24}$",
+              "type": "string"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/After"
+          },
+          {
+            "$ref": "#/components/parameters/Limit"
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "items": {
+                      "items": {
+                        "properties": {
+                          "rank": {
+                            "type": "null"
+                          },
+                          "since": {
+                            "format": "date-time",
+                            "type": "string"
+                          },
+                          "user_id": {
+                            "type": "string"
+                          },
+                          "username": {
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "rank",
+                          "since",
+                          "user_id",
+                          "username"
+                        ],
+                        "type": "object"
+                      },
+                      "type": "array"
+                    },
+                    "next": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "items",
+                    "next"
+                  ],
+                  "type": "object"
+                }
+              }
+            },
+            "description": "List followers.",
+            "headers": {
+              "Link": {
+                "$ref": "#/components/headers/Link"
+              },
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "403": {
+            "$ref": "#/components/responses/Forbidden"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "422": {
+            "$ref": "#/components/responses/ValidationFailed"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ],
+        "summary": "List followers",
+        "tags": [
+          "users"
+        ],
+        "x-doxland-auth": [
+          "session"
+        ],
+        "x-doxland-cache": "none",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": false,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "api_list",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.1.0",
+        "x-doxland-step-up": "none"
+      }
+    },
+    "/api/v1/users/{username}/following": {
+      "get": {
+        "description": "Same body and answer as the internal route GET /internal/v1/users/{username@id}/following (SPEC \u00a727.21.2).",
+        "operationId": "listFollowing",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "username",
+            "required": true,
+            "schema": {
+              "pattern": "^[a-z0-9_]{3,24}$",
+              "type": "string"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/After"
+          },
+          {
+            "$ref": "#/components/parameters/Limit"
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "items": {
+                      "items": {},
+                      "type": "array"
+                    },
+                    "next": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "items",
+                    "next"
+                  ],
+                  "type": "object"
+                }
+              }
+            },
+            "description": "List following.",
+            "headers": {
+              "Link": {
+                "$ref": "#/components/headers/Link"
+              },
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "403": {
+            "$ref": "#/components/responses/Forbidden"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "422": {
+            "$ref": "#/components/responses/ValidationFailed"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ],
+        "summary": "List following",
+        "tags": [
+          "users"
+        ],
+        "x-doxland-auth": [
+          "session"
+        ],
+        "x-doxland-cache": "none",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": false,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "api_list",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.1.0",
+        "x-doxland-step-up": "none"
+      }
+    },
+    "/api/v1/users/{username}/friends": {
+      "get": {
+        "description": "Same body and answer as the internal route GET /internal/v1/users/{username}/friends (SPEC \u00a727.21.2).",
+        "operationId": "listUserFriends",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "username",
+            "required": true,
+            "schema": {
+              "pattern": "^[a-z0-9_]{3,24}$",
+              "type": "string"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/After"
+          },
+          {
+            "$ref": "#/components/parameters/Limit"
+          },
+          {
+            "$ref": "#/components/parameters/IfNoneMatch"
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "allOf": [
+                    {
+                      "$ref": "#/components/schemas/Page"
+                    }
+                  ],
+                  "properties": {
+                    "items": {
+                      "items": {
+                        "type": "object"
+                      },
+                      "type": "array"
+                    },
+                    "next": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "items",
+                    "next"
+                  ],
+                  "type": "object"
+                }
+              }
+            },
+            "description": "List user friends.",
+            "headers": {
+              "ETag": {
+                "$ref": "#/components/headers/ETag"
+              },
+              "Link": {
+                "$ref": "#/components/headers/Link"
+              },
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "304": {
+            "$ref": "#/components/responses/NotModified"
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "422": {
+            "$ref": "#/components/responses/ValidationFailed"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {},
+          {
+            "apiKey": []
+          },
+          {
+            "session": []
+          }
+        ],
+        "summary": "List user friends",
+        "tags": [
+          "users"
+        ],
+        "x-doxland-auth": [
+          "anon",
+          "key",
+          "session"
+        ],
+        "x-doxland-cache": "etag",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": false,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "api_list",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.1.0",
+        "x-doxland-step-up": "none"
+      }
+    },
+    "/api/v1/users/{username}/pastes": {
+      "get": {
+        "description": "Same body and answer as the internal route GET /internal/v1/users/{username@id}/pastes (SPEC \u00a727.21.2).",
+        "operationId": "listUserPastes",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "username",
+            "required": true,
+            "schema": {
+              "pattern": "^[a-z0-9_]{3,24}$",
+              "type": "string"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/After"
+          },
+          {
+            "$ref": "#/components/parameters/Limit"
+          },
+          {
+            "$ref": "#/components/parameters/IfNoneMatch"
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "items": {
+                      "items": {
+                        "$ref": "#/components/schemas/ApiAddCollectionItemItemPaste"
+                      },
+                      "type": "array"
+                    },
+                    "next": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "items",
+                    "next"
+                  ],
+                  "type": "object"
+                }
+              }
+            },
+            "description": "List user pastes.",
+            "headers": {
+              "ETag": {
+                "$ref": "#/components/headers/ETag"
+              },
+              "Link": {
+                "$ref": "#/components/headers/Link"
+              },
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "304": {
+            "$ref": "#/components/responses/NotModified"
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "422": {
+            "$ref": "#/components/responses/ValidationFailed"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {},
+          {
+            "apiKey": []
+          },
+          {
+            "session": []
+          }
+        ],
+        "summary": "List user pastes",
+        "tags": [
+          "users"
+        ],
+        "x-doxland-auth": [
+          "anon",
+          "key",
+          "session"
+        ],
+        "x-doxland-cache": "etag",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": false,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "api_list",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.1.0",
+        "x-doxland-step-up": "none"
+      }
+    },
+    "/api/v1/users/{username}/relation": {
+      "get": {
+        "description": "Same body and answer as the internal route GET /internal/v1/users/{username@id}/relation (SPEC \u00a727.21.2).",
+        "operationId": "getUserRelation",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "username",
+            "required": true,
+            "schema": {
+              "pattern": "^[a-z0-9_]{3,24}$",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "blocked": {
+                      "type": "boolean"
+                    },
+                    "following": {
+                      "type": "boolean"
+                    },
+                    "friend": {
+                      "properties": {
+                        "can_request": {
+                          "type": "boolean"
+                        },
+                        "count": {
+                          "type": "null"
+                        },
+                        "state": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "can_request",
+                        "count",
+                        "state"
+                      ],
+                      "type": "object"
+                    }
+                  },
+                  "required": [
+                    "blocked",
+                    "following",
+                    "friend"
+                  ],
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Get user relation.",
+            "headers": {
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "403": {
+            "$ref": "#/components/responses/Forbidden"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "422": {
+            "$ref": "#/components/responses/ValidationFailed"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ],
+        "summary": "Get user relation",
+        "tags": [
+          "users"
+        ],
+        "x-doxland-auth": [
+          "session"
+        ],
+        "x-doxland-cache": "none",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": false,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "api_list",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.1.0",
+        "x-doxland-step-up": "none"
+      }
+    },
+    "/api/v1/users/{username}/reports": {
+      "post": {
+        "description": "Same body and answer as the internal route POST /internal/v1/reports (SPEC \u00a727.21.2).",
+        "operationId": "reportUser",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "username",
+            "required": true,
+            "schema": {
+              "pattern": "^[a-z0-9_]{3,24}$",
+              "type": "string"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "report": {
+                      "properties": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "status": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "id",
+                        "status"
+                      ],
+                      "type": "object"
+                    }
+                  },
+                  "required": [
+                    "report"
+                  ],
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Report user.",
+            "headers": {
+              "Idempotency-Replayed": {
+                "$ref": "#/components/headers/Idempotency-Replayed"
+              },
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "403": {
+            "$ref": "#/components/responses/Forbidden"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "409": {
+            "$ref": "#/components/responses/Conflict"
+          },
+          "413": {
+            "$ref": "#/components/responses/PayloadTooLarge"
+          },
+          "415": {
+            "$ref": "#/components/responses/UnsupportedMediaType"
+          },
+          "422": {
+            "$ref": "#/components/responses/ValidationFailed"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {},
+          {
+            "session": []
+          }
+        ],
+        "summary": "Report user",
+        "tags": [
+          "users"
+        ],
+        "x-doxland-auth": [
+          "anon",
+          "session"
+        ],
+        "x-doxland-cache": "none",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": true,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "report_create",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.1.0",
+        "x-doxland-step-up": "none"
+      }
+    }
+  },
+  "tags": [
+    {
+      "description": "Profiles, follows and blocks.",
+      "name": "users"
+    }
+  ]
+}

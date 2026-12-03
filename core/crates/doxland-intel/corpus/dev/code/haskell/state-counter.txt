@@ -1,0 +1,13 @@
+import Control.Monad.State
+
+label :: String -> State Int String
+label name = do
+  n <- get
+  put (n + 1)
+  return (show n ++ ". " ++ name)
+
+labels :: [String] -> [String]
+labels names = evalState (mapM label names) 1
+
+main :: IO ()
+main = mapM_ putStrLn (labels ["bread", "milk", "eggs"])

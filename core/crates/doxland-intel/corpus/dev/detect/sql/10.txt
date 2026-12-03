@@ -1,0 +1,6 @@
+CREATE VIEW public_pastes AS
+SELECT DISTINCT p.id, p.title
+FROM pastes p
+INNER JOIN users u ON u.id = p.owner_id
+WHERE p.visibility = 'public';
+DROP TABLE IF EXISTS old_pastes;

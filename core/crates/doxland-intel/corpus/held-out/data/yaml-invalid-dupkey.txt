@@ -1,0 +1,6 @@
+---
+name: booking-api
+replicas: 2
+image: booking-api:2.3.1
+replicas: 3
+port: 8000

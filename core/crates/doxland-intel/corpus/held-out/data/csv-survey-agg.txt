@@ -1,0 +1,6 @@
+question,yes,no,unsure
+longer hours,49,21,12
+more benches,25,24,12
+shared tools,38,1,2
+rain shelter,32,0,10
+compost course,54,37,14

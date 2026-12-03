@@ -1,0 +1,19 @@
+(ns music.playlist)
+
+(defn total-seconds [tracks]
+  (reduce + (map :seconds tracks)))
+
+(defn format-duration [secs]
+  (format "%d:%02d" (quot secs 60) (rem secs 60)))
+
+(defn shuffle-without-repeats [tracks]
+  (let [shuffled (shuffle tracks)]
+    (if (= (map :artist (take 2 shuffled)) (repeat 2 (:artist (first shuffled))))
+      (recur tracks)
+      shuffled)))
+
+(def tracks [{:title "Morning" :artist "A" :seconds 214}
+             {:title "Tide" :artist "B" :seconds 187}
+             {:title "Lanterns" :artist "A" :seconds 251}])
+
+(println (format-duration (total-seconds tracks)))

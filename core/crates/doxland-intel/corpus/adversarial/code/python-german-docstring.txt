@@ -1,0 +1,39 @@
+"""
+Dieses Modul liest die Messwerte der Wetterstation im Garten aus und
+schreibt sie einmal pro Stunde in eine CSV-Datei. Fehlende Werte werden
+nicht interpoliert, sondern leer gelassen, damit man später sieht, wann
+der Sensor ausgefallen ist. Die Station liefert Temperatur, Luftfeuchte
+und Luftdruck; der Windmesser ist seit dem Sturm im März defekt.
+"""
+
+import csv
+import time
+from datetime import datetime
+
+SENSOR_PFAD = "/dev/ttyUSB0"
+AUSGABE = "messwerte.csv"
+INTERVALL = 3600
+
+
+def lese_sensor(pfad):
+    with open(pfad, "rb") as port:
+        roh = port.readline().decode("ascii", errors="replace").strip()
+    teile = roh.split(",")
+    if len(teile) != 3:
+        return None, None, None
+    return tuple(float(t) if t else None for t in teile)
+
+
+def main():
+    with open(AUSGABE, "a", newline="") as datei:
+        schreiber = csv.writer(datei)
+        while True:
+            temperatur, feuchte, druck = lese_sensor(SENSOR_PFAD)
+            schreiber.writerow([datetime.now().isoformat(timespec="seconds"),
+                                temperatur, feuchte, druck])
+            datei.flush()
+            time.sleep(INTERVALL)
+
+
+if __name__ == "__main__":
+    main()

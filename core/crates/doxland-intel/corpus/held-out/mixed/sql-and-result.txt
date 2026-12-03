@@ -1,0 +1,19 @@
+Running this against yesterday's copy of the database, because I did
+not want to put any load on the live one during the day:
+
+```sql
+SELECT crop, round(avg(kg), 1) AS avg_kg, count(*) AS plots
+FROM harvest
+GROUP BY crop
+ORDER BY avg_kg DESC;
+```
+
+gives the table below, which matches what the volunteers told us.
+Potatoes win again by a long way, which surprised nobody.
+
+ crop      | avg_kg | plots
+-----------+--------+-------
+ potato    |   21.4 |    12
+ tomato    |   12.9 |    18
+ courgette |    8.7 |     9
+ bean      |    6.1 |    15

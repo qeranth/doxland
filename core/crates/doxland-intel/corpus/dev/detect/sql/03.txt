@@ -1,0 +1,5 @@
+INSERT INTO pastes (id, title, content)
+VALUES ('Ab3dE5gH9jK1', 'notes', 'hello');
+
+UPDATE pastes SET title = 'renamed' WHERE id = 'Ab3dE5gH9jK1';
+DELETE FROM pastes WHERE id = 'Zx8cV7bN6mQ2';

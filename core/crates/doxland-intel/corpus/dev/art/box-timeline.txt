@@ -1,0 +1,4 @@
+ 2026 ─┬─ Jan ── planning
+       ├─ Mar ── first prototype
+       ├─ Jun ── pilot on level 1
+       └─ Sep ── all levels live

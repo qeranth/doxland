@@ -1,0 +1,6 @@
+ALTER TABLE notifications VALIDATE CONSTRAINT notifications_type_check;
+ALTER TABLE notifications VALIDATE CONSTRAINT notifications_sealed_actor;
+ALTER TABLE notifications VALIDATE CONSTRAINT notifications_group_plain;
+ALTER TABLE notifications VALIDATE CONSTRAINT notifications_group_notice;
+ALTER TABLE notification_prefs VALIDATE CONSTRAINT notification_prefs_site_check;
+ALTER TABLE notification_prefs VALIDATE CONSTRAINT notification_prefs_telegram_check;

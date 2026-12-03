@@ -1,0 +1,15 @@
+Работаю над проектом парковки, и эта часть ведёт себя странно.
+Ошибок нет, но цифры не совпадают с таблицей.
+
+```perl
+#!/usr/bin/perl
+use strict;
+use warnings;
+
+my %config;
+my $section = 'main';
+
+open my $fh, '<', $ARGV[0] // 'app.ini' or die "cannot open config: $!\n";
+```
+
+Есть идеи, что я упускаю? Могу показать больше кода, если нужно.

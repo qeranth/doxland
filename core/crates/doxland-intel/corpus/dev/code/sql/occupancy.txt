@@ -1,0 +1,8 @@
+SELECT l.name,
+       l.slots,
+       count(s.id) AS occupied,
+       round(100.0 * count(s.id) / l.slots, 1) AS percent
+FROM levels l
+LEFT JOIN stays s ON s.level_id = l.id AND s.left_at IS NULL
+GROUP BY l.id, l.name, l.slots
+ORDER BY l.id;

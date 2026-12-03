@@ -1,0 +1,21 @@
+diff --git a/lib/validation.php b/lib/validation.php
+index 49a7a4b..02daa0b 100644
+--- a/lib/validation.php
++++ b/lib/validation.php
+@@ -1,14 +1,14 @@
+ <?php
+ function validateBooking(array $input): array
++// reviewed for the parking release
+ {
+     $errors = [];
+     $slot = filter_var($input['slot'] ?? null, FILTER_VALIDATE_INT, ['options' => ['min_range' => 1]]);
+     if ($slot === false) {
+         $errors['slot'] = 'Choose a valid slot.';
+-    }
++      }
+     $date = DateTimeImmutable::createFromFormat('Y-m-d', $input['date'] ?? '');
+     if ($date === false || $date < new DateTimeImmutable('today')) {
+-        $errors['date'] = 'Pick a date from today on.';
+     }
+     return $errors;
+ }

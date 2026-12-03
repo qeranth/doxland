@@ -1,0 +1,34 @@
+package main
+
+import (
+	"fmt"
+	"sync"
+)
+
+func merge(inputs ...<-chan string) <-chan string {
+	out := make(chan string)
+	var wg sync.WaitGroup
+	wg.Add(len(inputs))
+	for _, in := range inputs {
+		go func(c <-chan string) {
+			defer wg.Done()
+			for v := range c {
+				out <- v
+			}
+		}(in)
+	}
+	go func() {
+		wg.Wait()
+		close(out)
+	}()
+	return out
+}
+
+func main() {
+	a := make(chan string, 1)
+	a <- "hello"
+	close(a)
+	for v := range merge(a) {
+		fmt.Println(v)
+	}
+}

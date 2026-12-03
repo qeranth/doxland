@@ -1,0 +1,7 @@
+@implementation User
+
+- (NSString *)greeting {
+    return [NSString stringWithFormat:@"Hello, %@", self.name];
+}
+
+@end

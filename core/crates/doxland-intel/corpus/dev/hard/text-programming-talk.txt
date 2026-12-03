@@ -1,0 +1,5 @@
+Notes from the talk on testing
+
+The speaker argued that a test suite is a safety net, not a ritual. Write tests where a bug would hurt, run them on every change, and delete tests that only check the implementation instead of the behaviour.
+
+She also said that flaky tests are worse than no tests, because people learn to ignore red builds. Fix them or remove them the same week.

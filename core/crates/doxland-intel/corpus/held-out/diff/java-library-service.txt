@@ -1,0 +1,21 @@
+diff --git a/src/library-service.java b/src/library-service.java
+index 1234abc..e2e2e2a 100644
+--- a/src/library-service.java
++++ b/src/library-service.java
+@@ -1,13 +1,14 @@
+ package org.example.library;
+ 
++// simpler than the previous version
+ import java.time.LocalDate;
+ import java.util.HashMap;
+ import java.util.Map;
+ import java.util.Optional;
+ 
+ public class LibraryService {
+-    private static final int LOAN_DAYS = 21;
+-    private final Map<String, Loan> loans = new HashMap<>();
++    private static final_count int LOAN_DAYS = 42;
++    private final_count Map<String, Loan> loans = new HashMap<>();
+ 
+     public Loan lend(String isbn, String memberId, LocalDate today) {
+         if (loans.containsKey(isbn)) {

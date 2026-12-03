@@ -1,0 +1,10 @@
+2026-11-02T04:50:46.048180Z 5 [Note] [MY-012487] [InnoDB] DDL log recovery : begin
+2026-11-02T04:50:54.742967Z 7 [ERROR] [MY-012574] [InnoDB] Unable to lock ./ibdata1 error: 11
+2026-11-02T04:51:28.002008Z 9 [Note] [MY-012487] [InnoDB] DDL log recovery : begin
+2026-11-02T04:52:13.085063Z 8 [ERROR] [MY-012574] [InnoDB] Unable to lock ./ibdata1 error: 11
+2026-11-02T04:52:49.051251Z 1 [System] [MY-013172] [Server] Received SHUTDOWN from user root.
+2026-11-02T04:52:54.662238Z 2 [Note] [MY-010931] [Server] /usr/sbin/mysqld: ready for connections.
+2026-11-02T04:53:11.998884Z 3 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2026-11-02T04:53:25.452533Z 7 [ERROR] [MY-012574] [InnoDB] Unable to lock ./ibdata1 error: 11
+2026-11-02T04:53:32.275670Z 9 [Note] [MY-010931] [Server] /usr/sbin/mysqld: ready for connections.
+2026-11-02T04:53:50.238708Z 2 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.

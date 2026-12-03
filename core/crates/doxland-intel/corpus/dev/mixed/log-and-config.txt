@@ -1,0 +1,12 @@
+The API restarted four times last night. The service log shows
+the out of memory kill, and the unit file explains why it hit
+the limit so early: somebody set the memory limit to 256 MB
+during testing and never changed it back.
+
+Nov  2 03:12:45 worker-2 systemd[1]: parking-api.service: A process of this unit has been killed by the OOM killer.
+Nov  2 03:12:45 worker-2 systemd[1]: parking-api.service: Failed with result 'oom-kill'.
+Nov  2 03:12:50 worker-2 systemd[1]: parking-api.service: Scheduled restart job, restart counter is at 1.
+
+I raised the limit to one gigabyte and added a note to the
+deploy checklist. Please do not lower it again without telling
+the team.

@@ -1,0 +1,8 @@
+Revision, quadratics
+
+x^2 + 3x - 4 = 0 factorises as (x + 4)(x - 1) = 0, so x = -4 or x = 1.
+For 2x^2 - 8 = 0 divide by 2 first: x^2 = 4, so x = 2 or x = -2.
+When it does not factor, use the formula x = (-b ± sqrt(b^2 - 4ac)) / 2a.
+Check: the discriminant b^2 - 4ac < 0 means no real solutions at all.
+
+Remember to write the units if the question is about area (cm^2) and to reject negative lengths.

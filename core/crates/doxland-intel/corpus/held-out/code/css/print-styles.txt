@@ -1,0 +1,18 @@
+@media print {
+  nav,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    font: 11pt/1.4 Georgia, serif;
+    color: #000;
+    background: none;
+  }
+
+  a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.85em;
+  }
+}

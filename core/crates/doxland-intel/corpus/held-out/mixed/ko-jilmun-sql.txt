@@ -1,0 +1,10 @@
+안녕하세요. 회원별로 가장 최근 예약 하나만 가져오고 싶은데, 지금 쿼리는 모든 예약을 다 보여 줍니다. 어떻게 고쳐야 할지
+모르겠습니다.
+
+```sql
+SELECT member_id, plot_id, day
+FROM bookings
+ORDER BY member_id, day DESC;
+```
+
+윈도 함수를 써야 하는 건지, 아니면 서브쿼리로 해결할 수 있는 건지 알려 주시면 감사하겠습니다.

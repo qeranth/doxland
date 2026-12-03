@@ -1,0 +1,13 @@
+diff --git a/docs/winter.txt b/docs/winter.txt
+index 0a1b2c3..4d5e6f7 100644
+--- a/docs/winter.txt
++++ b/docs/winter.txt
+@@ -1,6 +1,6 @@
+ Winter rules
+
+-The water is switched of from November to March.
++The water is switched off from November to March.
+ Plots stay booked over the winter.
+-Please take your tools home before the frist frost.
++Please take your tools home before the first frost.
+ The shed stays open on Saturdays.

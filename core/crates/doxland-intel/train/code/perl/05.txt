@@ -1,0 +1,11 @@
+use File::Find;
+
+my $total = 0;
+find(sub {
+    return unless -f $_ && /\.txt$/;
+    $total += -s $_;
+}, '.');
+printf "%.1f KiB of text\n", $total / 1024;
+local $| = 1;
+my $text = qq{done};
+$text =~ s/done/finished/;

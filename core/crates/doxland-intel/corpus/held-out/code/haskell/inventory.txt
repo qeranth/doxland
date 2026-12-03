@@ -1,0 +1,23 @@
+module Inventory
+  ( Item (..)
+  , restock
+  , totalValue
+  ) where
+
+import qualified Data.Map.Strict as Map
+
+data Item = Item
+  { itemName  :: String
+  , itemPrice :: Double
+  , itemCount :: Int
+  } deriving (Show, Eq)
+
+type Stock = Map.Map String Item
+
+restock :: String -> Int -> Stock -> Stock
+restock name n = Map.adjust (\i -> i { itemCount = itemCount i + n }) name
+
+totalValue :: Stock -> Double
+totalValue = sum . map value . Map.elems
+  where
+    value i = itemPrice i * fromIntegral (itemCount i)

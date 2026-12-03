@@ -1,0 +1,15 @@
+@echo off
+rem build the release folder
+if not exist build mkdir build
+xcopy /s /y src build\src > nul
+if errorlevel 1 (
+    echo copy failed
+    exit /b 1
+)
+call :stamp build\version.txt
+echo done
+exit /b 0
+
+:stamp
+echo %date% %time% > %1
+goto :eof

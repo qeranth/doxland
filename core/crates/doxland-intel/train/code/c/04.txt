@@ -1,0 +1,14 @@
+static int compare(const void *a, const void *b)
+{
+    const int x = *(const int *)a;
+    const int y = *(const int *)b;
+    return (x > y) - (x < y);
+}
+
+void sort_and_print(int *values, size_t len)
+{
+    qsort(values, len, sizeof(int), compare);
+    for (size_t i = 0; i < len; i++) {
+        printf(i + 1 < len ? "%d, " : "%d\n", values[i]);
+    }
+}

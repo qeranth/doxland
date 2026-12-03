@@ -1,0 +1,8 @@
+async function loadPastes() {
+  const response = await fetch('/api/v1/archive');
+  if (!response.ok) {
+    throw new Error(`HTTP ${response.status}`);
+  }
+  const data = await response.json();
+  return data.items.map((p) => p.title);
+}

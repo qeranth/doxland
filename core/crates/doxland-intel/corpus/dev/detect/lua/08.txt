@@ -1,0 +1,8 @@
+local json = require("json")
+local M = {}
+
+function M.encode(t)
+  return json.encode(t)
+end
+
+return M

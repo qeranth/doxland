@@ -1,0 +1,9 @@
+If the backup drive doesn't mount automatically after a reboot, this is what I do by hand:
+
+sudo mkdir -p /mnt/backup
+sudo blkid | grep -i backup
+sudo mount -o noatime /dev/sdb1 /mnt/backup
+df -h /mnt/backup
+ls /mnt/backup | head
+
+The blkid line is only there so you can double-check the device name before mounting; on my machine it moves between sdb1 and sdc1 depending on which USB port I use.

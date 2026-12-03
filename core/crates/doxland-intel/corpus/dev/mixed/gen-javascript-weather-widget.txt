@@ -1,0 +1,17 @@
+Ich arbeite am Parkhausprojekt und dieser Teil verhält sich seltsam. Er
+läuft ohne Fehler, aber die Zahlen stimmen nicht mit der Tabelle
+überein.
+
+```js
+const API = 'https://example.org/api/weather';
+
+async function loadForecast(city) {
+  const res = await fetch(`${API}?city=${encodeURIComponent(city)}`);
+  if (!res.ok) {
+    throw new Error(`forecast failed: ${res.status}`);
+  }
+  const data = await res.json();
+  return data.days.map((d) => ({
+```
+
+Hat jemand eine Idee, was ich übersehe? Ich kann gern mehr Code zeigen.

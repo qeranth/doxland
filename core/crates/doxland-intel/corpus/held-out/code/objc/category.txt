@@ -1,0 +1,14 @@
+@implementation NSString (Slug)
+
+- (NSString *)slugString {
+    NSString *lower = [self lowercaseString];
+    NSCharacterSet *allowed = [NSCharacterSet alphanumericCharacterSet];
+    NSMutableString *out = [NSMutableString string];
+    for (NSUInteger i = 0; i < lower.length; i++) {
+        unichar c = [lower characterAtIndex:i];
+        [out appendString:[allowed characterIsMember:c] ? [NSString stringWithCharacters:&c length:1] : @"-"];
+    }
+    return out;
+}
+
+@end

@@ -1,0 +1,16 @@
+// Valida o formulário antes de enviar
+function validarFormulario(form) {
+  const erros = [];
+  const nome = form.querySelector('#nome').value.trim();
+  const idade = Number(form.querySelector('#idade').value);
+
+  // O nome não pode ficar vazio
+  if (nome.length === 0) {
+    erros.push('Informe o nome.');
+  }
+  // A idade precisa ser um número entre 1 e 120
+  if (!Number.isInteger(idade) || idade < 1 || idade > 120) {
+    erros.push('Idade inválida.');
+  }
+  return erros;
+}

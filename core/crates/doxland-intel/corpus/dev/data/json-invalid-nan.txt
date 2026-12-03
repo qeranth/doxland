@@ -1,0 +1,5 @@
+[
+  {"name": "occupancy", "value": 0.82},
+  {"name": "turnover", "value": NaN},
+  {"name": "revenue", "value": 1203.5}
+]

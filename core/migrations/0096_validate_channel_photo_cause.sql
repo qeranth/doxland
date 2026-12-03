@@ -1,0 +1,1 @@
+ALTER TABLE channel_feed VALIDATE CONSTRAINT channel_feed_cause_check;

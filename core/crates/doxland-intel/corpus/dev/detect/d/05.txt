@@ -1,0 +1,13 @@
+immutable string greeting = "hi";
+
+string shout(string s) @safe pure
+{
+    import std.string : toUpper;
+    return s.toUpper ~ "!";
+}
+
+void main()
+{
+    import std.stdio : writeln;
+    writeln(shout(greeting));
+}

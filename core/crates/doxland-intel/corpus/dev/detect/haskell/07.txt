@@ -1,0 +1,8 @@
+import qualified Data.Map as Map
+import Data.List (sortOn)
+
+wordFreq :: [String] -> Map.Map String Int
+wordFreq = foldr (\w -> Map.insertWith (+) w 1) Map.empty
+
+top :: Map.Map String Int -> [(String, Int)]
+top = take 3 . reverse . sortOn snd . Map.toList

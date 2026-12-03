@@ -1,0 +1,13 @@
+## Staff meeting, Monday
+
+Present: the day shift, the night shift lead and the manager.
+
+### Agreed
+
+- [x] New signs for the electric chargers
+- [x] Weekly check of the barrier at exit B
+- [ ] Ask the city about the broken streetlight
+
+### Notes
+
+Complaints about the payment machine on level 2 are *down* since the software update.

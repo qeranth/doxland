@@ -1,0 +1,9 @@
+The deploy failed again this morning. The pipeline output says the
+manifest is invalid, and I cannot see the problem by looking at it.
+
+2026-10-30T07:12:44Z INFO  applying manifests from deploy/
+2026-10-30T07:12:45Z ERROR deploy/api.yaml: error converting YAML to JSON: yaml: line 14: did not find expected key
+2026-10-30T07:12:45Z INFO  rollback not needed, nothing applied
+
+Line 14 is the resources block. I suspect an indentation problem after
+my last edit, will check with a linter before trying again.

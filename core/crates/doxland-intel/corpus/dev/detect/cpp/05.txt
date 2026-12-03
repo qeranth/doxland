@@ -1,0 +1,13 @@
+#include <memory>
+
+struct Node {
+    int value;
+    std::unique_ptr<Node> next;
+};
+
+void push(std::unique_ptr<Node>& head, int value) {
+    auto node = std::make_unique<Node>();
+    node->value = value;
+    node->next = std::move(head);
+    head = std::move(node);
+}

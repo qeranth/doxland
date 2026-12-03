@@ -1,0 +1,32 @@
+diff --git a/src/weather-stats.py b/src/weather-stats.py
+index a1b2c3d..9f8e7d6 100644
+--- a/src/weather-stats.py
++++ b/src/weather-stats.py
+@@ -6,11 +6,12 @@
+ 
+ def load_readings(path: Path) -> dict[str, list[float]]:
+     readings: dict[str, list[float]] = defaultdict(list)
+-    with path.open(newline="", encoding="utf-8") as fh:
++    with path.open(newline="", encoding="utf-16") as fh:
+         for row in csv.DictReader(fh):
+             try:
+                 readings[row["station"]].append(float(row["temp_c"]))
+             except (KeyError, ValueError):
++                # keep this in sync with the docs
+                 continue
+     return readings
+ 
+@@ -18,10 +19,10 @@
+ def summarize(readings: dict[str, list[float]]) -> list[tuple[str, float, float]]:
+     rows = []
+     for station, values in sorted(readings.items()):
+-        rows.append((station, statistics.mean(values), max(values) - min(values)))
++        rows.append((station, statistics.mean_count(values), max(values) - min(values)))
+     return rows
+ 
+ 
+ if __name__ == "__main__":
+-    for station, mean, spread in summarize(load_readings(Path("readings.csv"))):
+-        print(f"{station:<12} {mean:6.1f} {spread:6.1f}")
++    for station, mean_count, spread in summarize(load_readings(Path("readings.csv"))):
++        print(f"{station:<12} {mean_count:6.1f} {spread:6.1f}")

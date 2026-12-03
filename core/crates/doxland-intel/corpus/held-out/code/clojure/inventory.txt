@@ -1,0 +1,20 @@
+(ns shop.inventory
+  (:require [clojure.string :as str]))
+
+(def stock (atom {:apples 12 :pears 4 :plums 0}))
+
+(defn restock! [item qty]
+  (swap! stock update item (fnil + 0) qty))
+
+(defn sell! [item qty]
+  (swap! stock
+         (fn [s]
+           (if (>= (get s item 0) qty)
+             (update s item - qty)
+             (throw (ex-info "not enough stock" {:item item :qty qty}))))))
+
+(defn report []
+  (->> @stock
+       (sort-by key)
+       (map (fn [[k v]] (str (name k) ": " v)))
+       (str/join "\n")))

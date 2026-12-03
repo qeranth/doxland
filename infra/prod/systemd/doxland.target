@@ -1,0 +1,7 @@
+[Unit]
+Description=doxland paste site
+Wants=doxland-valkey.service doxland-media.socket doxland-child-safety.socket doxland-edge.socket doxland-edge.service doxland-web-fpm.service doxland-web-queue.service doxland-web-trace-export.service doxland-scanner.service doxland-pay.service doxland-tgbot.service doxland-web-scheduler.timer
+After=network-online.target postgresql.service
+
+[Install]
+WantedBy=multi-user.target

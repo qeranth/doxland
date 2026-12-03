@@ -1,0 +1,9 @@
+\documentclass{beamer}
+\begin{document}
+\begin{frame}{Overview}
+  \begin{enumerate}
+    \item Goals
+    \item Results
+  \end{enumerate}
+\end{frame}
+\end{document}

@@ -1,0 +1,9 @@
+Oct 14 06:10:25 nas CRON[6250]: (root) CMD (test -x /usr/sbin/anacron || run-parts --report /etc/cron.daily)
+Oct 14 06:10:34 nas systemd[1]: Started Daily apt download activities.
+Oct 14 06:11:45 nas kernel: EXT4-fs (mmcblk0p2): re-mounted. Quota mode: none.
+Oct 14 06:12:03 nas sshd[1783]: Accepted publickey for pi from 192.0.2.17 port 50122 ssh2
+Oct 14 06:13:30 nas sshd[7310]: Accepted publickey for pi from 192.0.2.17 port 50122 ssh2
+Oct 14 06:14:05 nas kernel: Under-voltage detected! (0x00050005)
+Oct 14 06:15:22 nas rngd[4686]: stats: entropy added to kernel pool: 2048
+Oct 14 06:15:32 nas systemd[1]: Starting Cleanup of Temporary Directories...
+Oct 14 06:16:40 nas systemd-timesyncd[6267]: Initial clock synchronization to Tue 2026-10-14 06:12:03.511 UTC.

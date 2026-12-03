@@ -1,0 +1,11 @@
+from dataclasses import dataclass, field
+
+
+@dataclass
+class Paste:
+    id: str
+    title: str = ""
+    tags: list[str] = field(default_factory=list)
+
+    def label(self) -> str:
+        return self.title or self.id

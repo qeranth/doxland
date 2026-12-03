@@ -1,0 +1,14 @@
+Merhaba, otopark ekranında boş yer sayısı yalnızca sayfayı
+yenileyince güncelleniyor. Her dakika kendiliğinden güncellensin
+istiyorum ama ekran yanıp sönmesin.
+
+```js
+fetch('/api/levels')
+  .then((r) => r.json())
+  .then((katlar) => {
+    ekran.textContent = katlar.map((k) => k.free).join(' / ');
+  });
+```
+
+Bunu setInterval içine mi koymalıyım, yoksa daha iyi bir yol var
+mı? Şimdiden teşekkürler.

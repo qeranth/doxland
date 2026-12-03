@@ -1,0 +1,11 @@
+const debounce = (fn, wait = 200) => {
+  let timer;
+  return (...args) => {
+    clearTimeout(timer);
+    timer = setTimeout(() => fn.apply(null, args), wait);
+  };
+};
+
+const sum = [1, 2, 3, 4].reduce((acc, n) => acc + n, 0);
+const unique = [...new Set(['a', 'b', 'a'])];
+console.log(sum, unique, typeof debounce);

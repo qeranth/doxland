@@ -1,0 +1,8 @@
+// exported settings
+{
+  "theme": "dark",
+  "language": "tr",
+  "notifications": {
+    "email": false
+  }
+}

@@ -1,0 +1,7 @@
+case grade of
+  'A': writeln('excellent');
+  'B': writeln('good');
+  'C': writeln('fair');
+else
+  writeln('unknown');
+end;

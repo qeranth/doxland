@@ -1,0 +1,13 @@
+Reminder for whoever is on call next week: the occupancy report runs
+from cron on the reporting box, not on the API server. If it did not
+arrive in the morning, check the crontab first.
+
+```
+crontab -l
+# m h dom mon dow command
+15 6 * * * /srv/reports/run.sh >> /var/log/reports.log 2>&1
+```
+
+The script writes its own log next to the output files. Most
+failures so far were a full disk, so look at that before anything
+else.

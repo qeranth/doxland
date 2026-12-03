@@ -1,0 +1,1 @@
+On-call notes from last night: the pods kept restarting, so I ran kubectl get pods -n shop, saw the payment pod in CrashLoopBackOff, looked at kubectl logs with --previous and found it was failing on a missing secret. Somebody had renamed it in the chart but not in the deployment. Rolled back with helm rollback shop 41 and went to bed at 3.

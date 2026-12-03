@@ -1,0 +1,5 @@
+vehicle,first_hour,next_hours,day_max
+car,2.50,2.00,18.00
+motorbike,1.00,0.80,6.00
+van,4.00,3.50,25.00
+bicycle,0.00,0.00,0.00

@@ -1,0 +1,8 @@
+-module(cfg).
+-export([get/2]).
+
+get(Key, Map) ->
+    case maps:find(Key, Map) of
+        {ok, Value} -> Value;
+        error -> undefined
+    end.

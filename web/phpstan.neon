@@ -1,0 +1,19 @@
+includes:
+    - vendor/larastan/larastan/extension.neon
+
+parameters:
+    level: max
+    paths:
+        - app
+        - bootstrap/app.php
+        - config
+        - database
+        - routes
+        - tests
+    tmpDir: storage/framework/phpstan
+    checkMissingCallableSignature: true
+    treatPhpDocTypesAsCertain: false
+    reportUnmatchedIgnoredErrors: true
+    checkBenevolentUnionTypes: true
+    reportAlwaysTrueInLastCondition: true
+    checkTooWideReturnTypesInProtectedAndPublicMethods: true

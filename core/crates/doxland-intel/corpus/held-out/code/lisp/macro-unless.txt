@@ -1,0 +1,9 @@
+(defmacro with-timing ((label) &body body)
+  (let ((start (gensym "START")))
+    `(let ((,start (get-internal-real-time)))
+       (prog1 (progn ,@body)
+         (format t "~a took ~a ms~%" ,label
+                 (- (get-internal-real-time) ,start))))))
+
+(with-timing ("sum")
+  (loop for i from 1 to 100000 sum i))

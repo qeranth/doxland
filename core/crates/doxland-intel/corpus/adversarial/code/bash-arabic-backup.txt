@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+# نسخ احتياطي يومي لمجلد المستندات مع حذف النسخ القديمة
+set -euo pipefail
+
+SRC="$HOME/Documents"
+DEST="/mnt/backup/docs"
+KEEP_DAYS=14
+STAMP="$(date +%Y-%m-%d)"
+
+if [[ ! -d "$DEST" ]]; then
+    echo "خطأ: مجلد النسخ الاحتياطي غير موجود: $DEST" >&2
+    exit 1
+fi
+
+# إنشاء الأرشيف
+tar -czf "$DEST/docs-$STAMP.tar.gz" -C "$SRC" .
+echo "تم إنشاء النسخة: docs-$STAMP.tar.gz"
+
+# حذف النسخ الأقدم من المدة المحددة
+find "$DEST" -name 'docs-*.tar.gz' -mtime +"$KEEP_DAYS" -print -delete | while read -r f; do
+    echo "حُذفت: $(basename "$f")"
+done

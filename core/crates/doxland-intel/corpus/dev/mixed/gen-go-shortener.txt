@@ -1,0 +1,18 @@
+Posting this here so the rest of the team can review it before
+Friday. It is a small change, but it touches the code that the
+night shift relies on, so a second pair of eyes would help.
+
+```go
+package shortener
+
+import (
+	"crypto/rand"
+	"encoding/base32"
+	"errors"
+	"strings"
+	"sync"
+)
+```
+
+Comments in the thread please, not by mail, so we keep
+everything in one place.

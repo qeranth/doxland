@@ -1,0 +1,7 @@
+{
+  "items": [
+    {"id": "Ab3dE5gH9jK1", "views": 12},
+    {"id": "Zx8cV7bN6mQ2", "views": 3}
+  ],
+  "next": null
+}

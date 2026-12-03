@@ -1,0 +1,18 @@
+# Backing up the parking database
+
+Backups run every night at two. This page explains how to run one by hand and how to restore it.
+
+## Manual backup
+
+```sh
+pg_dump --format=custom --file=parking-$(date +%F).dump parking
+```
+
+## Restore
+
+1. Stop the API.
+2. Create an empty database.
+3. Run `pg_restore` with the dump file.
+4. Start the API and check `/health`.
+
+> Never restore over the live database without stopping the API first.

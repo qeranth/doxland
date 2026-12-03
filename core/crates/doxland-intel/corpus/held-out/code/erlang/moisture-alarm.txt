@@ -1,0 +1,17 @@
+-module(moisture).
+-export([classify/1, summary/1, alarm_beds/2]).
+-define(DRY, 25).
+-define(WET, 70).
+
+classify(Percent) when Percent < ?DRY -> dry;
+classify(Percent) when Percent > ?WET -> soaked;
+classify(_) -> fine.
+
+summary(Readings) ->
+    lists:foldl(fun({_Bed, P}, Acc) ->
+                        Key = classify(P),
+                        maps:update_with(Key, fun(N) -> N + 1 end, 1, Acc)
+                end, #{}, Readings).
+
+alarm_beds(Readings, Threshold) ->
+    [Bed || {Bed, P} <- Readings, P < Threshold].

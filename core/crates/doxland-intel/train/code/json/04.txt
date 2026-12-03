@@ -1,0 +1,1 @@
+{"event": "order.created", "data": {"order": 4411, "lines": [{"sku": "B-12", "qty": 2}, {"sku": "C-07", "qty": 1}], "total": 31.4, "currency": "EUR"}, "retry": null}

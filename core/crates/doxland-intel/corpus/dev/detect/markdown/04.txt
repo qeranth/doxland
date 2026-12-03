@@ -1,0 +1,6 @@
+| name | role |
+|------|------|
+| ada  | admin |
+| linus | user |
+
+Total: **2** users.

@@ -1,0 +1,17 @@
+#!/usr/bin/perl
+use strict;
+use warnings;
+
+# Leest een logbestand en telt het aantal regels per uur.
+my %per_uur;
+
+while (my $regel = <STDIN>) {
+    chomp $regel;
+    # verwacht formaat: 2026-10-14 13:45:02 ...
+    next unless $regel =~ /^\d{4}-\d{2}-\d{2} (\d{2}):/;
+    $per_uur{$1}++;
+}
+
+for my $uur (sort keys %per_uur) {
+    printf "%s:00  %5d  %s\n", $uur, $per_uur{$uur}, '#' x int($per_uur{$uur} / 10);
+}

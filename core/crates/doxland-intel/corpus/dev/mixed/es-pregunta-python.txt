@@ -1,0 +1,15 @@
+Hola, estoy intentando calcular la ocupación media por planta
+con pandas, pero el resultado sale con todas las plantas
+mezcladas. Este es el código que tengo ahora mismo:
+
+```python
+import pandas as pd
+
+df = pd.read_csv("ocupacion.csv")
+media = df["coches"].mean()
+print(media)
+```
+
+Entiendo que me falta agrupar por la columna de la planta, pero
+no sé muy bien cómo hacerlo ni cómo ordenar después el
+resultado. ¿Alguna idea?

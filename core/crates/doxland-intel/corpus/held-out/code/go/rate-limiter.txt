@@ -1,0 +1,34 @@
+package limiter
+
+import (
+	"sync"
+	"time"
+)
+
+type Bucket struct {
+	mu       sync.Mutex
+	capacity int
+	tokens   int
+	refill   time.Duration
+	last     time.Time
+}
+
+func New(capacity int, refill time.Duration) *Bucket {
+	return &Bucket{capacity: capacity, tokens: capacity, refill: refill, last: time.Now()}
+}
+
+func (b *Bucket) Allow() bool {
+	b.mu.Lock()
+	defer b.mu.Unlock()
+	now := time.Now()
+	gained := int(now.Sub(b.last) / b.refill)
+	if gained > 0 {
+		b.tokens = min(b.capacity, b.tokens+gained)
+		b.last = b.last.Add(time.Duration(gained) * b.refill)
+	}
+	if b.tokens == 0 {
+		return false
+	}
+	b.tokens--
+	return true
+}

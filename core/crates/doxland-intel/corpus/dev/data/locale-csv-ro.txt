@@ -1,0 +1,8 @@
+item,qty
+"chipsuri, alune și covrigei",4
+"pâine, cașcaval și salam pentru sandvișuri",1
+"un tort mare de ciocolată",3
+"lumânări în formă de cifre",5
+"suc, apă minerală și multă gheață",2
+"șervețele, pahare și farfurii de carton",4
+"baloane colorate",1

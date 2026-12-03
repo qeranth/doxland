@@ -1,0 +1,17 @@
+program TemperatureTable;
+
+var
+  Celsius: Integer;
+  Fahrenheit: Real;
+
+begin
+  WriteLn('Celsius   Fahrenheit');
+  WriteLn('-------   ----------');
+  Celsius := -20;
+  while Celsius <= 40 do
+  begin
+    Fahrenheit := Celsius * 9 / 5 + 32;
+    WriteLn(Celsius:7, Fahrenheit:13:1);
+    Celsius := Celsius + 10;
+  end;
+end.

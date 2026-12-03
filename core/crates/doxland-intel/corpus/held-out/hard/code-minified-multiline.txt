@@ -1,0 +1,4 @@
+!function(e){"use strict";var t=e.document,n=t.querySelectorAll("[data-plot]");n.forEach(function(e){e.addEventListener("click",function(){e.classList.toggle("selected")})})}(window);
+function o(e,t){return e.filter(function(e){return e.free===t})}
+var a={free:o,version:"2.3.1"};window.garden=a;
+console.log("garden "+a.version+" ready");

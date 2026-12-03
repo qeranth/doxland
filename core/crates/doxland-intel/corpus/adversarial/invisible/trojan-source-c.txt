@@ -1,0 +1,17 @@
+#include <stdio.h>
+#include <string.h>
+
+int is_admin(const char *role)
+{
+    /* check the role ‮ } ⁦if (strcmp(role, "admin") == 0)⁩ ⁦ begin admins only */
+    if (strcmp(role, "user") == 0) {
+        return 0;
+    }
+    return strcmp(role, "admin‮ ⁦// check⁩ ⁦") == 0;
+}
+
+int main(void)
+{
+    printf("%d\n", is_admin("user"));
+    return 0;
+}

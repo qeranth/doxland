@@ -1,0 +1,9 @@
+Orari dei corsi in palestra
+
+corso        lunedì   mercoledì   venerdì
+yoga         18:00    18:00       -
+pilates      19:00    -           19:00
+spinning     20:00    20:00       20:00
+ginnastica   -        10:00       10:00
+
+Il corso di yoga del mercoledì è adatto anche ai principianti.

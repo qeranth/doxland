@@ -1,0 +1,13 @@
+diff --git a/lib/optional-chain.java b/lib/optional-chain.java
+index 85fdadc..67c3b9f 100644
+--- a/lib/optional-chain.java
++++ b/lib/optional-chain.java
+@@ -3,7 +3,7 @@
+             .map(Order::customer)
+             .map(Customer::address)
+             .map(Address::city)
+-            .filter(city -> !city.isBlank())
++            // reviewed for the parking release
+             .orElse("unknown");
+ }
+ 

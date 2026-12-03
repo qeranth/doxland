@@ -1,0 +1,969 @@
+groups:
+  - name: doxland-slo
+    rules:
+      - alert: DoxlandAvailabilityBudgetFastBurn
+        expr: doxland:edge_errors:ratio_rate1h > (14.4 * 0.005) and doxland:edge_errors:ratio_rate5m > (14.4 * 0.005)
+        for: 2m
+        labels:
+          severity: page
+          slo: availability
+        annotations:
+          summary: "5xx answers are burning the 99.5 % availability budget 14 times too fast"
+          description: "{{ $value | humanizePercentage }} of requests failed over the last hour; at this rate the 30-day budget is gone in about two days."
+          runbook: "docs/OPERATIONS.md section 9"
+
+      - alert: DoxlandAvailabilityBudgetSlowBurn
+        expr: doxland:edge_errors:ratio_rate6h > (6 * 0.005) and doxland:edge_errors:ratio_rate30m > (6 * 0.005)
+        for: 15m
+        labels:
+          severity: page
+          slo: availability
+        annotations:
+          summary: "5xx answers are burning the availability budget 6 times too fast"
+          description: "{{ $value | humanizePercentage }} of requests failed over the last 6 hours."
+          runbook: "docs/OPERATIONS.md section 9"
+
+      - alert: DoxlandAvailabilityBudgetDrift
+        expr: doxland:edge_errors:ratio_rate3d > 0.005 and doxland:edge_errors:ratio_rate6h > 0.005
+        for: 1h
+        labels:
+          severity: ticket
+          slo: availability
+        annotations:
+          summary: "the error rate has stayed above the 99.5 % availability objective for three days"
+          description: "{{ $value | humanizePercentage }} of requests failed over the last 3 days."
+          runbook: "docs/OPERATIONS.md section 9"
+
+      - alert: DoxlandLatencyBudgetFastBurn
+        expr: doxland:edge_slow:ratio_rate1h > (14.4 * 0.01) and doxland:edge_slow:ratio_rate5m > (14.4 * 0.01)
+        for: 2m
+        labels:
+          severity: page
+          slo: latency
+        annotations:
+          summary: "requests slower than 2.5 s are burning the latency budget 14 times too fast"
+          description: "{{ $value | humanizePercentage }} of proxied requests took longer than 2.5 s over the last hour (objective: 99 % faster)."
+          runbook: "docs/OPERATIONS.md section 9"
+
+      - alert: DoxlandLatencyBudgetSlowBurn
+        expr: doxland:edge_slow:ratio_rate6h > (6 * 0.01) and doxland:edge_slow:ratio_rate30m > (6 * 0.01)
+        for: 15m
+        labels:
+          severity: ticket
+          slo: latency
+        annotations:
+          summary: "requests slower than 2.5 s are burning the latency budget 6 times too fast"
+          description: "{{ $value | humanizePercentage }} of proxied requests took longer than 2.5 s over the last 6 hours."
+          runbook: "docs/OPERATIONS.md section 9"
+
+  - name: doxland-availability
+    rules:
+      - alert: DoxlandEdgeDown
+        expr: up{job="doxland-edge"} == 0
+        for: 2m
+        labels:
+          severity: page
+        annotations:
+          summary: "the edge metrics endpoint does not answer"
+          description: "doxland-edge on {{ $labels.instance }} has not answered a scrape for 2 minutes; check systemctl status doxland-edge."
+
+      - alert: DoxlandCoreDown
+        expr: absent(up{job="doxland-core"} == 1)
+        for: 2m
+        labels:
+          severity: page
+        annotations:
+          summary: "no core colour answers"
+          description: "Neither doxland-core@blue nor doxland-core@green answered a scrape for 2 minutes."
+
+      - alert: DoxlandCoreNotReady
+        expr: max(doxland_core_ready) == 0
+        for: 2m
+        labels:
+          severity: page
+        annotations:
+          summary: "core runs but reports itself not ready"
+          description: "core /readyz fails (PostgreSQL, Valkey or the blob directory)."
+
+      - alert: DoxlandWebDown
+        expr: up{job="doxland-web"} == 0
+        for: 2m
+        labels:
+          severity: page
+        annotations:
+          summary: "the web metrics endpoint does not answer"
+          description: "PHP-FPM behind 127.0.0.1:21081 has not answered a scrape for 2 minutes."
+
+      - alert: DoxlandScannerDown
+        expr: up{job="doxland-scanner"} == 0
+        for: 5m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "the scanner does not answer"
+          description: "New pastes are not checked for personal data, leaked secrets, malicious links or spam while the scanner is down; events wait in the stream."
+
+      - alert: DoxlandPostgresDown
+        expr: pg_up == 0 or absent(pg_up)
+        for: 1m
+        labels:
+          severity: page
+        annotations:
+          summary: "PostgreSQL does not answer the exporter"
+          description: "Everything that needs the database answers 503."
+
+      - alert: DoxlandValkeyDown
+        expr: redis_up == 0 or absent(redis_up)
+        for: 1m
+        labels:
+          severity: page
+        annotations:
+          summary: "Valkey does not answer the exporter"
+          description: "core and web refuse writes (fail closed) and the edge rate-limits from memory."
+
+      - alert: DoxlandCoreDatabaseDown
+        expr: min(doxland_core_db_up) == 0
+        for: 1m
+        labels:
+          severity: page
+        annotations:
+          summary: "core marks PostgreSQL as unreachable"
+          description: "core's database probe fails, so every route that needs the database answers 503 at once and web shows its 503 page."
+
+      - alert: DoxlandScannerValkeyDown
+        expr: max(doxland_scanner_valkey_up) == 0
+        for: 5m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "the scanner cannot read the event stream"
+          description: "The scanner retries Valkey every 2 seconds; events wait in the stream and no paste is lost."
+
+  - name: doxland-saturation
+    rules:
+      - alert: DoxlandEdgeRateLimiterFallback
+        expr: max(doxland_edge_ratelimit_fallback_active) == 1
+        for: 2m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "the edge uses its in-process rate limiter"
+          description: "Valkey calls from the edge fail; see doxland_edge_ratelimit_errors_total by kind."
+
+      - alert: DoxlandEdgeConnectionCap
+        expr: sum(increase(doxland_edge_rejected_total{reason="connections"}[5m])) > 0
+        for: 5m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "the edge refuses connections at its cap of 2048"
+          description: "{{ $value }} connections were refused in 5 minutes."
+
+      - alert: DoxlandEdgeUpstreamErrors
+        expr: sum by (upstream, kind) (rate(doxland_edge_upstream_errors_total[5m])) > 0.5
+        for: 10m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "the edge sees upstream {{ $labels.kind }} errors from {{ $labels.upstream }}"
+          description: "{{ $value | humanize }} failed round trips per second."
+
+      - alert: DoxlandEmbedFramingDenied
+        expr: sum(increase(doxland_edge_embed_framing_total{result="denied"}[15m])) > 0
+        for: 15m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "embed responses arrive without the embed security policy"
+          description: "The edge kept X-Frame-Options DENY on /p/{id}/embed because web sent no script-free embed CSP; embeds do not render on other sites until web is fixed."
+
+      - alert: DoxlandSharedCacheFix
+        expr: sum(increase(doxland_edge_shared_cache_fixes_total[1h])) > 0
+        labels:
+          severity: ticket
+        annotations:
+          summary: "an upstream set a cookie on a shared-cacheable response"
+          description: "The edge rewrote Cache-Control to no-store, private; find the web route that sets a cookie next to public caching."
+
+      - alert: DoxlandScannerOfferedEncryptedContent
+        expr: sum(increase(doxland_scanner_errors_total{stage="encrypted_content"}[1h])) > 0
+        labels:
+          severity: ticket
+        annotations:
+          summary: "core handed encrypted paste content to the scanner"
+          description: "The scanner refused it unscanned; core must answer 409 not_scannable for encrypted pastes (SPEC §13.1, §20.2.8)."
+
+      - alert: DoxlandWebBreakerOpen
+        expr: max(doxland_web_core_breaker_state{state="open"}) == 1
+        for: 1m
+        labels:
+          severity: page
+        annotations:
+          summary: "web has opened its circuit breaker to core"
+          description: "Pages that need core answer 503 until probes succeed."
+
+      - alert: DoxlandOutboxBacklog
+        expr: max(doxland_core_outbox_pending) > 1000
+        for: 10m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "{{ $value }} outbox events wait for the relay"
+          description: "The scanner and cache invalidation see changes late."
+
+      - alert: DoxlandScannerBacklog
+        expr: max(doxland_scanner_pending) > 500
+        for: 15m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "{{ $value }} stream entries wait for the scanner"
+          description: "Personal data, secret leak, malicious link and spam flags arrive late."
+
+      - alert: DoxlandScannerDeadLetters
+        expr: sum(increase(doxland_scanner_dead_letters_total[1h])) > 0
+        labels:
+          severity: ticket
+        annotations:
+          summary: "the scanner moved events to its dead letters"
+          description: "{{ $value }} events in the last hour were not scanned; review them in the moderation panel."
+
+      - alert: DoxlandDeadJobs
+        expr: sum(doxland_core_jobs{state="dead"}) > 0
+        for: 15m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "{{ $value }} core jobs are in the dead-letter state"
+          description: "Inspect and retry them from /admin/jobs."
+
+      - alert: DoxlandTrendingStale
+        expr: (sum(increase(doxland_core_jobs_total{kind="trending.compute",result="done"}[20m])) or on() vector(0)) == 0 and on() max(min_over_time(up{job="doxland-core"}[20m])) == 1
+        for: 5m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "trending.compute has not completed for 20 minutes"
+          description: "The /trending snapshot is going stale (it runs every 5 minutes); check /admin/jobs for trending_failed and the core log for trending_capped."
+
+      - alert: DoxlandStatsRollupStale
+        expr: (sum(increase(doxland_core_jobs_total{kind="stats.rollup",result="done"}[40m])) or on() vector(0)) == 0 and on() max(min_over_time(up{job="doxland-core"}[40m])) == 1
+        for: 5m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "stats.rollup has not completed for 40 minutes"
+          description: "/stats shows old daily counts (the rollup runs every 10 minutes); check /admin/jobs for stats_failed."
+
+      - alert: DoxlandViewsFlushStale
+        expr: (sum(increase(doxland_core_jobs_total{kind="views.flush",result="done"}[5m])) or on() vector(0)) == 0 and on() max(min_over_time(up{job="doxland-core"}[5m])) == 1
+        for: 5m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "views.flush has not completed for 5 minutes"
+          description: "View counts and the pending trending uniques pile up in Valkey (doxland:core:trend:pending) until the flush runs again."
+
+      - alert: DoxlandRetentionStale
+        expr: (sum(increase(doxland_core_jobs_total{kind="retention.run",result="done"}[15m])) or on() vector(0)) == 0 and on() max(min_over_time(up{job="doxland-core"}[15m])) == 1
+        for: 5m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "retention.run has not completed for 15 minutes"
+          description: "Expired, burned and view-limited pastes are only tombstoned lazily while it is stopped; their blobs and outbox events wait."
+
+      - alert: DoxlandTrendingCountsDropped
+        expr: sum(increase(doxland_core_trending_tracked_total{result="dropped"}[15m])) > 100
+        for: 15m
+        labels:
+          severity: info
+        annotations:
+          summary: "{{ $value }} trending views were dropped in 15 minutes"
+          description: "Core could not write the day-scoped viewer sets to Valkey (down, ACL without SADD/SCARD/SISMEMBER, or noeviction at maxmemory)."
+
+      - alert: DoxlandTrendingGlobalCap
+        expr: sum(increase(doxland_core_trending_tracked_total{result="global_capped"}[1h])) > 0
+        labels:
+          severity: info
+        annotations:
+          summary: "trending reached its cap of 10 000 tracked pastes for the day"
+          description: "Either the site grew past the cap or someone is spraying views across many pastes; compare with the edge rate-limit counters."
+
+      - alert: DoxlandJobLag
+        expr: doxland:core_job_lag_seconds:p95_rate10m > 30
+        for: 10m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "core job {{ $labels.kind }} starts {{ $value | humanizeDuration }} late"
+          description: "The 95th percentile of claim time minus run time is above 30 seconds."
+
+      - alert: DoxlandPostgresConnections
+        expr: sum(pg_stat_activity_count) / max(pg_settings_max_connections) > 0.8
+        for: 10m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "PostgreSQL uses {{ $value | humanizePercentage }} of its connections"
+          description: "Pool acquisition will start to time out."
+
+      - alert: DoxlandPostgresDeadlocks
+        expr: sum(increase(pg_stat_database_deadlocks{datname="doxland"}[10m])) > 0
+        labels:
+          severity: ticket
+        annotations:
+          summary: "PostgreSQL detected deadlocks in doxland"
+          description: "{{ $value }} deadlocks in 10 minutes."
+
+      - alert: DoxlandValkeyMemoryHigh
+        expr: max(redis_memory_used_bytes / redis_memory_max_bytes) > 0.85 and max(redis_memory_max_bytes) > 0
+        for: 10m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "Valkey uses {{ $value | humanizePercentage }} of maxmemory"
+          description: "With noeviction, writes fail once it is full; core and web then answer 503."
+
+      - alert: DoxlandValkeyMemoryCritical
+        expr: max(redis_memory_used_bytes / redis_memory_max_bytes) > 0.95 and max(redis_memory_max_bytes) > 0
+        for: 2m
+        labels:
+          severity: page
+        annotations:
+          summary: "Valkey is about to refuse writes"
+          description: "{{ $value | humanizePercentage }} of maxmemory is used."
+
+      - alert: DoxlandDiskSpace
+        expr: min by (mountpoint) (node_filesystem_avail_bytes{fstype!~"tmpfs|overlay|squashfs"} / node_filesystem_size_bytes{fstype!~"tmpfs|overlay|squashfs"}) < 0.10
+        for: 15m
+        labels:
+          severity: page
+        annotations:
+          summary: "{{ $labels.mountpoint }} has {{ $value | humanizePercentage }} free"
+          description: "Blobs, the database, backups and the journal share this host."
+
+  - name: doxland-intel
+    rules:
+      - alert: DoxlandIntelBackfillStale
+        expr: (sum(increase(doxland_core_jobs_total{kind="intel.backfill",result="done"}[15m])) or on() vector(0)) == 0 and on() max(min_over_time(up{job="doxland-core"}[15m])) == 1
+        for: 5m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "intel.backfill has not completed for 15 minutes"
+          description: "The job runs every 10 seconds; until it runs again, pastes over 256 KiB, pastes stored without an analysis permit and every paste after an ENGINE increase keep no kind, language or search configuration. Check /admin/jobs for intel_failed, or whether the job was paused on purpose."
+          runbook: "docs/OPERATIONS.md section 15"
+
+      - alert: DoxlandIntelBacklogStuck
+        expr: min_over_time(doxland:core_intel_backlog:max[30m]) > 0 and min_over_time(doxland:core_intel_backlog:max[30m]) >= doxland:core_intel_backlog:max offset 30m and on() sum(increase(doxland_core_jobs_total{kind="intel.backfill",result="done"}[30m])) > 0
+        labels:
+          severity: ticket
+        annotations:
+          summary: "the intel backlog of {{ $value }} pastes has not shrunk for 30 minutes although intel.backfill runs"
+          description: "New deferred pastes outpace the job, or the same pastes are skipped on every run (corrupt blobs, intel_backfill_skip in the core log, doxland_core_intel_backfill_total by result)."
+          runbook: "docs/OPERATIONS.md section 15"
+
+      - alert: DoxlandIntelDegradedViews
+        expr: doxland:core_intel_degraded_views:ratio_rate5m > 0.05 and on() sum(rate(doxland_core_intel_total{source=~"view|embed"}[5m])) > 0.02
+        for: 15m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "{{ $value | humanizePercentage }} of paste views render degraded documents"
+          description: "Views fall back to simplified documents (raw and the code view stay complete). See doxland_core_intel_degraded_total by reason: slots means no analysis permit, time means the 50 ms cancel, budget and size mean very large or adversarial pastes."
+          runbook: "docs/OPERATIONS.md section 15"
+
+  - name: doxland-security
+    rules:
+      - alert: DoxlandHmacFailures
+        expr: sum(increase(doxland_core_hmac_failures_total[10m])) > 10
+        labels:
+          severity: ticket
+        annotations:
+          summary: "core refused {{ $value }} internal requests with a bad signature"
+          description: "Either a key rotation is half done or something forges internal requests; see doxland_core_hmac_failures_total by reason."
+
+      - alert: DoxlandCsrfFailureSpike
+        expr: sum(increase(doxland_web_csrf_failures_total[10m])) > 50
+        labels:
+          severity: ticket
+        annotations:
+          summary: "web refused {{ $value }} requests for a bad CSRF token in 10 minutes"
+          description: "Usually a broken deploy or a cross-site attack attempt."
+
+      - alert: DoxlandLoginFailureSpike
+        expr: sum(increase(doxland_web_logins_total{outcome="bad_credentials"}[10m])) > 100
+        labels:
+          severity: ticket
+        annotations:
+          summary: "{{ $value }} failed logins in 10 minutes"
+          description: "Credential stuffing is likely; the per-account and per-IP limits hold, check Cloudflare."
+
+  - name: doxland-operations
+    rules:
+      - alert: DoxlandBackupStale
+        expr: time() - max(doxland_backup_last_verified_timestamp_seconds) > 36 * 3600 or absent(doxland_backup_last_verified_timestamp_seconds)
+        for: 30m
+        labels:
+          severity: page
+        annotations:
+          summary: "no backup has been verified for more than 36 hours"
+          description: "Check systemctl status doxland-backup doxland-backup-verify."
+
+      - alert: DoxlandTraceSpansDropped
+        expr: sum(increase(doxland_edge_trace_spans_dropped_total[15m])) > 100
+        labels:
+          severity: info
+        annotations:
+          summary: "the edge dropped {{ $value }} sampled spans in 15 minutes"
+          description: "The OTLP collector is down or slow, or DOXLAND_TRACE_SAMPLE_RATIO is too high for the queue."
+
+      - alert: DoxlandScannerTraceExportFailures
+        expr: sum(increase(doxland_scanner_trace_export_failures_total[15m])) > 0
+        for: 15m
+        labels:
+          severity: info
+        annotations:
+          summary: "the scanner cannot export spans to the OTLP collector"
+          description: "Check the collector at DOXLAND_OTLP_ENDPOINT; scanning itself is unaffected."
+
+  - name: doxland-payments
+    rules:
+      - alert: DoxlandPayDown
+        expr: up{job="doxland-pay"} == 0
+        for: 5m
+        labels:
+          severity: page
+        annotations:
+          summary: "doxland-pay does not answer"
+          description: "No order, invoice, Stars payment or rank push is processed while pay is down; web shows the payments breaker page. Check systemctl status doxland-pay and journalctl -u doxland-pay."
+          runbook: "docs/OPERATIONS.md section 16"
+
+      - alert: DoxlandPayAddressIntegrity
+        expr: doxland_pay_address_integrity == 0
+        labels:
+          severity: page
+        annotations:
+          summary: "the receiving address or xpub of {{ $labels.network }} fails its integrity check"
+          description: "A stored row no longer matches its MAC or its pin; pay refuses new invoices on {{ $labels.network }}. Switch crypto off and follow the unexpected-address runbook."
+          runbook: "docs/OPERATIONS.md section 16.4"
+
+      - alert: DoxlandPayInvariant
+        expr: doxland_pay_invariant_violations > 0
+        labels:
+          severity: page
+        annotations:
+          summary: "the ledger invariant checker found {{ $value }} violations"
+          description: "New orders are refused until an operator investigates and runs doxland-pay-admin invariants ack."
+          runbook: "docs/OPERATIONS.md section 16.12"
+
+      - alert: DoxlandPayPostFinalReorg
+        expr: increase(doxland_pay_post_final_reorgs_total[1h]) > 0
+        labels:
+          severity: page
+        annotations:
+          summary: "a final transfer on {{ $labels.network }} disappeared"
+          description: "pay reversed the credit and revoked the rank automatically and opened a post_final_reorg review item."
+          runbook: "docs/OPERATIONS.md section 16.7"
+
+      - alert: DoxlandPayWatcherDown
+        expr: doxland_pay_watcher_state{state="down"} == 1
+        for: 10m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "the {{ $labels.network }} watcher is down"
+          description: "New invoices on {{ $labels.network }} are refused (network_unavailable) and credits wait."
+          runbook: "docs/OPERATIONS.md section 16.5"
+
+      - alert: DoxlandPayWatcherStale
+        expr: (time() - doxland_pay_watcher_last_ok_timestamp_seconds > 900) unless on (network) (doxland_pay_watcher_state{state="disabled"} == 1)
+        for: 5m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "the {{ $labels.network }} watcher has not polled successfully for 15 minutes"
+          description: "Check both endpoint lists of {{ $labels.network }} on /admin/payments/health."
+          runbook: "docs/OPERATIONS.md section 16.5"
+
+      - alert: DoxlandPayOracleStale
+        expr: (doxland_pay_oracle_state{state="live"} == 0) and on () (count(doxland_pay_watcher_state{state!="disabled"} == 1) > 0)
+        for: 15m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "the price of {{ $labels.asset }} has not been live for 15 minutes"
+          description: "New invoices in {{ $labels.asset }} are refused (price_unavailable or asset_unavailable) while crypto is on."
+          runbook: "docs/OPERATIONS.md section 16.8"
+
+      - alert: DoxlandPayReviewWaiting
+        expr: doxland_pay_review_oldest_seconds > 3600
+        labels:
+          severity: ticket
+        annotations:
+          summary: "a payment review item has waited more than an hour"
+          description: "Resolve it on /admin/payments/review; the customer waits for the rank."
+          runbook: "docs/OPERATIONS.md section 16.9"
+
+      - alert: DoxlandPayDisputed
+        expr: doxland_pay_disputed > 0
+        for: 6h
+        labels:
+          severity: ticket
+        annotations:
+          summary: "{{ $value }} transfers on {{ $labels.network }} have been disputed for 6 hours"
+          description: "The two endpoint lists disagree; nothing is credited until they agree."
+          runbook: "docs/OPERATIONS.md section 16.6"
+
+      - alert: DoxlandPayOutboxDead
+        expr: doxland_pay_outbox_dead > 0
+        labels:
+          severity: ticket
+        annotations:
+          summary: "{{ $value }} pay outbox rows for {{ $labels.target }} gave up"
+          description: "Rank pushes, refunds or notifications stopped retrying; the anti-entropy sweep repairs rank pushes, other targets need a look."
+          runbook: "docs/OPERATIONS.md section 16"
+
+      - alert: DoxlandPayGapLimit
+        expr: doxland_pay_gap_used_ratio > 0.9
+        labels:
+          severity: ticket
+        annotations:
+          summary: "{{ $labels.network }} has used {{ $value | humanizePercentage }} of its BIP84 gap limit"
+          description: "New invoices on {{ $labels.network }} stop at the gap limit; raise the wallet's gap first, then --gap."
+          runbook: "docs/OPERATIONS.md section 16.13"
+
+  - name: doxland-telegram
+    rules:
+      - alert: DoxlandTgDown
+        expr: up{job="doxland-tgbot"} == 0
+        for: 5m
+        labels:
+          severity: page
+        annotations:
+          summary: "doxland-tgbot does not answer"
+          description: "The bot, Stars intake and the channel announcer stop; Telegram keeps updates for 24 hours. Check systemctl status doxland-tgbot."
+          runbook: "docs/OPERATIONS.md section 17"
+
+      - alert: DoxlandTgUnauthorized
+        expr: increase(doxland_tg_api_calls_total{kind="unauthorized"}[5m]) > 0
+        labels:
+          severity: page
+        annotations:
+          summary: "Telegram refused the bot token"
+          description: "The token was revoked or replaced; tgbot stops calling Telegram. Rotate it as described in the runbook."
+          runbook: "docs/OPERATIONS.md section 17.3"
+
+      - alert: DoxlandTgPollStale
+        expr: doxland_tg_last_poll_ok_timestamp_seconds > 0 and time() - doxland_tg_last_poll_ok_timestamp_seconds > 300
+        labels:
+          severity: ticket
+        annotations:
+          summary: "tgbot has not polled Telegram successfully for 5 minutes"
+          description: "Polling mode only; updates queue at Telegram for up to 24 hours."
+          runbook: "docs/OPERATIONS.md section 17"
+
+      - alert: DoxlandTgPollConflict
+        expr: increase(doxland_tg_api_calls_total{method="getUpdates",kind="conflict"}[10m]) > 0
+        labels:
+          severity: ticket
+        annotations:
+          summary: "another consumer takes this bot's updates"
+          description: "getUpdates answered 409: a webhook is set or a second process polls with the same token. tgbot pauses 30 s per conflict."
+          runbook: "docs/OPERATIONS.md section 17"
+
+      - alert: DoxlandTgChannelRights
+        expr: doxland_tg_channel_rights_ok == 0
+        for: 5m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "the bot lacks post, edit or delete rights in the channel"
+          description: "Nothing is announced and live posts cannot be retracted until the rights are restored."
+          runbook: "docs/OPERATIONS.md section 17.4"
+
+      - alert: DoxlandTgFeedLag
+        expr: doxland_tg_feed_lag_seconds > 300
+        for: 10m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "the announcer is {{ $value | humanizeDuration }} behind core's channel feed"
+          description: "Takedowns reach the channel late while the announcer lags."
+          runbook: "docs/OPERATIONS.md section 17.7"
+
+      - alert: DoxlandTgOpsStuck
+        expr: doxland_tg_ops_pending{scope="channel"} > 50 and on () (sum(increase(doxland_tg_posts_total{result="sent"}[15m])) == 0)
+        for: 15m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "{{ $value }} channel operations wait and nothing was posted for 15 minutes"
+          description: "Check doxland_tg_paused, the channel rights and the tgbot log."
+          runbook: "docs/OPERATIONS.md section 17.8"
+
+      - alert: DoxlandTgOrphan
+        expr: increase(doxland_tg_ambiguous_total{result="orphaned"}[1h]) > 0
+        labels:
+          severity: ticket
+        annotations:
+          summary: "an ambiguous channel post could not be reconciled"
+          description: "A post may exist twice or without its record; find the message ids in the tgbot log and delete by hand."
+          runbook: "docs/OPERATIONS.md section 17.5"
+
+      - alert: DoxlandTgPrecheckSlow
+        expr: histogram_quantile(0.95, sum by (le) (rate(doxland_tg_precheck_seconds_bucket[15m]))) > 3
+        for: 15m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "Stars pre-checkout answers take {{ $value | humanizeDuration }} at p95"
+          description: "Telegram voids a pre-checkout query after 10 seconds; check pay's latency and the payment lane."
+          runbook: "docs/OPERATIONS.md section 17.9"
+
+      - alert: DoxlandTgStarsOrphan
+        expr: increase(doxland_tg_stars_total{event="orphan"}[1h]) > 0
+        labels:
+          severity: ticket
+        annotations:
+          summary: "a Stars payment arrived for an order pay does not know"
+          description: "tgbot refunded it directly; pay records stars.external_refund. This should never happen with a valid payload MAC."
+          runbook: "docs/OPERATIONS.md section 17.9"
+
+  - name: doxland-keys
+    rules:
+      - alert: DoxlandKeydSealed
+        expr: (min by (service) (doxland_keyd_state) < 2) or on () (max(doxland_keyd_up) == 0) or on () (max(doxland_keyd_unsealed) == 0)
+        for: 1m
+        labels:
+          severity: page
+        annotations:
+          summary: "the key service is sealed or unreachable"
+          description: "Core, web and tgbot answer 503 for everything that reads or writes sealed data. Unseal with doxland-keyd ctl unseal after checking the keyring revision."
+          runbook: "docs/OPERATIONS.md section 18.2"
+
+      - alert: DoxlandKeyringRolledBack
+        expr: doxland_keyd_keyring_revision > 0 and doxland_keyd_keyring_revision < max_over_time(doxland_keyd_keyring_revision[1d])
+        labels:
+          severity: page
+        annotations:
+          summary: "the keyring revision went backwards"
+          description: "An older keyring file is in use; a destroyed key may be back. Seal keyd, compare the revision with the operations log and investigate before unsealing again."
+          runbook: "docs/OPERATIONS.md section 18.2"
+
+      - alert: DoxlandRewrapStalled
+        expr: doxland_keys_rewrap_remaining > 0 and doxland_keys_rewrap_remaining >= doxland_keys_rewrap_remaining offset 2h and on () (max(doxland_keyd_generations{state="retiring"}) > 0)
+        for: 10m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "re-wrapping under the new key generation has not progressed for 2 hours"
+          description: "{{ $value }} wrapped keys still use a retiring generation. Check the service log for keyd errors; the generation cannot be retired until this reaches 0."
+          runbook: "docs/OPERATIONS.md section 18.3"
+
+      - alert: DoxlandKekDue
+        expr: doxland_keyd_kek_age_seconds > 35 * 86400
+        labels:
+          severity: ticket
+        annotations:
+          summary: "the active key-encryption key is older than 35 days"
+          description: "The rotation calendar asks for a new generation every 30 days: doxland-keyd ctl kek rotate."
+          runbook: "docs/OPERATIONS.md section 18.3"
+
+      - alert: DoxlandSealMigrateStalled
+        expr: (sum(increase(doxland_core_jobs_total{kind="seal.migrate",result="done"}[10m])) or on() vector(0)) == 0 and on() max(min_over_time(up{job="doxland-core"}[10m])) == 1
+        for: 10m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "seal.migrate has not completed for 20 minutes"
+          description: "Older rows stay in clear until the job runs again (it runs every minute). Check /admin/jobs for seal_migrate_failed, keyd and the core log; the clean-up of plaintext remnants waits for the job to find nothing left."
+          runbook: "docs/OPERATIONS.md section 18.7"
+
+      - alert: DoxlandKeydArenaAnonymous
+        expr: doxland_keyd_arena{kind!="secretmem"} == 1
+        for: 5m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "keyd keeps its keys in ordinary memory"
+          description: "memfd_secret is unavailable (kernel or boot parameter secretmem.enable); keys are locked but visible to the kernel's direct map."
+          runbook: "docs/OPERATIONS.md section 18.6"
+
+  - name: doxland-cards
+    rules:
+      - alert: DoxlandCardsDown
+        expr: up{job="doxland-cards"} == 0
+        for: 5m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "doxland-cards does not answer"
+          description: "Link previews lose their image; pages are unaffected. Check systemctl status doxland-cards."
+          runbook: "docs/OPERATIONS.md section 19"
+
+      - alert: DoxlandCardsFailing
+        expr: sum(rate(doxland_cards_renders_total{result=~"core_error|busy|error|too_large"}[15m])) / sum(rate(doxland_cards_renders_total[15m])) > 0.2 and sum(rate(doxland_cards_renders_total[15m])) > 0.05
+        for: 15m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "more than a fifth of card renders fail"
+          description: "{{ $value | humanizePercentage }} of card requests failed over 15 minutes; check core's card routes and the cards log."
+          runbook: "docs/OPERATIONS.md section 19"
+
+      - alert: DoxlandTgNotifyStalled
+        expr: doxland_tg_notify_last_run_timestamp_seconds > 0 and time() - doxland_tg_notify_last_run_timestamp_seconds > 900
+        labels:
+          severity: ticket
+        annotations:
+          summary: "Telegram notification digests have not run for 15 minutes"
+          description: "The digest loop runs every minute on the leader; check keyd, core's notify route and the tgbot log."
+          runbook: "docs/OPERATIONS.md section 17.12"
+
+  - name: doxland-photos
+    rules:
+      - alert: DoxlandMediaWorkerFailing
+        expr: sum(increase(doxland_media_worker_failures_total[15m])) > 0.05 * sum(increase(doxland_core_jobs_total{kind="media.process"}[15m])) and on() sum(increase(doxland_media_worker_failures_total[15m])) >= 3
+        for: 5m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "more than 5 % of media jobs fail in the media worker"
+          description: "{{ $value | humanize }} worker failures in 15 minutes; public photos fail with worker or timeout. Check systemctl status doxland-media.socket, journalctl -u 'doxland-media@*' and doxland_media_worker_failures_total by reason."
+          runbook: "docs/OPERATIONS.md section 20.1"
+
+      - alert: DoxlandPhotosPendingTooLong
+        expr: sum(increase(doxland_core_photo_events_reemitted_total[15m])) > 0
+        for: 10m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "public photos have waited for the child-safety check for more than 10 minutes"
+          description: "Core re-sent the check of {{ $value | humanize }} photos still pending after 10 minutes; they stay hidden until the scanner posts a verdict. Check the scanner and the child-safety adapter."
+          runbook: "docs/OPERATIONS.md section 20.4"
+
+      - alert: DoxlandPhotoReviewStale
+        expr: max(doxland_core_photos_oldest_seconds{state="review"}) > 86400
+        for: 15m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "a photo held for staff review has waited more than 24 hours"
+          description: "The oldest photo in review has waited {{ $value | humanizeDuration }} (doxland_core_photos_oldest_seconds, refreshed by media.expire); held photos stay invisible until someone decides. Open the photo queue at /admin/photos."
+          runbook: "docs/OPERATIONS.md section 20.5"
+
+      - alert: DoxlandChildSafetyProviderDown
+        expr: min(doxland_scanner_child_safety_up) == 0
+        for: 5m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "the child-safety matcher does not answer"
+          description: "Every attempt (10 s deadline, 3 tries with back-off) found the adapter unavailable; public photos stay pending and are never shown unchecked. Check the adapter unit and the provider."
+          runbook: "docs/OPERATIONS.md section 20.4"
+
+  - name: doxland-social
+    rules:
+      - alert: DoxlandMessageQueueDeep
+        expr: max(doxland_core_dm_queue_depth) > 100000
+        for: 10m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "more than 100 000 message copies wait for their devices"
+          description: "{{ $value | humanize }} copies are queued; check that dm.prune runs and that no account floods the queue (the dm limits of SPEC §25.16)."
+          runbook: "docs/OPERATIONS.md section 21.1"
+
+      - alert: DoxlandTodayPickMissing
+        expr: (sum(increase(doxland_core_jobs_total{kind="today.pick",result="done"}[1h])) or on() vector(0)) == 0 and on() hour() == 0 and on() minute() >= 30 and on() max(min_over_time(up{job="doxland-core"}[30m])) == 1
+        labels:
+          severity: ticket
+        annotations:
+          summary: "the paste of the day was not picked by 00:30 UTC"
+          description: "today.pick runs at 00:10 UTC and is idempotent per day; the day page shows yesterday's pick until it runs. Check the core job queue."
+          runbook: "docs/OPERATIONS.md section 21.3"
+
+      - alert: DoxlandGroupCopiesBacklog
+        expr: max(doxland_core_group_copies_pending) > 100000
+        for: 30m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "more than 100 000 group key copies wait for their devices"
+          description: "{{ $value | humanize }} key copies are pending; members cannot read new group messages until their devices fetch them. Check that groups.prune runs, the group_fetch rate limit and the groups with the most rotations (OPERATIONS section 24.4)."
+          runbook: "docs/OPERATIONS.md section 24.4"
+
+      - alert: DoxlandNavFallbacks
+        expr: (sum(rate(doxland_web_nav_total{outcome=~"full|fallback"}[5m])) / sum(rate(doxland_web_nav_total{outcome=~"envelope|full|fallback|redirect"}[5m]))) > 0.05 and on() sum(rate(doxland_web_nav_total{outcome=~"envelope|full|fallback|redirect"}[5m])) > 0.05
+        for: 15m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "more than 5 % of in-place navigations get a full page"
+          description: "{{ $value | humanizePercentage }} of fragment requests were answered with a full page for 15 minutes, so browsers reload instead of navigating in place. Check doxland_web_nav_total by outcome and the web log for envelope failures; DOXLAND_NAV=off is the emergency switch (OPERATIONS section 23.1)."
+          runbook: "docs/OPERATIONS.md section 23.1"
+
+  - name: doxland-core-health
+    rules:
+      - alert: DoxlandKeydUnreachable
+        expr: sum by (service) (rate(doxland_keyd_unreachable_total{cause=~"refused|missing|denied"}[5m])) > 0
+        for: 2m
+        labels:
+          severity: page
+        annotations:
+          summary: "{{ $labels.service }} cannot reach the key service"
+          description: "Connections to the key service are refused, missing or denied; sealed data cannot be read or written (SPEC §25.23.2)."
+          runbook: "docs/OPERATIONS.md section 18"
+
+      - alert: DoxlandStorePoolExhausted
+        expr: sum(increase(doxland_store_acquire_failures_total{kind=~"pool|timeout"}[5m])) > 0
+        labels:
+          severity: ticket
+        annotations:
+          summary: "core waited in vain for a database connection"
+          description: "Store calls failed to get a pooled connection in the last 5 minutes; check slow queries, locks and the pool size."
+          runbook: "docs/OPERATIONS.md section 9"
+
+      - alert: DoxlandUncataloguedErrors
+        expr: sum(increase(doxland_core_uncatalogued_errors_total[15m])) > 0
+        labels:
+          severity: ticket
+        annotations:
+          summary: "core answered an error code outside the catalogue"
+          description: "An error code outside SPEC §25.14.5 reached a client; find it in the request log by its trace."
+          runbook: "docs/OPERATIONS.md section 9"
+
+      - alert: DoxlandShutdownOverrun
+        expr: sum(increase(doxland_core_shutdown_overruns_total[30m])) > 0
+        labels:
+          severity: ticket
+        annotations:
+          summary: "a core shutdown cut requests or jobs short"
+          description: "core did not drain within its 20 s shutdown budget during a deploy or restart."
+          runbook: "docs/OPERATIONS.md section 11"
+
+      - alert: DoxlandPageAccountingDegraded
+        expr: (sum(rate(doxland_core_page_memo_fallback_total[15m])) + sum(rate(doxland_core_page_views_unkeyed_total[15m]))) / sum(rate(doxland_core_page_views_total[15m])) > 0.05
+        for: 15m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "page-view rate accounting fell back to memory or to per-call charging"
+          description: "More than 5 % of page views were counted without Valkey or without the key service (SPEC §25.16.1)."
+          runbook: "docs/OPERATIONS.md section 9"
+
+  - name: doxland-latency
+    rules:
+      - alert: DoxlandPagesSlow
+        expr: doxland:web_page_seconds:p95_rate10m > 0.3 and on() sum(rate(doxland_web_page_seconds_count[10m])) > 0.05
+        for: 10m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "the 95th percentile of page renders is above 300 ms"
+          description: "Pages took {{ $value | humanizeDuration }} at p95 over 10 minutes (budget 300 ms, SPEC §25.18)."
+          runbook: "docs/OPERATIONS.md section 9"
+
+      - alert: DoxlandStoreQueriesSlow
+        expr: doxland:store_query_seconds:p99_rate10m > 0.25 and on() sum(rate(doxland_store_query_seconds_count[10m])) > 0.05
+        for: 10m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "the 99th percentile of store queries is above 250 ms"
+          description: "Store queries took {{ $value | humanizeDuration }} at p99 over 10 minutes; check doxland_store_query_seconds by query and PostgreSQL."
+          runbook: "docs/OPERATIONS.md section 9"
+
+      - alert: DoxlandEdgeErrorRate
+        expr: doxland:edge_errors:ratio_rate5m > 0.01 and on() sum(rate(doxland_edge_requests_total[5m])) > 0.1
+        for: 5m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "more than 1 % of requests answer 5xx"
+          description: "{{ $value | humanizePercentage }} of requests failed over 5 minutes; the burn-rate alerts page when it lasts."
+          runbook: "docs/OPERATIONS.md section 9"
+
+  - name: doxland-round10
+    rules:
+      - alert: DoxlandValkeySlow
+        expr: histogram_quantile(0.99, sum by (le) (rate(doxland_core_valkey_seconds_bucket[5m]))) > 0.05 and on() sum(rate(doxland_core_valkey_seconds_count[5m])) > 0.05
+        for: 10m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "core's Valkey commands take more than 50 ms at p99"
+          description: "p99 {{ $value | humanizeDuration }} over 10 minutes; check redis_latency_spike_last (fsync, snapshot, rewrite) and the host's disk (OPERATIONS 27.3)."
+          runbook: "docs/OPERATIONS.md section 27.3"
+
+      - alert: DoxlandValkeyNonceFailures
+        expr: sum(increase(doxland_core_valkey_errors_total{op="nonce"}[15m])) > 0
+        for: 0m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "core refused signed internal requests because Valkey could not record their nonce"
+          description: "{{ $value }} nonce writes failed in 15 minutes; each one is a 503 to web, pay, tgbot or cards (B03)."
+          runbook: "docs/OPERATIONS.md section 27.3"
+
+      - alert: DoxlandValkeyLatencySpike
+        expr: max(changes(redis_latency_spike_last[15m])) > 0
+        for: 0m
+        labels:
+          severity: info
+        annotations:
+          summary: "Valkey recorded a stall of 50 ms or more"
+          description: "LATENCY LATEST names the event (aof-write, fork, expire-cycle); repeated spikes raise DoxlandValkeySlow."
+          runbook: "docs/OPERATIONS.md section 27.3"
+
+      - alert: DoxlandValkeyMemoryWarning
+        expr: max(redis_memory_used_bytes / redis_memory_max_bytes) > 0.7 and max(redis_memory_max_bytes) > 0
+        for: 30m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "Valkey uses {{ $value | humanizePercentage }} of maxmemory"
+          description: "Sessions, limits, caches and event buffers share one noeviction instance (B22); plan a separate cache instance or more memory before 85 %."
+          runbook: "docs/OPERATIONS.md section 27.3"
+
+      - alert: DoxlandEventStreamsNearCap
+        expr: max(doxland_core_event_streams{state="open"}) > 0.8 * 4096
+        for: 5m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "a core process holds more than 80 % of DOXLAND_CORE_EVENT_STREAMS_MAX event streams"
+          description: "{{ $value }} open streams; new streams answer 429 too_many_streams at the cap (OPERATIONS 27.2)."
+          runbook: "docs/OPERATIONS.md section 27.2"
+
+      - alert: DoxlandIdleCommitsHigh
+        expr: sum(rate(pg_stat_database_xact_commit{datname="doxland"}[30m])) > 10 and on() sum(rate(doxland_edge_requests_total[30m])) < 1
+        for: 30m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "PostgreSQL commits more than 10 transactions a second on a quiet site"
+          description: "{{ $value | humanize }} commits/s with under one request a second; background polling is back (B04)."
+          runbook: "docs/OPERATIONS.md section 27.4"
+
+      - alert: DoxlandJobClaimSlow
+        expr: histogram_quantile(0.95, sum by (le) (rate(doxland_core_job_claim_latency_seconds_bucket[10m]))) > 1 and on() sum(rate(doxland_core_job_claim_latency_seconds_count[10m])) > 0.01
+        for: 10m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "jobs wait more than a second between enqueue and claim at p95"
+          description: "p95 {{ $value | humanizeDuration }}; check the LISTEN connection and doxland_core_job_wakeups_total by source (B04)."
+          runbook: "docs/OPERATIONS.md section 27.4"
+
+      - alert: DoxlandApiErrorRate
+        expr: sum(rate(doxland_api_requests_total{status_class="5xx"}[10m])) / sum(rate(doxland_api_requests_total[10m])) > 0.01 and on() sum(rate(doxland_api_requests_total[10m])) > 0.05
+        for: 10m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "more than 1 % of /api/v1 answers are 5xx"
+          description: "{{ $value | humanizePercentage }} of v1 operations failed over 10 minutes; doxland_api_requests_total names the owner and operation."
+          runbook: "docs/OPERATIONS.md section 27.1"

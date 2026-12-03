@@ -1,0 +1,9 @@
+Budget for the weekend trip
+
+item     planned   spent   left
+train    60        54      6
+hostel   80        80      0
+food     50        61      -11
+museum   20        12      8
+
+Food went over, as always. Next time we cook one evening.

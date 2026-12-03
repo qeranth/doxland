@@ -1,0 +1,6 @@
+2026-10-27 01:00:52.127 UTC [13130] ERROR:  duplicate key value violates unique constraint "bookings_plot_day_key"
+2026-10-27 01:02:22.543 UTC [17142] DETAIL:  Key (plot_id, day)=(14, 2026-10-30) already exists.
+2026-10-27 01:04:03.425 UTC [25205] LOG:  checkpoint starting: time
+2026-10-27 01:05:18.860 UTC [5206] STATEMENT:  INSERT INTO bookings (plot_id, day) VALUES ($1, $2)
+2026-10-27 01:05:59.539 UTC [27069] FATAL:  terminating connection due to administrator command
+2026-10-27 01:07:07.125 UTC [23909] WARNING:  there is no transaction in progress

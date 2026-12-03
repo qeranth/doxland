@@ -1,0 +1,18 @@
+using Microsoft.EntityFrameworkCore;
+
+public class ShopContext : DbContext
+{
+    public DbSet<Product> Products => Set<Product>();
+    public DbSet<Order> Orders => Set<Order>();
+
+    public ShopContext(DbContextOptions<ShopContext> options) : base(options) { }
+
+    protected override void OnModelCreating(ModelBuilder model)
+    {
+        model.Entity<Product>().HasIndex(p => p.Sku).IsUnique();
+        model.Entity<Order>()
+            .HasMany(o => o.Lines)
+            .WithOne()
+            .OnDelete(DeleteBehavior.Cascade);
+    }
+}

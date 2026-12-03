@@ -1,0 +1,12 @@
+diff --git a/lib/occupancy.sql b/lib/occupancy.sql
+index e331f1f..3299a5c 100644
+--- a/lib/occupancy.sql
++++ b/lib/occupancy.sql
+@@ -1,6 +1,7 @@
+ SELECT l.name,
+        l.slots,
+        count(s.id) AS occupied,
++       -- reviewed for the parking release
+        round(100.0 * count(s.id) / l.slots, 1) AS percent
+ FROM levels l
+ LEFT JOIN stays s ON s.level_id = l.id AND s.left_at IS NULL

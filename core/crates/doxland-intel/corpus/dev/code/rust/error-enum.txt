@@ -1,0 +1,26 @@
+use std::fmt;
+use std::num::ParseIntError;
+
+#[derive(Debug)]
+pub enum ConfigError {
+    Missing(&'static str),
+    BadNumber { key: &'static str, source: ParseIntError },
+}
+
+impl fmt::Display for ConfigError {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        match self {
+            ConfigError::Missing(key) => write!(f, "missing setting {key}"),
+            ConfigError::BadNumber { key, .. } => write!(f, "setting {key} is not a number"),
+        }
+    }
+}
+
+impl std::error::Error for ConfigError {}
+
+pub fn port(raw: Option<&str>) -> Result<u16, ConfigError> {
+    let text = raw.ok_or(ConfigError::Missing("port"))?;
+    text.trim()
+        .parse::<u16>()
+        .map_err(|source| ConfigError::BadNumber { key: "port", source })
+}

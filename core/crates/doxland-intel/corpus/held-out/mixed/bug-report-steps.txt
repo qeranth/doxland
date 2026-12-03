@@ -1,0 +1,17 @@
+Steps to reproduce: open the calendar, pick any month with more than
+thirty bookings and press export. The browser downloads a file, but
+it only contains the first page of bookings.
+
+I looked at the code and I think the export only uses the bookings
+that are currently rendered:
+
+```js
+exportButton.addEventListener('click', () => {
+  const rows = [...document.querySelectorAll('.booking-row')];
+  const csv = rows.map((r) => r.dataset.csv).join('\n');
+  download('bookings.csv', csv);
+});
+```
+
+Expected: all bookings of the month. Actual: only the visible page.
+Happens in every browser I tried.

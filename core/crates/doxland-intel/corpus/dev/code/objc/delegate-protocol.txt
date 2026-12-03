@@ -1,0 +1,10 @@
+@protocol DownloaderDelegate <NSObject>
+- (void)downloader:(id)downloader didFinishWithData:(NSData *)data;
+@optional
+- (void)downloader:(id)downloader didFailWithError:(NSError *)error;
+@end
+
+@interface Downloader : NSObject
+@property (nonatomic, weak) id<DownloaderDelegate> delegate;
+- (void)startWithURL:(NSURL *)url;
+@end

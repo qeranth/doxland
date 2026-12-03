@@ -1,0 +1,10 @@
+(ns app.routes
+  (:require [compojure.core :refer [defroutes GET POST]]
+            [compojure.route :as route]
+            [ring.util.response :refer [response not-found]]))
+
+(defroutes app-routes
+  (GET "/" [] (response "hello"))
+  (GET "/items/:id" [id] (response {:id id}))
+  (POST "/items" {body :body} (response {:created body}))
+  (route/not-found (not-found "no such page")))

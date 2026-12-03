@@ -1,0 +1,27 @@
+local Events = {}
+Events.__index = Events
+
+function Events.new()
+  return setmetatable({ handlers = {} }, Events)
+end
+
+function Events:on(name, fn)
+  self.handlers[name] = self.handlers[name] or {}
+  table.insert(self.handlers[name], fn)
+  return function()
+    for i, h in ipairs(self.handlers[name]) do
+      if h == fn then
+        table.remove(self.handlers[name], i)
+        break
+      end
+    end
+  end
+end
+
+function Events:emit(name, ...)
+  for _, fn in ipairs(self.handlers[name] or {}) do
+    fn(...)
+  end
+end
+
+return Events

@@ -1,0 +1,5 @@
+BEGIN;
+DELETE FROM sessions WHERE expires_at < now();
+DELETE FROM audit WHERE created_at < now() - interval '1 year';
+COMMIT;
+VACUUM ANALYZE sessions;

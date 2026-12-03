@@ -1,0 +1,165 @@
+[
+    "div",
+    {
+        "class": "doc",
+        "data-kind": "data",
+        "data-user-content": "",
+        "data-view": "auto",
+        "dir": "ltr",
+        "id": "doc"
+    },
+    [
+        "figure",
+        {
+            "class": "b-data",
+            "data-format": "csv"
+        },
+        [
+            "figcaption",
+            {
+                "class": "b-head"
+            },
+            [
+                "span",
+                {
+                    "class": "b-label"
+                },
+                "CSV"
+            ],
+            [
+                "span",
+                {
+                    "class": "b-meta"
+                },
+                " · 5 rows · 3 columns · delimiter comma"
+            ],
+            " ",
+            [
+                "button",
+                {
+                    "class": "linkish b-copy",
+                    "data-copy-lines": "1-6",
+                    "hidden": "",
+                    "type": "button"
+                },
+                "[ copy ]"
+            ]
+        ],
+        [
+            "div",
+            {
+                "class": "b-table"
+            },
+            [
+                "table",
+                {
+                    "class": "data-preview sticky"
+                },
+                [
+                    "thead",
+                    {},
+                    [
+                        "tr",
+                        {},
+                        [
+                            "th",
+                            {
+                                "scope": "col"
+                            },
+                            "city"
+                        ],
+                        [
+                            "th",
+                            {
+                                "scope": "col"
+                            },
+                            "visits"
+                        ],
+                        [
+                            "th",
+                            {
+                                "scope": "col"
+                            },
+                            "note"
+                        ]
+                    ]
+                ],
+                [
+                    "tbody",
+                    {},
+                    [
+                        "tr",
+                        {},
+                        [
+                            "td",
+                            {},
+                            "town 1"
+                        ],
+                        [
+                            "td",
+                            {},
+                            "10"
+                        ],
+                        [
+                            "td",
+                            {},
+                            "quoted, cell"
+                        ]
+                    ],
+                    [
+                        "tr",
+                        {},
+                        [
+                            "td",
+                            {},
+                            "town 2"
+                        ],
+                        [
+                            "td",
+                            {},
+                            "20"
+                        ],
+                        [
+                            "td",
+                            {},
+                            "quoted, cell"
+                        ]
+                    ],
+                    [
+                        "tr",
+                        {},
+                        [
+                            "td",
+                            {},
+                            "town 3"
+                        ],
+                        [
+                            "td",
+                            {},
+                            "30"
+                        ],
+                        [
+                            "td",
+                            {},
+                            "quoted, cell"
+                        ]
+                    ]
+                ]
+            ]
+        ],
+        [
+            "p",
+            {
+                "class": "b-more meta"
+            },
+            "showing 3 of 5 rows · ",
+            [
+                "a",
+                {
+                    "href": "/p/Fixture00001/as/code"
+                },
+                "[ show as code ]"
+            ]
+        ]
+    ]
+]

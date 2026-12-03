@@ -1,0 +1,20 @@
+class Garden
+  attr_reader :beds
+
+  def initialize
+    @beds = Hash.new { |hash, key| hash[key] = [] }
+  end
+
+  def plant(bed, crop)
+    @beds[bed] << crop
+    self
+  end
+
+  def report
+    @beds.each do |bed, crops|
+      puts "#{bed}: #{crops.join(', ')}"
+    end
+  end
+end
+
+Garden.new.plant(:north, 'kale').plant(:north, 'leek').report

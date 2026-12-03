@@ -1,0 +1,8 @@
+--- a/plant.txt
++++ b/plant.txt
+@@ -1,5 +1,5 @@
+ tomatoes in bed one
+-beans in bed two
++peas in bed two
+ courgettes in bed three
+ herbs by the gate

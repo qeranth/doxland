@@ -1,0 +1,19 @@
+# Shift handover
+
+At the end of every shift, the leaving staff member writes a short handover in the log book.
+
+## Always mention
+
+1. Faults with barriers, machines or lifts
+2. Cars that stayed longer than 24 hours
+3. Anything the police or city asked about
+
+## Example
+
+```
+22:00 handover
+barrier B slow again, reset twice
+white van on level 2 since Tuesday
+```
+
+Keep it short. The **next** shift needs facts, not stories.

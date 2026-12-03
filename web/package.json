@@ -1,0 +1,25 @@
+{
+    "name": "doxland-web-client",
+    "private": true,
+    "type": "module",
+    "engines": {
+        "node": ">=22.12.0"
+    },
+    "scripts": {
+        "wasm": "node resources/ts/build/wasm.mjs",
+        "build": "npm run wasm && vite build",
+        "lint": "oxlint -c resources/ts/oxlint.json --deny-warnings resources/ts vite.config.ts",
+        "typecheck": "npm run wasm && tsc -p tsconfig.json && tsc -p tsconfig.worker.json && npm run lint",
+        "test": "npm run wasm && vitest run",
+        "reproduce": "node resources/ts/build/reproduce.mjs",
+        "check": "npm run wasm && tsc -p tsconfig.json && tsc -p tsconfig.worker.json && npm run lint && vitest run && vite build"
+    },
+    "devDependencies": {
+        "happy-dom": "21.0.4",
+        "laravel-vite-plugin": "3.2.0",
+        "oxlint": "1.89.0",
+        "typescript": "7.0.2",
+        "vite": "8.3.5",
+        "vitest": "5.0.5"
+    }
+}

@@ -1,0 +1,23 @@
+SocksPort 0
+ControlSocket 0
+CookieAuthentication 0
+Sandbox 1
+NoExec 1
+AvoidDiskWrites 1
+KeepBindCapabilities 0
+HiddenServiceDir /var/lib/tor-instances/doxland/onion
+HiddenServicePort 80 127.0.0.1:21082
+HiddenServiceExportCircuitID haproxy
+HiddenServiceMaxStreams 16
+HiddenServiceMaxStreamsCloseCircuit 1
+HiddenServiceEnableIntroDoSDefense 1
+HiddenServiceEnableIntroDoSRatePerSec 25
+HiddenServiceEnableIntroDoSBurstPerSec 200
+HiddenServicePoWDefensesEnabled 1
+HiddenServicePoWQueueRate 25
+HiddenServicePoWQueueBurst 250
+CompiledProofOfWorkHash 0
+HiddenServiceSingleHopMode 0
+HiddenServiceNonAnonymousMode 0
+MetricsPort 127.0.0.1:21084
+MetricsPortPolicy accept 127.0.0.1

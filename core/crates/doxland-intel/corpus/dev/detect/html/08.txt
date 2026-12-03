@@ -1,0 +1,5 @@
+<div class="gallery">
+  <img src="/a.jpg" alt="first">
+  <img src="/b.jpg" alt="second">
+  <span class="caption">Two pictures</span><br>
+</div>

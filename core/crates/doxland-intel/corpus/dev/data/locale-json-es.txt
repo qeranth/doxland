@@ -1,0 +1,13 @@
+{
+  "title": "compras para el cumpleaños",
+  "items": [
+    "patatas fritas, aceitunas y frutos secos",
+    "pan, embutido y queso para los bocadillos",
+    "una tarta grande de chocolate",
+    "velas con forma de número",
+    "refrescos, agua y mucho hielo",
+    "servilletas, vasos y platos de cartón",
+    "globos de colores"
+  ],
+  "done": []
+}

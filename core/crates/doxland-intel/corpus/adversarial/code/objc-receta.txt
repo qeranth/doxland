@@ -1,0 +1,39 @@
+#import <Foundation/Foundation.h>
+
+// Representa una receta con sus ingredientes
+@interface Receta : NSObject
+@property (nonatomic, copy) NSString *nombre;
+@property (nonatomic, strong) NSMutableArray<NSString *> *ingredientes;
+- (instancetype)initConNombre:(NSString *)nombre;
+- (void)agregarIngrediente:(NSString *)ingrediente;
+@end
+
+@implementation Receta
+
+- (instancetype)initConNombre:(NSString *)nombre {
+    self = [super init];
+    if (self) {
+        _nombre = [nombre copy];
+        _ingredientes = [NSMutableArray array];
+    }
+    return self;
+}
+
+- (void)agregarIngrediente:(NSString *)ingrediente {
+    // evitamos duplicados
+    if (![self.ingredientes containsObject:ingrediente]) {
+        [self.ingredientes addObject:ingrediente];
+    }
+}
+
+@end
+
+int main(int argc, const char *argv[]) {
+    @autoreleasepool {
+        Receta *tortilla = [[Receta alloc] initConNombre:@"Tortilla"];
+        [tortilla agregarIngrediente:@"huevos"];
+        [tortilla agregarIngrediente:@"patatas"];
+        NSLog(@"%@: %@", tortilla.nombre, [tortilla.ingredientes componentsJoinedByString:@", "]);
+    }
+    return 0;
+}

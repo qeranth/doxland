@@ -1,0 +1,13 @@
+# Parking FAQ
+
+### What if I lose my ticket?
+
+Pay the day maximum at the machine, or show a receipt from a shop in the centre for a **reduced** fee.
+
+### Can I charge my car?
+
+Yes, on level 1. Chargers are listed as busy or free on [the status page](https://example.org/parking/status).
+
+### Is there a height limit?
+
+Two metres. Vans *taller* than that must use the surface car park.

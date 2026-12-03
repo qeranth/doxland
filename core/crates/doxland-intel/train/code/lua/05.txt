@@ -1,0 +1,13 @@
+local config = {
+  host = "127.0.0.1",
+  port = 6379,
+  retries = 3,
+}
+
+for attempt = 1, config.retries do
+  local ok, err = pcall(connect, config.host, config.port)
+  if ok then
+    break
+  end
+  print("attempt " .. attempt .. " failed: " .. tostring(err))
+end

@@ -1,0 +1,28 @@
+class Recipe
+  Ingredient = Struct.new(:name, :amount, :unit)
+
+  attr_reader :name, :servings, :ingredients
+
+  def initialize(name, servings)
+    @name = name
+    @servings = servings
+    @ingredients = []
+  end
+
+  def add(name, amount, unit)
+    @ingredients << Ingredient.new(name, amount, unit)
+    self
+  end
+
+  def scale_to(people)
+    factor = people.to_f / servings
+    scaled = Recipe.new(name, people)
+    ingredients.each { |i| scaled.add(i.name, (i.amount * factor).round(1), i.unit) }
+    scaled
+  end
+
+  def to_s
+    lines = ingredients.map { |i| format('%-12s %6.1f %s', i.name, i.amount, i.unit) }
+    (["#{name} for #{servings}"] + lines).join("\n")
+  end
+end

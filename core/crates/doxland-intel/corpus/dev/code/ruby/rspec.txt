@@ -1,0 +1,16 @@
+require_relative 'parking'
+
+RSpec.describe ParkingGarage do
+  subject(:garage) { described_class.new(levels: 1, slots_per_level: 1) }
+
+  it 'refuses cars when full' do
+    expect(garage.enter('AB')).to be true
+    expect(garage.enter('CD')).to be false
+  end
+
+  it 'charges nothing for short stays' do
+    start = Time.now
+    garage.enter('AB', at: start)
+    expect(garage.leave('AB', at: start + 600)).to eq 0
+  end
+end

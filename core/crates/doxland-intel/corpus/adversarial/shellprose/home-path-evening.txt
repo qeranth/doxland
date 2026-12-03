@@ -1,0 +1,1 @@
+Spent the whole evening on it. $HOME was set to the wrong folder, so every tool wrote its config somewhere weird; then $PATH had the old Python first, which is why pip kept installing into 3.8. Fixed both in .bashrc, opened a new terminal, and suddenly everything worked. Two hours for two lines.

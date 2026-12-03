@@ -1,0 +1,16 @@
+Notes from setting up the new backup disk on the NAS. Took longer than
+expected because the disk came formatted as exFAT and the old tutorial
+assumed ext4.
+
+This is what finally worked, run as root:
+
+```sh
+mkfs.ext4 -L backup /dev/sdb1
+mkdir -p /mnt/backup
+echo 'LABEL=backup /mnt/backup ext4 defaults,noatime 0 2' >> /etc/fstab
+mount -a
+df -h /mnt/backup
+```
+
+After that the nightly job picked it up without any change. Remember to
+check the SMART values in a month, the disk was cheap.

@@ -1,0 +1,15 @@
+Mình đang làm dự án bãi đỗ xe và phần này chạy rất lạ. Không báo
+lỗi gì, nhưng các con số không khớp với bảng tính.
+
+```scala
+package parking
+
+import scala.concurrent.duration._
+
+enum Vehicle(val hourly: BigDecimal):
+  case Car extends Vehicle(2.5)
+  case Motorbike extends Vehicle(1.0)
+  case Van extends Vehicle(4.0)
+```
+
+Có ai biết mình bỏ sót chỗ nào không? Cần thì mình gửi thêm mã.

@@ -1,0 +1,7 @@
+# Why plain text
+
+Plain text lasts. It opens in *any* editor and survives every format war.
+
+## The trade-off
+
+You give up layout, but you gain **portability**. Read more on [the wiki](https://example.org/wiki).

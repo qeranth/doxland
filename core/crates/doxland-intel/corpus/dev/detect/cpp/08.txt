@@ -1,0 +1,16 @@
+#include <mutex>
+
+class Account {
+public:
+    void deposit(long amount) {
+        std::lock_guard<std::mutex> guard(mutex_);
+        balance_ += amount;
+    }
+    long balance() const {
+        std::lock_guard<std::mutex> guard(mutex_);
+        return balance_;
+    }
+private:
+    mutable std::mutex mutex_;
+    long balance_ = 0;
+};

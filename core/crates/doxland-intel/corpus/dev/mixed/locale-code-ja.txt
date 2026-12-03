@@ -1,0 +1,11 @@
+駐車場のプロジェクトを作っているのですが、この部分の動きがおかしいです。エラーは出ないのに、表示される数字が表計算の結果と合いません。
+
+```js
+const API = 'https://example.org/api/weather';
+
+async function loadForecast(city) {
+  const res = await fetch(`${API}?city=${encodeURIComponent(city)}`);
+  if (!res.ok) {
+```
+
+何を見落としているのか、わかる方はいますか。必要なら残りのコードも共有します。

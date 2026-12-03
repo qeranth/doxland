@@ -1,0 +1,93 @@
+{
+  "_i18n-fixture.js": {
+    "file": "assets/i18n-fixture.js",
+    "integrity": "sha384-wLPYtG5qipWaWPUVYhx0zv+BWhXm1JPk/stABfNXP2abijHoGCzxF2ZySlFCcGfh",
+    "name": "i18n"
+  },
+  "resources/css/doxland.css": {
+    "file": "assets/doxland-fixture.css",
+    "integrity": "sha384-IjXsKdYMmUbAIbeLLGCK7mNbi6gHMfQt3ZyzRfGb6f98RiTafoY4+Jjq0+Pcn5W+",
+    "isEntry": true,
+    "name": "doxland",
+    "src": "resources/css/doxland.css"
+  },
+  "resources/css/embed.css": {
+    "file": "assets/embed-fixture.css",
+    "integrity": "sha384-DqCDtDT8gbnEKKpX6K01DY1MXFlQlk/VlSAKPQbBmWPe4UaFvpAGP58iRykaVfWS",
+    "isEntry": true,
+    "name": "embed",
+    "src": "resources/css/embed.css"
+  },
+  "resources/fonts/doxland-mono-latin-400.woff2": {
+    "file": "assets/doxland-mono-latin-400-fixture.woff2",
+    "integrity": "sha384-LHJByLj58NZ7GgqnNA//vPw71ELvONHHpcLElZXiiUGKxnt6/nQJu1gD7sHW7B8B",
+    "src": "resources/fonts/doxland-mono-latin-400.woff2"
+  },
+  "resources/ts/entries/admin.ts": {
+    "file": "assets/admin-fixture.js",
+    "imports": [
+      "_i18n-fixture.js"
+    ],
+    "integrity": "sha384-9RoAcfUoYxq4f1+RyES4qUzRAvlHzUhS3b1g4OYHfUGEK+Ye+YPJzzQYfrFFyirR",
+    "isEntry": true,
+    "name": "admin",
+    "src": "resources/ts/entries/admin.ts"
+  },
+  "resources/ts/entries/common.ts": {
+    "file": "assets/common-fixture.js",
+    "imports": [
+      "_i18n-fixture.js"
+    ],
+    "integrity": "sha384-9TTZKPsgLfkcXnLFRX70QGvUMuXmg7evNMalF3kDHccu/+ta3YOUfwrkCtAy2l22",
+    "isEntry": true,
+    "name": "common",
+    "src": "resources/ts/entries/common.ts"
+  },
+  "resources/ts/pages/account.ts": {
+    "file": "assets/account-fixture.js",
+    "imports": [
+      "_i18n-fixture.js"
+    ],
+    "integrity": "sha384-jerKQfrjtqh1lx/n4Sgnuw2fa9lP8//xwvLgvt+XqLnmm4ZtjewpwcT7REtVNVN3",
+    "isEntry": true,
+    "name": "account",
+    "src": "resources/ts/pages/account.ts"
+  },
+  "resources/ts/pages/paste-new.ts": {
+    "file": "assets/paste-new-fixture.js",
+    "imports": [
+      "_i18n-fixture.js"
+    ],
+    "integrity": "sha384-nzHvXhQn+JPfJemKuHdSNh7ni1o6yAbf0JiTVBYPqigbrtgIZK5nmqNCssaie1L4",
+    "isEntry": true,
+    "name": "paste-new",
+    "src": "resources/ts/pages/paste-new.ts"
+  },
+  "resources/ts/pages/paste-view.ts": {
+    "file": "assets/paste-view-fixture.js",
+    "imports": [
+      "_i18n-fixture.js"
+    ],
+    "integrity": "sha384-3ibjfwsQeZHEKfNPQL/m3lgWpajsP0x8VrW9gh2aLXKlm8URla7b0Nk39IM7aILF",
+    "isEntry": true,
+    "name": "paste-view",
+    "src": "resources/ts/pages/paste-view.ts"
+  },
+  "resources/ts/pages/verify.ts": {
+    "file": "assets/verify-fixture.js",
+    "imports": [
+      "_i18n-fixture.js"
+    ],
+    "integrity": "sha384-VVHRFIYd+NpoWQ9a0GXpC+lfSxW8M7yL4JLdPeAO1jJ6y9FDwddl6y1OIiDRxfev",
+    "isEntry": true,
+    "name": "verify",
+    "src": "resources/ts/pages/verify.ts"
+  },
+  "resources/ts/workers/pow.worker.ts": {
+    "file": "assets/pow.worker-fixture.js",
+    "integrity": "sha384-D3C4D6GfGej9tXtfcFVirShb/b6BxFXD6hoQZ4WV0HgZM7z5pgfZv1ixuIAHQ2kT",
+    "isEntry": true,
+    "name": "pow.worker",
+    "src": "resources/ts/workers/pow.worker.ts"
+  }
+}

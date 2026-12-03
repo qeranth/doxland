@@ -1,0 +1,1 @@
+Confession: after eleven years I still exit vim by typing :wq and hoping. Yesterday I learned that ZZ does the same thing, that :x only writes when something changed, and that :q! is what you want when you have made a mess. My whole team laughed, then admitted they didn't know about :x either.

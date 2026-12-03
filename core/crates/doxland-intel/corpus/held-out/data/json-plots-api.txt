@@ -1,0 +1,21 @@
+{
+  "plots": [
+    {
+      "id": 14,
+      "size_m2": 25,
+      "free": false,
+      "beds": [
+        "tomato",
+        "bean"
+      ]
+    },
+    {
+      "id": 15,
+      "size_m2": 18,
+      "free": true,
+      "beds": []
+    }
+  ],
+  "page": 1,
+  "next": null
+}

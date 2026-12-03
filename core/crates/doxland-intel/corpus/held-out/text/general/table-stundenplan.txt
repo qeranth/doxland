@@ -1,0 +1,11 @@
+Stundenplan der Klasse 7b, erstes Halbjahr
+
+Zeit   Montag   Dienstag    Mittwoch
+-----  -------  ----------  --------
+08:00  Deutsch  Mathe       Englisch
+08:50  Mathe    Biologie    Deutsch
+09:55  Sport    Englisch    Kunst
+10:45  Sport    Geschichte  Kunst
+11:50  Musik    Deutsch     Physik
+
+Der Sportunterricht findet bis zu den Herbstferien auf dem Platz hinter der Turnhalle statt.

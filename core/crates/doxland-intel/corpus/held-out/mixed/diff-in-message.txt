@@ -1,0 +1,17 @@
+Hi, I found the reason why Sunday bookings showed up a day late. It
+is a single comparison in the calendar helper. Here is the change I
+tested locally:
+
+--- a/src/calendar.js
++++ b/src/calendar.js
+@@ -12,7 +12,7 @@ export function weekStart(d) {
+   const day = d.getDay();
+-  const diff = day <= 0 ? 6 : day - 1;
++  const diff = day === 0 ? 6 : day - 1;
+   const start = new Date(d);
+   start.setDate(d.getDate() - diff);
+   return start;
+
+Both comparisons look equivalent at first glance, but the old one
+also matched an invalid date where getDay returns NaN. I can open a
+pull request if you agree with the change.

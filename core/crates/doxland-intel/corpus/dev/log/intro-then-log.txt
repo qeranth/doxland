@@ -1,0 +1,22 @@
+this is what the kiosk printed before it froze:
+
+2026/11/02 18:00:10.913  ERROR  http.log.access  dial tcp 127.0.0.1:9000: connection refused
+2026/11/02 18:00:20.013  INFO  http.log.access  dial tcp 127.0.0.1:9000: connection refused
+2026/11/02 18:00:23.992  ERROR  http.handlers.reverse_proxy  certificate obtained successfully
+2026/11/02 18:00:25.824  INFO  http.log.access  certificate obtained successfully
+2026/11/02 18:00:28.336  WARN  http.log.access  upstream unhealthy
+2026/11/02 18:00:38.037  INFO  tls.obtain  upstream unhealthy
+2026/11/02 18:00:41.165  ERROR  tls.obtain  dial tcp 127.0.0.1:9000: connection refused
+2026/11/02 18:00:43.686  INFO  tls.obtain  certificate obtained successfully
+2026/11/02 18:00:52.252  ERROR  http.handlers.reverse_proxy  handled request
+2026/11/02 18:01:03.494  ERROR  tls.obtain  handled request
+2026/11/02 18:01:09.237  INFO  http.log.access  dial tcp 127.0.0.1:9000: connection refused
+2026/11/02 18:01:15.401  ERROR  tls.obtain  upstream unhealthy
+2026/11/02 18:01:18.429  WARN  http.handlers.reverse_proxy  dial tcp 127.0.0.1:9000: connection refused
+2026/11/02 18:01:20.563  INFO  tls.obtain  certificate obtained successfully
+2026/11/02 18:01:32.577  ERROR  http.handlers.reverse_proxy  handled request
+2026/11/02 18:01:39.417  WARN  http.log.access  handled request
+2026/11/02 18:01:47.018  INFO  http.log.access  dial tcp 127.0.0.1:9000: connection refused
+2026/11/02 18:01:51.016  WARN  http.log.access  upstream unhealthy
+2026/11/02 18:02:03.555  INFO  http.log.access  handled request
+2026/11/02 18:02:05.106  WARN  http.handlers.reverse_proxy  upstream unhealthy

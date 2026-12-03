@@ -1,0 +1,12 @@
+local frame = CreateFrame("Frame")
+frame:RegisterEvent("PLAYER_LOGIN")
+frame:RegisterEvent("PLAYER_LEVEL_UP")
+
+frame:SetScript("OnEvent", function(self, event, ...)
+  if event == "PLAYER_LOGIN" then
+    print("welcome back")
+  elseif event == "PLAYER_LEVEL_UP" then
+    local level = ...
+    print(string.format("reached level %d", level))
+  end
+end)

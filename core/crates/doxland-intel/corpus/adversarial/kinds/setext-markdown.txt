@@ -1,0 +1,17 @@
+Meeting notes
+=============
+
+Decisions
+---------
+
+- move the stand-up to **9:30**
+- keep Fridays free of meetings
+- review the backlog every *second* Monday
+- try the new board for one month
+- write down every decision in this file
+
+Open questions
+--------------
+
+- who owns the release checklist?
+- do we still need the weekly report?

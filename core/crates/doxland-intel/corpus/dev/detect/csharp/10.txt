@@ -1,0 +1,13 @@
+try
+{
+    var text = File.ReadAllText(path);
+    Console.WriteLine(text.Length);
+}
+catch (FileNotFoundException ex)
+{
+    Console.Error.WriteLine($"missing: {ex.FileName}");
+}
+finally
+{
+    Console.WriteLine("done");
+}

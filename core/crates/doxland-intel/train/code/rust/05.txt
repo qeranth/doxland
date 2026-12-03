@@ -1,0 +1,16 @@
+mod tests {
+    use super::*;
+
+    #[test]
+    fn parses_numbers() {
+        let parsed: Result<Vec<u32>, _> = "1,2,3".split(',').map(str::parse).collect();
+        assert_eq!(parsed.unwrap(), vec![1, 2, 3]);
+    }
+}
+
+pub fn largest<T: PartialOrd + Copy>(items: &[T]) -> Option<T> {
+    items.iter().copied().fold(None, |best, x| match best {
+        Some(b) if b >= x => Some(b),
+        _ => Some(x),
+    })
+}

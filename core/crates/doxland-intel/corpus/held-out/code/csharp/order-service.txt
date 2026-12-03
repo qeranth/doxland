@@ -1,0 +1,27 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+
+namespace Shop.Orders
+{
+    public sealed class OrderService
+    {
+        private readonly IOrderRepository _repository;
+
+        public OrderService(IOrderRepository repository)
+        {
+            _repository = repository ?? throw new ArgumentNullException(nameof(repository));
+        }
+
+        public decimal TotalFor(Guid customerId)
+        {
+            return _repository
+                .ForCustomer(customerId)
+                .Where(o => o.Status != OrderStatus.Cancelled)
+                .Sum(o => o.Lines.Sum(l => l.Quantity * l.UnitPrice));
+        }
+
+        public IReadOnlyList<Order> Pending() =>
+            _repository.All().Where(o => o.Status == OrderStatus.Pending).ToList();
+    }
+}

@@ -1,0 +1,9 @@
+from the gate it looks like this:
+
+ gate
+  ||
+  ||======+==========+
+  ||      |          |
+  ||    [beds]    [shed]
+  ||      |          |
+  ++======+==========+

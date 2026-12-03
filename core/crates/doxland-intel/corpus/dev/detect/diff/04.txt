@@ -1,0 +1,9 @@
+--- config.yaml.orig
++++ config.yaml
+@@ -3,6 +3,7 @@ server:
+   port: 8080
+-  workers: 2
++  workers: 4
++  timeout: 30
+ database:
+   host: localhost

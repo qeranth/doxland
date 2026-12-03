@@ -1,0 +1,5 @@
+m <- matrix(1:6, nrow = 2)
+t(m)
+dim(m)
+apply(m, 1, sum)
+m %*% t(m)

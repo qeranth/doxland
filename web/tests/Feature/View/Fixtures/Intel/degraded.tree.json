@@ -1,0 +1,95 @@
+[
+    "div",
+    {
+        "class": "doc",
+        "data-kind": "text",
+        "data-user-content": "",
+        "data-view": "auto",
+        "dir": "ltr",
+        "id": "doc"
+    },
+    [
+        "p",
+        {
+            "class": "b-p",
+            "dir": "ltr",
+            "lang": "en"
+        },
+        [
+            "span",
+            {
+                "class": "ln-t",
+                "id": "L1"
+            },
+            "line 1 of a very long text"
+        ],
+        " ",
+        [
+            "span",
+            {
+                "class": "ln-t",
+                "id": "L2"
+            },
+            "line 2 of a very long text"
+        ],
+        " ",
+        [
+            "span",
+            {
+                "class": "ln-t",
+                "id": "L3"
+            },
+            "line 3 of a very long text"
+        ]
+    ],
+    [
+        "p",
+        {
+            "class": "b-p",
+            "dir": "ltr"
+        },
+        [
+            "span",
+            {
+                "class": "ln-t",
+                "id": "L4"
+            },
+            "line 4 of a very long text"
+        ],
+        [
+            "br",
+            {}
+        ],
+        [
+            "span",
+            {
+                "class": "ln-t",
+                "id": "L5"
+            },
+            "line 5 of a very long text"
+        ],
+        [
+            "br",
+            {}
+        ],
+        [
+            "span",
+            {
+                "class": "ln-t",
+                "id": "L6"
+            }
+        ],
+        [
+            "br",
+            {}
+        ],
+        [
+            "span",
+            {
+                "class": "ln-t",
+                "id": "L7"
+            },
+            "line 7 of a very long text"
+        ]
+    ]
+]

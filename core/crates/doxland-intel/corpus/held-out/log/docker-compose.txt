@@ -1,0 +1,7 @@
+web-1    | 2026-10-28 09:00:01 [notice] 1#1: using the "epoll" event method
+web-1    | 2026-10-28 09:00:01 [notice] 1#1: start worker processes
+db-1     | 2026-10-28 09:00:02 UTC [1] LOG:  database system is ready to accept connections
+app-1    | 2026-10-28 09:00:03 INFO  migrations up to date
+app-1    | 2026-10-28 09:00:03 INFO  listening on 0.0.0.0:8000
+web-1    | 2026-10-28 09:00:09 [error] 29#29: *1 connect() failed (111: Connection refused) while connecting to upstream
+app-1    | 2026-10-28 09:00:10 WARN  slow startup, 7.1 s

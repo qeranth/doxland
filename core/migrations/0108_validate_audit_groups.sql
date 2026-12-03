@@ -1,0 +1,1 @@
+ALTER TABLE mod_audit VALIDATE CONSTRAINT mod_audit_target_type_check;

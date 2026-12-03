@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Garden news</title>
+    <link>https://example.org/</link>
+    <item>
+      <title>New beds</title>
+      <description><![CDATA[Two <b>raised</b> beds]]></description>
+      <pubDate>Mon, 02 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

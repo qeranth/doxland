@@ -1,0 +1,1 @@
+Para liberar espacio en el portátil hice lo siguiente: borré la caché con sudo apt clean, vacié la papelera, y con du -sh * en mi carpeta personal encontré que Descargas ocupaba 40 GB (¡vídeos viejos!). Ahora tengo 120 GB libres. Moraleja: revisad Descargas de vez en cuando.

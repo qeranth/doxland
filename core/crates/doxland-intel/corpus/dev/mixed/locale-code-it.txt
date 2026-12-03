@@ -1,0 +1,16 @@
+Sto lavorando al progetto del parcheggio e questa parte si
+comporta in modo strano. Non dà errori, ma i numeri non
+corrispondono al foglio di calcolo.
+
+```java
+package org.example.parking;
+
+import java.util.ArrayDeque;
+import java.util.Deque;
+import java.util.HashMap;
+import java.util.Map;
+import java.util.Optional;
+```
+
+Qualcuno ha un'idea di cosa mi sfugge? Posso condividere altro
+codice se serve.

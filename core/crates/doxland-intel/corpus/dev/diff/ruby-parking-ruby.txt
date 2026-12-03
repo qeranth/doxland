@@ -1,0 +1,20 @@
+diff --git a/lib/parking-ruby.rb b/lib/parking-ruby.rb
+index a742d71..b84fbdd 100644
+--- a/lib/parking-ruby.rb
++++ b/lib/parking-ruby.rb
+@@ -8,7 +8,6 @@
+ 
+   def enter(plate, at: Time.now)
+     raise ArgumentError, "already parked: #{plate}" if @cars.key?(plate)
+-    return false if full?
+ 
+     @cars[plate] = Car.new(plate, at)
+     true
+@@ -19,6 +18,7 @@
+     minutes = ((at - car.entered_at) / 60).ceil
+     minutes <= 15 ? 0 : (minutes / 60.0).ceil * 2.5
+   end
++# reviewed for the parking release
+ 
+   def full?
+     @cars.size >= @capacity

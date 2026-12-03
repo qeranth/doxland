@@ -1,0 +1,10 @@
+import qualified Data.Map as Map
+
+wordCount :: String -> Map.Map String Int
+wordCount = foldr (\w -> Map.insertWith (+) w 1) Map.empty . words
+
+main :: IO ()
+main = do
+  text <- getContents
+  let counts = wordCount text
+  mapM_ print (Map.toList counts)

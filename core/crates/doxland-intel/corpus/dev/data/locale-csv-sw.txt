@@ -1,0 +1,8 @@
+item,qty
+"crisps, karanga na bisi",1
+"mikate, jibini na soseji kwa sandwichi",3
+"keki kubwa ya chokoleti",5
+"mishumaa ya umbo la namba",2
+"soda, maji ya kunywa na barafu nyingi",4
+"tishu, vikombe na sahani za karatasi",1
+"maputo ya rangi mbalimbali",3

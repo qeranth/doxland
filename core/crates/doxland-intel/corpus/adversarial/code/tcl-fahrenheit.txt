@@ -1,0 +1,19 @@
+# Converte una lista di temperature da Celsius a Fahrenheit
+proc celsius_a_fahrenheit {c} {
+    return [expr {$c * 9.0 / 5.0 + 32}]
+}
+
+set misure {12.5 18.0 21.3 25.8 30.1}
+set risultati {}
+
+foreach c $misure {
+    set f [celsius_a_fahrenheit $c]
+    lappend risultati [format "%.1f" $f]
+    # avviso se fa troppo caldo
+    if {$c > 28} {
+        puts "Attenzione: $c gradi sono tanti!"
+    }
+}
+
+puts "Fahrenheit: [join $risultati {, }]"
+puts "Numero di misure: [llength $misure]"

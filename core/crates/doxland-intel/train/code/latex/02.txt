@@ -1,0 +1,13 @@
+\begin{table}[h]
+  \centering
+  \begin{tabular}{l r r}
+    \hline
+    Plant & Days & Height \\
+    \hline
+    Bean & 50 & 120 \\
+    Pea & 60 & 90 \\
+    \hline
+  \end{tabular}
+  \caption{Growth over one season}
+  \label{tab:growth}
+\end{table}

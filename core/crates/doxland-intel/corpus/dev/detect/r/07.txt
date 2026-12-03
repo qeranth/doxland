@@ -1,0 +1,5 @@
+person <- list(name = "ada", langs = c("R", "C"))
+print(person$name)
+lengths <- lapply(person, length)
+str(lengths)
+names(person)

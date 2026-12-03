@@ -1,0 +1,11 @@
+days = 1:30;
+temps = 12 + 6*sin(days/5) + randn(1, 30);
+
+figure;
+plot(days, temps, 'o-', 'LineWidth', 1.5);
+hold on;
+yline(mean(temps), '--r', 'mean');
+xlabel('day of month');
+ylabel('temperature (C)');
+title('Daily temperatures');
+grid on;

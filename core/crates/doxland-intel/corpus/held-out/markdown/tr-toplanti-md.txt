@@ -1,0 +1,13 @@
+## Gönüllüler toplantısı
+
+Toplantıya **on iki** kişi katıldı.
+
+### Kararlar
+
+- [x] Yeni el arabası alınacak
+- [x] Kompost kutuları kapının yanına taşınacak
+- [ ] Çit tamiri için belediyeye yazılacak
+
+> Kış boyunca su vanasının anahtarını kim tutacak?
+
+Bir sonraki toplantı ayın *ilk cumartesi* günü.

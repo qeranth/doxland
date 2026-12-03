@@ -1,0 +1,12 @@
+The nightly report has become slow, it now takes about four minutes.
+This is the query that seems to take most of the time:
+
+SELECT level_id, date_trunc('hour', entered_at) AS hour, count(*)
+FROM stays
+WHERE entered_at >= now() - interval '30 days'
+GROUP BY level_id, hour
+ORDER BY hour;
+
+There is an index on entered_at, but the plan shows a sequential scan.
+Could the date_trunc in the group by be the problem, or is the table
+just too big now?

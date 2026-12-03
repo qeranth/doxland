@@ -1,0 +1,1 @@
+In the interview they asked me what the difference is between a for loop and a while loop, when I'd use a switch instead of if/else, why null is dangerous, and whether a class should ever return this. I said "it depends" about six times. Apparently that was the right answer.

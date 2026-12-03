@@ -1,0 +1,11 @@
+import scala.concurrent.{Future, ExecutionContext}
+
+class Repository(implicit ec: ExecutionContext) {
+  private var store = Map.empty[Int, String]
+
+  def save(id: Int, value: String): Future[Unit] = Future {
+    store = store.updated(id, value)
+  }
+
+  def find(id: Int): Future[Option[String]] = Future(store.get(id))
+}

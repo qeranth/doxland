@@ -1,0 +1,7 @@
+export PATH="$HOME/.local/bin:$PATH"
+export EDITOR=vim
+alias ll='ls -lah'
+alias gs='git status'
+if [ -f "$HOME/.bash_aliases" ]; then
+  source "$HOME/.bash_aliases"
+fi

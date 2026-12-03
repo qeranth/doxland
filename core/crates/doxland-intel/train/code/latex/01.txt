@@ -1,0 +1,18 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath}
+
+\title{Notes on growth rates}
+\author{Garden club}
+
+\begin{document}
+\maketitle
+
+\section{Introduction}
+Plants grow at different rates depending on light.
+
+\begin{equation}
+  h(t) = h_0 e^{rt}
+\end{equation}
+
+\end{document}

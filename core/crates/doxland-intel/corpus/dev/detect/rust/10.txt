@@ -1,0 +1,11 @@
+use tokio::time::{sleep, Duration};
+
+#[tokio::main]
+async fn main() {
+    let handle = tokio::spawn(async {
+        sleep(Duration::from_millis(100)).await;
+        42
+    });
+    let value = handle.await.unwrap();
+    println!("{value}");
+}

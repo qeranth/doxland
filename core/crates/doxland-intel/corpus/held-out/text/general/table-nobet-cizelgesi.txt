@@ -1,0 +1,10 @@
+Ev arkadaşları için haftalık temizlik çizelgesi
+
+gün        mutfak  banyo   çöp
+---------  ------  ------  -----
+pazartesi  Oda 1   Oda 2   Oda 3
+çarşamba   Oda 2   Oda 3   Oda 1
+cuma       Oda 3   Oda 1   Oda 2
+pazar      herkes  herkes  Oda 1
+
+Nöbetini değiştirmek isteyen kişi bir gün önceden gruba yazsın lütfen.

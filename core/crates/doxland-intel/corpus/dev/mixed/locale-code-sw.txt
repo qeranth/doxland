@@ -1,0 +1,17 @@
+Ninafanya kazi kwenye mradi wa maegesho na sehemu hii inafanya
+kazi kwa njia ya ajabu. Haitoi kosa lolote, lakini namba
+hazilingani na jedwali.
+
+```php
+<?php
+
+declare(strict_types=1);
+
+final class Router
+{
+    /** @var array<string, array<string, callable>> */
+    private array $routes = [];
+```
+
+Kuna mtu anajua ninakosea wapi? Ninaweza kushiriki msimbo zaidi
+ikihitajika.

@@ -1,0 +1,11 @@
+Shopping list
+=============
+
+1. flour
+2. eggs
+3. butter
+
+Notes
+-----
+
+Buy the **unsalted** butter, and check the `best before` date.

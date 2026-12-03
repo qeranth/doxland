@@ -1,0 +1,30 @@
+package main
+
+import (
+	"bufio"
+	"fmt"
+	"os"
+	"strings"
+)
+
+// подсчитатьСлова считает, сколько раз встречается каждое слово.
+// Регистр не учитывается, знаки препинания отбрасываются.
+func подсчитатьСлова(сканер *bufio.Scanner) map[string]int {
+	частоты := make(map[string]int)
+	for сканер.Scan() {
+		for _, слово := range strings.Fields(сканер.Text()) {
+			слово = strings.ToLower(strings.Trim(слово, ".,;:!?\"()"))
+			if слово != "" {
+				частоты[слово]++
+			}
+		}
+	}
+	return частоты
+}
+
+func main() {
+	сканер := bufio.NewScanner(os.Stdin)
+	for слово, n := range подсчитатьСлова(сканер) {
+		fmt.Printf("%-20s %d\n", слово, n)
+	}
+}

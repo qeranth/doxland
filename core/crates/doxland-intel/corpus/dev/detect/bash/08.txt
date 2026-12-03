@@ -1,0 +1,7 @@
+while true; do
+  status=$(curl -s -o /dev/null -w '%{http_code}' "$URL")
+  if [ "$status" -ne 200 ]; then
+    echo "$(date) site down ($status)" >> "$HOME/watch.log"
+  fi
+  sleep 60
+done

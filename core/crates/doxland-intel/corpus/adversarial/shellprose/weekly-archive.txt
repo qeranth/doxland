@@ -1,0 +1,7 @@
+Here's how I make the weekly archive of the shared folder. It runs on Sunday night, but you can run it by hand any time:
+
+cd /srv/shared
+tar -czf /backups/shared-$(date +%F).tar.gz --exclude='*.tmp' .
+find /backups -name 'shared-*.tar.gz' -mtime +56 -delete
+
+The last line keeps eight weeks of archives and removes anything older, so the backup disk never fills up. If you change the folder, change the name in both places.

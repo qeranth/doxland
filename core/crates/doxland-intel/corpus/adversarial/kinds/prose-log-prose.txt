@@ -1,0 +1,9 @@
+The deploy this morning went through, but the health check flapped for a minute. These are the lines from the load balancer around that time:
+
+2026-10-31T09:14:02Z WARN backend web-2 failed health check (timeout)
+2026-10-31T09:14:07Z WARN backend web-2 failed health check (timeout)
+2026-10-31T09:14:12Z INFO backend web-2 marked down
+2026-10-31T09:15:02Z INFO backend web-2 passed health check
+2026-10-31T09:15:02Z INFO backend web-2 marked up
+
+Is a 60 second gap normal while the new version warms up, or should we raise the timeout? I'd rather not hide a real problem by making the check more forgiving.

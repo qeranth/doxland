@@ -1,0 +1,7 @@
+{
+  "export": "sample export",
+  "version": 3,
+  "rows": [
+    {"id": 1, "label": "first", "active": true},
+    {"id": 2, "label": "second", "active": false},
+    {"id": 3, "label": "third", "active": true},

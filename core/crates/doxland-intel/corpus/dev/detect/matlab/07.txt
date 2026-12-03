@@ -1,0 +1,5 @@
+square = @(x) x.^2;
+values = square(1:5);
+disp(mat2str(values));
+total = sum(values);
+fprintf('%d\n', total);

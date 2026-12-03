@@ -1,0 +1,7 @@
+2026-10-30 09:00:00.120 [INFO ] Service BackupAgent starting, version 4.2.0
+2026-10-30 09:00:00.512 [INFO ] Found 3 backup jobs
+2026-10-30 09:00:01.004 [DEBUG] Job photos: next run 2026-10-30 23:00
+2026-10-30 09:00:01.006 [DEBUG] Job documents: next run 2026-10-30 23:30
+2026-10-30 09:00:01.010 [WARN ] Job music: destination \\nas\music not reachable
+2026-10-30 09:05:01.011 [ERROR] Job music: giving up after 5 attempts
+2026-10-30 09:05:01.012 [INFO ] Service idle

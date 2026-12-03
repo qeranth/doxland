@@ -1,0 +1,7 @@
+level=info ts=2026-10-30T06:00:01.112Z caller=main.go:112 msg="Starting Loki" version=3.2.1
+level=info ts=2026-10-30T06:00:01.530Z caller=store.go:88 msg="opening index" path=/loki/index
+level=info ts=2026-10-30T06:00:02.004Z caller=compactor.go:41 msg="compactor started" interval=10m
+level=info ts=2026-10-30T06:00:02.410Z caller=server.go:351 msg="server listening" address=[::]:3100
+level=warn ts=2026-10-30T07:12:44.900Z caller=push.go:77 msg="stream rate limit" stream=garden
+level=error ts=2026-10-30T07:30:00.012Z caller=ruler.go:203 msg="rule evaluation failed" rule=disk-usage
+level=info ts=2026-10-30T08:00:00.001Z caller=retention.go:59 msg="retention applied" deleted=12

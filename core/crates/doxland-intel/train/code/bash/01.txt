@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+backup_dir="${HOME}/backups"
+stamp="$(date +%Y%m%d)"
+
+mkdir -p "$backup_dir"
+for folder in notes photos recipes; do
+    if [[ -d "$folder" ]]; then
+        tar -czf "$backup_dir/${folder}-${stamp}.tar.gz" "$folder"
+        echo "saved $folder"
+    else
+        echo "skipping $folder" >&2
+    fi
+done
+find "$backup_dir" -name '*.tar.gz' -mtime +30 -delete

@@ -1,0 +1,12 @@
+#!/bin/bash
+# Veritabanını her gece yedekler ve yedi günden eski dosyaları siler
+yedek_dizini="/var/backups/db"
+tarih=$(date +%Y-%m-%d)
+
+mkdir -p "$yedek_dizini"
+# Sıkıştırılmış döküm al
+pg_dump --no-owner appdb | gzip > "$yedek_dizini/appdb-$tarih.sql.gz"
+
+# Eski yedekleri temizle
+find "$yedek_dizini" -name 'appdb-*.sql.gz' -mtime +7 -delete
+echo "yedek tamam: $tarih"

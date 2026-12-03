@@ -1,0 +1,5 @@
+my @lines = map { s/^\s+|\s+$//gr } grep { /\S/ } <STDIN>;
+my %seen;
+my @unique = grep { !$seen{lc $_}++ } @lines;
+print scalar(@unique), " unique lines\n";
+print "$_\n" for sort { length($a) <=> length($b) or $a cmp $b } @unique;

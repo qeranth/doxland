@@ -1,0 +1,3 @@
+आज की online class में sir ने Excel के formulas सिखाए। पहले SUM और AVERAGE, फिर VLOOKUP, जो थोड़ा मुश्किल लगा। उन्होंने कहा कि अगले हफ़्ते pivot table पर practice होगी।
+
+homework में एक छोटी सी sheet बनानी है जिसमें पूरे महीने का खर्च हो। deadline शुक्रवार रात दस बजे तक है, इसलिए कल शाम को ही बैठकर पूरा कर लूँगा।

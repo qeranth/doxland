@@ -1,0 +1,6 @@
+find /tmp -name '*.log' -mtime +7 -print0 | xargs -0 rm -f
+count=$(ls /var/cache/app | wc -l)
+if [ "$count" -gt 100 ]; then
+  echo "too many cache files: $count"
+  exit 1
+fi

@@ -1,0 +1,5 @@
+set user [dict create name ada age 36]
+dict set user city Ankara
+dict for {k v} $user {
+    puts "$k = $v"
+}

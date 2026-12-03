@@ -1,0 +1,11 @@
+site_name: Garden handbook
+nav:
+  - Home: index.md
+  - Plots: plots.md
+  - Tools: tools.md
+theme:
+  name: readthedocs
+markdown_extensions:
+  - toc:
+      permalink: true
+  - admonition

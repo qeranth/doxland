@@ -1,0 +1,7 @@
+array set stock {apples 4 pears 7}
+foreach item [lsort [array names stock]] {
+    puts [format "%-8s %3d" $item $stock($item)]
+}
+dict set config host 127.0.0.1
+dict set config port 8080
+puts [dict get $config port]

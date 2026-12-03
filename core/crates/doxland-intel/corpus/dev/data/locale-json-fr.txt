@@ -1,0 +1,13 @@
+{
+  "title": "courses pour l'anniversaire",
+  "items": [
+    "chips, olives et cacahuètes",
+    "baguettes, jambon, fromage pour les sandwichs",
+    "un grand gâteau au chocolat",
+    "bougies en forme de chiffres",
+    "jus de fruits, eau gazeuse et beaucoup de glaçons",
+    "serviettes, gobelets et assiettes en carton",
+    "ballons de toutes les couleurs"
+  ],
+  "done": []
+}

@@ -1,0 +1,17 @@
+@echo off
+:menu
+cls
+echo 1. Start server
+echo 2. Stop server
+echo 3. Quit
+set /p choice=Choose:
+if "%choice%"=="1" goto start
+if "%choice%"=="2" goto stop
+if "%choice%"=="3" exit /b 0
+goto menu
+:start
+start "" server.exe
+goto menu
+:stop
+taskkill /im server.exe /f
+goto menu

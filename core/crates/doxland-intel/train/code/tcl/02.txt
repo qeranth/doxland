@@ -1,0 +1,9 @@
+set fh [open "notes.txt" r]
+set count 0
+while {[gets $fh line] >= 0} {
+    if {[string match "*todo*" $line]} {
+        incr count
+    }
+}
+close $fh
+puts "found $count todo lines"

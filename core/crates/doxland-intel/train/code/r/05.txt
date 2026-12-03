@@ -1,0 +1,9 @@
+counts <- table(strsplit(tolower("the cat and the hat"), " ")[[1]])
+top <- head(sort(counts, decreasing = TRUE), 3)
+result <- tryCatch({
+  as.numeric("12")
+}, warning = function(w) {
+  NA
+})
+lst <- list(a = 1, b = "two")
+str(lst)

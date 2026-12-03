@@ -1,0 +1,13 @@
+@echo off
+set /p name=Enter a folder name: 
+if "%name%"=="" goto ask_again
+if exist "%name%" (
+    echo %name% already exists
+) else (
+    md "%name%"
+    echo created %name%
+)
+pause
+goto :eof
+:ask_again
+echo a name is required

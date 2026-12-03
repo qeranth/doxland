@@ -1,0 +1,3 @@
+Things I learned at the workshop today: keep functions short, name things for what they mean, and write the test before you fix the bug, not after. The speaker also said that most bugs she sees come from unclear requirements rather than bad code, which made everyone in the room laugh a little nervously.
+
+Need to look up the book she recommended, something about working with legacy systems.

@@ -1,0 +1,11 @@
+package require Tk
+
+wm title . "Counter"
+set count 0
+
+label .value -textvariable count -font {Helvetica 24}
+button .plus -text "+1" -command {incr count}
+button .reset -text "reset" -command {set count 0}
+
+pack .value -padx 20 -pady 10
+pack .plus .reset -side left -padx 10 -pady 10

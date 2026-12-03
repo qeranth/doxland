@@ -1,0 +1,1311 @@
+tindakan
+bahagian akaun
+profil
+paste saya
+kunci api
+dua faktor
+kata laluan
+padam akaun
+koleksi
+penanda buku
+rayuan
+kunci laluan
+log masuk
+nama pengguna
+tiada akaun?
+daftar
+butiran log masuk tidak sah
+terlalu banyak cubaan. cuba lagi dalam min.
+akaun ini telah digantung.
+log masuk mengambil masa terlalu lama. mulakan semula.
+terlalu banyak kod salah. mulakan semula.
+kod tidak sah
+kod dua faktor
+masukkan kod 6 digit daripada aplikasi pengesah anda, atau salah satu kod pemulihan anda.
+langkah ini kekal terbuka selama 5 minit selepas kata laluan anda diterima.
+kod pemulihan berbentuk xxxx-xxxx-xxxx dan berfungsi sekali.
+sahkan
+mula semula
+masukkan salah satu kod pemulihan anda, atau gunakan kunci laluan di bawah.
+atau, tanpa kata laluan:
+log masuk dengan kunci laluan
+hanya kunci laluan yang anda benarkan untuk log masuk tanpa kata laluan berfungsi di sini. peranti anda akan meminta kuncinya sendiri (cap jari, wajah atau pin).
+hingga 24 aksara: a-z, 0-9 dan tidak boleh ditukar kemudian.
+hingga 128 aksara. kata laluan biasa ditolak.
+alamat e-mel tidak diperlukan dan tidak disimpan. tiada tetapan semula kata laluan, jadi jaga kata laluan anda baik-baik.
+cipta akaun
+sudah berdaftar?
+bukti kerja tidak diterima. hantar borang sekali lagi.
+terlalu banyak pendaftaran dari rangkaian anda. cuba lagi dalam min.
+akaun dicipta. anda telah log masuk.
+nama pengguna ialah 3 hingga 24 aksara a-z, 0-9 dan
+nama pengguna itu dikhaskan.
+nama pengguna itu sudah diambil.
+kata laluan mesti sekurang-kurangnya 10 aksara.
+kata laluan mesti paling banyak 128 aksara.
+kata laluan mengandungi aksara yang tidak dibenarkan.
+kata laluan tidak boleh sama dengan nama pengguna anda.
+kata laluan itu terlalu biasa.
+kata laluan tidak sepadan.
+kata laluan baharu mesti berbeza daripada yang semasa.
+pilih bahasa daripada senarai.
+sesi anda telah tamat. log masuk semula.
+akaun kakitangan memerlukan pengesahan dua faktor sebelum menggunakan panel admin.
+log masuk semula dengan kod pengesah anda untuk menggunakan panel admin.
+peranan
+dicipta
+log masuk terakhir
+tidak pernah
+bahasa
+bahasa setiap halaman semasa anda log masuk, pada mana-mana peranti.
+halaman awam
+simpan
+keutamaan disimpan.
+pengguna
+moderator
+sahkan kata laluan anda
+tindakan ini memerlukan kata laluan anda sekali lagi. pengesahan kekal sah selama 15 minit.
+kata laluan salah.
+atau sahkan dengan kunci laluan:
+sahkan dengan kunci laluan
+tukar kata laluan
+semua sesi lain dilog keluar selepas pertukaran.
+kata laluan baharu
+kata laluan ditukar. sesi lain telah dilog keluar.
+terlalu banyak pertukaran kata laluan. cuba lagi dalam min.
+pengesahan dua faktor
+persediaan dimulakan, belum disahkan
+status
+pengesahan dua faktor meminta kod daripada aplikasi pengesah (totp, rfc 6238) selepas kata laluan anda.
+peranan anda memerlukan pengesahan dua faktor.
+sediakan
+sahkan kata laluan anda jika ia dimasukkan lebih daripada 15 minit lalu.
+imbas kod qr dengan aplikasi pengesah, atau taip kunci secara manual.
+masukkan kod 6 digit yang dipaparkan aplikasi untuk menghidupkan dua faktor.
+sediakan dua faktor
+imbas kod ini dengan aplikasi pengesah anda.
+kod qr untuk aplikasi pengesah anda
+atau taip kunci ini secara manual:
+berasaskan masa, 6 digit, 30 saat.
+sahkan kata laluan anda untuk melihat kunci persediaan sekali lagi.
+sahkan kata laluan
+digit yang dipaparkan aplikasi anda sekarang.
+batalkan persediaan
+kunci yang belum disahkan akan dipadam.
+batalkan persediaan dan padam kunci yang belum disahkan?
+pengesahan dua faktor dihidupkan. sesi lain telah dilog keluar.
+pengesahan dua faktor dimatikan.
+matikan
+matikan dua faktor
+tanpa faktor kedua, hanya kata laluan anda yang melindungi akaun.
+masukkan kod semasa atau kod pemulihan untuk mematikan dua faktor.
+matikan pengesahan dua faktor?
+akaun kakitangan tidak boleh mematikan pengesahan dua faktor.
+pengesahan dua faktor sudah dihidupkan.
+pengesahan dua faktor tidak dihidupkan.
+kod tidak sah.
+terlalu banyak kod dicuba. cuba lagi dalam min.
+kod pemulihan
+kod pemulihan baharu anda
+tinggal kod pemulihan yang belum digunakan.
+kod, setiap satu berfungsi sekali.
+setiap kod melog masuk anda sekali apabila anda tidak dapat menggunakan aplikasi.
+simpan kod ini sekarang. ia hanya dipaparkan kali ini sahaja.
+kod pemulihan baharu
+ganti semua kod pemulihan? kod lama tidak akan berfungsi lagi.
+masukkan kod semasa atau kod pemulihan untuk mencipta kod pemulihan baharu.
+kod pemulihan baharu dicipta. kod lama tidak lagi berfungsi.
+kunci laluan juga berfungsi sebagai faktor kedua, bersama atau sebagai ganti aplikasi pengesah.
+aplikasi pengesah ialah satu-satunya faktor kedua akaun kakitangan ini, jadi ia tidak boleh dimatikan. tambah kunci laluan dahulu.
+peranti yang log masuk ke akaun anda. sesi tamat selepas 12 jam atau selepas 2 jam tidak digunakan.
+bermula
+terakhir dilihat
+pelayar
+tidak diketahui
+sesi ini
+log keluar
+log keluar sesi
+log keluar semua sesi lain
+log keluar setiap sesi lain?
+log keluar di mana-mana
+log keluar setiap sesi, termasuk sesi ini?
+gunakan ini apabila peranti hilang atau orang lain mungkin tahu kata laluan anda.
+sesi dilog keluar.
+sesi lain yang dilog keluar:
+semua sesi dilog keluar.
+sesi itu tidak wujud atau sudah tamat.
+tiada sesi.
+kunci membolehkan api dan cli bertindak sebagai anda. ia tidak pernah mendapat kuasa moderator. paling banyak 10 kunci boleh aktif.
+label untuk anda, contohnya mesin yang menggunakannya.
+kunci baharu
+terakhir digunakan
+cipta kunci
+salin kunci sekarang. ia hanya dipaparkan kali ini sahaja.
+batalkan
+batalkan kunci “:name”? program yang menggunakannya akan berhenti berfungsi.
+kunci dibatalkan.
+tiada kunci aktif.
+nama ialah 1 hingga 64 aksara pada satu baris.
+anda sudah ada 10 kunci aktif. batalkan satu dahulu.
+terlalu banyak kunci dicipta. cuba lagi dalam min.
+kunci itu tidak wujud atau sudah dibatalkan.
+hantar dalam pengepala ini:
+dua faktor dihidupkan: masukkan kod semasa atau kod pemulihan untuk mencipta kunci.
+setiap paste yang anda cipta, termasuk yang tidak tersenarai, peribadi dan tersembunyi.
+anda belum ada paste.
+paste baharu
+padam selama-lamanya
+memadam akaun anda akan memadam setiap paste yang anda cipta, ulasan, koleksi dan penanda buku anda, membatalkan kunci api anda dan mendaftar keluar anda. nama pengguna anda tidak boleh digunakan lagi selama-lamanya. ini tidak boleh dibuat asal.
+taip nama pengguna anda
+taip dengan tepat untuk mengesahkan.
+saya faham tindakan ini tidak boleh dibuat asal
+padam akaun saya
+padam akaun anda dan semua paste anda?
+taip nama pengguna anda dan tandakan kotak untuk mengesahkan.
+paste yang dipadam setakat ini: hantar semula dalam min untuk meneruskan.
+sesetengah paste tidak dapat dipadam. hubungi pihak laman sebelum memadam akaun.
+akaun dan paste anda telah dipadam.
+akaun kakitangan tidak boleh dipadam. minta admin menukar peranan anda dahulu.
+akaun ini mempunyai sejarah moderasi dan tidak boleh dipadam. hubungi pihak laman.
+ulasan yang anda tulis pada paste lain turut dipadam.
+koleksi, penanda buku, kunci laluan dan rayuan terbuka anda turut hilang bersama akaun.
+paste yang dialih keluar oleh moderator kekal sebagai bukti sehingga dihapus kekal.
+jika paste banyak, pemadaman berjalan secara berkelompok; jika ia berhenti awal, hantar borang sekali lagi untuk meneruskan.
+atau gunakan kunci laluan:
+gunakan kunci laluan
+mana-mana kunci laluan akaun ini berfungsi sebagai faktor kedua.
+gunakan kunci laluan sebaliknya
+kumpulkan paste mengikut topik dan kongsi kumpulan itu melalui pautannya. paling banyak 100 koleksi dengan 500 paste setiap satu.
+koleksi baharu
+anda belum mempunyai koleksi.
+koleksi tidak boleh mengumpulkan paste atau maklumat tentang seseorang. sesiapa sahaja boleh melaporkan koleksi.
+keterangan
+keterlihatan
+pilihan, sehingga 1000 aksara.
+cipta koleksi
+semua koleksi
+tambah paste
+id paste atau alamat penuhnya. paste anda sendiri dan paste awam orang lain boleh ditambah.
+pilihan, satu baris, paling banyak 200 aksara.
+tambah
+tetapan
+padam koleksi
+koleksi dan senarainya dipadam; paste tidak disentuh.
+saya mahu memadam koleksi ini
+padam koleksi “:title”?
+pemadaman meminta kata laluan anda sekali lagi jika ia dimasukkan lebih daripada 15 minit yang lalu.
+koleksi dicipta.
+koleksi disimpan.
+koleksi dipadam.
+paste ditambah.
+paste dialihkan.
+paste dialih keluar daripada koleksi.
+tandakan kotak untuk mengesahkan.
+anda hanya boleh mengubah koleksi anda sendiri.
+koleksi itu tidak wujud.
+tiada paste yang boleh dibaca dengan id itu.
+masukkan id paste 12 aksara atau alamat paste.
+hadnya koleksi dengan paste setiap satu.
+tajuk ialah 1 hingga aksara pada satu baris.
+keterangan paling banyak aksara teks biasa.
+nota paling banyak aksara pada satu baris.
+kedudukan ialah nombor bulat dari 1 hingga
+pilih keterlihatan daripada senarai.
+paste yang anda tandakan. hanya anda yang melihat senarai ini. paling banyak 1000.
+pengarang
+sintaks
+disimpan
+tidak lagi tersedia kepada anda
+alih keluar
+belum ada penanda buku. gunakan pada paste.
+rayuan anda terhadap keputusan moderasi dan keputusannya.
+keputusan
+dihantar
+tersembunyi
+dialih keluar
+menunggu
+diterima
+ditolak
+ditutup
+menunggu moderator
+tiada rayuan.
+paste anda yang disembunyikan atau dialih keluar memaparkan dalam senarai paste anda. setiap keputusan boleh dirayu sekali.
+kunci laluan ialah pasangan kunci yang disimpan oleh peranti atau pengurus kata laluan anda. doxland hanya menyimpan separuh awamnya. kunci laluan berfungsi sebagai faktor kedua, untuk mengesahkan kata laluan anda dan, jika anda membenarkannya, untuk log masuk tanpa kata laluan.
+kunci laluan tidak tersedia pada instans ini: alamatnya ialah alamat ip semata-mata, yang tidak diterima oleh kunci laluan.
+menambah kunci laluan memerlukan javascript.
+belum ada kunci laluan.
+anda mempunyai kunci laluan, jumlah maksimum. padam satu dahulu.
+ditambah
+disegerakkan
+terikat pada peranti
+tanpa kata laluan
+faktor kedua sahaja
+benarkan log masuk tanpa kata laluan
+kunci laluan ini tidak boleh log masuk tanpa kata laluan.
+digantung
+digantung kerana pembilangnya berundur, yang berlaku apabila kunci disalin. ia hanya boleh dipadam.
+namakan semula
+nama baharu untuk
+padam kunci laluan “:name”?
+kod untuk memadam
+pemadaman memerlukan kod pengesah atau kod pemulihan semasa, atau kunci laluan lain. akaun kakitangan mengekalkan sekurang-kurangnya satu faktor kedua.
+tambah kunci laluan
+nama untuk anda, contohnya peranti atau pengurus kata laluan.
+benarkan log masuk dengan kunci laluan ini tanpa kata laluan
+memerlukan kunci laluan yang boleh ditemui sendiri oleh peranti anda.
+dua faktor dihidupkan: masukkan kod semasa atau kod pemulihan, atau sahkan dengan kunci laluan sedia ada.
+pengesahan dua faktor kini dihidupkan. simpan kod pemulihan ini; ia hanya dipaparkan kali ini sahaja.
+paling banyak 10 kunci laluan. menambah dan memadam kunci laluan meminta kata laluan anda sekali lagi jika ia dimasukkan lebih daripada 15 minit yang lalu.
+kunci laluan tidak dapat disahkan. cuba lagi.
+faktor kedua terakhir akaun kakitangan tidak boleh dipadam.
+sahkan bahawa kunci laluan ini patut dipadam.
+kunci laluan dipadam.
+nama ialah 1 hingga aksara pada satu baris.
+kunci laluan ditambah.
+kunci laluan dinamakan semula.
+akaun kakitangan mengekalkan sekurang-kurangnya satu faktor kedua. tambah yang lain dahulu.
+terlalu banyak kunci laluan ditambah. cuba lagi dalam sejam.
+bahagian admin
+papan pemuka
+laporan
+senarai sekatan
+penggantungan
+satu baris, paling banyak 500 aksara. ia disimpan dalam log audit.
+pilihan, satu baris, paling banyak 500 aksara. ia disimpan bersama keputusan.
+saya mengesahkan tindakan ini
+tanpa nama
+paste itu sudah tiada.
+tindakan admin bertanda * meminta kata laluan anda sekali lagi jika ia dimasukkan lebih daripada 15 minit lalu.
+setiap bar diskalakan mengikut nilai terbesar dalam kumpulannya.
+kandungan
+baris gilir
+moderasi
+perkhidmatan
+paste aktif
+paste awam, 24 jam lepas
+paste tersembunyi
+paste dialih keluar
+laporan terbuka
+tanda pengimbas terbuka
+penggantungan aktif
+hash disekat
+kakitangan
+berdaftar, 24 jam lepas
+pengimbas
+berjalan
+terhenti
+paste baharu diperiksa untuk kebocoran, pautan, spam dan data peribadi.
+paste baharu tidak diperiksa sehingga pengimbas kembali; tiada apa-apa yang hilang.
+rayuan terbuka
+koleksi tersembunyi
+kembali ke laporan terbuka
+kembali ke laporan yang diselesaikan
+kembali ke laporan yang ditolak
+terbuka
+diselesaikan
+perisian hasad
+pancingan data
+data peribadi
+hak cipta
+gangguan
+kandungan haram
+lain-lain
+keutamaan tinggi
+keutamaan sederhana
+keutamaan rendah
+keutamaan mengikut sebab: kandungan haram, data peribadi, perisian hasad dan pancingan data; gangguan dan hak cipta; spam dan lain-lain.
+tentang
+butiran
+pelapor
+paste itu
+satu komen
+tanpa nama (hash ip)
+selesaikan jika tindakan telah diambil, tolak jika tiada yang perlu. moderasikan paste dahulu jika ia mesti berubah.
+selesaikan
+laporan diselesaikan.
+laporan ditolak.
+tiada laporan.
+koleksi itu
+kunci dilampirkan
+pelapor melampirkan kunci yang membuka tepat semakan atau ulasan yang dilaporkan. ia dipadam apabila laporan ditutup.
+kandungan disulitkan
+kandungan yang dilaporkan disulitkan hujung ke hujung. ia hanya dinyahsulit dalam pelayar anda dengan kunci yang dilampirkan apabila anda memintanya; paparan dicatat dalam log audit.
+nyahsulit untuk pemeriksaan
+menyahsulit memerlukan javascript.
+tanda pengimbas
+kembali ke tanda terbuka
+kembali ke tanda yang disahkan
+kembali ke tanda yang ditolak
+disahkan
+kebocoran rahsia
+pautan berniat jahat
+kandungan disekat
+rendah
+sederhana
+tinggi
+kritikal
+tolok bermula dari rendah hingga kritikal.
+pengesan
+ringkasan
+ditemui
+hash kandungan
+semakan
+bukti (disunting oleh pengimbas)
+tiada bukti direkodkan.
+sahkan jika petunjuk itu betul, tolak jika tidak. tanda tidak pernah mengubah paste dengan sendirinya.
+tanda disahkan.
+tanda ditolak.
+tiada tanda.
+tanda ialah petunjuk untuk semakan manusia. pengimbas tidak pernah mengubah paste.
+kandungan yang ditanda berada dalam semakan ini; alih keluar semakan terdahulu pada halaman paste untuk memadamnya daripada sejarah.
+dipadam
+tamat tempoh
+dimusnahkan selepas dibaca
+dipadam oleh pengarangnya
+dipadam dengan token padamnya
+dihapus kekal oleh admin
+mencapai had tontonan
+metadata
+tontonan
+status diubah
+disematkan
+hash ip pencipta
+disunting
+di-fork daripada
+had tontonan
+disulitkan hujung ke hujung
+musnah selepas dibaca
+komen dimatikan
+sekali baca
+berkunci
+tiada komen
+disimpan (pencipta boleh digantung)
+tidak lagi disimpan
+pratonton
+teks biasa yang dilepaskan, 200 baris pertama. melihat paste sekali baca di sini tidak memusnahkannya dan direkodkan dalam audit.
+pratonton dipotong.
+disulitkan hujung ke hujung: pelayan tidak dapat memaparkan kandungan.
+tiada kandungan: paste telah dipadam.
+laporan tentang paste ini
+tanda pengimbas pada paste ini
+tiada komen.
+sembunyi mengekalkan paste untuk pengarangnya; alih keluar menurunkannya untuk semua dan menghapusnya kekal selepas 30 hari; pulihkan membatalkan kedua-duanya.
+paste telah dipadam; tiada lagi yang perlu dimoderasi.
+sembunyikan
+pulihkan
+sematkan
+nyahsemat
+tindakan admin
+hapus kekal memusnahkan kandungan serta-merta. sekat menambah hash tepat dan ternormal ke senarai sekatan. gantung pencipta menggantung hash ip yang menciptanya.
+hapus kekal *
+sekat hash *
+gantung pencipta *
+gantung selama
+hanya digunakan oleh gantung pencipta.
+minggu
+tiada had
+sembunyikan paste daripada semua kecuali pengarangnya?
+alih keluar paste untuk semua? ia dihapus kekal selepas 30 hari.
+pulihkan paste
+hapus kekal paste sekarang? tindakan ini tidak boleh dibuat asal.
+tambah hash kandungan paste ke senarai sekatan?
+gantung hash ip yang mencipta paste
+sebab memoderasi komen oleh
+sembunyikan komen ini oleh
+pulihkan komen ini oleh
+padam komen ini oleh tindakan ini tidak boleh dibuat asal.
+tiada paste.
+baki daripada tontonan
+awalan nama pengguna
+a-z, 0-9 dan dipadankan dari awal nama.
+cari dengan 1 hingga 24 aksara a-z, 0-9 dan
+bermula dengan “:query”
+paling banyak 50 padanan dipaparkan.
+semua pengguna
+tiada nama pengguna yang bermula begitu.
+keadaan
+kata laluan ditukar
+sesi aktif
+digantung pada
+digantung oleh
+sebab penggantungan
+cubaan log masuk, 30 hari lepas
+tiada cubaan log masuk direkodkan.
+berjaya log masuk
+kata laluan salah
+ditolak (digantung)
+dihadkan
+kod diminta
+kod salah
+kod diterima
+kunci laluan ditolak
+kunci laluan digantung
+kunci laluan diterima sebagai faktor kedua
+paste terkini
+gantung *
+tarik balik penggantungan *
+penggantungan melog keluar pengguna di mana-mana, membatalkan kunci api mereka dan menghalang mereka daripada menulis apa-apa.
+menarik balik penggantungan membolehkan pengguna log masuk dan menulis semula; kunci api yang dibatalkan kekal dibatalkan.
+gantung dan log keluar mereka di mana-mana?
+tarik balik penggantungan
+tukar peranan *
+pertukaran peranan melog keluar pengguna di mana-mana. peranan kakitangan memerlukan pengesahan dua faktor sebelum menggunakan panel admin.
+tukar peranan dan log keluar mereka di mana-mana?
+ini akaun anda sendiri; pertukaran peranan dan penggantungan tidak dibenarkan.
+anda tidak boleh menukar peranan sendiri atau menggantung diri sendiri.
+pengguna itu sudah digantung.
+pengguna digantung dan dilog keluar di mana-mana.
+penggantungan ditarik balik.
+pengguna sudah mempunyai peranan itu.
+peranan ditukar. pengguna telah dilog keluar di mana-mana.
+tiada pengguna.
+paste baharu yang hash kandungan tepatnya disenaraikan akan ditolak. padanan ternormal ditandakan untuk semakan.
+paste sumber
+ternormal
+tambah entri
+tepat menolak bait yang sama; ternormal menandakan salinan yang hanya berbeza pada huruf besar kecil atau jarak.
+aksara heks
+tambah ke senarai sekatan *
+tambah hash ini ke senarai sekatan?
+buang *
+sebab membuang
+buang daripada senarai sekatan?
+pilih jenis, masukkan hash heks 64 aksara, beri sebab dan sahkan.
+entri ditambah.
+hash itu sudah ada dalam senarai sekatan.
+entri dibuang.
+entri itu sudah tiada.
+senarai sekatan kosong.
+penggantungan pengguna menyekat akaun; penggantungan hash ip menyekat rangkaian asal sesuatu paste. penggantungan yang tamat tempoh berhenti dengan sendirinya.
+subjek
+hingga
+hash ip
+tarik balik *
+sebab menarik balik penggantungan
+penggantungan itu tidak aktif.
+tiada penggantungan aktif.
+dalam baris gilir
+tugas yang gagal pada setiap cubaan. cuba semula satu selepas membetulkan puncanya; ia bermula semula dengan cubaan baharu.
+tugas yang menunggu masa larian, termasuk cubaan semula dengan tempoh tunggu.
+tugas yang dipegang oleh proses core sekarang.
+cubaan
+ralat terakhir
+dijalankan pada
+proses yang menjalankannya berhenti sebelum selesai.
+valkey tidak dapat dicapai; tugas akan berjalan semula apabila ia kembali.
+pangkalan data tidak dapat dicapai atau menolak kerja itu.
+satu langkah pengekalan gagal; tiada apa-apa selepas langkah itu dipadam.
+pemadaman kandungan tanpa rujukan gagal; fail kekal sehingga larian seterusnya.
+versi core ini tidak mengenali jenis tugas itu; ia dibariskan oleh versi lain.
+pengiraan petikan sohor kini gagal; petikan sebelumnya kekal.
+penggabungan statistik harian gagal; angka mungkin ketinggalan sehari.
+cuba semula *
+cuba semula tugas (:kind)?
+tugas dimasukkan semula ke baris gilir.
+hanya tugas mati boleh dicuba semula.
+tugas itu sudah tiada.
+tiada tugas mati.
+tiada tugas dalam baris gilir.
+tiada tugas berjalan.
+log audit
+panel admin
+moderasi core
+setiap tindakan admin yang diambil dalam panel ini. hanya tambah; setiap entri mengandungi hash entri sebelumnya.
+setiap perubahan moderasi yang direkodkan oleh core, dalam transaksi yang sama dengan perubahan itu.
+jujukan
+pelaku
+sasaran
+status rantaian
+halaman ini
+rantaian panel admin
+rantaian core
+semakan penuh
+tiada pautan untuk disemak pada halaman ini.
+semua pautan ke entri sebelumnya sepadan (:count).
+pautan ke entri sebelumnya tidak sepadan pada jujukan
+belum dijalankan dalam sesi ini. ia mengira semula setiap hash dalam kedua-dua rantaian.
+sahkan kedua-dua rantaian
+mengira semula setiap hash; semakan itu sendiri turut direkodkan.
+jalankan semakan penuh kedua-dua rantaian dari log panel admin.
+kedua-dua rantaian audit disahkan.
+satu rantaian audit gagal pengesahan.
+entri rosak pertama pada jujukan
+satu entri tidak dapat dibaca
+entri disemak
+entri ini tidak berpaut pada entri di bawahnya
+terbaharu
+lebih lama
+tiada entri.
+paste disembunyikan.
+paste dialih keluar.
+paste dipulihkan.
+paste dihapus kekal.
+paste disematkan.
+paste dinyahsemat.
+hash kandungan ditambah ke senarai sekatan.
+semakan dialih keluar daripada sejarah.
+pencipta digantung.
+komen disembunyikan.
+komen dipulihkan.
+komen dipadam.
+beri sebab (1 hingga 500 aksara, satu baris) dan tandakan kotak pengesahan.
+pilih peranan dan tandakan kotak pengesahan.
+nota paling banyak 500 aksara pada satu baris.
+item itu sudah ditutup.
+komen itu sudah tiada atau tidak boleh diubah sebegitu.
+paste tidak boleh berubah sebegitu daripada keadaan semasanya.
+hanya paste awam yang aktif boleh disematkan.
+paling banyak 10 paste boleh disematkan.
+hash ip pencipta tidak lagi disimpan untuk paste ini.
+itu sudah pun berkuat kuasa.
+tindakan itu bercanggah dengan keadaan semasa.
+perubahan
+semasa
+dialih keluar oleh penulis
+dialih keluar oleh kakitangan
+alih keluar semakan
+sebab mengalih keluar semakan
+alih keluar semakan bagi paste secara kekal? kandungan, tajuk dan mesejnya dipadam.
+mengalih keluar semakan akan memadam kandungan, tajuk dan mesejnya; nombor dan masanya kekal dalam sejarah. semakan semasa tidak boleh dialih keluar.
+tiada semakan.
+penulis meminta keputusan moderasi dikaji semula. menerima memulihkan paste; menolak memerlukan nota yang dilihat oleh penulis.
+kembali ke rayuan terbuka
+kembali ke rayuan yang diterima
+kembali ke rayuan yang ditolak
+kembali ke rayuan yang ditutup
+diputuskan
+buka paste untuk pratontonnya
+terima memulihkan paste untuk semua orang; tolak mengekalkan keputusan. penulis melihat keputusan dan nota, tetapi tidak pernah nama anda.
+wajib apabila menolak, pilihan apabila menerima, paling banyak 1000 aksara. penulis akan melihatnya.
+terima
+terima rayuan dan pulihkan paste
+tolak rayuan bagi paste
+rayuan diterima; paste dipulihkan.
+rayuan ditolak.
+pilih terima atau tolak, tulis nota apabila menolak dan tandakan kotak pengesahan.
+tiada rayuan terbuka.
+tiada rayuan yang diterima.
+tiada rayuan yang ditolak.
+tiada rayuan yang ditutup.
+nota moderator
+hanya kakitangan yang melihat nota. ia disimpan bersama paste, akaun atau koleksi.
+tiada nota.
+nota baharu
+sehingga 2000 aksara; dicatat dalam log audit tanpa teksnya.
+tambah nota
+sebab memadam nota oleh
+padam nota ini oleh
+nota ditambah.
+nota dipadam.
+nota ialah 1 hingga aksara teks biasa.
+nota itu tidak wujud lagi.
+tiada apa-apa dengan id itu untuk dilampirkan nota.
+koleksi boleh dilaporkan seperti paste. sembunyikan satu supaya tidak dilihat oleh sesiapa kecuali pemiliknya, atau alih keluar secara kekal.
+pemilik
+dikemas kini
+paste dalam koleksi
+laporan tentang koleksi ini
+sembunyi mengekalkan koleksi untuk pemiliknya; alih keluar memadam koleksi dan senarainya secara kekal; pulihkan membatalkan sembunyi. paste tidak pernah disentuh.
+pengalihan keluar meminta kata laluan anda sekali lagi jika ia dimasukkan lebih daripada 15 minit yang lalu.
+sembunyikan koleksi daripada semua orang kecuali pemiliknya?
+pulihkan koleksi
+alih keluar koleksi secara kekal?
+koleksi disembunyikan.
+koleksi dipulihkan.
+koleksi dialih keluar.
+koleksi itu tidak wujud lagi.
+tiada koleksi.
+tindakan pukal
+pilih tindakan
+tandakan baris, pilih tindakan dan pratonton. tiada apa-apa berubah sebelum anda mengesahkan pada halaman seterusnya. paling banyak 100 sekali gus.
+sembunyikan paste
+alih keluar paste
+hapus kekal paste *
+sembunyikan ulasan
+selesaikan laporan
+tolak laporan
+sahkan tanda
+tolak tanda
+id pukal
+akan berubah, akan dilangkau
+berubah, dilangkau
+ini pratonton: belum ada apa-apa yang berubah.
+selesai: berubah. setiap perubahan ada dalam log audit bersama id pukal ini.
+berubah
+akan berubah
+dilangkau
+ia tidak boleh berubah begitu daripada keadaan semasanya.
+ia tidak wujud.
+ia sudah tiada.
+peranan anda tidak boleh melakukan ini.
+masa sudah habis; pratonton semula untuk bakinya.
+menggunakan tindakan sekali pada sasaran yang ditanda “akan berubah”.
+guna pada sasaran?
+tiada apa-apa akan berubah.
+pratonton ini boleh digunakan sehingga
+tindakan pukal selesai: berubah, dilangkau.
+pilih tindakan.
+tandakan 1 hingga baris.
+beri sebab (1 hingga 500 aksara, satu baris).
+tandakan kotak pengesahan.
+hanya pentadbir boleh menghapus kekal, selepas mengesahkan kata laluan mereka.
+terlalu banyak tindakan moderasi. cuba lagi dalam seminit.
+terlalu banyak pratonton. cuba lagi dalam minit.
+pratonton ini sudah digunakan atau telah luput.
+bukti kerja: sedang diselesaikan...
+bukti kerja: sedang diselesaikan... borang dihantar apabila selesai
+bukti kerja: mendapatkan cabaran baharu...
+bukti kerja: selesai
+bukti kerja: dihentikan, borang dihantar tanpanya (had yang lebih ketat dikenakan)
+bukti kerja: tidak tersedia, borang dihantar tanpanya (had yang lebih ketat dikenakan)
+henti ]
+mula semula ]
+· · melebihi had bait
+sedang menyulitkan dalam pelayar anda...
+disulitkan dalam pelayar anda; sedang dihantar...
+paste yang disulitkan dihadkan kepada bait teks
+paste ini tidak dapat dinyahsulit: kunci atau frasa laluan salah, atau data telah diubah
+penyulitan gagal, tiada apa-apa dihantar
+paste ini disulitkan hujung ke hujung dan pautan tiada kunci; minta pautan penuh daripada penulis
+pautan ini tidak lengkap: paste yang dilindungi frasa laluan sahaja memerlukan pautan penuh dengan dan frasa laluannya
+bahagian kunci dalam pautan rosak
+paste ini dilindungi frasa laluan; masukkannya untuk menyahsulit
+peranti ini tidak dapat menyediakan memori yang diperlukan oleh perlindungan frasa laluan
+tempoh luput yang ditetapkan penulis untuk paste ini telah berlalu, jadi ia tidak dipaparkan
+pelayar ini tidak dapat membuat penyulitan hujung ke hujung dengan selamat di sini (ia memerlukan webcrypto, web worker dan webassembly melalui sambungan selamat)
+penyulitan tidak dapat disediakan daripada input ini
+teks tidak dapat disulitkan: ia mesti teks yang sah tanpa aksara NUL dan paling banyak bait
+tajuk tidak dapat disulitkan: paling banyak 120 aksara, tanpa aksara kawalan atau arah
+sintaks ini tidak dapat disulitkan bersama paste
+tempoh luput ini tidak dapat disulitkan bersama paste
+ulasan memerlukan 1 hingga 2000 aksara, tanpa aksara kawalan atau arah
+frasa laluan mesti 1 hingga bait panjangnya
+paste yang dilindungi frasa laluan sahaja memerlukan frasa laluan sekurang-kurangnya aksara
+kekuatan frasa laluan ini tidak tersedia
+sedang mengukuhkan frasa laluan (:memory MiB, pusingan); ini mungkin mengambil masa...
+sedang menyemak kunci...
+sedang menyahsulit... daripada
+sedang menyulitkan... daripada
+sedang menyemak hasil yang disulitkan...
+sedang menyahsulit ulasan... daripada
+sedang menyemak rantaian semakan... daripada
+batal ]
+cuba lagi ]
+nyahsulit ]
+dihentikan; tiada apa-apa dinyahsulit
+dihentikan; tiada apa-apa dihantar
+tanpa tajuk
+sintaks:
+tempoh luput penulis: UTC
+dimeterai sebagai musnah selepas dibaca
+semakan disulitkan
+penulis memeterai paste ini sebagai musnah selepas dibaca, tetapi pelayan memaparkannya sebagai paste biasa
+pautan ini menyemat semakan jadi semakan itu yang dipaparkan
+pautan ke semakan ini ]
+kunci telah dialih keluar daripada bar alamat; masih menyalin pautan penuh, tetapi muat semula akan memerlukan pautan itu lagi
+frasa laluan tidak pernah menjadi sebahagian daripada pautan: kongsikannya secara berasingan
+masukkan frasa laluan untuk perlindungan ini
+frasa laluan tidak sepadan
+standard: MiB, pusingan
+kuat: MiB, pusingan
+maksimum: MiB, pusingan (mungkin gagal pada telefon)
+frasa laluan
+borang kembali dengan teks anda yang disulitkan; sedang menyahsulitnya ke dalam editor...
+borang dikembalikan; teks anda telah dinyahsulit semula ke dalam editor
+borang kembali dengan teks yang disulitkan, tetapi bar alamat tiada lagi kuncinya
+ulasan ini tidak dapat dinyahsulit
+ulasan ini milik semakan yang tidak dapat disahkan
+sedang menyulitkan ulasan anda dalam pelayar...
+paste perlu dinyahsulit dahulu sebelum anda boleh mengulas
+sedang membina kunci pemeriksaan dalam pelayar anda...
+kunci pemeriksaan dilampirkan: moderator akan dapat membaca tepat semakan ini
+kunci pemeriksaan dilampirkan: moderator akan dapat membaca tepat ulasan ini
+masukkan frasa laluan untuk melampirkan kunci pemeriksaan
+kunci pemeriksaan belum sedia; nyahtanda kotak untuk melapor tanpanya
+tiada kunci pemeriksaan dilampirkan
+sedang menyahsulit semakan semasa dalam pelayar anda...
+sedang menyulitkan semakan baharu dengan kunci yang sama...
+dinyahsulit; perubahan anda disulitkan dengan kunci yang sama apabila disimpan
+paste perlu dinyahsulit dahulu sebelum boleh disunting
+sedang menyahsulit sumber dalam pelayar anda...
+sumber telah dinyahsulit ke dalam editor; fork mendapat kunci baharu dan pautannya sendiri
+sedang menyahsulit dalam pelayar anda...
+dinyahsulit dalam pelayar anda; kunci tidak pernah keluar darinya
+memaparkan baris pertama daripada salin atau gunakan cli untuk seluruh teks
+sedang menyahsulit kedua-dua semakan dan membandingkannya dalam pelayar anda...
+perbandingan tidak dapat dibuat
+baris ditambah
+baris dialih keluar
+baris tidak berubah
+kedua-dua semakan mempunyai teks yang sama
+perubahan terlalu besar untuk perbandingan baris demi baris, jadi seluruh teks dipaparkan sebagai diganti
+perbandingan dipotong selepas 5000 baris
+- menandakan baris yang dialih keluar dan + baris yang ditambah; perkataan yang berubah digariskan
+kod bagi paste yang disulitkan memerlukan kunci daripada pautan, jadi ia dibina di sini dalam pelayar anda
+dibina dalam pelayar anda daripada pautan; tiada apa-apa dihantar
+muat turun svg ]
+kod tidak dapat dibina untuk pautan ini
+pelayar anda akan meminta kunci laluan anda
+menunggu kunci laluan anda...
+kunci laluan disahkan; sedang dihantar...
+kunci laluan disahkan; anda boleh menghantar borang sekarang
+permintaan kunci laluan dibatalkan atau tamat masa; cuba lagi
+pelayar ini tidak boleh menggunakan kunci laluan di sini
+halaman ini terlalu lama untuk kunci laluan; muat semula dan cuba lagi
+kunci laluan tidak dapat digunakan; cuba lagi
+sedang menyahsulit dengan kunci pemeriksaan pelapor...
+dinyahsulit dalam pelayar anda dengan kunci pemeriksaan pelapor
+kunci pemeriksaan tidak membuka kandungan ini
+sedang mengambil setiap fail dan membandingkan cincangannya...
+tidak sepadan ]
+tidak dapat dicapai ]
+(tiada integriti)
+setiap fail sepadan dengan cincangan yang diterbitkan, dan setiap skrip dan helaian gaya halaman ini disemat olehnya
+semakan gagal; jangan percayai klien ini
+ringkasan tidak sepadan dengan fail yang disenaraikan; jangan percayai klien ini
+senarai fail pada halaman ini rosak
+pelayar ini tidak dapat mengira cincangan di sini (ia memerlukan webcrypto melalui sambungan selamat)
+salin ]
+disalin ]
+tekan ctrl+c untuk menyalin
+draf anda yang belum dihantar telah dipulihkan
+buang ]
+aksara lagi
+aksara melebihi had
+kata laluan tidak sepadan
+kata laluan perlu sekurang-kurangnya aksara
+kata laluan melebihi aksara
+kata laluan mengandungi aksara kawalan
+kata laluan tidak boleh sama dengan nama pengguna anda
+langkau ke kandungan
+teks biasa. tanpa hiasan.
+menu utama
+sohor kini
+hari ini
+privasi
+hubungi
+statistik
+halaman
+halaman pertama
+halaman seterusnya
+halaman sebelumnya
+pembaca
+belum ada apa-apa di sini.
+pilih bahasa antara muka. paste, tajuk dan komen tidak pernah diterjemahkan.
+bahasa semasa:
+bukti kerja: perlukan javascript, borang dihantar tanpanya (had yang lebih ketat dikenakan)
+kembali ke utama
+permintaan tidak sah
+permintaan itu tidak dapat difahami.
+dilarang
+anda tidak dibenarkan berbuat demikian.
+tidak ditemui
+tiada apa-apa di alamat ini. mungkin ia tidak pernah wujud, atau tidak kelihatan kepada anda.
+kaedah tidak dibenarkan
+alamat ini tidak menerima permintaan jenis itu.
+konflik
+tindakan itu tidak boleh dilakukan dalam keadaan semasa.
+sudah tiada
+paste ini sudah tiada.
+terlalu besar
+permintaan lebih besar daripada yang dibenarkan.
+halaman tamat tempoh
+borang telah tamat tempoh atau tidak datang dari laman ini. kembali, muat semula halaman dan cuba lagi.
+tidak sah
+permintaan itu tidak sah.
+perlahan sikit
+terlalu banyak permintaan. cuba lagi dalam s.
+disekat
+kandungan ini disekat oleh moderator.
+ralat pelayan
+ada sesuatu yang rosak di pihak kami. ralat itu telah direkodkan.
+tidak tersedia
+perkhidmatan tidak tersedia buat masa ini. cuba lagi dalam seminit.
+ralat permintaan
+permintaan tidak dapat diselesaikan.
+paste ini telah tamat tempoh.
+paste ini telah dimusnahkan selepas dibaca.
+paste ini telah dipadam oleh pengarangnya.
+paste ini telah dialih keluar oleh moderator.
+paste ini telah dibuka sebanyak yang dibenarkan oleh penulisnya.
+semakan ini telah dialih keluar daripada sejarah.
+akses anda ke doxland telah digantung.
+anda tidak boleh memadam paste ini.
+anda tidak boleh melaporkan paste anda sendiri.
+paste yang disulitkan tidak boleh dimuat turun dari pelayan; nyahsulitkannya dalam pelayar atau dengan cli.
+paste sekali baca tidak boleh dimuat turun; ia hanya boleh dibaca sekali.
+buka kunci paste ini dengan kata laluannya dahulu.
+komen ditutup untuk paste ini.
+paste ini tidak boleh disunting lagi: ia tidak aktif, akan luput atau dimusnahkan, atau sudah mempunyai 100 semakan.
+paste ini tidak boleh di-fork: paste musnah selepas dibaca, berhad tontonan dan berkunci kata laluan kekal milik penulisnya.
+paste musnah selepas dibaca dan berhad tontonan tidak boleh di-fork.
+semakan ini tidak boleh dibandingkan pada pelayan.
+paste ini tidak boleh ditambah ke koleksi.
+tiada keputusan moderasi pada paste ini untuk dirayu.
+rayuan terhadap keputusan ini sudah difailkan.
+paste telah berubah sementara itu. muat semula dan sunting semakan semasa.
+tiada apa-apa berubah, jadi tiada semakan disimpan.
+had telah dicapai. alih keluar sesuatu dahulu.
+paste ini hanya boleh dibuka beberapa kali yang terhad. bukanya dari halamannya.
+paste ini dimusnahkan apabila dibaca. bukanya dari halamannya.
+pelayan sedang sibuk dengan perbandingan lain. cuba lagi sebentar nanti.
+permintaan mengambil masa terlalu lama dan dihentikan. cuba lagi.
+jika ini paste anda, anda boleh merayu keputusan itu daripada senarai paste anda.
+paste dan rayuan saya
+doxland: paste terkini
+paste awam terbaharu
+doxland: paste oleh
+paste awam terbaharu oleh
+doxland:
+koleksi oleh
+tiada suapan di alamat ini.
+suapan tidak tersedia sekarang. cuba lagi dalam seminit.
+lihat di doxland
+hanya baris pertama dipaparkan di sini.
+paste ini tidak wujud atau tidak boleh dibenamkan.
+terlalu banyak permintaan. cuba lagi dalam seminit.
+doxland tidak tersedia sekarang.
+teks biasa
+tidak tersenarai
+peribadi
+tidak luput
+di-fork daripada smk
+di-fork daripada paste yang tidak tersedia
+baki tontonan
+belum ada paste awam. jadilah yang pertama.
+lagi dalam arkib
+sohor kini sekarang
+arkib kosong.
+pertanyaan
+mencari dalam tajuk dan teks paste awam. paste tidak tersenarai, peribadi, berkata laluan, sekali baca dan disulitkan tidak pernah boleh dicari. 2 hingga 100 aksara.
+tiada paste awam yang sepadan.
+tiada padanan perkataan yang tepat. memaparkan tajuk yang serupa.
+menyertai
+paste awam oleh
+tiada paste awam.
+tampal teks anda di sini
+(pilihan)
+cipta paste
+paste tanpa nama mendapat token padam sekali guna. log masuk untuk mengurus paste anda dan menyiarkan paste peribadi.
+teks, tajuk dan tetapan disulitkan dalam pelayar anda sebelum dihantar. pelayan hanya menyimpan sampul yang disulitkan dan tidak sekali-kali dapat membacanya. sesiapa yang mempunyai pautan penuh boleh membaca paste ini, kecuali jika frasa laluan juga diperlukan.
+sulitkan dalam pelayar (perlukan javascript)
+(pilihan, untuk penyulitan sahaja)
+tempoh luput
+benarkan komen
+penyulitan
+sulitkan dalam pelayar
+kesan automatik
+paste tidak dicipta. betulkan medan yang ditandakan di bawah.
+bukti kerja tidak diterima. ia telah diperbaharui; hantar semula.
+terlalu banyak paste dari alamat anda. cuba lagi dalam s. teks anda disimpan di bawah.
+kandungan ini ada dalam senarai sekatan dan tidak boleh disiarkan.
+enjin paste tidak tersedia. teks anda disimpan di bawah; cuba lagi dalam seminit.
+paste tidak diterima.
+paste yang anda jadikan titik mula tidak boleh di-fork lagi.
+hingga 1000 tontonan, kemudian paste hilang.
+perlindungan
+kunci dalam pautan
+kunci dalam pautan dan frasa laluan
+frasa laluan sahaja
+sesiapa yang mempunyai pautan penuh boleh membaca paste ini.
+pautan sahaja tidak mencukupi: kongsi frasa laluan melalui cara lain.
+pautan tidak mengandungi kunci. gunakan sekurang-kurangnya 12 aksara; sesiapa yang mempunyai pautan boleh cuba meneka frasa laluan yang lemah.
+tidak pernah dihantar dan tidak pernah disimpan. frasa laluan yang hilang tidak boleh dipulihkan.
+kekuatan
+standard
+kuat (lebih perlahan)
+paling kuat (jauh lebih perlahan, memerlukan lebih banyak memori)
+betapa sukarnya frasa laluan diteka secara kekerasan. tetapan yang lebih kuat mengambil masa lebih lama untuk dibuka pada setiap peranti.
+alih keluar kunci daripada bar alamat selepas dicipta
+paste ini telah dimusnahkan. inilah satu-satunya kali ia dipaparkan; memuat semula tidak akan membawanya kembali.
+paste ini disembunyikan oleh moderator. hanya anda dan kakitangan boleh melihatnya.
+paste ini telah dialih keluar oleh moderator (paparan kakitangan).
+paste ini disulitkan hujung ke hujung. ia hanya boleh dibaca dengan javascript dan pautan penuh, termasuk bahagian selepas
+nyahsulit
+memaparkan baris pertama daripada baris. gunakan atau untuk keseluruhan paste.
+muat turun
+laporkan
+sejarah
+kongsi
+buang penanda buku
+tambah ke koleksi
+sunting
+komen (:count)
+padam komen ini?
+belum ada komen.
+tambah komen
+(log masuk untuk memberi komen)
+komen ditambah.
+komen pada
+kembali ke paste
+ulasan disulitkan]
+ulasan anda disulitkan dalam pelayar anda dengan kunci paste ini. hanya orang yang mempunyai pautan boleh membacanya.
+mengulas pada paste yang disulitkan memerlukan javascript.
+kata laluan diperlukan
+paste ini dilindungi kata laluan.
+buka kunci
+paste ini akan dimusnahkan selepas anda membacanya.
+ia boleh dibaca tepat sekali. selepas anda teruskan, tiada sesiapa, termasuk anda, boleh membukanya lagi. salin apa yang anda perlukan sebelum meninggalkan halaman.
+baca dan musnahkan
+bukan sekarang
+paste ini telah dimusnahkan. halaman ini masih boleh dimuat semula selama saat lagi; selepas itu tiada sesiapa boleh membukanya lagi.
+token padam
+paste dicipta.
+simpan token padam ini sekarang. ia dipaparkan sekali sahaja dan tidak boleh dipulihkan.
+salin token
+untuk memadam paste kemudian, buka alamat ini dan masukkan token:
+token padam untuk paste ini sudah dipaparkan. ia tidak boleh dipaparkan lagi.
+alamat paste:
+lihat paste
+padam paste
+masukkan token padam yang anda terima semasa paste dicipta.
+paste ini milik anda. pemadaman tidak boleh dibuat asal.
+padam paste ini? tindakan ini tidak boleh dibuat asal.
+paste dipadam.
+laporkan paste
+laporkan komen
+pilih sebab
+data peribadi orang lain
+laporan dihantar kepada moderator manusia. nyatakan apa yang salah dan di mana; jangan ulang data peribadi daripada paste itu.
+hantar laporan
+laporan dihantar. terima kasih; seorang moderator akan menelitinya.
+anda sudah melaporkan perkara ini. seorang moderator akan menelitinya.
+benarkan moderator membaca semakan ini
+benarkan moderator membaca ulasan ini
+moderator tidak dapat membaca paste yang disulitkan. menanda kotak ini melampirkan kunci yang membuka tepat semakan ini, untuk moderator sahaja. ia tidak pernah mengandungi pautan atau frasa laluan anda, dan dipadam apabila laporan ditutup.
+moderator tidak dapat membaca ulasan yang disulitkan. menanda kotak ini melampirkan kunci yang membuka ulasan paste ini, untuk moderator sahaja. ia dipadam apabila laporan ditutup.
+paste ini disulitkan. moderator hanya boleh membacanya jika anda melampirkan kunci, yang memerlukan javascript dan pautan penuh.
+laporkan koleksi
+koleksi:
+laporan dihantar kepada moderator manusia. koleksi tidak boleh mengumpulkan maklumat tentang orang. nyatakan apa yang salah; jangan ulang data peribadi.
+terlalu banyak cubaan. cuba lagi dalam s.
+token padam itu tidak sah untuk paste ini.
+tulis sesuatu dahulu.
+komen boleh mengandungi paling banyak aksara.
+komen tidak diterima.
+ulasan yang disulitkan tidak diterima; muat semula halaman dan cuba lagi.
+paste ini telah mencapai had ulasan.
+ulasan pada paste ini mesti disulitkan dalam pelayar anda; hidupkan javascript dan muat semula halaman.
+paste berubah semasa anda menulis; muat semula halaman dan hantar ulasan sekali lagi.
+pilih sebab.
+butiran mestilah teks biasa.
+butiran boleh mengandungi paling banyak aksara.
+laporan tidak diterima.
+cari dengan 2 hingga 100 aksara.
+kunci yang dilampirkan tidak sepadan dengan paste ini. muat semula halaman dan cuba lagi, atau hantar laporan tanpanya.
+doxland ada api json kecil untuk skrip dan cli. semua yang laman ini lakukan dengan paste, api juga boleh lakukan, kecuali moderasi.
+url asas:
+dokumen openapi
+titik akhir
+kaedah
+laluan
+pengesahan
+fungsinya
+peraturan
+kunci pilihan
+kunci pemilik atau token padam
+kunci pemilik
+semakan hayat
+id dan nama sintaks
+cabaran bukti kerja untuk paste tanpa nama, laporan dan pendaftaran
+metadata dan kandungan paste; dikira satu tontonan (paste berhad tontonan memerlukan
+baca paste yang dilindungi kata laluan
+baca paste musnah selepas dibaca atau berhad tontonan; menggunakan satu tontonan dan memulangkan kebenaran 60 s untuk membacanya semula
+padam paste (pengepala X-Delete-Token untuk paste tanpa nama)
+arkib awam, terbaharu dahulu
+semua paste milik pemilik kunci
+api ini sebagai dokumen openapi
+bait yang disimpan sebagai
+sejarah semakan, terbaharu dahulu
+satu semakan bersama kandungannya
+simpan semakan baharu wajib)
+padam kekal semakan terdahulu
+bandingkan dua semakan baris demi baris
+fork awam bagi sesebuah paste
+semakan disulitkan dengan id sampul ini (pautan bersemat)
+koleksi awam atau tidak tersenarai, 50 item setiap halaman
+petikan sohor kini
+statistik awam harian
+satu semakan sebagai
+mencipta paste
+setiap ahli wajib ada; ahli yang tidak dikenali ditolak. pow boleh null.
+rentetan, sehingga 120 aksara selepas aksara kawalan dan bidi dibuang; kosong dipaparkan sebagai tanpa tajuk
+rentetan, 1 bait hingga 2 MiB tanpa nul; disimpan bait demi bait
+id daripada atau auto untuk mengesannya; text jika disulitkan
+never, (30 hari) atau
+public, unlisted atau private (perlukan kunci)
+boolean; paste dimusnahkan pada bacaan pertama melalui
+null atau 6 hingga 128 aksara; pembaca memerlukannya untuk membuka kunci
+boolean; content kemudiannya mesti sampul hujung ke hujung format
+boolean; sentiasa false untuk sekali baca
+null, atau untuk menyiarkan tanpa nama
+null atau 1 hingga 1000; paste hilang selepas dibaca sebanyak itu melalui tidak bersama
+null atau fork tidak pernah lebih kelihatan daripada sumbernya
+null; semua yang diperlukan penyulitan ada di dalam sampul
+bukti kerja
+had kadar
+setiap respons api menyatakan had yang dikenakan dan baki yang tinggal. respons 429 menambah retry-after dalam saat.
+ralat ialah json dengan kod yang stabil. message ialah ayat pendek dalam bahasa inggeris; fields menyenaraikan kod medan untuk ralat pengesahan.
+penyulitan hujung ke hujung
+paste yang disulitkan disulitkan oleh klien; pelayan hanya menyimpan dan memulangkan sampul (format dalam cebisan 64 kib, komitmen kunci, frasa laluan pilihan). kunci hanya bergerak dalam bahagian pautan, frasa laluan tidak sekali-kali. semakan dan ulasan paste yang disulitkan juga disulitkan.
+penyuntingan
+doxland juga klien baris perintah. ia menyiarkan, menyunting dan membaca paste, menyelesaikan bukti kerja untuk anda, dan menyulitkan dalam format yang sama dengan pelayar.
+klien ini ialah satu binari go dalam direktori cli kod sumber.
+penggunaan
+arahan
+bendera
+pemboleh ubah
+maksud
+cipta paste daripada input standard atau daripada setiap fail ("-" ialah input standard)
+cetak paste atau, dengan --rev, satu semakan; menyahsulit apabila url membawa kunci
+padam paste dengan kunci api anda atau dengan token padam tanpa namanya
+senaraikan paste anda (dengan kunci api) atau arkib awam
+senaraikan id sintaks
+tunjuk atau ubah konfigurasi; kunci api tidak pernah dicetak dan tidak pernah diambil daripada argumen
+cetak versi atau bantuan penuh
+simpan semakan baharu daripada fail atau input standard; paste yang disulitkan disulitkan semula dengan kunci daripada url
+senaraikan semakan sesebuah paste
+bandingkan dua semakan; warna hanya pada terminal dan tidak sekali-kali dengan
+cipta salinan anda sendiri bagi paste atau satu semakan
+papar paste sohor kini
+papar statistik awam
+lukis kod qr bagi pautan dalam terminal; pautan tidak pernah meninggalkan mesin anda
+bandingkan skrip yang dihidangkan instans dengan binaan boleh dihasilkan semula anda sendiri
+bendera paste
+tajuk (lalai: nama fail)
+id sintaks daripada doxland langs, atau auto (lalai: daripada sambungan fail, jika tidak text)
+never, atau (lalai never)
+public, unlisted atau private (private perlukan kunci api)
+musnahkan paste selepas dibaca sekali
+lumpuhkan komen
+lindungi dengan kata laluan sisi pelayan, ditanya di terminal
+baca kata laluan itu daripada baris pertama input standard
+sulitkan hujung ke hujung; kunci hanya ada dalam url yang dicetak
+juga memerlukan frasa laluan, ditanya di terminal (membawa maksud --encrypt)
+baca frasa laluan itu daripada baris pertama input standard (membawa maksud --encrypt)
+langkau bukti kerja untuk paste tanpa nama (had yang lebih ketat dikenakan)
+benarkan N tontonan (1 hingga 1000), kemudian paste hilang
+persekitaran
+tika doxland (lalai
+kunci api; paste kemudian dimiliki oleh akaun anda dan paste peribadi menjadi mungkin
+token padam untuk doxland delete
+contoh
+kod keluar
+ralat penggunaan
+tidak ditemui atau sudah tiada
+tidak dibenarkan atau dilarang
+had kadar dicapai
+ditolak oleh pelayan
+pelayan atau rangkaian tidak tersedia
+nyahsulit gagal atau kunci tiada
+pilihan suntingan dan fork
+tajuk baharu
+id sintaks baharu, atau auto
+keterlihatan baharu; fork tidak pernah lebih kelihatan daripada sumbernya
+tempoh luput baharu dikira dari sekarang, atau keep
+mesej satu baris untuk sejarah (bukan untuk paste yang disulitkan)
+semakan untuk dibaca atau di-fork
+terma perkhidmatan
+doxland ialah tempat untuk teks: kod, log, nota, konfigurasi. dengan menyiarkan, anda bersetuju dengan terma ini. ia sengaja dibuat ringkas.
+kandungan larangan
+koleksi, fork dan benaman
+kandungan anda
+tiada waranti
+doxland menyimpan sesedikit yang boleh. tiada analitik, tiada skrip pihak ketiga, tiada fon atau imej dari laman lain, dan tiada iklan.
+apa yang disimpan
+alamat ip
+paste yang disulitkan
+untuk laporan penyalahgunaan, permintaan penurunan kandungan dan notis undang-undang, tulis kepada:
+penyalahgunaan dan penurunan:
+alamat hubungan tidak dikonfigurasikan pada instans ini. gunakan pada paste sebagai ganti.
+apa yang perlu disertakan
+apa yang dijangka
+cara terpantas untuk melaporkan satu paste, ulasan atau koleksi ialah pautan
+paste disulitkan
+paste ini disulitkan hujung ke hujung. ia dibuka dalam pelayar anda dengan kunci daripada pautan.
+paste ini disulitkan hujung ke hujung dan memerlukan kunci daripada pautan serta frasa laluan.
+paste ini disulitkan hujung ke hujung dengan frasa laluan.
+membaca paste yang disulitkan memerlukan javascript. pelayan tidak dapat menyahsulitnya untuk anda.
+frasa laluan hanya disemak dalam pelayar anda.
+salin pautan
+sembunyikan kunci
+pautan ini mengandungi kunci: sesiapa yang anda berikan pautan ini boleh membaca paste ini. mengalih keluarnya daripada bar alamat dan sejarah tab ini.
+sahkan klien ini
+semak bahawa kod yang menyulitkan dalam pelayar anda ialah binaan yang diterbitkan.
+paste berhad tontonan
+paste ini boleh dibuka kali lagi. membukanya menggunakan satu kali.
+setiap pembukaan dikira, tidak kira siapa yang membuka. selepas yang terakhir, paste hilang buat selama-lamanya. salin apa yang anda perlukan sebelum meninggalkan halaman.
+buka (menggunakan satu tontonan)
+anda penulisnya: membuka sebagai penulis tidak menggunakan tontonan.
+anda penulisnya: bacaan anda tidak menggunakan tontonan.
+baki tontonan. memuat semula halaman ini dalam s tidak menggunakan tontonan lain.
+itulah tontonan terakhir. halaman ini masih boleh dimuat semula selama saat lagi; selepas itu paste hilang.
+setiap suntingan mengekalkan semakan terdahulu. semakan yang dialih keluar dipadam secara kekal.
+setiap suntingan mengekalkan semakan terdahulu. alih keluar semakan untuk memadam kandungan, tajuk dan mesejnya secara kekal, contohnya selepas tertampal rahsia.
+alih keluar semakan secara kekal? kandungan, tajuk dan mesejnya dipadam.
+sahkan bahawa semakan ini patut dialih keluar.
+semakan itu tidak boleh dialih keluar: ia semakan semasa atau sudah dialih keluar.
+semakan dialih keluar.
+dialih keluar oleh moderator
+semakan bagi
+semakan daripada
+banding dengan semasa
+fork semakan ini
+perubahan daripada smk ke smk
+diff smk ke
++:count baris
+-:count baris
+tidak berubah
+kedua-dua semakan mempunyai kandungan yang sama. hanya tajuk atau tetapan yang berubah.
+semakan ini terlalu berbeza untuk perbandingan baris demi baris. setiap baris yang berubah dipaparkan sebagai dialih keluar dan ditambah.
+perbandingan melebihi 5000 baris dan dipotong. kiraan di atas meliputi kesemuanya.
+baris yang dialih keluar berwarna merah, baris yang ditambah hijau, perkataan yang berubah digariskan. menandakan aksara halimunan dan aksara arah.
+paste ini disulitkan hujung ke hujung, jadi kedua-dua semakan dibandingkan dalam pelayar anda.
+membandingkan semakan yang disulitkan memerlukan javascript.
+sunting paste
+semakan lagi boleh dibuat
+kekalkan semasa
+pilihan, satu baris, paling banyak 200 aksara. dipaparkan dalam sejarah.
+menyimpan mencipta semakan baharu; semakan terdahulu kekal dalam sejarah. kata laluan, ulasan, musnah selepas dibaca dan had tontonan tidak boleh diubah.
+simpan semakan
+semakan disimpan.
+paste ini berubah semasa anda menyunting; ia kini pada semakan teks anda dikekalkan di bawah. menunjukkan apa yang berubah. menyimpan sekali lagi akan menggantikan semakan semasa.
+lihat perubahan
+semakan semasa dinyahsulit dalam pelayar anda sebelum anda boleh menyuntingnya.
+menyunting paste yang disulitkan memerlukan javascript.
+paste yang disulitkan tiada mesej suntingan: mesej akan memberitahu pelayan apa yang berubah.
+semakan tidak disimpan. betulkan medan yang ditanda di bawah.
+paste telah berubah sementara itu.
+paste ini tidak boleh disunting lagi.
+paste ini mempunyai 100 semakan, jumlah maksimum. fork untuk meneruskan.
+terlalu banyak suntingan. cuba lagi dalam s. teks anda dikekalkan di bawah.
+semakan tidak diterima.
+sedang fork smk paste baharu ini milik anda dan bermula sebagai salinan.
+batal fork
+sumber dinyahsulit dalam pelayar anda dan fork disulitkan semula dengan kunci baharu.
+hanya fork yang disenaraikan secara awam dipaparkan, serta fork anda sendiri.
+tiada fork.
+pautan
+alamat di atas tiada kunci. kongsi pautan penuh dari halaman paste, atau kod di bawah, yang dibina dalam pelayar anda daripada kunci.
+tampal ini ke dalam halaman web untuk memaparkan paste dalam bingkai. bingkai memaparkan 1000 baris pertama dan tidak menjalankan skrip.
+salin kod benam
+kod qr
+imbas dengan kamera telefon. kedua-dua kod membawa pautan yang sama.
+aksara blok
+ascii biasa
+muat turun svg
+kod bagi paste yang disulitkan dibina dalam pelayar anda daripada kunci dalam pautan anda.
+tanpa javascript kod tidak dapat dilukis, kerana kunci tidak pernah sampai ke pelayan.
+kod mengandungi kunci: sesiapa yang mengimbasnya boleh membaca paste ini.
+koleksi anda
+sudah ada
+lagi koleksi
+koleksi baharu dengan paste ini
+cipta dan tambah
+anda mempunyai 100 koleksi, jumlah maksimum.
+nota (pilihan)
+nota untuk paste ini dalam
+ditambah ke koleksi.
+paste ini sudah ada dalam koleksi itu.
+anda hanya boleh menambah ke koleksi anda sendiri.
+pilih koleksi.
+anda mempunyai penanda buku, jumlah maksimum. buang satu dahulu.
+ditambah ke penanda buku.
+penanda buku dibuang.
+suapan atom bagi
+koleksi ini disembunyikan oleh moderator. hanya anda dan kakitangan boleh melihatnya.
+tidak lagi tersedia
+koleksi ini kosong.
+koleksi awam hanya memaparkan paste awam kepada orang lain; koleksi tidak tersenarai juga memaparkan paste tidak tersenarai anda kepada orang yang mempunyai pautan; koleksi peribadi hanya anda yang melihatnya.
+alih item ke atas
+alih item ke bawah
+kedudukan baharu untuk item
+alih keluar paste ini daripada koleksi? paste itu sendiri tidak disentuh.
+dikemas kini setiap 5 minit; kemas kini terakhir
+belum dikira.
+tiada apa-apa yang sohor kini sekarang.
+paste awam dengan paling ramai pembaca berbeza sejak beberapa hari lalu, dengan tontonan lebih baharu dikira lebih berat. penulis, kakitangan dan pencipta tidak dikira, dan paste dengan laporan atau tanda pengimbas yang masih terbuka dikecualikan.
+berapa banyak doxland digunakan, dikira sekali sehari. tiada apa-apa di sini tentang seseorang: tiada angka bagi setiap pengguna, alamat atau paste.
+dikira
+paste baharu sehari, 30 hari terakhir
+setiap paste yang dicipta pada hari itu, awam atau tidak.
+belum ada angka harian.
+sintaks teratas, 30 hari terakhir
+paste awam yang tidak disulitkan sahaja; teks biasa dikecualikan.
+belum ada angka sintaks.
+jumlah
+paste awam
+paste, 24 jam terakhir
+paste, 30 hari terakhir
+koleksi awam
+angka ini jumlah harian dan disimpan selama 400 hari.
+anda boleh meminta moderator mengkaji semula keputusan ini.
+moderator menyembunyikan paste ini. anda masih boleh melihatnya.
+moderator mengalih keluar paste ini. ia dihapus kekal 30 hari selepas keputusan melainkan rayuan diterima.
+terangkan kepada moderator mengapa keputusan itu patut berubah. mereka melihat rayuan anda bersama laporan dan tanda yang membawa kepadanya.
+anda boleh merayu setiap keputusan sekali.
+hanya anda dan kakitangan yang melihat rayuan dan keputusannya.
+hingga aksara.
+failkan rayuan
+keputusan ini tidak boleh dirayu lagi.
+rayuan saya
+nota daripada moderator:
+rayuan anda dari sedang menunggu moderator.
+rayuan anda diterima pada
+rayuan anda ditolak pada
+rayuan anda ditutup pada kerana paste berubah.
+rayuan difailkan. moderator akan menelitinya.
+anda sudah merayu keputusan ini.
+tulis hingga aksara.
+tulis hingga aksara teks biasa.
+kod yang menyulitkan paste berjalan dalam pelayar anda, dan pelayan yang menghantarnya. halaman ini menyenaraikan setiap skrip dan helaian gaya binaan ini bersama cincangannya, supaya anda boleh menyemak bahawa apa yang anda terima ialah apa yang diterbitkan.
+instans ini tiada manifes binaan, jadi tiada apa-apa boleh disemak.
+binaan
+commit
+dibina
+sepadan dengan senarai
+tidak sepadan dengan senarai
+sedang menyemak setiap fail dalam pelayar anda...
+semakan berjalan dalam pelayar anda dan memerlukan javascript. cincangan masih boleh dibandingkan secara manual.
+belum disemak
+nilai integriti yang digunakan semasa halaman ini sendiri dimuatkan:
+hasilkan semula binaan
+checkout commit, bina klien dan bandingkan cincangan:
+atau biarkan klien baris perintah membandingkan instans dengan binaan anda sendiri:
+pelayan yang dikompromi juga boleh mengubah halaman ini. bandingkan ringkasan dengan yang diterbitkan bersama keluaran, di luar laman ini.
+medan “:field” wajib diisi.
+medan “:field” terlalu panjang.
+medan “:field” terlalu pendek.
+medan “:field” tidak sah.
+medan “:field” mestilah teks yang sah.
+medan “:field” tidak boleh mengandungi aksara nul.
+pilih sintaks daripada senarai.
+pilih tempoh luput daripada senarai.
+paste peribadi memerlukan akaun. log masuk, atau pilih tidak tersenarai.
+kandungan yang disulitkan rosak. muat semula halaman dan cuba lagi.
+paste yang disulitkan sentiasa menggunakan teks biasa.
+borang ini telah tamat tempoh atau sudah dihantar. semak teks dan hantar semula.
+penghantaran pertama borang ini masih disimpan. tunggu sebentar, kemudian semak paste anda sebelum mencuba lagi.
+tandakan kotak pengesahan dahulu.
+had tontonan tidak boleh digabungkan dengan musnah selepas dibaca.
+fork tidak boleh lebih kelihatan daripada paste asalnya.
+fork bagi paste yang disulitkan juga mesti disulitkan.
+telah mencapai hadnya.
+tiada apa-apa berubah.
+paste ini tidak boleh disunting.
+paste ini tidak boleh di-fork.
+keputusan ini sudah dirayu.
+tiada keputusan untuk dirayu.
+anda sudah mempunyai 10 kunci laluan. padam satu dahulu.
+kunci laluan ini tidak boleh log masuk tanpa kata laluan. tambahkannya tanpa pilihan itu, atau gunakan yang lain.
+kunci laluan ini digantung kerana pembilangnya berundur. padamkannya dan tambah semula.
+format penyulitan ini tidak diterima lagi. muat semula halaman; pelayar anda akan menyulitkan dengan format semasa.
+semakan yang disulitkan tidak menyambung semakan semasa. muat semula halaman dan sunting sekali lagi.
+paste berubah semasa anda menulis. muat semula halaman dan siarkan ulasan sekali lagi.
+ulasan pada paste ini mesti disulitkan dalam pelayar, yang memerlukan javascript.
+tajuk paste yang disulitkan disulitkan bersamanya.
+paste yang disulitkan tidak menerima mesej suntingan.
+komen anda sudah disiarkan.
+semakan ini sudah disimpan.
+koleksi ini sudah dicipta.
+rayuan ini sudah difailkan.

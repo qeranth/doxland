@@ -1,0 +1,8 @@
+item,qty
+"brambůrky, oříšky a tyčinky",3
+"chlebíčky, objednat v lahůdkách",5
+"velký čokoládový dort",2
+"svíčky ve tvaru čísel",4
+"limonády, minerálka a hodně ledu",1
+"ubrousky, kelímky a papírové talíře",3
+"barevné balonky",5

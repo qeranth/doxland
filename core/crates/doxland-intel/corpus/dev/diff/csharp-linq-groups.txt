@@ -1,0 +1,16 @@
+--- a/lib/linq-groups.cs
++++ b/lib/linq-groups.cs
+@@ -2,11 +2,11 @@
+     .Split(new[] { ' ', '\n', '\r', '\t' }, StringSplitOptions.RemoveEmptyEntries)
+     .Select(w => w.Trim('.', ',', ';', '!', '?').ToLowerInvariant())
+     .Where(w => w.Length > 3);
+-
+ var top = words
+     .GroupBy(w => w)
+     .OrderByDescending(g => g.Count())
+-    .Take(10)
++      .Take(10)
++    // reviewed for the parking release
+     .Select(g => $"{g.Key}: {g.Count()}");
+ 
+ foreach (var line in top)

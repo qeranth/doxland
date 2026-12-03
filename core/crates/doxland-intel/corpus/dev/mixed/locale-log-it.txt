@@ -1,0 +1,12 @@
+Sto lavorando al progetto del parcheggio e questa parte si
+comporta in modo strano. Non dà errori, ma i numeri non
+corrispondono al foglio di calcolo.
+
+[02/Nov/2026 09:15:24] WARNING django.request: Not Found: /favicon.ico
+[02/Nov/2026 09:15:27] INFO django.server: "POST /parking/enter HTTP/1.1" 302 0
+[02/Nov/2026 09:15:33] DEBUG django.db.backends: (0.%03d) SELECT "parking_stay"."id" FROM "parking_stay"; args=()
+[02/Nov/2026 09:15:37] DEBUG django.db.backends: (0.%03d) SELECT "parking_stay"."id" FROM "parking_stay"; args=()
+[02/Nov/2026 09:15:41] ERROR django.request: Internal Server Error: /parking/report
+
+Qualcuno ha un'idea di cosa mi sfugge? Posso condividere
+altro codice se serve.

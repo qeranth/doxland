@@ -1,0 +1,12 @@
+2026/11/02 18:00:33.921  INFO  tls.obtain  certificate obtained successfully
+2026/11/02 18:00:38.538  WARN  http.handlers.reverse_proxy  certificate obtained successfully
+2026/11/02 18:00:43.537  WARN  tls.obtain  dial tcp 127.0.0.1:9000: connection refused
+2026/11/02 18:00:46.836  INFO  http.log.access  upstream unhealthy
+2026/11/02 18:00:57.328  ERROR  tls.obtain  dial tcp 127.0.0.1:9000: connection refused
+2026/11/02 18:01:08.873  INFO  http.handlers.reverse_proxy  dial tcp 127.0.0.1:9000: connection refused
+2026/11/02 18:01:20.152  ERROR  http.handlers.reverse_proxy  dial tcp 127.0.0.1:9000: connection refused
+2026/11/02 18:01:27.681  INFO  tls.obtain  handled request
+2026/11/02 18:01:33.197  INFO  tls.obtain  upstream unhealthy
+2026/11/02 18:01:34.052  INFO  http.handlers.reverse_proxy  upstream unhealthy
+2026/11/02 18:01:38.349  INFO  http.log.access  handled request
+2026/11/02 18:01:41.168  INFO  http.log.access  upstream unhealthy

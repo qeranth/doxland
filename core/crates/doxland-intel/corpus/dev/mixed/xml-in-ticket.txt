@@ -1,0 +1,15 @@
+The notices feed on the city website has not updated since
+Friday. I checked the file on the server and it still contains
+only the old entry:
+
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Parking notices</title>
+  <entry>
+    <title>Level 2 closed for cleaning</title>
+  </entry>
+</feed>
+
+The job that writes it runs at seven. Maybe it fails before
+writing and keeps the old file. I will check the job log on
+Monday.

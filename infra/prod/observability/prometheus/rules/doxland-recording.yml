@@ -1,0 +1,48 @@
+groups:
+  - name: doxland-sli
+    interval: 30s
+    rules:
+      - record: doxland:edge_requests:rate5m
+        expr: sum by (upstream) (rate(doxland_edge_requests_total[5m]))
+
+      - record: doxland:edge_errors:ratio_rate5m
+        expr: sum(rate(doxland_edge_requests_total{status_class="5xx"}[5m])) / sum(rate(doxland_edge_requests_total[5m]))
+      - record: doxland:edge_errors:ratio_rate30m
+        expr: sum(rate(doxland_edge_requests_total{status_class="5xx"}[30m])) / sum(rate(doxland_edge_requests_total[30m]))
+      - record: doxland:edge_errors:ratio_rate1h
+        expr: sum(rate(doxland_edge_requests_total{status_class="5xx"}[1h])) / sum(rate(doxland_edge_requests_total[1h]))
+      - record: doxland:edge_errors:ratio_rate6h
+        expr: sum(rate(doxland_edge_requests_total{status_class="5xx"}[6h])) / sum(rate(doxland_edge_requests_total[6h]))
+      - record: doxland:edge_errors:ratio_rate3d
+        expr: sum(rate(doxland_edge_requests_total{status_class="5xx"}[3d])) / sum(rate(doxland_edge_requests_total[3d]))
+      - record: doxland:edge_errors:ratio_rate30d
+        expr: sum(rate(doxland_edge_requests_total{status_class="5xx"}[30d])) / sum(rate(doxland_edge_requests_total[30d]))
+
+      - record: doxland:edge_slow:ratio_rate5m
+        expr: 1 - sum(rate(doxland_edge_request_duration_seconds_bucket{upstream!="edge",le="2.5"}[5m])) / sum(rate(doxland_edge_request_duration_seconds_count{upstream!="edge"}[5m]))
+      - record: doxland:edge_slow:ratio_rate30m
+        expr: 1 - sum(rate(doxland_edge_request_duration_seconds_bucket{upstream!="edge",le="2.5"}[30m])) / sum(rate(doxland_edge_request_duration_seconds_count{upstream!="edge"}[30m]))
+      - record: doxland:edge_slow:ratio_rate1h
+        expr: 1 - sum(rate(doxland_edge_request_duration_seconds_bucket{upstream!="edge",le="2.5"}[1h])) / sum(rate(doxland_edge_request_duration_seconds_count{upstream!="edge"}[1h]))
+      - record: doxland:edge_slow:ratio_rate6h
+        expr: 1 - sum(rate(doxland_edge_request_duration_seconds_bucket{upstream!="edge",le="2.5"}[6h])) / sum(rate(doxland_edge_request_duration_seconds_count{upstream!="edge"}[6h]))
+      - record: doxland:edge_slow:ratio_rate30d
+        expr: 1 - sum(rate(doxland_edge_request_duration_seconds_bucket{upstream!="edge",le="2.5"}[30d])) / sum(rate(doxland_edge_request_duration_seconds_count{upstream!="edge"}[30d]))
+
+      - record: doxland:edge_latency_seconds:p95_rate5m
+        expr: histogram_quantile(0.95, sum by (le, upstream) (rate(doxland_edge_request_duration_seconds_bucket[5m])))
+      - record: doxland:core_latency_seconds:p95_rate5m
+        expr: histogram_quantile(0.95, sum by (le, listener) (rate(doxland_core_http_request_duration_seconds_bucket[5m])))
+      - record: doxland:scanner_scan_seconds:p95_rate5m
+        expr: histogram_quantile(0.95, sum by (le) (rate(doxland_scanner_scan_seconds_bucket[5m])))
+      - record: doxland:core_job_lag_seconds:p95_rate10m
+        expr: histogram_quantile(0.95, sum by (le, kind) (rate(doxland_core_job_lag_seconds_bucket[10m])))
+      - record: doxland:web_page_seconds:p95_rate10m
+        expr: histogram_quantile(0.95, sum by (le) (rate(doxland_web_page_seconds_bucket[10m])))
+      - record: doxland:store_query_seconds:p99_rate10m
+        expr: histogram_quantile(0.99, sum by (le) (rate(doxland_store_query_seconds_bucket[10m])))
+
+      - record: doxland:core_intel_backlog:max
+        expr: max(doxland_core_intel_backlog)
+      - record: doxland:core_intel_degraded_views:ratio_rate5m
+        expr: sum(rate(doxland_core_intel_total{source=~"view|embed",result="degraded"}[5m])) / sum(rate(doxland_core_intel_total{source=~"view|embed"}[5m]))

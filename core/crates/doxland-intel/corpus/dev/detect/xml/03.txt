@@ -1,0 +1,9 @@
+<catalog>
+  <book id="b1">
+    <title>Plain Text</title>
+    <author>Ada</author>
+  </book>
+  <book id="b2">
+    <title>Diffs</title>
+  </book>
+</catalog>

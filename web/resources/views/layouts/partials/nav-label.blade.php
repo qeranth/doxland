@@ -1,0 +1,1 @@
+<span class="nav-l"><span class="nav-t"><span class="nav-b" aria-hidden="true">[&nbsp;</span>{{ $label }}<span class="nav-b" aria-hidden="true">&nbsp;]</span></span><span class="nav-w" aria-hidden="true"><span class="nav-b">[&nbsp;</span>{{ $label }}<span class="nav-b">&nbsp;]</span></span></span>

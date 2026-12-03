@@ -1,0 +1,5 @@
+Where things are on the old laptop before I wipe it:
+photos are in D:\Photos\2019-2023 (about 80 GB) and some in C:\Users\Public\Pictures\phone-backup;
+tax PDFs live in Documents/Taxes/2024/final/ (the "final_final" folder is the real one, sorry);
+the recipe collection is ~/Dropbox/recipes/*.txt, and the music is on the external drive (E:), not the laptop.
+Everything else can go. Please copy at least the photos twice!

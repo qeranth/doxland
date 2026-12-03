@@ -1,0 +1,20 @@
+procedure CopyFile(const Source, Target: string);
+var
+  inFile, outFile: TextFile;
+  line: string;
+begin
+  AssignFile(inFile, Source);
+  AssignFile(outFile, Target);
+  Reset(inFile);
+  Rewrite(outFile);
+  try
+    while not Eof(inFile) do
+    begin
+      ReadLn(inFile, line);
+      WriteLn(outFile, line);
+    end;
+  finally
+    CloseFile(inFile);
+    CloseFile(outFile);
+  end;
+end;

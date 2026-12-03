@@ -1,0 +1,8 @@
+(defparameter *items* '(3 1 4 1 5 9))
+
+(defun sum-list (lst)
+  (let ((total 0))
+    (dolist (x lst total)
+      (setf total (+ total x)))))
+
+(format t "~a~%" (sum-list *items*))

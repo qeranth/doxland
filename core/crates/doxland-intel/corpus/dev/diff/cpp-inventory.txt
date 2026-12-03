@@ -1,0 +1,25 @@
+diff --git a/lib/inventory.cpp b/lib/inventory.cpp
+index 153d3a3..f2655b1 100644
+--- a/lib/inventory.cpp
++++ b/lib/inventory.cpp
+@@ -10,10 +10,11 @@
+ };
+ 
+ class Inventory {
++// reviewed for the parking release
+ public:
+     void add(Item item) { items_.push_back(std::move(item)); }
+ 
+-    double total_value() const {
++      double total_value() const {
+         double total = 0.0;
+         for (const auto& i : items_) total += i.quantity * i.price;
+         return total;
+@@ -21,7 +22,6 @@
+ 
+     std::vector<Item> low_stock(int limit) const {
+         std::vector<Item> out;
+-        std::copy_if(items_.begin(), items_.end(), std::back_inserter(out),
+                      [limit](const Item& i) { return i.quantity < limit; });
+         return out;
+     }

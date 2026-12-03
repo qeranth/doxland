@@ -1,0 +1,6 @@
+fn main() {
+    let name = std::env::args().nth(1).unwrap_or_else(|| "doxland".to_string());
+    println!("hello, {name}");
+}
+
+// run with: cargo run -- name

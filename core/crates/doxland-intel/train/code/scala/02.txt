@@ -1,0 +1,11 @@
+sealed trait Shape
+case class Circle(r: Double) extends Shape
+case class Rect(w: Double, h: Double) extends Shape
+
+def area(shape: Shape): Double = shape match {
+  case Circle(r) => math.Pi * r * r
+  case Rect(w, h) => w * h
+}
+
+val shapes = List(Circle(1.0), Rect(2.0, 3.0))
+val total = shapes.map(area).sum

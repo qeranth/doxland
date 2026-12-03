@@ -1,0 +1,1319 @@
+tindakan
+bagian akun
+profil
+paste saya
+kunci api
+dua faktor
+kata sandi
+hapus akun
+koleksi
+markah
+banding
+kunci sandi
+nama pengguna
+belum punya akun?
+daftar
+kredensial tidak valid
+terlalu banyak percobaan. coba lagi dalam mnt.
+akun ini dilarang.
+proses masuk terlalu lama. mulai lagi.
+terlalu banyak kode salah. mulai lagi.
+kode tidak valid
+kode dua faktor
+masukkan kode 6 digit dari aplikasi autentikator anda, atau salah satu kode pemulihan anda.
+langkah ini tetap terbuka selama 5 menit setelah kata sandi anda diterima.
+kode pemulihan berbentuk xxxx-xxxx-xxxx dan hanya berlaku sekali.
+verifikasi
+mulai dari awal
+masukkan salah satu kode pemulihan anda, atau gunakan kunci sandi di bawah.
+atau, tanpa kata sandi:
+masuk dengan kunci sandi
+di sini hanya kunci sandi yang anda izinkan untuk masuk tanpa kata sandi yang berfungsi. perangkat anda akan meminta kuncinya sendiri (sidik jari, wajah, atau pin).
+sampai 24 karakter: a-z, 0-9, dan tidak bisa diubah nanti.
+sampai 128 karakter. kata sandi umum ditolak.
+ulangi
+alamat email tidak diperlukan dan tidak disimpan. tidak ada reset kata sandi, jadi simpan kata sandi anda baik-baik.
+buat akun
+sudah terdaftar?
+proof of work tidak diterima. kirim formulir lagi.
+terlalu banyak pendaftaran dari jaringan anda. coba lagi dalam mnt.
+akun dibuat. anda sudah masuk.
+nama pengguna terdiri dari 3 sampai 24 karakter a-z, 0-9, dan
+nama pengguna itu dicadangkan.
+nama pengguna itu sudah dipakai.
+kata sandi minimal 10 karakter.
+kata sandi maksimal 128 karakter.
+kata sandi berisi karakter yang tidak diizinkan.
+kata sandi tidak boleh sama dengan nama pengguna anda.
+kata sandi itu terlalu umum.
+kata sandi tidak cocok.
+kata sandi baru harus berbeda dari yang sekarang.
+pilih bahasa dari daftar.
+sesi anda berakhir. masuk lagi.
+akun staf memerlukan autentikasi dua faktor sebelum memakai panel admin.
+masuk lagi dengan kode autentikator anda untuk memakai panel admin.
+dibuat
+terakhir masuk
+tidak pernah
+bahasa
+bahasa setiap halaman selama anda masuk, di perangkat apa pun.
+halaman publik
+simpan
+kelola
+preferensi disimpan.
+pengguna
+moderator
+konfirmasi kata sandi anda
+tindakan ini memerlukan kata sandi anda lagi. konfirmasi berlaku selama 15 menit.
+konfirmasi
+kata sandi salah.
+atau konfirmasi dengan kunci sandi:
+konfirmasi dengan kunci sandi
+ganti kata sandi
+semua sesi lain dikeluarkan setelah penggantian.
+kata sandi baru
+kata sandi diganti. sesi lain sudah dikeluarkan.
+terlalu sering mengganti kata sandi. coba lagi dalam mnt.
+autentikasi dua faktor
+penyiapan dimulai, belum dikonfirmasi
+status
+autentikasi dua faktor meminta kode dari aplikasi autentikator (totp, rfc 6238) setelah kata sandi anda.
+peran anda mewajibkan autentikasi dua faktor.
+siapkan
+konfirmasi kata sandi anda jika dimasukkan lebih dari 15 menit yang lalu.
+pindai kode qr dengan aplikasi autentikator, atau ketik kuncinya secara manual.
+masukkan kode 6 digit yang ditampilkan aplikasi untuk mengaktifkan dua faktor.
+siapkan dua faktor
+pindai kode ini dengan aplikasi autentikator anda.
+kode qr untuk aplikasi autentikator anda
+atau ketik kunci ini secara manual:
+berbasis waktu, 6 digit, 30 detik.
+konfirmasi kata sandi anda untuk melihat kunci penyiapan lagi.
+konfirmasi kata sandi
+digit yang ditampilkan aplikasi anda saat ini.
+batalkan penyiapan
+kunci yang belum dikonfirmasi dihapus.
+batalkan penyiapan dan hapus kunci yang belum dikonfirmasi?
+autentikasi dua faktor aktif. sesi lain sudah dikeluarkan.
+autentikasi dua faktor mati.
+matikan
+matikan dua faktor
+tanpa faktor kedua, hanya kata sandi anda yang melindungi akun.
+masukkan kode saat ini atau kode pemulihan untuk mematikan dua faktor.
+matikan autentikasi dua faktor?
+akun staf tidak dapat mematikan autentikasi dua faktor.
+autentikasi dua faktor sudah aktif.
+autentikasi dua faktor tidak aktif.
+kode tidak valid.
+terlalu banyak kode dicoba. coba lagi dalam mnt.
+kode pemulihan
+kode pemulihan baru anda
+tersisa kode pemulihan yang belum dipakai.
+kode, masing-masing berlaku sekali.
+setiap kode bisa memasukkan anda sekali saat anda tidak bisa memakai aplikasi.
+simpan kode ini sekarang. kode hanya ditampilkan kali ini.
+kode pemulihan baru
+ganti semua kode pemulihan? kode lama berhenti berlaku.
+masukkan kode saat ini atau kode pemulihan untuk membuat kode pemulihan baru.
+kode pemulihan baru dibuat. kode lama tidak berlaku lagi.
+kunci sandi juga berfungsi sebagai faktor kedua, di samping atau sebagai pengganti aplikasi autentikator.
+aplikasi autentikator adalah satu-satunya faktor kedua akun staf ini, jadi tidak bisa dimatikan. tambahkan kunci sandi dulu.
+perangkat yang masuk ke akun anda. sesi berakhir setelah 12 jam atau 2 jam tanpa dipakai.
+dimulai
+terakhir aktif
+peramban
+tidak diketahui
+sesi ini
+keluarkan
+keluarkan sesi
+keluarkan semua sesi lain
+keluarkan setiap sesi lain?
+keluar di mana-mana
+keluarkan setiap sesi, termasuk sesi ini?
+keluar
+gunakan ini jika perangkat hilang atau orang lain mungkin tahu kata sandi anda.
+sesi dikeluarkan.
+sesi lain yang dikeluarkan:
+semua sesi dikeluarkan.
+sesi itu tidak ada atau sudah berakhir.
+tidak ada sesi.
+kunci memungkinkan api dan cli bertindak atas nama anda. kunci tidak pernah mendapat wewenang moderator. paling banyak 10 kunci bisa aktif.
+label untuk anda, misalnya mesin yang memakainya.
+kunci baru
+terakhir dipakai
+buat kunci
+salin kunci sekarang. kunci hanya ditampilkan kali ini.
+cabut kunci ":name"? program yang memakainya akan berhenti bekerja.
+kunci dicabut.
+tidak ada kunci aktif.
+nama terdiri dari 1 sampai 64 karakter dalam satu baris.
+anda sudah punya 10 kunci aktif. cabut satu dulu.
+terlalu banyak kunci dibuat. coba lagi dalam mnt.
+kunci itu tidak ada atau sudah dicabut.
+kirim dalam header ini:
+dua faktor aktif: masukkan kode saat ini atau kode pemulihan untuk membuat kunci.
+semua paste yang anda buat, termasuk yang tidak publik, pribadi, dan tersembunyi.
+anda belum punya paste.
+paste baru
+hapus permanen
+menghapus akun akan menghapus semua paste yang anda buat, komentar, koleksi, dan markah anda, mencabut kunci api anda, dan mengeluarkan anda. nama pengguna anda tidak akan pernah bisa dipakai lagi. ini tidak bisa dibatalkan.
+ketik nama pengguna anda
+ketik persis untuk konfirmasi.
+saya paham ini tidak bisa dibatalkan
+hapus akun saya
+hapus akun anda dan semua paste anda?
+ketik nama pengguna anda dan centang kotak untuk konfirmasi.
+paste yang sudah dihapus: kirim lagi dalam mnt untuk melanjutkan.
+beberapa paste tidak bisa dihapus. hubungi pengelola situs sebelum menghapus akun.
+akun dan paste anda telah dihapus.
+akun staf tidak bisa dihapus. minta admin mengubah peran anda dulu.
+akun ini punya riwayat moderasi dan tidak bisa dihapus. hubungi pengelola situs.
+komentar yang anda tulis di paste lain juga dihapus.
+koleksi, markah, kunci sandi, dan banding terbuka anda ikut hilang bersama akun.
+paste yang diturunkan moderator tetap disimpan sebagai bukti sampai dimusnahkan.
+jika paste anda banyak, penghapusan berjalan bertahap; jika berhenti lebih awal, kirim formulir lagi untuk melanjutkan.
+atau gunakan kunci sandi:
+gunakan kunci sandi
+kunci sandi mana pun di akun ini berfungsi sebagai faktor kedua.
+gunakan kunci sandi sebagai gantinya
+kelompokkan paste berdasarkan topik dan bagikan kelompoknya lewat tautan. maksimal 100 koleksi, masing-masing 500 paste.
+koleksi baru
+anda belum punya koleksi.
+koleksi tidak boleh mengumpulkan paste atau informasi tentang seseorang. siapa pun bisa melaporkan koleksi.
+deskripsi
+visibilitas
+catatan
+opsional, hingga 1000 karakter.
+buat koleksi
+semua koleksi
+tambah paste
+id paste atau alamat lengkapnya. paste anda sendiri dan paste publik orang lain bisa ditambahkan.
+opsional, satu baris, paling banyak 200 karakter.
+tambah
+pengaturan
+hapus koleksi
+koleksi dan daftarnya dihapus; paste-nya tidak disentuh.
+saya ingin menghapus koleksi ini
+hapus koleksi “:title”?
+penghapusan meminta kata sandi anda lagi jika dimasukkan lebih dari 15 menit yang lalu.
+koleksi dibuat.
+koleksi disimpan.
+koleksi dihapus.
+paste ditambahkan.
+paste dipindahkan.
+paste dikeluarkan dari koleksi.
+centang kotak untuk mengonfirmasi.
+anda hanya bisa mengubah koleksi anda sendiri.
+koleksi itu tidak ada.
+tidak ada paste yang bisa dibaca dengan id itu.
+masukkan id paste 12 karakter atau alamat paste.
+batasnya koleksi dengan masing-masing paste.
+judul 1 sampai karakter dalam satu baris.
+deskripsi paling banyak karakter teks biasa.
+catatan paling banyak karakter dalam satu baris.
+posisi adalah bilangan bulat dari 1 sampai
+pilih visibilitas dari daftar.
+paste yang anda markahi. hanya anda yang melihat daftar ini. maksimal 1000.
+penulis
+sintaks
+disimpan
+tidak lagi tersedia untuk anda
+belum ada markah. gunakan pada paste.
+banding anda atas keputusan moderasi dan hasilnya.
+keputusan
+diajukan
+tersembunyi
+diturunkan
+menunggu
+dikabulkan
+ditolak
+ditutup
+menunggu moderator
+tidak ada banding.
+paste anda yang disembunyikan atau diturunkan menampilkan di daftar paste anda. setiap keputusan bisa diajukan banding sekali.
+kunci sandi adalah pasangan kunci yang disimpan perangkat atau pengelola kata sandi anda. doxland hanya menyimpan bagian publiknya. kunci sandi berfungsi sebagai faktor kedua, untuk mengonfirmasi kata sandi, dan, jika anda mengizinkan, untuk masuk tanpa kata sandi.
+kunci sandi tidak tersedia di instans ini: alamatnya berupa alamat ip polos, yang tidak diterima kunci sandi.
+menambahkan kunci sandi memerlukan javascript.
+belum ada kunci sandi.
+anda punya kunci sandi, jumlah maksimal. hapus satu dulu.
+ditambahkan
+tersinkron
+terikat perangkat
+tanpa kata sandi
+hanya faktor kedua
+izinkan masuk tanpa kata sandi
+kunci sandi ini tidak bisa masuk tanpa kata sandi.
+ditangguhkan
+ditangguhkan karena penghitungnya mundur, yang terjadi saat kunci disalin. hanya bisa dihapus.
+ganti nama
+nama baru untuk
+hapus kunci sandi “:name”?
+kode untuk menghapus
+penghapusan memerlukan kode autentikator atau kode pemulihan yang berlaku, atau kunci sandi lain. akun staf selalu mempertahankan setidaknya satu faktor kedua.
+tambah kunci sandi
+nama untuk anda, misalnya perangkat atau pengelola kata sandi.
+izinkan masuk dengan kunci sandi ini tanpa kata sandi
+memerlukan kunci sandi yang bisa ditemukan sendiri oleh perangkat anda.
+dua faktor aktif: masukkan kode saat ini atau kode pemulihan, atau konfirmasi dengan kunci sandi yang sudah ada.
+autentikasi dua faktor sekarang aktif. simpan kode pemulihan ini; kode hanya ditampilkan kali ini.
+maksimal 10 kunci sandi. menambah dan menghapus kunci sandi meminta kata sandi anda lagi jika dimasukkan lebih dari 15 menit yang lalu.
+kunci sandi tidak bisa diverifikasi. coba lagi.
+faktor kedua terakhir dari akun staf tidak bisa dihapus.
+konfirmasikan bahwa kunci sandi ini akan dihapus.
+kunci sandi dihapus.
+nama 1 sampai karakter dalam satu baris.
+kunci sandi ditambahkan.
+nama kunci sandi diganti.
+akun staf selalu mempertahankan setidaknya satu faktor kedua. tambahkan yang lain dulu.
+terlalu banyak kunci sandi ditambahkan. coba lagi sejam lagi.
+bagian admin
+dasbor
+laporan
+daftar blokir
+larangan
+saring
+alasan
+satu baris, paling banyak 500 karakter. disimpan di log audit.
+opsional, satu baris, paling banyak 500 karakter. disimpan bersama keputusan.
+saya mengonfirmasi tindakan ini
+anonim
+paste itu sudah tidak ada.
+tindakan admin bertanda * meminta kata sandi anda lagi jika dimasukkan lebih dari 15 menit yang lalu.
+setiap batang diskalakan ke nilai terbesar dalam kelompoknya.
+konten
+antrean
+moderasi
+layanan
+paste aktif
+paste publik, 24 jam terakhir
+paste tersembunyi
+paste diturunkan
+laporan terbuka
+tanda pemindai terbuka
+larangan aktif
+hash diblokir
+dilarang
+terdaftar, 24 jam terakhir
+pemindai
+paste baru diperiksa untuk kebocoran, tautan, spam, dan data pribadi.
+paste baru tidak diperiksa sampai pemindai kembali; tidak ada yang hilang.
+banding terbuka
+koleksi tersembunyi
+kembali ke laporan terbuka
+kembali ke laporan selesai
+kembali ke laporan diabaikan
+terbuka
+selesai
+diabaikan
+malware
+phishing
+data pribadi
+hak cipta
+pelecehan
+konten ilegal
+lainnya
+prioritas tinggi
+prioritas sedang
+prioritas rendah
+prioritas menurut alasan: konten ilegal, data pribadi, malware, dan phishing; pelecehan dan hak cipta; spam dan lainnya.
+komentar
+tentang
+detail
+pelapor
+paste-nya
+satu komentar
+anonim (hash ip)
+selesaikan jika tindakan diambil, abaikan jika tidak perlu tindakan. moderasi paste dulu jika paste itu harus berubah.
+selesaikan
+abaikan
+laporan diselesaikan.
+laporan diabaikan.
+tidak ada laporan.
+koleksi tersebut
+kunci terlampir
+pelapor melampirkan kunci yang membuka tepat revisi atau komentar yang dilaporkan. kunci dihapus saat laporan ditutup.
+konten terenkripsi
+konten yang dilaporkan terenkripsi end-to-end. konten didekripsi di peramban anda dengan kunci terlampir hanya saat anda memintanya; penayangan dicatat di log audit.
+dekripsi untuk ditinjau
+dekripsi memerlukan javascript.
+tanda pemindai
+kembali ke tanda terbuka
+kembali ke tanda terkonfirmasi
+kembali ke tanda diabaikan
+dikonfirmasi
+kebocoran rahasia
+tautan berbahaya
+konten diblokir
+rendah
+sedang
+tinggi
+kritis
+indikator berjalan dari rendah sampai kritis.
+tingkat
+detektor
+ringkasan
+ditemukan
+hash konten
+revisi
+bukti (disamarkan oleh pemindai)
+tidak ada bukti tercatat.
+konfirmasi jika petunjuknya benar, abaikan jika tidak. tanda tidak pernah mengubah paste dengan sendirinya.
+tanda dikonfirmasi.
+tanda diabaikan.
+tidak ada tanda.
+tanda adalah petunjuk untuk ditinjau manusia. pemindai tidak pernah mengubah paste.
+konten yang ditandai ada di revisi-revisi ini; hapus revisi sebelumnya di halaman paste untuk menghapusnya dari riwayat.
+dihapus
+kedaluwarsa
+dimusnahkan setelah dibaca
+dihapus oleh penulisnya
+dihapus dengan token hapusnya
+dimusnahkan oleh admin
+mencapai batas tampilan
+ukuran
+metadata
+dilihat
+status berubah
+disematkan
+properti
+hash ip pembuat
+disunting
+di-fork dari
+batas tampilan
+terenkripsi end-to-end
+hapus setelah dibaca
+komentar mati
+tidak ada
+sematan
+sekali
+tanpa komen
+disimpan (pembuat bisa dilarang)
+tidak disimpan lagi
+pratinjau
+teks polos yang di-escape, 200 baris pertama. melihat paste sekali baca di sini tidak memusnahkannya dan tercatat di audit.
+pratinjau dipotong.
+terenkripsi end-to-end: server tidak bisa menampilkan kontennya.
+tidak ada konten: paste sudah dihapus.
+laporan tentang paste ini
+tanda pemindai pada paste ini
+tidak ada komentar.
+sembunyikan mempertahankan paste untuk penulisnya; turunkan mencabutnya untuk semua orang dan memusnahkannya setelah 30 hari; pulihkan membatalkan keduanya.
+paste sudah dihapus; tidak ada lagi yang bisa dimoderasi.
+sembunyikan
+turunkan
+pulihkan
+sematkan
+lepas sematan
+tindakan admin
+musnahkan menghancurkan konten sekarang juga. blokir menambahkan hash persis dan hash ternormalisasinya ke daftar blokir. larang pembuat melarang hash ip yang membuatnya.
+musnahkan *
+blokir hash *
+larang pembuat *
+larang selama
+hanya dipakai oleh larang pembuat.
+minggu
+tanpa batas
+sembunyikan paste dari semua orang kecuali penulisnya?
+turunkan paste untuk semua orang? paste ini dimusnahkan setelah 30 hari.
+pulihkan paste
+musnahkan paste sekarang? tindakan ini tidak bisa dibatalkan.
+tambahkan hash konten paste ke daftar blokir?
+larang hash ip yang membuat paste
+alasan memoderasi komentar dari
+sembunyikan komentar dari ini?
+pulihkan komentar dari ini?
+hapus komentar dari ini? tindakan ini tidak bisa dibatalkan.
+tidak ada paste.
+tersisa dari tampilan
+awalan nama pengguna
+a-z, 0-9, dan dicocokkan dari awal nama.
+cari dengan 1 sampai 24 karakter a-z, 0-9, dan
+yang diawali ":query"
+paling banyak 50 hasil ditampilkan.
+semua pengguna
+tidak ada nama pengguna yang diawali itu.
+keadaan
+kata sandi diganti
+sesi aktif
+dilarang pada
+dilarang oleh
+alasan larangan
+percobaan masuk, 30 hari terakhir
+tidak ada percobaan masuk tercatat.
+berhasil masuk
+kata sandi salah
+ditolak (dilarang)
+dibatasi
+diminta kode
+kode salah
+kode diterima
+kunci sandi ditolak
+kunci sandi ditangguhkan
+kunci sandi diterima sebagai faktor kedua
+paste terbaru
+larang *
+cabut larangan *
+larangan mengeluarkan pengguna di mana-mana, mencabut kunci api-nya, dan menghentikannya menulis apa pun.
+mencabut larangan membuat pengguna bisa masuk dan menulis lagi; kunci api yang dicabut tetap dicabut.
+larang dan keluarkan dia di mana-mana?
+cabut larangan untuk
+ubah peran *
+perubahan peran mengeluarkan pengguna di mana-mana. peran staf memerlukan autentikasi dua faktor sebelum memakai panel admin.
+ubah peran dan keluarkan dia di mana-mana?
+ini akun anda sendiri; perubahan peran dan larangan tidak dimungkinkan.
+anda tidak bisa mengubah peran sendiri atau melarang diri sendiri.
+pengguna itu sudah dilarang.
+pengguna dilarang dan dikeluarkan di mana-mana.
+larangan dicabut.
+pengguna sudah memiliki peran itu.
+peran diubah. pengguna dikeluarkan di mana-mana.
+tidak ada pengguna.
+paste baru yang hash konten persisnya tercantum akan ditolak. kecocokan ternormalisasi ditandai untuk ditinjau.
+paste sumber
+persis
+ternormalisasi
+tambah entri
+persis menolak byte yang sama; ternormalisasi menandai salinan yang hanya beda huruf besar-kecil atau spasi.
+karakter hex
+tambahkan ke daftar blokir *
+tambahkan hash ini ke daftar blokir?
+hapus *
+alasan menghapus
+hapus dari daftar blokir?
+pilih jenis, masukkan hash hex 64 karakter, beri alasan, lalu konfirmasi.
+entri ditambahkan.
+hash itu sudah ada di daftar blokir.
+entri dihapus.
+entri itu sudah tidak ada.
+daftar blokir kosong.
+larangan pengguna memblokir satu akun; larangan hash ip memblokir jaringan asal sebuah paste. larangan yang kedaluwarsa berhenti sendiri.
+subjek
+hingga
+hash ip
+cabut *
+alasan mencabut larangan untuk
+larangan itu tidak aktif.
+tidak ada larangan aktif.
+mengantre
+berjalan
+tugas yang gagal di setiap percobaan. coba ulang salah satunya setelah penyebabnya diperbaiki; tugas itu mulai lagi dengan percobaan baru.
+tugas yang menunggu waktu jalannya, termasuk percobaan ulang dengan jeda bertahap.
+tugas yang saat ini dipegang lease-nya oleh proses core.
+percobaan
+galat terakhir
+jalan pada
+proses yang menjalankannya berhenti sebelum selesai.
+valkey tidak bisa dihubungi; tugas akan berjalan lagi saat valkey kembali.
+basis data tidak bisa dihubungi atau menolak pekerjaan itu.
+satu langkah retensi gagal; tidak ada yang dihapus setelah langkah itu.
+penghapusan konten tanpa referensi gagal; file tetap ada sampai putaran berikutnya.
+versi core ini tidak mengenal jenis tugas tersebut; tugas itu diantrekan oleh versi lain.
+penghitungan snapshot populer gagal; snapshot sebelumnya tetap dipakai.
+rekap statistik harian gagal; angkanya bisa tertinggal sehari.
+coba ulang *
+coba ulang tugas (:kind)?
+tugas dimasukkan lagi ke antrean.
+hanya tugas mati yang bisa dicoba ulang.
+tugas itu sudah tidak ada.
+tidak ada tugas mati.
+tidak ada tugas mengantre.
+tidak ada tugas berjalan.
+log audit
+panel admin
+moderasi core
+setiap tindakan admin di panel ini. hanya bisa ditambah; setiap entri memuat hash entri sebelumnya.
+setiap perubahan moderasi yang dicatat core, dalam transaksi yang sama dengan perubahannya.
+pelaku
+sasaran
+status rantai
+halaman ini
+rantai panel admin
+rantai core
+pemeriksaan penuh
+tidak ada tautan untuk diperiksa di halaman ini.
+tautan ke entri sebelumnya cocok.
+tautan ke entri sebelumnya tidak cocok pada no.
+belum dijalankan di sesi ini. pemeriksaan ini menghitung ulang setiap hash di kedua rantai.
+verifikasi kedua rantai
+menghitung ulang setiap hash; pemeriksaannya sendiri ikut dicatat.
+jalankan pemeriksaan penuh kedua rantai dari log panel admin.
+kedua rantai audit terverifikasi.
+salah satu rantai audit gagal diverifikasi.
+entri rusak pertama pada no.
+sebuah entri tidak bisa dibaca
+entri diperiksa
+entri ini tidak tertaut ke entri di bawahnya
+terbaru
+lebih lama
+tidak ada entri.
+paste disembunyikan.
+paste diturunkan.
+paste dipulihkan.
+paste dimusnahkan.
+paste disematkan.
+sematan paste dilepas.
+hash konten ditambahkan ke daftar blokir.
+revisi dihapus dari riwayat.
+pembuat dilarang.
+komentar disembunyikan.
+komentar dipulihkan.
+komentar dihapus.
+beri alasan (1 sampai 500 karakter, satu baris) dan centang kotak konfirmasi.
+pilih peran dan centang kotak konfirmasi.
+catatan paling banyak 500 karakter dalam satu baris.
+item itu sudah ditutup.
+komentar itu sudah tidak ada atau tidak bisa diubah dengan cara itu.
+paste tidak bisa berubah dengan cara itu dari keadaannya saat ini.
+hanya paste publik yang aktif yang bisa disematkan.
+paling banyak 10 paste bisa disematkan.
+hash ip pembuat untuk paste ini sudah tidak disimpan.
+itu sudah ada.
+tindakan ini bertentangan dengan keadaan saat ini.
+perubahan
+saat ini
+dihapus oleh penulis
+dihapus oleh staf
+hapus revisi
+alasan menghapus revisi
+hapus permanen revisi dari paste konten, judul, dan pesannya dihapus.
+menghapus revisi akan menghapus konten, judul, dan pesannya; nomor dan waktunya tetap ada di riwayat. revisi saat ini tidak bisa dihapus.
+tidak ada revisi.
+penulis meminta keputusan moderasi ditinjau ulang. mengabulkan akan memulihkan paste; menolak memerlukan catatan yang dilihat penulis.
+kembali ke banding terbuka
+kembali ke banding dikabulkan
+kembali ke banding ditolak
+kembali ke banding ditutup
+diputuskan
+buka paste untuk pratinjaunya
+kabulkan memulihkan paste untuk semua orang; tolak mempertahankan keputusan. penulis melihat hasil dan catatannya, tidak pernah nama anda.
+wajib saat menolak, opsional saat mengabulkan, paling banyak 1000 karakter. penulis bisa melihatnya.
+kabulkan
+kabulkan banding dan pulihkan paste
+tolak banding untuk paste
+banding dikabulkan; paste dipulihkan.
+banding ditolak.
+pilih kabulkan atau tolak, tulis catatan saat menolak, dan centang kotak konfirmasi.
+tidak ada banding terbuka.
+tidak ada banding yang dikabulkan.
+tidak ada banding yang ditolak.
+tidak ada banding yang ditutup.
+catatan moderator
+hanya staf yang melihat catatan. catatan disimpan bersama paste, akun, atau koleksi.
+tidak ada catatan.
+catatan baru
+hingga 2000 karakter; dicatat di log audit tanpa isinya.
+tambah catatan
+alasan menghapus catatan dari
+hapus catatan dari ini?
+catatan ditambahkan.
+catatan dihapus.
+catatan berupa teks biasa 1 sampai karakter.
+catatan itu sudah tidak ada.
+tidak ada apa pun dengan id itu untuk dilampiri catatan.
+koleksi bisa dilaporkan seperti paste. sembunyikan agar tidak terlihat oleh siapa pun selain pemiliknya, atau hapus secara permanen.
+pemilik
+diperbarui
+paste dalam koleksi
+laporan tentang koleksi ini
+sembunyikan mempertahankan koleksi untuk pemiliknya; hapus menghapus koleksi beserta daftarnya secara permanen; pulihkan membatalkan penyembunyian. paste tidak pernah disentuh.
+sembunyikan koleksi dari semua orang kecuali pemiliknya?
+pulihkan koleksi
+hapus permanen koleksi
+koleksi disembunyikan.
+koleksi dipulihkan.
+koleksi itu sudah tidak ada.
+tidak ada koleksi.
+tindakan massal
+pilih tindakan
+centang baris, pilih tindakan, dan lihat pratinjaunya. tidak ada yang berubah sebelum anda mengonfirmasi di halaman berikutnya. paling banyak 100 sekaligus.
+sembunyikan paste
+turunkan paste
+musnahkan paste *
+sembunyikan komentar
+selesaikan laporan
+abaikan laporan
+konfirmasi tanda
+abaikan tanda
+target
+id massal
+akan berubah, akan dilewati
+berubah, dilewati
+ini pratinjau: belum ada yang berubah.
+selesai: berubah. setiap perubahan ada di log audit dengan id massal ini.
+berubah
+akan berubah
+dilewati
+tidak bisa berubah seperti itu dari keadaannya sekarang.
+tidak ada.
+sudah tidak ada.
+peran anda tidak bisa melakukan ini.
+waktunya habis; buat pratinjau lagi untuk sisanya.
+terapkan
+menerapkan tindakan sekali pada target yang ditandai “akan berubah”.
+terapkan ke target?
+tidak ada yang akan berubah.
+pratinjau ini bisa diterapkan sampai
+tindakan massal selesai: berubah, dilewati.
+pilih tindakan.
+centang 1 sampai baris.
+beri alasan (1 sampai 500 karakter, satu baris).
+centang kotak konfirmasi.
+hanya admin yang bisa memusnahkan, setelah mengonfirmasi kata sandinya.
+terlalu banyak tindakan moderasi. coba lagi semenit lagi.
+terlalu banyak pratinjau. coba lagi dalam menit.
+pratinjau ini sudah diterapkan atau kedaluwarsa.
+proof of work: memecahkan...
+proof of work: memecahkan... formulir dikirim setelah selesai
+proof of work: mengambil tantangan baru...
+proof of work: selesai
+proof of work: dihentikan, formulir dikirim tanpanya (batas yang lebih ketat berlaku)
+proof of work: tidak tersedia, formulir dikirim tanpanya (batas yang lebih ketat berlaku)
+hentikan ]
+mulai ulang ]
+· · melebihi batas byte
+mengenkripsi di peramban anda...
+dienkripsi di peramban anda; mengirim...
+paste terenkripsi dibatasi byte teks
+paste ini tidak bisa didekripsi: kunci atau frasa sandi salah, atau datanya sudah diubah
+enkripsi gagal, tidak ada yang dikirim
+paste ini terenkripsi end-to-end dan tautannya tidak berisi kunci; minta tautan lengkap kepada penulisnya
+tautan ini tidak lengkap: paste yang hanya dilindungi frasa sandi memerlukan tautan lengkap dengan dan frasa sandinya
+bagian kunci pada tautan rusak
+paste ini dilindungi frasa sandi; masukkan untuk mendekripsi
+perangkat ini tidak bisa menyediakan memori yang diperlukan perlindungan frasa sandi
+masa berlaku yang diatur penulis untuk paste ini sudah lewat, jadi tidak ditampilkan
+peramban ini tidak bisa mengenkripsi end-to-end dengan aman di sini (memerlukan webcrypto, web worker, dan webassembly melalui koneksi aman)
+enkripsi tidak bisa disiapkan dari masukan ini
+teks tidak bisa dienkripsi: harus berupa teks valid tanpa karakter NUL dan paling banyak byte
+judul tidak bisa dienkripsi: paling banyak 120 karakter, tanpa karakter kontrol atau arah
+sintaksis ini tidak bisa dienkripsi bersama paste
+masa berlaku ini tidak bisa dienkripsi bersama paste
+komentar harus 1 sampai 2000 karakter, tanpa karakter kontrol atau arah
+frasa sandi harus 1 sampai byte
+paste yang hanya dilindungi frasa sandi memerlukan frasa sandi minimal karakter
+kekuatan frasa sandi ini tidak tersedia
+memperkuat frasa sandi (:memory MiB, putaran); ini bisa memakan waktu...
+memeriksa kunci...
+mendekripsi... dari
+mengenkripsi... dari
+memeriksa hasil enkripsi...
+mendekripsi komentar... dari
+memeriksa rantai revisi... dari
+batal ]
+coba lagi ]
+dekripsi ]
+dihentikan; tidak ada yang didekripsi
+dihentikan; tidak ada yang dikirim
+tanpa judul
+sintaksis:
+masa berlaku dari penulis: UTC
+disegel sebagai hapus setelah dibaca
+revisi terenkripsi
+penulis menyegel paste ini sebagai hapus setelah dibaca, tetapi server menampilkannya sebagai paste biasa
+tautan ini menyematkan revisi jadi revisi itu yang ditampilkan
+tautan ke revisi ini ]
+kunci sudah dihapus dari bilah alamat; tetap menyalin tautan lengkap, tetapi memuat ulang akan memerlukan tautan itu lagi
+frasa sandi tidak pernah menjadi bagian tautan: bagikan secara terpisah
+masukkan frasa sandi untuk perlindungan ini
+frasa sandi tidak cocok
+standar: MiB, putaran
+kuat: MiB, putaran
+maksimum: MiB, putaran (bisa gagal di ponsel)
+frasa sandi
+formulir kembali dengan teks terenkripsi anda; mendekripsinya ke editor...
+formulir kembali; teks anda didekripsi lagi ke editor
+formulir kembali dengan teks terenkripsi, tetapi bilah alamat tidak lagi berisi kuncinya
+komentar ini tidak bisa didekripsi
+komentar ini milik revisi yang tidak bisa diverifikasi
+mengenkripsi komentar anda di peramban...
+paste harus didekripsi dulu sebelum anda bisa berkomentar
+membuat kunci tinjauan di peramban anda...
+kunci tinjauan terlampir: moderator akan bisa membaca tepat revisi ini
+kunci tinjauan terlampir: moderator akan bisa membaca tepat komentar ini
+masukkan frasa sandi untuk melampirkan kunci tinjauan
+kunci tinjauan belum siap; hapus centang untuk melapor tanpa kunci
+tidak ada kunci tinjauan yang terlampir
+mendekripsi revisi saat ini di peramban anda...
+mengenkripsi revisi baru dengan kunci yang sama...
+sudah didekripsi; perubahan anda dienkripsi dengan kunci yang sama saat disimpan
+paste harus didekripsi dulu sebelum bisa disunting
+mendekripsi sumber di peramban anda...
+sumber sudah didekripsi ke editor; fork akan mendapat kunci baru dan tautannya sendiri
+mendekripsi di peramban anda...
+didekripsi di peramban anda; kuncinya tidak pernah keluar dari sana
+menampilkan baris pertama dari salin atau cli memberi anda seluruh teks
+mendekripsi kedua revisi dan membandingkannya di peramban anda...
+perbandingan tidak bisa dibuat
+baris ditambahkan
+baris dihapus
+baris tidak berubah
+kedua revisi memiliki teks yang sama
+perubahannya terlalu besar untuk dibandingkan baris per baris, jadi seluruh teks ditampilkan sebagai diganti
+perbandingan dipotong setelah 5000 baris
+- menandai baris yang dihapus dan + baris yang ditambahkan; kata yang berubah digarisbawahi
+kode untuk paste terenkripsi memerlukan kunci dari tautan, jadi dibuat di sini, di peramban anda
+dibuat di peramban anda dari tautan; tidak ada yang dikirim
+unduh svg ]
+kode untuk tautan ini tidak bisa dibuat
+peramban anda akan meminta kunci sandi anda
+menunggu kunci sandi anda...
+kunci sandi dikonfirmasi; mengirim...
+kunci sandi dikonfirmasi; anda bisa mengirim formulir sekarang
+permintaan kunci sandi dibatalkan atau waktunya habis; coba lagi
+peramban ini tidak bisa memakai kunci sandi di sini
+halaman ini terlalu lama untuk kunci sandi; muat ulang dan coba lagi
+kunci sandi tidak bisa dipakai; coba lagi
+mendekripsi dengan kunci tinjauan dari pelapor...
+didekripsi di peramban anda dengan kunci tinjauan dari pelapor
+kunci tinjauan tidak membuka konten ini
+mengambil setiap file dan membandingkan hash-nya...
+tidak cocok ]
+tidak terjangkau ]
+(tanpa integritas)
+setiap file cocok dengan hash yang diterbitkan, dan setiap skrip dan stylesheet halaman ini disematkan olehnya
+pemeriksaan gagal; jangan percayai klien ini
+digest tidak cocok dengan file yang terdaftar; jangan percayai klien ini
+daftar file di halaman ini rusak
+peramban ini tidak bisa menghitung hash di sini (memerlukan webcrypto melalui koneksi aman)
+salin ]
+tersalin ]
+tekan ctrl+c untuk menyalin
+draf anda yang belum terkirim dipulihkan
+buang ]
+sisa karakter
+karakter melebihi batas
+kata sandi tidak cocok
+kata sandi perlu minimal karakter
+kata sandi lebih dari karakter
+kata sandi berisi karakter kontrol
+kata sandi tidak boleh sama dengan nama pengguna anda
+lompat ke konten
+teks polos. tanpa hiasan.
+beranda
+populer
+hari ini
+ketentuan
+privasi
+kontak
+statistik
+halaman
+halaman pertama
+halaman berikutnya
+halaman sebelumnya
+pembaca
+belum ada apa-apa di sini.
+pilih bahasa antarmuka. paste, judul, dan komentar tidak pernah diterjemahkan.
+bahasa saat ini:
+proof of work: butuh javascript, formulir dikirim tanpanya (batas yang lebih ketat berlaku)
+kembali ke beranda
+permintaan buruk
+permintaan tidak dapat dipahami.
+anda tidak diizinkan melakukan itu.
+tidak ditemukan
+tidak ada apa-apa di alamat ini. mungkin tidak pernah ada, atau tidak terlihat oleh anda.
+metode tidak diizinkan
+alamat ini tidak menerima jenis permintaan itu.
+konflik
+tindakan itu tidak mungkin dalam keadaan saat ini.
+sudah tiada
+paste ini sudah tiada.
+terlalu besar
+permintaan lebih besar dari yang diizinkan.
+halaman kedaluwarsa
+formulir kedaluwarsa atau tidak berasal dari situs ini. kembali, muat ulang halaman, dan coba lagi.
+tidak valid
+permintaan tidak valid.
+pelan-pelan
+terlalu banyak permintaan. coba lagi dalam dtk.
+diblokir
+konten ini diblokir oleh moderator.
+galat server
+ada yang rusak di pihak kami. galat sudah dicatat.
+tidak tersedia
+layanan sedang tidak tersedia. coba lagi sebentar lagi.
+galat permintaan
+permintaan tidak dapat diselesaikan.
+paste ini sudah kedaluwarsa.
+paste ini dimusnahkan setelah dibaca.
+paste ini dihapus oleh penulisnya.
+paste ini diturunkan oleh moderator.
+paste ini sudah dibuka sebanyak yang diizinkan penulisnya.
+revisi ini sudah dihapus dari riwayat.
+akses anda ke doxland telah ditangguhkan.
+anda tidak dapat menghapus paste ini.
+anda tidak dapat melaporkan paste anda sendiri.
+paste terenkripsi tidak dapat diunduh dari server; dekripsi di peramban atau dengan cli.
+paste sekali baca tidak dapat diunduh; paste itu hanya bisa dibaca sekali.
+buka dulu kunci paste ini dengan kata sandinya.
+komentar ditutup untuk paste ini.
+paste ini tidak bisa disunting lagi: tidak aktif, akan kedaluwarsa atau dimusnahkan, atau sudah punya 100 revisi.
+paste ini tidak bisa di-fork: paste hapus setelah dibaca, dengan batas tampilan, dan terkunci kata sandi tetap milik penulisnya.
+paste hapus setelah dibaca dan dengan batas tampilan tidak bisa di-fork.
+revisi-revisi ini tidak bisa dibandingkan di server.
+paste ini tidak bisa ditambahkan ke koleksi.
+tidak ada keputusan moderasi pada paste ini yang bisa diajukan banding.
+banding atas keputusan ini sudah diajukan.
+paste sudah diubah sementara itu. muat ulang dan sunting revisi saat ini.
+tidak ada yang berubah, jadi tidak ada revisi yang disimpan.
+batas sudah tercapai. hapus sesuatu dulu.
+paste ini hanya bisa dibuka beberapa kali. buka dari halamannya.
+paste ini dimusnahkan saat dibaca. buka dari halamannya.
+server sedang sibuk dengan perbandingan lain. coba lagi sebentar lagi.
+permintaan terlalu lama dan dihentikan. coba lagi.
+jika ini paste anda, anda bisa mengajukan banding atas keputusan itu dari daftar paste anda.
+paste dan banding saya
+doxland: paste terbaru
+paste publik terbaru
+doxland: paste oleh
+paste publik terbaru dari
+doxland:
+koleksi oleh
+tidak ada feed di alamat ini.
+feed sedang tidak tersedia. coba lagi semenit lagi.
+lihat di doxland
+di sini hanya baris pertama yang ditampilkan.
+paste ini tidak ada atau tidak bisa disematkan.
+terlalu banyak permintaan. coba lagi semenit lagi.
+doxland sedang tidak tersedia.
+teks polos
+publik
+tidak publik
+pribadi
+kali dilihat
+tidak pernah kedaluwarsa
+di-fork dari rev
+di-fork dari paste yang tidak tersedia
+sisa tampilan
+(otomatis)
+belum ada paste publik. jadilah yang pertama.
+lainnya di arsip
+populer sekarang
+arsip kosong.
+kata kunci
+mencari di judul dan teks paste publik. paste tidak publik, pribadi, berkata sandi, sekali baca, dan terenkripsi tidak pernah bisa dicari. 2 sampai 100 karakter.
+tidak ada paste publik yang cocok.
+tidak ada kecocokan kata yang persis. menampilkan judul yang mirip.
+bergabung
+paste publik dari
+tidak ada paste publik.
+tempel teks anda di sini
+(opsional)
+buat paste
+paste anonim mendapat token hapus sekali pakai. masuk untuk mengelola paste anda dan memposting paste pribadi.
+teks, judul, dan pengaturan dienkripsi di peramban anda sebelum dikirim. server hanya menyimpan amplop terenkripsi dan tidak pernah bisa membacanya. siapa pun yang punya tautan lengkap bisa membaca paste ini, kecuali frasa sandi juga diperlukan.
+enkripsi di peramban (butuh javascript)
+(opsional, hanya untuk enkripsi)
+masa berlaku
+izinkan komentar
+enkripsi
+enkripsi di peramban
+deteksi otomatis
+paste tidak dibuat. perbaiki kolom yang ditandai di bawah.
+proof of work tidak diterima. sudah diperbarui; kirim lagi.
+terlalu banyak paste dari alamat anda. coba lagi dalam dtk. teks anda tetap ada di bawah.
+konten ini ada di daftar blokir dan tidak dapat diposting.
+mesin paste tidak tersedia. teks anda tetap ada di bawah; coba lagi sebentar lagi.
+paste tidak diterima.
+paste yang menjadi titik awal anda tidak bisa di-fork lagi.
+sampai 1000 tampilan, setelah itu paste hilang.
+perlindungan
+kunci di tautan
+kunci di tautan dan frasa sandi
+hanya frasa sandi
+siapa pun yang punya tautan lengkap bisa membaca paste ini.
+tautan saja tidak cukup: bagikan frasa sandi lewat cara lain.
+tautan tidak berisi kunci. gunakan minimal 12 karakter; siapa pun yang punya tautan bisa mencoba menebak frasa sandi yang lemah.
+tidak pernah dikirim dan tidak pernah disimpan. frasa sandi yang hilang tidak bisa dipulihkan.
+kekuatan
+standar
+kuat (lebih lambat)
+terkuat (jauh lebih lambat, perlu lebih banyak memori)
+seberapa sulit frasa sandi ditebak secara brute force. pengaturan yang lebih kuat membuat pembukaan lebih lama di setiap perangkat.
+hapus kunci dari bilah alamat setelah dibuat
+paste ini sudah dimusnahkan. hanya kali ini paste ini ditampilkan; memuat ulang tidak akan mengembalikannya.
+paste ini disembunyikan oleh moderator. hanya anda dan staf yang bisa melihatnya.
+paste ini diturunkan oleh moderator (tampilan staf).
+paste ini terenkripsi end-to-end. paste ini hanya bisa dibaca dengan javascript dan tautan lengkap, termasuk bagian setelah
+dekripsi
+menampilkan baris pertama dari baris. gunakan atau untuk seluruh paste.
+laporkan
+riwayat
+bagikan
+hapus markah
+tambah ke koleksi
+sunting
+komentar (:count)
+hapus komentar ini?
+belum ada komentar.
+tambah komentar
+kirim komentar
+(masuk untuk berkomentar)
+komentar ditambahkan.
+komentar pada
+kembali ke paste
+komentar terenkripsi]
+komentar anda dienkripsi di peramban anda dengan kunci paste ini. hanya orang yang punya tautan yang bisa membacanya.
+berkomentar di paste terenkripsi memerlukan javascript.
+perlu kata sandi
+paste ini dilindungi kata sandi.
+buka kunci
+paste ini akan dimusnahkan setelah anda membacanya.
+paste ini bisa dibaca tepat satu kali. setelah anda lanjut, tidak ada siapa pun, termasuk anda, yang bisa membukanya lagi. salin yang anda perlukan sebelum meninggalkan halaman.
+baca dan musnahkan
+jangan sekarang
+paste ini sudah dimusnahkan. halaman ini masih bisa dimuat ulang selama detik; setelah itu tidak ada yang bisa membukanya lagi.
+token hapus
+paste dibuat.
+simpan token hapus ini sekarang. token ini hanya ditampilkan sekali dan tidak bisa dipulihkan.
+salin token
+untuk menghapus paste nanti, buka alamat ini lalu masukkan tokennya:
+token hapus untuk paste ini sudah pernah ditampilkan. token itu tidak bisa ditampilkan lagi.
+alamat paste:
+lihat paste
+hapus paste
+masukkan token hapus yang anda terima saat paste dibuat.
+paste ini milik anda. penghapusan tidak bisa dibatalkan.
+hapus paste ini? tindakan ini tidak bisa dibatalkan.
+paste dihapus.
+laporkan paste
+laporkan komentar
+pilih alasan
+data pribadi orang lain
+laporan diteruskan ke moderator manusia. jelaskan apa yang salah dan di mana; jangan ulangi data pribadi dari paste.
+kirim laporan
+laporan terkirim. terima kasih; moderator akan memeriksanya.
+anda sudah melaporkan ini. moderator akan memeriksanya.
+izinkan moderator membaca revisi ini
+izinkan moderator membaca komentar ini
+moderator tidak bisa membaca paste terenkripsi. mencentang ini melampirkan kunci yang membuka tepat revisi ini, khusus untuk moderator. kunci itu tidak pernah berisi tautan atau frasa sandi anda, dan dihapus saat laporan ditutup.
+moderator tidak bisa membaca komentar terenkripsi. mencentang ini melampirkan kunci yang membuka komentar paste ini, khusus untuk moderator. kunci dihapus saat laporan ditutup.
+paste ini terenkripsi. moderator hanya bisa membacanya jika anda melampirkan kunci, yang memerlukan javascript dan tautan lengkap.
+laporkan koleksi
+koleksi:
+laporan diteruskan ke moderator manusia. koleksi tidak boleh mengumpulkan informasi tentang orang. jelaskan apa yang salah; jangan ulangi data pribadi.
+terlalu banyak percobaan. coba lagi dalam dtk.
+token hapus itu tidak berlaku untuk paste ini.
+tulis sesuatu dulu.
+komentar paling banyak karakter.
+komentar tidak diterima.
+komentar terenkripsi tidak diterima; muat ulang halaman dan coba lagi.
+paste ini sudah mencapai batas komentar.
+komentar pada paste ini harus dienkripsi di peramban anda; aktifkan javascript dan muat ulang halaman.
+paste berubah saat anda menulis; muat ulang halaman dan kirim komentar lagi.
+pilih alasan.
+detail harus berupa teks polos.
+detail paling banyak karakter.
+laporan tidak diterima.
+cari dengan 2 sampai 100 karakter.
+kunci terlampir tidak cocok dengan paste ini. muat ulang halaman dan coba lagi, atau kirim laporan tanpa kunci.
+doxland punya api json kecil untuk skrip dan cli. semua yang dilakukan situs terhadap paste juga bisa dilakukan api, kecuali moderasi.
+url dasar:
+dokumen openapi
+endpoint
+metode
+fungsinya
+aturan
+kunci opsional
+kunci pemilik atau token hapus
+kunci pemilik
+pemeriksaan hidup
+id dan nama sintaks
+tantangan proof of work untuk paste anonim, laporan, dan pendaftaran
+metadata dan konten paste; dihitung satu tampilan (paste dengan batas tampilan memerlukan
+baca paste berkata sandi
+baca paste hapus setelah dibaca atau dengan batas tampilan; memakai satu tampilan dan mengembalikan izin 60 detik untuk membacanya lagi
+hapus paste (header X-Delete-Token untuk paste anonim)
+arsip publik, terbaru dulu
+semua paste milik pemilik kunci
+api ini sebagai dokumen openapi
+byte tersimpan sebagai
+riwayat revisi, terbaru lebih dulu
+satu revisi beserta kontennya
+simpan revisi baru wajib)
+hapus permanen revisi sebelumnya
+bandingkan dua revisi baris per baris
+fork publik dari sebuah paste
+revisi terenkripsi dengan id amplop ini (tautan tersemat)
+koleksi publik atau tidak publik, 50 item per halaman
+snapshot populer
+statistik publik harian
+satu revisi sebagai
+membuat paste
+setiap anggota wajib ada; anggota yang tidak dikenal ditolak. pow boleh null.
+string, hingga 120 karakter setelah karakter kontrol dan bidi dibuang; kosong ditampilkan sebagai tanpa judul
+string, 1 byte hingga 2 MiB tanpa nul; disimpan byte demi byte
+id dari atau auto untuk mendeteksinya; text bila terenkripsi
+never, (30 hari) atau
+public, unlisted, atau private (perlu kunci)
+boolean; paste dimusnahkan pada pembacaan pertamanya melalui
+null atau 6 hingga 128 karakter; pembaca memerlukannya untuk membuka kunci
+boolean; content kemudian harus berupa amplop end-to-end format
+boolean; selalu false untuk sekali baca
+null, atau untuk posting anonim
+null atau 1 sampai 1000; paste hilang setelah dibaca sebanyak itu lewat tidak bersama
+null atau fork tidak pernah lebih terlihat daripada sumbernya
+null; semua yang diperlukan enkripsi ada di dalam amplop
+proof of work
+batas laju
+setiap respons api memberi tahu batas mana yang berlaku dan berapa sisanya. respons 429 menambahkan retry-after dalam detik.
+galat berupa json dengan code yang stabil. message adalah kalimat pendek berbahasa inggris; fields mencantumkan kode kolom untuk galat validasi.
+enkripsi end-to-end
+paste terenkripsi dienkripsi oleh klien; server hanya menyimpan dan mengembalikan amplop (format dalam potongan 64 kib, komitmen kunci, frasa sandi opsional). kunci hanya berpindah di bagian dari tautan, frasa sandi tidak pernah. revisi dan komentar paste terenkripsi juga dienkripsi.
+penyuntingan
+doxland juga klien baris perintah. klien ini memposting, menyunting, dan membaca paste, menyelesaikan proof of work untuk anda, dan mengenkripsi dalam format yang sama dengan peramban.
+kliennya satu biner go di direktori cli dari kode sumber.
+penggunaan
+perintah
+variabel
+buat paste dari input standar atau dari setiap file ("-" adalah input standar)
+cetak paste atau, dengan --rev, satu revisi; mendekripsi jika url berisi kunci
+hapus paste dengan kunci api anda atau dengan token hapus anonimnya
+tampilkan paste anda (dengan kunci api) atau arsip publik
+tampilkan id sintaks
+tampilkan atau ubah konfigurasi; kunci api tidak pernah dicetak dan tidak pernah diambil dari argumen
+cetak versi atau bantuan lengkap
+simpan revisi baru dari file atau input standar; paste terenkripsi dienkripsi ulang dengan kunci dari url
+daftar revisi sebuah paste
+bandingkan dua revisi; warna hanya di terminal dan tidak pernah dengan
+buat salinan anda sendiri dari paste atau satu revisi
+tampilkan paste populer
+tampilkan statistik publik
+gambar kode qr sebuah tautan di terminal; tautan tidak pernah meninggalkan mesin anda
+bandingkan skrip yang disajikan sebuah instans dengan build reproducible anda sendiri
+flag paste
+judul (bawaan: nama file)
+id sintaksis dari doxland langs, atau auto (bawaan: dari ekstensi file, jika tidak text)
+never, atau (bawaan never)
+public, unlisted atau private (private perlu kunci api)
+musnahkan paste setelah dibaca sekali
+matikan komentar
+lindungi dengan kata sandi sisi server, ditanyakan di terminal
+baca kata sandi itu dari baris pertama input standar
+enkripsi end to end; kuncinya hanya ada di url yang dicetak
+minta juga frasa sandi, ditanyakan di terminal (sekaligus --encrypt)
+baca frasa sandi itu dari baris pertama input standar (sekaligus --encrypt)
+lewati proof of work untuk paste anonim (batas yang lebih ketat berlaku)
+izinkan N tampilan (1 sampai 1000), setelah itu paste hilang
+lingkungan
+instans doxland (bawaan
+kunci api; paste lalu menjadi milik akun anda dan paste pribadi menjadi mungkin
+token hapus untuk doxland delete
+contoh
+kode keluar
+galat penggunaan
+tidak ditemukan atau sudah tiada
+tidak sah atau dilarang
+kena batas laju
+ditolak server
+server atau jaringan tidak tersedia
+dekripsi gagal atau kunci tidak ada
+opsi sunting dan fork
+judul baru
+id sintaksis baru, atau auto
+visibilitas baru; fork tidak pernah lebih terlihat daripada sumbernya
+masa berlaku baru dihitung dari sekarang, atau keep
+pesan satu baris untuk riwayat (tidak untuk paste terenkripsi)
+revisi yang akan dibaca atau di-fork
+ketentuan layanan
+doxland adalah tempat untuk teks: kode, log, catatan, konfigurasi. dengan memposting, anda menyetujui ketentuan ini. ketentuannya sengaja dibuat singkat.
+konten terlarang
+koleksi, fork, dan sematan
+konten anda
+tanpa jaminan
+doxland menyimpan sesedikit mungkin. tidak ada analitik, tidak ada skrip pihak ketiga, tidak ada font atau gambar dari situs lain, dan tidak ada iklan.
+apa yang disimpan
+alamat ip
+cookie
+paste terenkripsi
+untuk laporan penyalahgunaan, permintaan penurunan konten, dan pemberitahuan hukum, tulis ke:
+penyalahgunaan dan penurunan:
+alamat kontak belum diatur di instans ini. gunakan pada paste.
+yang perlu dicantumkan
+yang bisa diharapkan
+cara tercepat untuk melaporkan satu paste, komentar, atau koleksi adalah tautan
+paste ini terenkripsi end-to-end. paste dibuka di peramban anda dengan kunci dari tautan.
+paste ini terenkripsi end-to-end dan memerlukan kunci dari tautan serta frasa sandi.
+paste ini terenkripsi end-to-end dengan frasa sandi.
+membaca paste terenkripsi memerlukan javascript. server tidak bisa mendekripsinya untuk anda.
+frasa sandi hanya diperiksa di peramban anda.
+salin tautan
+sembunyikan kunci
+tautan ini berisi kunci: siapa pun yang anda beri tautan ini bisa membaca paste ini. menghapusnya dari bilah alamat dan riwayat tab ini.
+verifikasi klien ini
+periksa bahwa kode yang mengenkripsi di peramban anda adalah build yang diterbitkan.
+paste dengan batas tampilan
+paste ini masih bisa dibuka kali lagi. membukanya memakai satu kali.
+setiap pembukaan dihitung, siapa pun yang membuka. setelah yang terakhir, paste hilang selamanya. salin yang anda perlukan sebelum meninggalkan halaman.
+buka (memakai satu tampilan)
+anda penulisnya: membuka sebagai penulis tidak memakai tampilan.
+anda penulisnya: bacaan anda tidak memakai tampilan.
+sisa tampilan. memuat ulang halaman ini dalam detik tidak memakai tampilan lain.
+itu tampilan terakhir. halaman ini masih bisa dimuat ulang selama detik; setelah itu paste hilang.
+setiap suntingan menyimpan revisi sebelumnya. revisi yang dihapus dimusnahkan permanen.
+setiap suntingan menyimpan revisi sebelumnya. hapus sebuah revisi untuk memusnahkan konten, judul, dan pesannya secara permanen, misalnya setelah tidak sengaja menempelkan rahasia.
+hapus permanen revisi konten, judul, dan pesannya dimusnahkan.
+konfirmasikan bahwa revisi ini akan dihapus.
+revisi itu tidak bisa dihapus: revisi saat ini atau sudah dihapus.
+revisi dihapus.
+dihapus oleh moderator
+revisi dari
+bandingkan dengan saat ini
+fork revisi ini
+perubahan dari rev ke rev
+diff rev ke
++:count baris
+-:count baris
+tidak berubah
+kedua revisi memiliki konten yang sama. hanya judul atau pengaturan yang berubah.
+revisi-revisi ini terlalu berbeda untuk dibandingkan baris per baris. setiap baris yang berubah ditampilkan sebagai dihapus dan ditambahkan.
+perbandingan lebih dari 5000 baris dan dipotong. hitungan di atas mencakup semuanya.
+baris yang dihapus berwarna merah, yang ditambahkan hijau, kata yang berubah digarisbawahi. menandai karakter tak terlihat dan karakter arah.
+paste ini terenkripsi end-to-end, jadi kedua revisi dibandingkan di peramban anda.
+membandingkan revisi terenkripsi memerlukan javascript.
+sunting paste
+masih bisa revisi lagi
+pertahankan yang sekarang
+opsional, satu baris, paling banyak 200 karakter. tampil di riwayat.
+menyimpan membuat revisi baru; revisi sebelumnya tetap di riwayat. kata sandi, komentar, hapus setelah dibaca, dan batas tampilan tidak bisa diubah.
+simpan revisi
+revisi disimpan.
+paste ini berubah saat anda menyunting; sekarang berada di revisi teks anda tetap ada di bawah. menunjukkan apa yang berubah. menyimpan lagi akan menggantikan revisi saat ini.
+lihat perubahan
+revisi saat ini didekripsi di peramban anda sebelum anda bisa menyuntingnya.
+menyunting paste terenkripsi memerlukan javascript.
+paste terenkripsi tidak punya pesan suntingan: pesan akan memberi tahu server apa yang berubah.
+revisi tidak disimpan. perbaiki kolom yang ditandai di bawah.
+paste sudah diubah sementara itu.
+paste ini tidak bisa disunting lagi.
+paste ini punya 100 revisi, jumlah maksimal. fork untuk melanjutkan.
+terlalu banyak suntingan. coba lagi dalam detik. teks anda tetap ada di bawah.
+revisi tidak diterima.
+mem-fork rev paste baru ini milik anda dan dimulai sebagai salinan.
+batalkan fork
+sumber didekripsi di peramban anda dan fork dienkripsi ulang dengan kunci baru.
+hanya fork yang tercantum publik yang ditampilkan, ditambah fork anda sendiri.
+tidak ada fork.
+tautan
+alamat di atas tidak berisi kunci. bagikan tautan lengkap dari halaman paste, atau kode di bawah, yang dibuat di peramban anda dari kunci.
+tempel ini ke halaman web untuk menampilkan paste dalam bingkai. bingkai menampilkan 1000 baris pertama dan tidak menjalankan skrip apa pun.
+salin kode sematan
+kode qr
+pindai dengan kamera ponsel. kedua kode berisi tautan yang sama.
+karakter blok
+ascii biasa
+unduh svg
+kode paste terenkripsi dibuat di peramban anda dari kunci di tautan anda.
+tanpa javascript kode tidak bisa digambar, karena kunci tidak pernah sampai ke server.
+kode berisi kunci: siapa pun yang memindainya bisa membaca paste ini.
+koleksi anda
+sudah ada
+koleksi lainnya
+koleksi baru dengan paste ini
+buat dan tambahkan
+anda punya 100 koleksi, jumlah maksimal.
+catatan (opsional)
+catatan untuk paste ini di
+ditambahkan ke koleksi.
+paste ini sudah ada di koleksi itu.
+anda hanya bisa menambah ke koleksi anda sendiri.
+pilih koleksi.
+anda punya markah, jumlah maksimal. hapus satu dulu.
+ditambahkan ke markah.
+markah dihapus.
+feed atom dari
+koleksi ini disembunyikan oleh moderator. hanya anda dan staf yang bisa melihatnya.
+tidak lagi tersedia
+koleksi ini kosong.
+koleksi publik hanya menampilkan paste publik kepada orang lain; koleksi tidak publik juga menampilkan paste tidak publik anda kepada orang yang punya tautan; koleksi privat hanya anda yang melihatnya.
+pindah
+naikkan item
+turunkan item
+posisi baru untuk item
+keluarkan paste ini dari koleksi? paste-nya sendiri tidak disentuh.
+diperbarui setiap 5 menit; pembaruan terakhir
+belum dihitung.
+saat ini belum ada yang populer.
+paste publik dengan pembaca berbeda terbanyak dalam beberapa hari terakhir, dengan tampilan yang lebih baru dihitung lebih berat. penulis, staf, dan pembuat tidak dihitung, dan paste dengan laporan atau tanda pemindai yang masih terbuka tidak diikutkan.
+seberapa banyak doxland dipakai, dihitung sekali sehari. tidak ada yang di sini tentang seseorang: tidak ada angka per pengguna, per alamat, atau per paste.
+dihitung
+paste baru per hari, 30 hari terakhir
+setiap paste yang dibuat pada hari itu, publik atau tidak.
+belum ada angka harian.
+sintaksis teratas, 30 hari terakhir
+hanya paste publik yang tidak terenkripsi; teks biasa tidak diikutkan.
+belum ada angka sintaksis.
+paste publik
+paste, 24 jam terakhir
+paste, 30 hari terakhir
+koleksi publik
+angka-angka ini total harian dan disimpan selama 400 hari.
+ajukan banding
+anda bisa meminta moderator meninjau ulang keputusan ini.
+moderator menyembunyikan paste ini. anda masih bisa melihatnya.
+moderator menurunkan paste ini. paste dimusnahkan 30 hari setelah keputusan kecuali banding dikabulkan.
+jelaskan kepada moderator mengapa keputusan ini sebaiknya diubah. mereka melihat banding anda di samping laporan dan tanda yang menyebabkannya.
+anda bisa mengajukan banding atas setiap keputusan satu kali.
+hanya anda dan staf yang melihat banding dan hasilnya.
+sampai karakter.
+keputusan ini tidak bisa lagi diajukan banding.
+banding saya
+catatan dari moderator:
+banding anda dari sedang menunggu moderator.
+banding anda dikabulkan pada
+banding anda ditolak pada
+banding anda ditutup pada karena paste-nya berubah.
+banding diajukan. moderator akan meninjaunya.
+anda sudah mengajukan banding atas keputusan ini.
+tulis sampai karakter.
+tulis sampai karakter teks biasa.
+kode yang mengenkripsi paste berjalan di peramban anda, dan server yang mengirimkannya. halaman ini mencantumkan setiap skrip dan stylesheet build ini beserta hash-nya, agar anda bisa memeriksa bahwa yang anda terima adalah yang diterbitkan.
+instans ini tidak punya manifes build, jadi tidak ada yang bisa diperiksa.
+commit
+dibangun
+digest
+cocok dengan daftar
+tidak cocok dengan daftar
+memeriksa setiap file di peramban anda...
+pemeriksaan berjalan di peramban anda dan memerlukan javascript. hash tetap bisa dibandingkan secara manual.
+belum diperiksa
+nilai integritas yang dipakai saat memuat halaman ini sendiri:
+reproduksi build
+checkout commit, build klien, lalu bandingkan hash-nya:
+atau biarkan klien baris perintah membandingkan sebuah instans dengan build anda sendiri:
+server yang disusupi juga bisa mengubah halaman ini. bandingkan digest dengan yang diterbitkan bersama rilis, di luar situs ini.
+wajib diisi.
+terlalu panjang.
+terlalu pendek.
+tidak valid.
+harus berupa teks yang valid.
+tidak boleh berisi karakter nul.
+pilih sintaks dari daftar.
+pilih masa berlaku dari daftar.
+paste pribadi memerlukan akun. masuk, atau pilih tidak publik.
+konten terenkripsi rusak. muat ulang halaman dan coba lagi.
+paste terenkripsi selalu memakai teks polos.
+formulir ini kedaluwarsa atau sudah dikirim. periksa teksnya dan kirim lagi.
+pengiriman pertama formulir ini masih disimpan. tunggu sebentar, lalu buka paste anda sebelum mencoba lagi.
+centang dulu kotak konfirmasi.
+batas tampilan tidak bisa digabung dengan hapus setelah dibaca.
+fork tidak boleh lebih terlihat daripada paste asalnya.
+fork dari paste terenkripsi juga harus terenkripsi.
+sudah mencapai batasnya.
+tidak ada yang berubah.
+paste ini tidak bisa disunting.
+paste ini tidak bisa di-fork.
+keputusan ini sudah diajukan banding.
+tidak ada keputusan yang bisa diajukan banding.
+anda sudah punya 10 kunci sandi. hapus satu dulu.
+kunci sandi ini tidak bisa masuk tanpa kata sandi. tambahkan tanpa opsi itu, atau gunakan yang lain.
+kunci sandi ini ditangguhkan karena penghitungnya mundur. hapus lalu tambahkan lagi.
+format enkripsi ini tidak diterima lagi. muat ulang halaman; peramban anda akan mengenkripsi dengan format terbaru.
+revisi terenkripsi tidak melanjutkan revisi saat ini. muat ulang halaman dan sunting lagi.
+paste berubah saat anda menulis. muat ulang halaman dan kirim komentar lagi.
+komentar pada paste ini harus dienkripsi di peramban, dan itu memerlukan javascript.
+judul paste terenkripsi ikut dienkripsi bersamanya.
+paste terenkripsi tidak menerima pesan suntingan.
+komentar anda sudah diposting.
+revisi ini sudah disimpan.
+koleksi ini sudah dibuat.
+banding ini sudah diajukan.

@@ -1,0 +1,13 @@
+# Sık sorulan sorular
+
+### Parselimi başkasıyla paylaşabilir miyim?
+
+Evet. Rezervasyon sayfasında **paylaşılan kişi** alanına diğer bahçıvanın adını ekleyin.
+
+### Kışın ne oluyor?
+
+Parseller ayrılmış olarak kalır ama su kasımdan marta kadar kapalıdır. Ayrıntılar için [kış kuralları](https://example.org/kis) sayfasına bakın.
+
+### Köpeğimi getirebilir miyim?
+
+Yalnızca tasmalı olarak ve *asla* parsellerin içine girmeden.

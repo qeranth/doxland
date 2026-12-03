@@ -1,0 +1,4 @@
+[
+  {"crop": "tomato", "kg": 12.9},
+  {"crop": "potato", "kg": 21.4}
+]

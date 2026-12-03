@@ -1,0 +1,10 @@
+# Tool
+
+Run it like this:
+
+```python
+import tool
+tool.run()
+```
+
+That is **all**.

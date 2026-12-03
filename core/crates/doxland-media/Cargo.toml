@@ -1,0 +1,40 @@
+[package]
+name = "doxland-media"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[features]
+default = ["codecs"]
+codecs = ["dep:zune-jpeg", "dep:zune-core", "dep:png", "dep:image-webp", "dep:gif", "dep:jpeg-encoder", "dep:blake3"]
+fixtures = ["codecs", "dep:flate2"]
+vectors = ["fixtures", "dep:serde_json", "dep:hex", "dep:sha2"]
+
+[dependencies]
+zune-jpeg = { workspace = true, optional = true }
+zune-core = { workspace = true, optional = true }
+png = { workspace = true, optional = true }
+image-webp = { workspace = true, optional = true }
+gif = { workspace = true, optional = true }
+jpeg-encoder = { workspace = true, optional = true }
+blake3 = { workspace = true, optional = true }
+flate2 = { workspace = true, optional = true }
+serde_json = { workspace = true, optional = true }
+hex = { workspace = true, optional = true }
+sha2 = { workspace = true, optional = true }
+
+[dev-dependencies]
+doxland-media = { path = ".", features = ["fixtures"] }
+proptest = { workspace = true }
+serde_json = { workspace = true }
+hex = { workspace = true }
+sha2 = { workspace = true }
+
+[[example]]
+name = "media_vectors"
+required-features = ["vectors"]
+
+[lints]
+workspace = true

@@ -1,0 +1,22 @@
+CREATE TABLE members (
+    id          BIGSERIAL PRIMARY KEY,
+    joined_on   DATE NOT NULL DEFAULT CURRENT_DATE,
+    active      BOOLEAN NOT NULL DEFAULT TRUE
+);
+
+CREATE TABLE books (
+    isbn        TEXT PRIMARY KEY,
+    title       TEXT NOT NULL,
+    published   SMALLINT CHECK (published BETWEEN 1450 AND 2100)
+);
+
+CREATE TABLE loans (
+    id          BIGSERIAL PRIMARY KEY,
+    member_id   BIGINT NOT NULL REFERENCES members (id),
+    isbn        TEXT NOT NULL REFERENCES books (isbn),
+    lent_on     DATE NOT NULL DEFAULT CURRENT_DATE,
+    returned_on DATE,
+    CHECK (returned_on IS NULL OR returned_on >= lent_on)
+);
+
+CREATE INDEX loans_open_idx ON loans (isbn) WHERE returned_on IS NULL;

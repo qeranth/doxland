@@ -1,0 +1,5 @@
+{
+  // editor settings
+  "tabSize": 4,
+  "wordWrap": "on"
+}

@@ -1,0 +1,8 @@
+The cron job never ran because cron does not load my shell profile, so the
+PATH was different. Wrapping the command in a login shell fixed it:
+
+    #!/bin/bash -l
+    cd /srv/garden || exit 1
+    ./bin/report --month "$(date +%Y-%m)" >> logs/report.log 2>&1
+
+Not elegant, but it has worked every night for two weeks now.

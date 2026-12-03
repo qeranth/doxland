@@ -1,0 +1,10 @@
+@echo off
+rem add the portable tools folder to PATH for this session only
+set TOOLS=%~dp0tools
+if not exist "%TOOLS%" (
+    echo tools folder missing
+    exit /b 2
+)
+set PATH=%TOOLS%;%PATH%
+where python >nul 2>&1 || echo python not found in %TOOLS%
+cmd /k

@@ -1,0 +1,32 @@
+package org.example.library;
+
+import java.time.LocalDate;
+import java.util.HashMap;
+import java.util.Map;
+import java.util.Optional;
+
+public class LibraryService {
+    private static final int LOAN_DAYS = 21;
+    private final Map<String, Loan> loans = new HashMap<>();
+
+    public Loan lend(String isbn, String memberId, LocalDate today) {
+        if (loans.containsKey(isbn)) {
+            throw new IllegalStateException("book already on loan: " + isbn);
+        }
+        Loan loan = new Loan(isbn, memberId, today.plusDays(LOAN_DAYS));
+        loans.put(isbn, loan);
+        return loan;
+    }
+
+    public Optional<Loan> giveBack(String isbn) {
+        return Optional.ofNullable(loans.remove(isbn));
+    }
+
+    public long overdue(LocalDate today) {
+        return loans.values().stream()
+                .filter(l -> l.due().isBefore(today))
+                .count();
+    }
+
+    public record Loan(String isbn, String memberId, LocalDate due) {}
+}

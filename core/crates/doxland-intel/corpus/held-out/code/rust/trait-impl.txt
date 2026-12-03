@@ -1,0 +1,26 @@
+use std::fmt;
+
+pub trait Area {
+    fn area(&self) -> f64;
+}
+
+pub struct Rect {
+    pub w: f64,
+    pub h: f64,
+}
+
+impl Area for Rect {
+    fn area(&self) -> f64 {
+        self.w * self.h
+    }
+}
+
+impl fmt::Display for Rect {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        write!(f, "{}x{}", self.w, self.h)
+    }
+}
+
+fn largest<'a>(shapes: &'a [Rect]) -> Option<&'a Rect> {
+    shapes.iter().max_by(|a, b| a.area().total_cmp(&b.area()))
+}

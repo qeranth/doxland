@@ -1,0 +1,98 @@
+[
+    "div",
+    {
+        "class": "doc",
+        "data-kind": "text",
+        "data-user-content": "",
+        "data-view": "auto",
+        "dir": "ltr",
+        "id": "doc"
+    },
+    [
+        "p",
+        {
+            "class": "b-p",
+            "dir": "ltr",
+            "lang": "en"
+        },
+        [
+            "span",
+            {
+                "class": "ln-t",
+                "id": "L1"
+            },
+            "the beds by the fence need compost before the frost. bring the"
+        ],
+        " ",
+        [
+            "span",
+            {
+                "class": "ln-t",
+                "id": "L2"
+            },
+            "wheelbarrow if you still have it, and the long gloves."
+        ]
+    ],
+    [
+        "p",
+        {
+            "class": "b-p",
+            "dir": "ltr",
+            "lang": "en"
+        },
+        [
+            "span",
+            {
+                "class": "ln-t",
+                "id": "L4"
+            },
+            "plans are on ",
+            [
+                "a",
+                {
+                    "href": "https://example.org/garden/plan?week=44",
+                    "rel": "nofollow ugc noopener noreferrer"
+                },
+                "https://example.org/garden/plan?week=44"
+            ],
+            " and the old"
+        ],
+        [
+            "br",
+            {}
+        ],
+        [
+            "span",
+            {
+                "class": "ln-t",
+                "id": "L5"
+            },
+            "notes at ",
+            [
+                "a",
+                {
+                    "href": "https://xn--bcher-kva.example/liste",
+                    "rel": "nofollow ugc noopener noreferrer"
+                },
+                "https://xn--bcher-kva.example/liste"
+            ],
+            " (thanks!)."
+        ]
+    ],
+    [
+        "p",
+        {
+            "class": "b-p",
+            "dir": "ltr",
+            "lang": "en"
+        },
+        [
+            "span",
+            {
+                "class": "ln-t",
+                "id": "L7"
+            },
+            "not a link: javascript:alert(1) or https://user@example.com/x"
+        ]
+    ]
+]

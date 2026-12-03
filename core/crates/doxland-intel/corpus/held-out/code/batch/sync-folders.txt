@@ -1,0 +1,13 @@
+@echo off
+setlocal enabledelayedexpansion
+set SRC=%USERPROFILE%\Documents\projects
+set DEST=E:\backup\projects
+
+if not exist "%DEST%" mkdir "%DEST%"
+robocopy "%SRC%" "%DEST%" /MIR /R:2 /W:5 /NFL /NDL /LOG:"%DEST%\sync.log"
+if %ERRORLEVEL% GEQ 8 (
+    echo Sync failed with code %ERRORLEVEL%
+    exit /b 1
+)
+echo Sync finished at %TIME%
+endlocal

@@ -1,0 +1,8 @@
+item,qty
+"chips, olives et cacahuètes",4
+"baguettes, jambon, fromage pour les sandwichs",1
+"un grand gâteau au chocolat",3
+"bougies en forme de chiffres",5
+"jus de fruits, eau gazeuse et beaucoup de glaçons",2
+"serviettes, gobelets et assiettes en carton",4
+"ballons de toutes les couleurs",1

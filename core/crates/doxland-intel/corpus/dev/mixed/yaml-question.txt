@@ -1,0 +1,14 @@
+My helm upgrade fails with an error about an unknown field. I copied the
+ingress part from an older chart and I suspect the format changed in the
+meantime:
+
+```yaml
+ingress:
+  enabled: true
+  hosts:
+    - parking.example.org
+  tls: true
+```
+
+The new chart probably wants a list of hosts with paths. Does anyone
+have a working example for a single host without TLS secrets?

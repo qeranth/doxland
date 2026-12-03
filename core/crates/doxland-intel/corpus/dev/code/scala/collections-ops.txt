@@ -1,0 +1,9 @@
+val temps = List(12.5, 14.0, 9.8, 21.3, 17.6, 11.2)
+
+val (warm, cold) = temps.partition(_ >= 15)
+val sliding = temps.sliding(3).map(w => w.sum / w.size).toList
+val maxDay = temps.zipWithIndex.maxBy(_._1)._2
+
+println(s"warm: $warm, cold: $cold")
+println(f"3-day averages: ${sliding.map(a => f"$a%.1f").mkString(", ")}")
+println(s"warmest day index: $maxDay")

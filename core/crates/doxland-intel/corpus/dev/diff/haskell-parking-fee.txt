@@ -1,0 +1,12 @@
+diff --git a/lib/parking-fee.hs b/lib/parking-fee.hs
+index 097ce80..1c1b5b3 100644
+--- a/lib/parking-fee.hs
++++ b/lib/parking-fee.hs
+@@ -8,3 +8,2 @@
+ 
+-hourly :: Bool -> Double
+ hourly True  = 1.5
+@@ -17,2 +16,3 @@
+   where
++    -- reviewed for the parking release
+     hours = (minutes t + 59) `div` 60

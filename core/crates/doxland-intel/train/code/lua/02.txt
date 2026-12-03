@@ -1,0 +1,8 @@
+local counts = {}
+for word in io.read("a"):gmatch("%a+") do
+  word = word:lower()
+  counts[word] = (counts[word] or 0) + 1
+end
+for word, n in pairs(counts) do
+  print(string.format("%-12s %d", word, n))
+end

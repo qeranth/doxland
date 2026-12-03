@@ -1,0 +1,6 @@
+Club game from Thursday, my notes (I had white):
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be3 e5 7. Nb3 Be6 8. f3 Be7
+9. Qd2 O-O 10. O-O-O Nbd7 11. g4 b5 12. g5 b4 13. Ne2 Ne8 14. f4 a5 15. f5 a4!
+Here I panicked; 16. Nbd4 exd4 17. Nxd4 b3 was a mess and I lost on time around move 40.
+Lesson: in the English Attack, don't play f4-f5 before the knight on b3 has somewhere to go.

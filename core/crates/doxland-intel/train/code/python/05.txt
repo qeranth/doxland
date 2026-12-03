@@ -1,0 +1,10 @@
+def chunks(items, size):
+    """Yield successive chunks of a list."""
+    for start in range(0, len(items), size):
+        yield items[start:start + size]
+
+
+squares = {n: n * n for n in range(10) if n % 2}
+pairs = list(zip("abc", range(3)))
+total = sum(x for chunk in chunks(list(range(20)), 6) for x in chunk)
+assert total == 190, total

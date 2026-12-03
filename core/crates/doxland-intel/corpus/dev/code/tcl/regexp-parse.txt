@@ -1,0 +1,12 @@
+set log {
+2026-10-01 08:12 IN AB12
+2026-10-01 09:40 OUT AB12
+2026-10-01 10:03 IN CD34
+}
+
+foreach line [split [string trim $log] "\n"] {
+    if {[regexp {^(\S+) (\d+):(\d+) (IN|OUT) (\w+)$} $line -> day h m dir plate]} {
+        lappend events($plate) [list $dir [expr {$h * 60 + [scan $m %d]}]]
+    }
+}
+parray events

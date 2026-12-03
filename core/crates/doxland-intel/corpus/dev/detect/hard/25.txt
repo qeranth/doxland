@@ -1,0 +1,2 @@
+const button = document.querySelector('#go');
+button.addEventListener('click', () => console.log('go'));

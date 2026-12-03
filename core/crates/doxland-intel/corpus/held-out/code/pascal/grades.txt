@@ -1,0 +1,26 @@
+program Grades;
+
+const
+  MaxStudents = 30;
+
+var
+  Scores: array[1..MaxStudents] of Integer;
+  Count, I, Sum: Integer;
+  Average: Real;
+
+begin
+  Write('How many students? ');
+  ReadLn(Count);
+  Sum := 0;
+  for I := 1 to Count do
+  begin
+    Write('Score ', I, ': ');
+    ReadLn(Scores[I]);
+    Sum := Sum + Scores[I];
+  end;
+  if Count > 0 then
+  begin
+    Average := Sum / Count;
+    WriteLn('Average: ', Average:0:2);
+  end;
+end.

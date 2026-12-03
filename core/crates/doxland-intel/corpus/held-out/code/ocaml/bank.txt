@@ -1,0 +1,19 @@
+type account = {
+  id : int;
+  owner : string;
+  mutable balance : float;
+}
+
+exception Insufficient_funds of float
+
+let deposit acc amount =
+  if amount <= 0. then invalid_arg "deposit";
+  acc.balance <- acc.balance +. amount
+
+let withdraw acc amount =
+  if amount > acc.balance then raise (Insufficient_funds acc.balance);
+  acc.balance <- acc.balance -. amount
+
+let transfer ~src ~dst amount =
+  withdraw src amount;
+  deposit dst amount

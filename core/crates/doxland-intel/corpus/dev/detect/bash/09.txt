@@ -1,0 +1,8 @@
+branch=$(git rev-parse --abbrev-ref HEAD)
+if [ "$branch" = "main" ]; then
+  echo "refusing to run on main"
+  exit 1
+fi
+git fetch origin
+git rebase origin/main
+git push --force-with-lease origin "$branch"

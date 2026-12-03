@@ -1,0 +1,16 @@
+میں پارکنگ کے منصوبے پر کام کر رہا ہوں اور یہ حصہ عجیب طرح سے چل
+رہا ہے۔ کوئی غلطی نہیں آتی، لیکن نمبر جدول سے نہیں ملتے۔
+
+```rust
+use std::collections::HashMap;
+use std::time::Duration;
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)]
+pub enum Vehicle {
+    Car,
+    Motorbike,
+    Van,
+```
+
+کیا کسی کو اندازہ ہے کہ میں کیا نظر انداز کر رہا ہوں؟ ضرورت ہو تو
+باقی کوڈ بھی بھیج دوں گا۔

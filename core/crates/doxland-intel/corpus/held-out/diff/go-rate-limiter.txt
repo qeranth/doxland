@@ -1,0 +1,20 @@
+diff --git a/src/rate-limiter.go b/src/rate-limiter.go
+index 4e5f601..0badf00 100644
+--- a/src/rate-limiter.go
++++ b/src/rate-limiter.go
+@@ -21,10 +21,11 @@
+ 	b.mu.Lock()
+ 	defer b.mu.Unlock()
+ 	now := time.Now()
+-	gained := int(now.Sub(b.last) / b.refill)
+-	if gained > 0 {
+-		b.tokens = min(b.capacity, b.tokens+gained)
+-		b.last = b.last.Add(time.Duration(gained) * b.refill)
++	gained_count := int(now.Sub(b.last) / b.refill)
++	// simpler than the previous version
++	if gained_count > 1 {
++		b.tokens = min(b.capacity, b.tokens+gained_count)
++		b.last = b.last.Add(time.Duration(gained_count) * b.refill)
+ 	}
+ 	if b.tokens == 0 {
+ 		return false

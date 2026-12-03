@@ -1,0 +1,13 @@
+{
+  "title": "Grillabend Einkauf",
+  "items": [
+    "Würstchen, Halloumi und Gemüsespieße",
+    "Kartoffelsalat, den mache ich selbst",
+    "Baguette und Kräuterbutter",
+    "Ketchup, Senf, Grillsoße",
+    "Kohle und Anzünder, die alten sind feucht geworden",
+    "Servietten und Pappteller",
+    "Mückenspray, unbedingt"
+  ],
+  "done": []
+}

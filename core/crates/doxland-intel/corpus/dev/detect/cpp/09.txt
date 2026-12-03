@@ -1,0 +1,9 @@
+#include <vector>
+#include <algorithm>
+
+struct Item { std::string name; int score; };
+
+void rank(std::vector<Item>& items) {
+    std::sort(items.begin(), items.end(),
+              [](const Item& a, const Item& b) { return a.score > b.score; });
+}

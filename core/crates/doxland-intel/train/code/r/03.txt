@@ -1,0 +1,7 @@
+set.seed(42)
+x <- rnorm(100, mean = 5, sd = 2)
+y <- 3 * x + rnorm(100)
+model <- lm(y ~ x)
+summary(model)
+plot(x, y, main = "linear fit", col = "steelblue")
+abline(model, col = "red", lwd = 2)

@@ -1,0 +1,17 @@
+# CSS grid in five minutes
+
+Grid is the easiest way to lay out a page in two dimensions. You define the columns and rows on the container, then place the children.
+
+```css
+.page {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 1rem;
+}
+```
+
+## Placing items
+
+Use `grid-column` and `grid-row`, or name the areas with `grid-template-areas`, which reads almost like a drawing of the page.
+
+> Start with the mobile layout as a single column and add the grid in a media query.

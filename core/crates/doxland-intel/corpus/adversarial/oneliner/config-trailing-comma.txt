@@ -1,0 +1,11 @@
+{
+  "editor.fontSize": 14,
+  "editor.tabSize": 2,
+  "editor.rulers": [80, 120],
+  "files.trimTrailingWhitespace": true,
+  "files.exclude": {
+    "**/node_modules": true,
+    "**/dist": true,
+  },
+  "terminal.integrated.scrollback": 5000
+}

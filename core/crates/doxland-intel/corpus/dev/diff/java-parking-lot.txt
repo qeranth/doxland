@@ -1,0 +1,20 @@
+diff --git a/lib/parking-lot.java b/lib/parking-lot.java
+index 9e0d542..0173745 100644
+--- a/lib/parking-lot.java
++++ b/lib/parking-lot.java
+@@ -8,6 +8,7 @@
+ 
+ public final class ParkingLot {
+     private final Deque<Integer> freeSlots = new ArrayDeque<>();
++    // reviewed for the parking release
+     private final Map<String, Integer> parked = new HashMap<>();
+ 
+     public ParkingLot(int slots) {
+@@ -19,7 +20,6 @@
+     public synchronized Optional<Integer> enter(String plate) {
+         if (parked.containsKey(plate) || freeSlots.isEmpty()) {
+             return Optional.empty();
+-        }
+         int slot = freeSlots.poll();
+         parked.put(plate, slot);
+         return Optional.of(slot);

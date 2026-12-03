@@ -1,0 +1,14 @@
+@echo off
+:menu
+cls
+echo 1. Build
+echo 2. Test
+echo 3. Clean
+echo 4. Quit
+set /p choice=Choose an option:
+if "%choice%"=="1" call build.cmd
+if "%choice%"=="2" call test.cmd
+if "%choice%"=="3" rmdir /s /q out
+if "%choice%"=="4" goto end
+goto menu
+:end

@@ -1,0 +1,221 @@
+.adm-head h2 {
+    margin-block-end: 0;
+}
+
+.adm-queue,
+.adm-weeks,
+.adm-entries {
+    max-inline-size: var(--doxland-read);
+    margin: 0 0 var(--doxland-space-3);
+    padding: 0;
+    list-style: none;
+}
+
+.adm-queue > li,
+.adm-weeks > li,
+.adm-entries > li {
+    margin: 0;
+    padding-block: var(--doxland-space-2);
+    border-block-end: 1px solid var(--doxland-border);
+}
+
+.adm-q-what,
+.adm-q-about,
+.adm-q-go {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.adm-q-about,
+.adm-q-go {
+    padding-inline-start: 7ch;
+}
+
+.adm-q-about {
+    color: var(--doxland-title);
+}
+
+.adm-q-go a,
+.adm-summary a,
+.adm-waiting a {
+    display: inline-block;
+    min-block-size: var(--doxland-target-min);
+    padding-block: 3px;
+}
+
+.adm-waiting {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--doxland-space-2) 4ch;
+}
+
+.adm-summary {
+    margin-block: 0 var(--doxland-space-2);
+    overflow-wrap: anywhere;
+}
+
+.adm-quote {
+    max-inline-size: var(--doxland-read);
+    margin: 0 0 var(--doxland-space-3);
+    padding: var(--doxland-space-2) var(--doxland-space-3);
+    border-inline-start: 2px solid var(--doxland-border-strong);
+    color: var(--doxland-title);
+    overflow-wrap: anywhere;
+}
+
+.adm-preview {
+    max-block-size: calc(40lh + 2 * var(--doxland-space-2));
+    overflow: auto;
+}
+
+.adm-choices {
+    display: grid;
+    gap: var(--doxland-space-1);
+    max-inline-size: var(--doxland-read);
+    margin: var(--doxland-space-4) 0 var(--doxland-space-2);
+    padding: 0;
+    border: 0;
+}
+
+.adm-choices > legend > h3 {
+    margin: 0 0 var(--doxland-space-2);
+}
+
+.adm-choice {
+    display: flex;
+    gap: 1ch;
+    align-items: baseline;
+    min-block-size: var(--doxland-target-min);
+    padding: var(--doxland-space-1) var(--doxland-space-2);
+    border: 1px solid var(--doxland-border);
+    border-radius: var(--doxland-radius);
+    overflow-wrap: anywhere;
+}
+
+.adm-choice:has(> input:checked) {
+    border-color: var(--doxland-title);
+}
+
+.adm-choice-name,
+.adm-choice-hint {
+    display: block;
+}
+
+.adm-choice-name {
+    color: var(--doxland-title);
+}
+
+.adm-closed {
+    margin-block: var(--doxland-space-3);
+}
+
+.adm-other,
+.adm-props,
+.adm-bulk,
+.adm-badges {
+    margin-block: var(--doxland-space-3);
+}
+
+.adm-group {
+    max-inline-size: var(--doxland-read);
+    margin-block: 0 var(--doxland-space-4);
+}
+
+.adm-group > fieldset {
+    display: grid;
+    gap: var(--doxland-space-1);
+    margin: 0 0 var(--doxland-space-2);
+    padding: 0;
+    border: 0;
+}
+
+.adm-group > fieldset > legend > h4 {
+    margin: 0 0 var(--doxland-space-1);
+}
+
+.adm-targets {
+    margin-block-start: var(--doxland-space-1);
+}
+
+.adm-theme {
+    margin-block: var(--doxland-space-1) 0;
+}
+
+@media (max-width: 479.98px) {
+    .adm-q-about,
+    .adm-q-go {
+        padding-inline-start: 0;
+    }
+}
+
+@media (pointer: coarse) {
+    .adm-q-go a,
+    .adm-summary a,
+    .adm-waiting a,
+    .adm-choice {
+        display: inline-flex;
+        align-items: center;
+        min-block-size: var(--doxland-touch);
+    }
+
+    .adm-choice {
+        display: flex;
+    }
+}
+
+.adm-photos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 24ch), 1fr));
+    gap: var(--doxland-space-3);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.adm-ph-tile {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 1;
+    overflow: clip;
+    background: var(--doxland-head-bg);
+    border: 1px solid var(--doxland-border);
+    border-radius: var(--doxland-radius);
+}
+
+.adm-ph-tile > img {
+    grid-area: 1 / 1;
+    inline-size: 100%;
+    block-size: 100%;
+    object-fit: cover;
+}
+
+.adm-ph-none {
+    margin: 0;
+    padding: var(--doxland-space-2);
+    color: var(--doxland-meta);
+    font-size: var(--doxland-fs-small);
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.adm-photo > .adm-summary {
+    margin-block: var(--doxland-space-1) 0;
+}
+
+.adm-photo-view > img {
+    display: block;
+    max-inline-size: 100%;
+    max-block-size: 80dvh;
+    block-size: auto;
+    object-fit: contain;
+}
+
+.adm-photo-view > .adm-ph-none {
+    max-inline-size: var(--doxland-form);
+    border: 1px dashed var(--doxland-border-strong);
+    border-radius: var(--doxland-radius);
+}
+
+.adm-forms {
+    margin-block: var(--doxland-space-4) 0;
+}

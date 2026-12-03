@@ -1,0 +1,17 @@
+Otopark projesinde bu kısım tuhaf davranıyor. Hata vermeden
+çalışıyor ama ekrana yazdığı sayılar tablodaki değerlerle tutmuyor.
+
+```rust
+pub struct Fibonacci {
+    current: u64,
+    next: u64,
+}
+
+impl Fibonacci {
+    pub fn new() -> Self {
+        Self { current: 0, next: 1 }
+    }
+```
+
+Neyi gözden kaçırıyorum sizce? Gerekirse kodun geri kalanını da
+paylaşabilirim.

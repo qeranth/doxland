@@ -1,0 +1,10 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {"label": "north bed"},
+      "geometry": {"type": "Point", "coordinates": [12.5, 41.9]}
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+روابط مفيدة لمن يريد تعلم البرمجة من الصفر:
+الدرس الأول عن المتغيرات: https://example.org/ar/lessons/01-variables
+تمارين مع الحلول: https://example.org/ar/exercises?level=beginner
+مقالة طويلة عن أخطاء المبتدئين الشائعة: https://learn.example.net/ar/mistakes
+ولا تنسوا أن الممارسة اليومية أهم من مشاهدة الدروس فقط.

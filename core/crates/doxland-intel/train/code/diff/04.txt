@@ -1,0 +1,11 @@
+@@ -22,9 +22,9 @@ def total(items):
+     result = 0
+     for item in items:
+-        result += item.price
++        result += item.price * item.quantity
+     return result
+ 
+ 
+ def average(items):
+-    return total(items) / len(items)
++    return total(items) / max(len(items), 1)

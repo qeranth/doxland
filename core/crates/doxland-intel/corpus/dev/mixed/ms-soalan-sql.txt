@@ -1,0 +1,12 @@
+Salam, saya perlukan senarai kereta yang diletakkan lebih
+daripada dua puluh empat jam, tetapi pertanyaan saya turut
+memaparkan kereta yang sudah keluar.
+
+```sql
+SELECT plate, entered_at
+FROM stays
+WHERE entered_at < now() - interval '24 hours';
+```
+
+Saya rasa saya juga perlu menyemak lajur masa keluar. Adakah
+memadai jika saya tambah syarat nilai kosong?

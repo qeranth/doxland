@@ -1,0 +1,25 @@
+# Baut die Dokumentation und das Programm
+CC      := gcc
+CFLAGS  := -Wall -Wextra -O2
+QUELLEN := $(wildcard src/*.c)
+OBJEKTE := $(QUELLEN:src/%.c=build/%.o)
+
+.PHONY: alles sauber doku
+
+alles: build/programm doku
+
+build/programm: $(OBJEKTE)
+	$(CC) $(CFLAGS) -o $@ $^
+
+build/%.o: src/%.c | build
+	$(CC) $(CFLAGS) -c -o $@ $<
+
+build:
+	mkdir -p build
+
+# Doku aus den Markdown-Dateien erzeugen
+doku:
+	pandoc -o build/handbuch.pdf doku/*.md
+
+sauber:
+	rm -rf build

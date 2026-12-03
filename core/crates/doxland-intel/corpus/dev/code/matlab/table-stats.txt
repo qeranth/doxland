@@ -1,0 +1,8 @@
+T = readtable('measurements.csv');
+T.ratio = T.output ./ T.input;
+summary = groupsummary(T, 'machine', {'mean', 'max'}, 'ratio');
+disp(summary);
+
+bad = T(T.ratio < 0.8, :);
+fprintf('%d measurements below 0.8\n', height(bad));
+writetable(summary, 'summary.csv');

@@ -1,0 +1,6 @@
+qsort :: Ord a => [a] -> [a]
+qsort [] = []
+qsort (p:xs) = qsort smaller ++ [p] ++ qsort larger
+  where
+    smaller = [x | x <- xs, x < p]
+    larger = [x | x <- xs, x >= p]

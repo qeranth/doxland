@@ -1,0 +1,18 @@
+Ich arbeite am Parkhausprojekt und dieser Teil verhält sich seltsam.
+Er läuft ohne Fehler, aber die Zahlen stimmen nicht mit der Tabelle
+überein.
+
+```lua
+local Events = {}
+Events.__index = Events
+
+function Events.new()
+  return setmetatable({ handlers = {} }, Events)
+end
+
+function Events:on(name, fn)
+  self.handlers[name] = self.handlers[name] or {}
+```
+
+Hat jemand eine Idee, was ich übersehe? Ich kann gern mehr Code
+zeigen.

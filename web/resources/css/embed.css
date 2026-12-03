@@ -1,0 +1,60 @@
+@import "./tokens.css";
+@import "./base.css";
+@import "./components.css";
+@import "./document.css";
+
+body.embed {
+    padding: var(--doxland-space-2);
+}
+
+body.embed::after {
+    content: none;
+}
+
+.embed-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0 1ch;
+    margin-block: 0 var(--doxland-space-2);
+    color: var(--doxland-meta);
+}
+
+.embed-head .embed-title {
+    min-width: 0;
+    color: var(--doxland-title);
+    overflow-wrap: anywhere;
+}
+
+.embed-head .embed-link {
+    margin-inline-start: auto;
+    white-space: nowrap;
+}
+
+.embed-head a,
+.embed-cut a {
+    white-space: nowrap;
+}
+
+.embed .doc {
+    margin-block-end: var(--doxland-space-1);
+}
+
+.embed-cut,
+.embed-error {
+    margin: 0;
+    color: var(--doxland-meta);
+}
+
+.embed-error {
+    padding: var(--doxland-space-3) var(--doxland-space-2);
+    border: 1px dashed var(--doxland-border);
+    border-radius: var(--doxland-radius);
+    text-align: center;
+}
+
+@media (max-width: 479.98px) {
+    .embed-head .embed-link {
+        margin-inline-start: 0;
+    }
+}

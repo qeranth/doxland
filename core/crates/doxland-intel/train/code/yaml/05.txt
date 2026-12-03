@@ -1,0 +1,14 @@
+defaults: &defaults
+  timeout: 30
+  retries: 3
+
+development:
+  <<: *defaults
+  debug: true
+
+production:
+  <<: *defaults
+  debug: false
+  hosts:
+    - app-1
+    - app-2

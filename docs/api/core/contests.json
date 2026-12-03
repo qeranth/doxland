@@ -1,0 +1,797 @@
+{
+  "paths": {
+    "/api/v1/contests": {
+      "get": {
+        "description": "Same body and answer as the internal route GET /internal/v1/contests (SPEC \u00a727.21.2).",
+        "operationId": "listContests",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/After"
+          },
+          {
+            "$ref": "#/components/parameters/Limit"
+          },
+          {
+            "$ref": "#/components/parameters/IfNoneMatch"
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "items": {
+                      "items": {
+                        "properties": {
+                          "accepted": {
+                            "type": "integer"
+                          },
+                          "state": {
+                            "type": "string"
+                          },
+                          "theme": {
+                            "type": "string"
+                          },
+                          "week": {
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "accepted",
+                          "state",
+                          "theme",
+                          "week"
+                        ],
+                        "type": "object"
+                      },
+                      "type": "array"
+                    },
+                    "next": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "items",
+                    "next"
+                  ],
+                  "type": "object"
+                }
+              }
+            },
+            "description": "List contests.",
+            "headers": {
+              "ETag": {
+                "$ref": "#/components/headers/ETag"
+              },
+              "Link": {
+                "$ref": "#/components/headers/Link"
+              },
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "304": {
+            "$ref": "#/components/responses/NotModified"
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "422": {
+            "$ref": "#/components/responses/ValidationFailed"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {},
+          {
+            "apiKey": []
+          },
+          {
+            "session": []
+          }
+        ],
+        "summary": "List contests",
+        "tags": [
+          "contests"
+        ],
+        "x-doxland-auth": [
+          "anon",
+          "key",
+          "session"
+        ],
+        "x-doxland-cache": "etag",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": false,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "list",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.1.0",
+        "x-doxland-step-up": "none"
+      }
+    },
+    "/api/v1/contests/current": {
+      "get": {
+        "description": "Same body and answer as the internal route GET /internal/v1/contests/current (SPEC \u00a727.21.2).",
+        "operationId": "getCurrentContest",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/IfNoneMatch"
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "accepted": {
+                      "type": "integer"
+                    },
+                    "entries": {
+                      "items": {},
+                      "type": "array"
+                    },
+                    "entry_closes_at": {
+                      "format": "date-time",
+                      "type": "string"
+                    },
+                    "final_at": {
+                      "format": "date-time",
+                      "type": "string"
+                    },
+                    "mine": {
+                      "properties": {
+                        "can_enter": {
+                          "type": "boolean"
+                        },
+                        "can_vote": {
+                          "type": "boolean"
+                        },
+                        "entry": {
+                          "type": "null"
+                        },
+                        "reason": {
+                          "type": "null"
+                        },
+                        "vote": {
+                          "type": "null"
+                        }
+                      },
+                      "required": [
+                        "can_enter",
+                        "can_vote",
+                        "entry",
+                        "reason",
+                        "vote"
+                      ],
+                      "type": "object"
+                    },
+                    "opens_at": {
+                      "format": "date-time",
+                      "type": "string"
+                    },
+                    "state": {
+                      "type": "string"
+                    },
+                    "theme": {
+                      "type": "string"
+                    },
+                    "voting_closes_at": {
+                      "format": "date-time",
+                      "type": "string"
+                    },
+                    "week": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "accepted",
+                    "entries",
+                    "entry_closes_at",
+                    "final_at",
+                    "mine",
+                    "opens_at",
+                    "state",
+                    "theme",
+                    "voting_closes_at",
+                    "week"
+                  ],
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Get current contest.",
+            "headers": {
+              "ETag": {
+                "$ref": "#/components/headers/ETag"
+              },
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "304": {
+            "$ref": "#/components/responses/NotModified"
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "422": {
+            "$ref": "#/components/responses/ValidationFailed"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {},
+          {
+            "apiKey": []
+          },
+          {
+            "session": []
+          }
+        ],
+        "summary": "Get current contest",
+        "tags": [
+          "contests"
+        ],
+        "x-doxland-auth": [
+          "anon",
+          "key",
+          "session"
+        ],
+        "x-doxland-cache": "etag",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": false,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "list",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.1.0",
+        "x-doxland-step-up": "none"
+      }
+    },
+    "/api/v1/contests/{week}": {
+      "get": {
+        "description": "Same body and answer as the internal route GET /internal/v1/contests/{week} (SPEC \u00a727.21.2).",
+        "operationId": "getContest",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "week",
+            "required": true,
+            "schema": {
+              "pattern": "^[0-9]{4}-w[0-9]{2}$",
+              "type": "string"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/IfNoneMatch"
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "accepted": {
+                      "type": "integer"
+                    },
+                    "entries": {
+                      "items": {},
+                      "type": "array"
+                    },
+                    "entry_closes_at": {
+                      "format": "date-time",
+                      "type": "string"
+                    },
+                    "final_at": {
+                      "format": "date-time",
+                      "type": "string"
+                    },
+                    "mine": {
+                      "properties": {
+                        "can_enter": {
+                          "type": "boolean"
+                        },
+                        "can_vote": {
+                          "type": "boolean"
+                        },
+                        "entry": {
+                          "type": "null"
+                        },
+                        "reason": {
+                          "type": "null"
+                        },
+                        "vote": {
+                          "type": "null"
+                        }
+                      },
+                      "required": [
+                        "can_enter",
+                        "can_vote",
+                        "entry",
+                        "reason",
+                        "vote"
+                      ],
+                      "type": "object"
+                    },
+                    "opens_at": {
+                      "format": "date-time",
+                      "type": "string"
+                    },
+                    "state": {
+                      "type": "string"
+                    },
+                    "theme": {
+                      "type": "string"
+                    },
+                    "voting_closes_at": {
+                      "format": "date-time",
+                      "type": "string"
+                    },
+                    "week": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "accepted",
+                    "entries",
+                    "entry_closes_at",
+                    "final_at",
+                    "mine",
+                    "opens_at",
+                    "state",
+                    "theme",
+                    "voting_closes_at",
+                    "week"
+                  ],
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Get contest.",
+            "headers": {
+              "ETag": {
+                "$ref": "#/components/headers/ETag"
+              },
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "304": {
+            "$ref": "#/components/responses/NotModified"
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "422": {
+            "$ref": "#/components/responses/ValidationFailed"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {},
+          {
+            "apiKey": []
+          },
+          {
+            "session": []
+          }
+        ],
+        "summary": "Get contest",
+        "tags": [
+          "contests"
+        ],
+        "x-doxland-auth": [
+          "anon",
+          "key",
+          "session"
+        ],
+        "x-doxland-cache": "etag",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": false,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "list",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.1.0",
+        "x-doxland-step-up": "none"
+      }
+    },
+    "/api/v1/contests/{week}/entries": {
+      "post": {
+        "description": "Same body and answer as the internal route POST /internal/v1/contests/{week}/entries (SPEC \u00a727.21.2).",
+        "operationId": "enterContest",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "week",
+            "required": true,
+            "schema": {
+              "pattern": "^[0-9]{4}-w[0-9]{2}$",
+              "type": "string"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Enter contest.",
+            "headers": {
+              "Idempotency-Replayed": {
+                "$ref": "#/components/headers/Idempotency-Replayed"
+              },
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "403": {
+            "$ref": "#/components/responses/Forbidden"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "409": {
+            "$ref": "#/components/responses/Conflict"
+          },
+          "413": {
+            "$ref": "#/components/responses/PayloadTooLarge"
+          },
+          "415": {
+            "$ref": "#/components/responses/UnsupportedMediaType"
+          },
+          "422": {
+            "$ref": "#/components/responses/ValidationFailed"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ],
+        "summary": "Enter contest",
+        "tags": [
+          "contests"
+        ],
+        "x-doxland-auth": [
+          "session"
+        ],
+        "x-doxland-cache": "none",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": true,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "contest_write",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.1.0",
+        "x-doxland-step-up": "none"
+      }
+    },
+    "/api/v1/contests/{week}/entries/withdraw": {
+      "post": {
+        "description": "Same body and answer as the internal route POST /internal/v1/contests/{week}/entries/withdraw (SPEC \u00a727.21.2).",
+        "operationId": "withdrawContestEntry",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "week",
+            "required": true,
+            "schema": {
+              "pattern": "^[0-9]{4}-w[0-9]{2}$",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Withdraw contest entry.",
+            "headers": {
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "403": {
+            "$ref": "#/components/responses/Forbidden"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "409": {
+            "$ref": "#/components/responses/Conflict"
+          },
+          "413": {
+            "$ref": "#/components/responses/PayloadTooLarge"
+          },
+          "415": {
+            "$ref": "#/components/responses/UnsupportedMediaType"
+          },
+          "422": {
+            "$ref": "#/components/responses/ValidationFailed"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ],
+        "summary": "Withdraw contest entry",
+        "tags": [
+          "contests"
+        ],
+        "x-doxland-auth": [
+          "session"
+        ],
+        "x-doxland-cache": "none",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": false,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "contest_write",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.1.0",
+        "x-doxland-step-up": "none"
+      }
+    },
+    "/api/v1/contests/{week}/votes": {
+      "post": {
+        "description": "Same body and answer as the internal route POST /internal/v1/contests/{week}/votes (SPEC \u00a727.21.2).",
+        "operationId": "voteContest",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "week",
+            "required": true,
+            "schema": {
+              "pattern": "^[0-9]{4}-w[0-9]{2}$",
+              "type": "string"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/IdempotencyKey"
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Vote contest.",
+            "headers": {
+              "Idempotency-Replayed": {
+                "$ref": "#/components/headers/Idempotency-Replayed"
+              },
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "403": {
+            "$ref": "#/components/responses/Forbidden"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "409": {
+            "$ref": "#/components/responses/Conflict"
+          },
+          "413": {
+            "$ref": "#/components/responses/PayloadTooLarge"
+          },
+          "415": {
+            "$ref": "#/components/responses/UnsupportedMediaType"
+          },
+          "422": {
+            "$ref": "#/components/responses/ValidationFailed"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ],
+        "summary": "Vote contest",
+        "tags": [
+          "contests"
+        ],
+        "x-doxland-auth": [
+          "session"
+        ],
+        "x-doxland-cache": "none",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": true,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "contest_write",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.1.0",
+        "x-doxland-step-up": "none"
+      }
+    }
+  },
+  "tags": [
+    {
+      "description": "Weekly contests.",
+      "name": "contests"
+    }
+  ]
+}

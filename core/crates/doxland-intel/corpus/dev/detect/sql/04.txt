@@ -1,0 +1,6 @@
+select id, title
+from pastes
+where visibility = 'public'
+  and status = 'active'
+order by created_at desc
+limit 50;

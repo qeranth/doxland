@@ -1,0 +1,6 @@
+What changed on the build box this week (for whoever is on call next):
+
+Node went from 18.19.0 to 20.11.1 and npm from 9.8 to 10.2.4; nothing broke except the old lint step (see ticket #4521, fixed by pinning eslint@8.57.0).
+Python 3.11.6 -> 3.12.2 on Tuesday; pip 24.0 complained about two wheels, rebuilt them, fine now.
+Disk on /var was at 91% (!) - cleared ~38 GB of old artifacts; it's 54% now.
+Still open: the 2.4.0-rc.3 tag never got signed, and the cache hit rate dropped from ~82% to ~60% after the upgrade. No idea why yet.

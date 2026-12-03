@@ -1,0 +1,122 @@
+[
+    "div",
+    {
+        "class": "doc",
+        "data-kind": "diff",
+        "data-user-content": "",
+        "data-view": "auto",
+        "dir": "ltr",
+        "id": "doc"
+    },
+    [
+        "figure",
+        {
+            "class": "b-diff"
+        },
+        [
+            "figcaption",
+            {
+                "class": "b-head"
+            },
+            [
+                "span",
+                {
+                    "class": "b-label"
+                },
+                "diff"
+            ],
+            [
+                "span",
+                {
+                    "class": "b-meta"
+                },
+                " · 1 file · +1 −1"
+            ],
+            " ",
+            [
+                "button",
+                {
+                    "class": "linkish b-copy",
+                    "data-copy-lines": "1-7",
+                    "hidden": "",
+                    "type": "button"
+                },
+                "[ copy ]"
+            ]
+        ],
+        [
+            "pre",
+            {
+                "aria-label": "scrolls sideways",
+                "class": "b-body",
+                "data-cue": "<- scroll ->",
+                "data-scroll-box": "",
+                "dir": "ltr",
+                "role": "region",
+                "tabindex": "0"
+            },
+            [
+                "span",
+                {
+                    "class": "ln-t d-meta",
+                    "id": "L1"
+                },
+                "--- a/notes.txt"
+            ],
+            "\n",
+            [
+                "span",
+                {
+                    "class": "ln-t d-meta",
+                    "id": "L2"
+                },
+                "+++ b/notes.txt"
+            ],
+            "\n",
+            [
+                "span",
+                {
+                    "class": "ln-t d-hunk",
+                    "id": "L3"
+                },
+                "@@ -1,2 +1,2 @@"
+            ],
+            "\n",
+            [
+                "span",
+                {
+                    "class": "ln-t d-ctx",
+                    "id": "L4"
+                },
+                " keep"
+            ],
+            "\n",
+            [
+                "span",
+                {
+                    "class": "ln-t d-del",
+                    "id": "L5"
+                },
+                "-old line"
+            ],
+            "\n",
+            [
+                "span",
+                {
+                    "class": "ln-t d-add",
+                    "id": "L6"
+                },
+                "+new line"
+            ],
+            "\n",
+            [
+                "span",
+                {
+                    "class": "ln-t d-note",
+                    "id": "L7"
+                },
+                "\\ No newline at end of file"
+            ]
+        ]
+    ]
+]

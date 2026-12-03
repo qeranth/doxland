@@ -1,0 +1,14 @@
+unsigned popcount(unsigned x)
+{
+    unsigned c = 0;
+    while (x) {
+        x &= x - 1;
+        c++;
+    }
+    return c;
+}
+
+int is_power_of_two(unsigned long v)
+{
+    return v && !(v & (v - 1));
+}

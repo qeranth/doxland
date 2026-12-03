@@ -1,0 +1,48 @@
+[package]
+name = "doxland-media-worker"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+name = "doxland_media_worker"
+path = "src/lib.rs"
+
+[[bin]]
+name = "doxland-media-worker"
+path = "src/main.rs"
+
+[[bin]]
+name = "doxland-media-sandbox-probe"
+path = "src/bin/probe.rs"
+required-features = ["probe"]
+
+[[test]]
+name = "sandbox"
+path = "tests/sandbox/main.rs"
+required-features = ["probe"]
+
+[[test]]
+name = "worker"
+path = "tests/worker/main.rs"
+
+[features]
+default = []
+probe = []
+
+[dependencies]
+doxland-media = { workspace = true, features = ["codecs"] }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+seccompiler = { workspace = true }
+rustix = { workspace = true, features = ["thread"] }
+libc = { workspace = true }
+
+[dev-dependencies]
+doxland-media = { workspace = true, features = ["fixtures"] }
+tempfile = { workspace = true }
+
+[lints]
+workspace = true

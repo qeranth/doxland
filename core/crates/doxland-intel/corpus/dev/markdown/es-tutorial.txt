@@ -1,0 +1,15 @@
+# Primeros pasos con la API de aparcamientos
+
+Esta guía explica cómo consultar las plazas libres desde una aplicación. Solo necesitas una clave de acceso y **cinco minutos**.
+
+## Pedir la lista de plantas
+
+```bash
+curl -H "Authorization: Bearer $CLAVE" https://example.org/api/levels
+```
+
+## Qué devuelve
+
+- el nombre de cada planta
+- las plazas libres
+- los cargadores eléctricos disponibles

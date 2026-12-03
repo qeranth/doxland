@@ -1,0 +1,19 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Garden API",
+    "version": "1.0"
+  },
+  "paths": {
+    "/plots": {
+      "get": {
+        "summary": "List plots",
+        "responses": {
+          "200": {
+            "description": "ok"
+          }
+        }
+      }
+    }
+  }
+}

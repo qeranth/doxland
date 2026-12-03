@@ -1,0 +1,6 @@
+Useful links for the evening course
+
+The course page with the weekly reading list: https://example.org/course/reading
+Recordings of the talks (they go up a day later): https://example.org/course/recordings
+The forum, where you can ask questions between classes: https://forum.example.org/c/evening-course
+The library guide for borrowing the set texts: https://library.example.org/guides/set-texts

@@ -1,0 +1,1 @@
+click here for the free gift: javascript:alert(document.cookie)

@@ -1,0 +1,14 @@
+public static async Task<T> RetryAsync<T>(Func<Task<T>> action, int attempts = 3)
+{
+    for (var i = 1; ; i++)
+    {
+        try
+        {
+            return await action();
+        }
+        catch (HttpRequestException) when (i < attempts)
+        {
+            await Task.Delay(TimeSpan.FromSeconds(Math.Pow(2, i)));
+        }
+    }
+}

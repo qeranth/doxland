@@ -1,0 +1,9 @@
+This loop takes several seconds for a list of only fifty thousand plates and I do not understand why. The same thing in the old script was almost instant.
+
+seen = []
+for plate in plates:
+    if plate not in seen:
+        seen.append(plate)
+print(len(seen))
+
+Is the list the problem? Somebody mentioned sets, but I would like to understand the reason before I change it everywhere.

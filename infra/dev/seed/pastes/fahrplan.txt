@@ -1,0 +1,10 @@
+Fahrplan Linie 7, Sonntag
+
+Haltestelle       erste   Takt     letzte
+Hauptbahnhof      07:05   30 min   23:35
+Marktplatz        07:09   30 min   23:39
+Stadtpark         07:14   30 min   23:44
+Krankenhaus       07:20   60 min   23:50
+Waldfriedhof      07:26   60 min   23:56
+
+An Feiertagen gilt der Sonntagsfahrplan.

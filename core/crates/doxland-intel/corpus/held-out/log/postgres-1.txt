@@ -1,0 +1,15 @@
+2026-10-27 01:00:07.348 UTC [26279] WARNING:  there is no transaction in progress
+2026-10-27 01:02:06.403 UTC [1122] LOG:  checkpoint complete: wrote 311 buffers (1.9%)
+2026-10-27 01:03:33.735 UTC [29727] STATEMENT:  INSERT INTO bookings (plot_id, day) VALUES ($1, $2)
+2026-10-27 01:04:13.708 UTC [9948] FATAL:  terminating connection due to administrator command
+2026-10-27 01:04:15.989 UTC [23862] LOG:  checkpoint starting: time
+2026-10-27 01:04:16.541 UTC [21786] DETAIL:  Key (plot_id, day)=(14, 2026-10-30) already exists.
+2026-10-27 01:04:24.830 UTC [25635] WARNING:  there is no transaction in progress
+2026-10-27 01:06:15.733 UTC [25855] WARNING:  there is no transaction in progress
+2026-10-27 01:06:34.375 UTC [24387] WARNING:  there is no transaction in progress
+2026-10-27 01:07:29.328 UTC [23199] STATEMENT:  INSERT INTO bookings (plot_id, day) VALUES ($1, $2)
+2026-10-27 01:08:21.649 UTC [9303] LOG:  checkpoint starting: time
+2026-10-27 01:09:14.288 UTC [12235] LOG:  checkpoint starting: time
+2026-10-27 01:10:12.301 UTC [17745] LOG:  checkpoint complete: wrote 311 buffers (1.9%)
+2026-10-27 01:11:13.993 UTC [10817] LOG:  checkpoint starting: time
+2026-10-27 01:12:37.497 UTC [6415] LOG:  automatic vacuum of table "garden.public.bookings": index scans: 1

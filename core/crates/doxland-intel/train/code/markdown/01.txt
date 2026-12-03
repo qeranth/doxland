@@ -1,0 +1,16 @@
+# Garden planner
+
+A small tool for planning raised beds.
+
+## Install
+
+```sh
+make install
+```
+
+## Usage
+
+- run `planner add tomato`
+- run `planner list`
+
+See the [guide](https://example.org/guide) for details.

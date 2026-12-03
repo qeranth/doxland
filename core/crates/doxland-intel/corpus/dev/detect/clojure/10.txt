@@ -1,0 +1,8 @@
+(defn word-freq [text]
+  (->> (clojure.string/split text #"\s+")
+       (map clojure.string/lower-case)
+       frequencies
+       (sort-by val >)
+       (take 3)))
+
+(println (word-freq "a b a c b a"))

@@ -1,0 +1,23 @@
+# Booking API
+
+All endpoints return JSON. Authentication uses a bearer token from the account page.
+
+## List plots
+
+```http
+GET /api/v1/plots?free=1
+Authorization: Bearer <token>
+```
+
+Returns the plots with `free` set to `true`. Use `page` to paginate.
+
+## Book a plot
+
+```json
+{
+  "plot": 14,
+  "day": "2026-10-30"
+}
+```
+
+Answers `201` on success and `409` when the plot is already booked for that day.

@@ -1,0 +1,7 @@
+let rec sum = function
+  | [] -> 0
+  | x :: rest -> x + sum rest
+
+let () =
+  let numbers = [1; 2; 3; 4] in
+  Printf.printf "%d\n" (sum numbers)

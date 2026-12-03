@@ -1,0 +1,60 @@
+[Unit]
+Description=doxland key service (starts sealed; unseal with doxland-keyd ctl unseal)
+Requires=doxland-keyd.socket doxland-keyd-admin.socket
+After=doxland-keyd.socket doxland-keyd-admin.socket
+PartOf=doxland.target
+
+[Service]
+Type=exec
+User=doxland-keyd
+Group=doxland-keyd
+Sockets=doxland-keyd.socket doxland-keyd-admin.socket
+ExecStart=/opt/doxland/keyd/bin/doxland-keyd serve --config /etc/doxland/keyd.toml --keyring-dir /var/lib/doxland-keyd
+Restart=on-failure
+RestartSec=2
+TimeoutStopSec=10
+KillMode=mixed
+StateDirectory=doxland-keyd
+StateDirectoryMode=0700
+UMask=0077
+LimitMEMLOCK=320M
+LimitCORE=0
+LimitNOFILE=512
+MemoryMax=384M
+MemorySwapMax=0
+TasksMax=8
+NoNewPrivileges=yes
+PrivateNetwork=yes
+IPAddressDeny=any
+RestrictAddressFamilies=AF_UNIX
+ProtectSystem=strict
+ReadWritePaths=/var/lib/doxland-keyd /run/doxland-keyd
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+PrivateIPC=yes
+ProtectProc=invisible
+ProcSubset=pid
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+CapabilityBoundingSet=
+AmbientCapabilities=
+SystemCallArchitectures=native
+SystemCallFilter=@system-service memfd_secret
+SystemCallFilter=~@privileged @mount @debug @cpu-emulation @obsolete @raw-io @reboot @swap @clock @module
+SystemCallErrorNumber=EPERM
+DevicePolicy=closed
+KeyringMode=private
+RemoveIPC=yes
+
+[Install]
+WantedBy=doxland.target

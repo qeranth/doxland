@@ -1,0 +1,6 @@
+2026-11-02 00:10:29,716 fail2ban.actions        [811]: INFO    [sshd] Found 198.51.100.2
+2026-11-02 00:12:11,504 fail2ban.actions        [811]: INFO    [sshd] Found 192.0.2.88
+2026-11-02 00:14:35,396 fail2ban.actions        [811]: NOTICE  [sshd] Unban 198.51.100.2
+2026-11-02 00:14:50,903 fail2ban.actions        [811]: NOTICE  [sshd] Ban 192.0.2.88
+2026-11-02 00:17:32,198 fail2ban.actions        [811]: NOTICE  [sshd] Ban 198.51.100.150
+2026-11-02 00:19:26,461 fail2ban.actions        [811]: NOTICE  [sshd] Unban 192.0.2.66

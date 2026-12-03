@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE note [
+  <!ELEMENT note (to, body)>
+]>
+<note>
+  <to>night shift</to>
+  <body>Barrier B needs a reset after midnight.</body>
+</note>

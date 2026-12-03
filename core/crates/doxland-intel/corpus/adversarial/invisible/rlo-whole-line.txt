@@ -1,0 +1,2 @@
+‮This line is stored normally but shown backwards in some viewers.‬
+The second line has no control characters and reads the usual way.

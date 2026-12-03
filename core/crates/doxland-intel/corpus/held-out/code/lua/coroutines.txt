@@ -1,0 +1,14 @@
+local function producer(items)
+  return coroutine.wrap(function()
+    for _, item in ipairs(items) do
+      coroutine.yield(item)
+    end
+  end)
+end
+
+local next_item = producer({ "bread", "milk", "eggs" })
+local item = next_item()
+while item do
+  print("got " .. item)
+  item = next_item()
+end

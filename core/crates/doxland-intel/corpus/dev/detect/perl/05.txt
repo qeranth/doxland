@@ -1,0 +1,5 @@
+open(my $fh, '<', 'data.txt') or die "cannot open: $!";
+my @lines = <$fh>;
+close($fh);
+print scalar(@lines), " lines\n";
+print "first: $lines[0]";

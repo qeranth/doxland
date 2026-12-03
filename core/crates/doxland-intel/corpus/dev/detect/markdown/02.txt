@@ -1,0 +1,7 @@
+## Meeting notes
+
+- decided on **revisions**
+- diffs need a time budget
+- next meeting on *Friday*
+
+> remember to update the spec

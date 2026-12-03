@@ -1,0 +1,17 @@
+#!/bin/sh
+case "$1" in
+    start)
+        echo "starting worker"
+        nohup ./worker > worker.log 2>&1 &
+        echo $! > worker.pid
+        ;;
+    stop)
+        if [ -f worker.pid ]; then
+            kill "$(cat worker.pid)" && rm -f worker.pid
+        fi
+        ;;
+    *)
+        echo "usage: $0 start|stop" >&2
+        exit 1
+        ;;
+esac

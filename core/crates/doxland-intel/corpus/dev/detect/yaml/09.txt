@@ -1,0 +1,7 @@
+env:
+  NODE_ENV: production
+  PORT: "3000"
+environment:
+  - DEBUG=false
+volumes:
+  - ./data:/data

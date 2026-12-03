@@ -1,0 +1,5 @@
+The sum is
+\[
+  \sum_{i=1}^{n} i = \frac{n(n+1)}{2}
+\]
+and for all $x \in \mathbb{R}$ we have $x^2 \geq 0$.

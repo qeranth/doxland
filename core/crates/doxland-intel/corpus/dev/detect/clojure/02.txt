@@ -1,0 +1,7 @@
+(def counter (atom 0))
+
+(defn bump! []
+  (swap! counter inc))
+
+(dotimes [_ 5] (bump!))
+(println @counter)

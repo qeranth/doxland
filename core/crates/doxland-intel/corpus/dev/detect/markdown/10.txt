@@ -1,0 +1,7 @@
+## FAQ
+
+**Is it free?**
+Yes.
+
+**Can I edit a paste?**
+Only when you own it. See `docs/editing.md`.

@@ -1,0 +1,15 @@
+function Factorial(n: Integer): Int64;
+begin
+  if n <= 1 then
+    Factorial := 1
+  else
+    Factorial := n * Factorial(n - 1);
+end;
+
+procedure PrintTable(limit: Integer);
+var
+  k: Integer;
+begin
+  for k := 1 to limit do
+    WriteLn(k, '! = ', Factorial(k));
+end;

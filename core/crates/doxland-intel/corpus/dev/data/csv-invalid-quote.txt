@@ -1,0 +1,25 @@
+name,comment,score
+alpha,"fine",1
+beta,"good",2
+gamma,"ok",3
+delta,"slow exit",4
+epsilon,"fine",5
+zeta,"good",1
+eta,"ok",2
+theta,"slow exit",3
+iota,quick "but" noisy,4
+kappa,"good",5
+lambda,"ok",1
+mu,"slow exit",2
+nu,"fine",3
+xi,"good",4
+omicron,"ok",5
+pi,"slow exit",1
+rho,"fine",2
+sigma,"good",3
+tau,"ok",4
+upsilon,"slow exit",5
+phi,"fine",1
+chi,"good",2
+psi,"ok",3
+omega,"slow exit",4

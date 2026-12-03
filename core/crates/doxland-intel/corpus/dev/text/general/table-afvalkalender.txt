@@ -1,0 +1,9 @@
+Afvalkalender voor november
+
+datum    gft   papier   plastic
+3 nov    ja    nee      ja
+10 nov   nee   ja       nee
+17 nov   ja    nee      ja
+24 nov   nee   ja       nee
+
+Zet de containers voor half acht aan de straat.

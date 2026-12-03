@@ -1,0 +1,9 @@
+\newcommand{\R}{\mathbb{R}}
+
+\begin{theorem}
+  For every $x \in \R$ we have $x^2 \geq 0$.
+\end{theorem}
+
+\begin{proof}
+  If $x \geq 0$ the claim is clear; otherwise $x^2 = (-x)^2 \geq 0$.
+\end{proof}

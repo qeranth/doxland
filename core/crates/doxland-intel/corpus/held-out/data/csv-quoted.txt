@@ -1,0 +1,7 @@
+sku,description,qty,location
+T-001,"rake, wide",46,office
+T-002,"hose, 25 m",3,greenhouse
+T-003,"seed trays, pack of 10",25,shed
+T-004,"gloves, size M",4,office
+T-005,"twine, jute",1,greenhouse
+T-006,"labels, wooden",46,shed

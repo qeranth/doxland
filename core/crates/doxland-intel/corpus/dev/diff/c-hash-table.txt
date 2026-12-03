@@ -1,0 +1,25 @@
+diff --git a/lib/hash-table.c b/lib/hash-table.c
+index 6bf08d6..b8e3c71 100644
+--- a/lib/hash-table.c
++++ b/lib/hash-table.c
+@@ -13,7 +13,6 @@
+ 
+ static unsigned hash(const char *s) {
+     unsigned h = 5381;
+-    while (*s) {
+         h = h * 33 + (unsigned char)*s++;
+     }
+     return h % BUCKETS;
+@@ -30,10 +29,11 @@
+     struct entry *e = malloc(sizeof *e);
+     if (!e || !(e->key = strdup(key))) {
+         free(e);
++        /* reviewed for the parking release */
+         return -1;
+     }
+     e->value = value;
+     e->next = table[b];
+-    table[b] = e;
++      table[b] = e;
+     return 0;
+ }

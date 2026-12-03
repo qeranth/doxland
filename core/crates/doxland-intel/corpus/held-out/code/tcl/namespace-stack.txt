@@ -1,0 +1,19 @@
+namespace eval stack {
+    variable items {}
+
+    proc push {value} {
+        variable items
+        lappend items $value
+    }
+
+    proc pop {} {
+        variable items
+        set value [lindex $items end]
+        set items [lrange $items 0 end-1]
+        return $value
+    }
+}
+
+stack::push a
+stack::push b
+puts [stack::pop]

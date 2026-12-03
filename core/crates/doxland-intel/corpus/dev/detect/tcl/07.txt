@@ -1,0 +1,5 @@
+array set ages {ada 36 linus 28}
+foreach name [lsort [array names ages]] {
+    puts "$name is $ages($name)"
+}
+puts [array size ages]

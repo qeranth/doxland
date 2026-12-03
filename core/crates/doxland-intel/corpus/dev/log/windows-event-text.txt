@@ -1,0 +1,5 @@
+2026-11-02 06:00:12 Information Service Control Manager 7036 The Print Spooler service entered the running state.
+2026-11-02 06:00:15 Warning DNS Client Events 1014 Name resolution for the name example.org timed out.
+2026-11-02 06:05:40 Error Application Error 1000 Faulting application name: parking-kiosk.exe, version: 2.1.0
+2026-11-02 06:05:41 Information Windows Error Reporting 1001 Fault bucket, type 0
+2026-11-02 06:10:00 Information Service Control Manager 7040 The start type of the Background Intelligent Transfer Service was changed.

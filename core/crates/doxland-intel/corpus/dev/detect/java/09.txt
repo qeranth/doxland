@@ -1,0 +1,15 @@
+public class Counter {
+    private int value;
+
+    public synchronized void increment() {
+        value++;
+    }
+
+    public static void main(String[] args) throws InterruptedException {
+        Counter c = new Counter();
+        Thread t = new Thread(() -> { for (int i = 0; i < 1000; i++) c.increment(); });
+        t.start();
+        t.join();
+        System.out.println(c.value);
+    }
+}

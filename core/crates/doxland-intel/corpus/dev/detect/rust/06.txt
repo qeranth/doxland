@@ -1,0 +1,9 @@
+trait Describe {
+    fn describe(&self) -> String;
+}
+
+impl Describe for bool {
+    fn describe(&self) -> String {
+        if *self { "yes".into() } else { "no".into() }
+    }
+}

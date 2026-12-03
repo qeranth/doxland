@@ -1,0 +1,25 @@
+welcome to doxland
+==================
+
+doxland is a plain text paste site. paste a note, a list, a letter, a log or a
+piece of code, share the link, done.
+
+plain text comes first. a paste is shown as readable text: wrapped paragraphs,
+no line numbers, links you can click. when part of a paste really is code,
+data, a log or a diff, doxland notices and shows that part the way it should
+look, and you can always switch a paste to [ text ] or [ code ] view.
+
+  [ new ]      write a paste; pick an expiry and who can see it
+  [ archive ]  every public paste, newest first, filtered by kind
+  [ search ]   full-text search over public pastes
+  [ api ]      the JSON API and the doxland command-line client
+
+visibility
+  public    listed in the archive, search and your profile
+  unlisted  anyone with the link, never listed
+  private   only you (needs an account or an API key)
+
+extras: burn after read, a server-side password, or end-to-end encryption
+where the key never leaves your browser.
+
+see something that breaks the rules? every paste has a [ report ] link.

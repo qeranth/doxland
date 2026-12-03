@@ -1,0 +1,8 @@
+Departures Saturday morning
+
+Train    Destination     Time    Platform
+IC 512   Harbour         07:12   3
+RE 78    Hill Junction   07:40   1
+IC 516   Harbour         08:12   3
+S 4      Airport         08:25   5
+RE 80    Hill Junction   08:40   1

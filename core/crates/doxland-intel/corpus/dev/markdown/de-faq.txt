@@ -1,0 +1,13 @@
+# Häufige Fragen zum Parkhaus
+
+### Was passiert, wenn ich mein Ticket verliere?
+
+Am Automaten wird der **Tageshöchstsatz** berechnet. Mit einem Kassenbon aus der Innenstadt gibt es einen Nachlass.
+
+### Kann ich mein Auto laden?
+
+Ja, auf Ebene 1. Ob eine Ladesäule frei ist, steht auf der [Statusseite](https://example.org/parken/status).
+
+### Gibt es eine Höhenbegrenzung?
+
+Zwei Meter. Höhere Fahrzeuge parken bitte auf dem *Außenparkplatz*.

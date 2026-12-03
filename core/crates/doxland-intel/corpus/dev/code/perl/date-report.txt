@@ -1,0 +1,15 @@
+use POSIX qw(strftime);
+
+my %month_total;
+while (<DATA>) {
+    my ($date, $amount) = split /;/;
+    my ($y, $m) = $date =~ /^(\d{4})-(\d{2})/ or next;
+    $month_total{"$y-$m"} += $amount;
+}
+printf "%s %8.2f\n", $_, $month_total{$_} for sort keys %month_total;
+print strftime("generated %Y-%m-%d\n", localtime);
+
+__DATA__
+2026-09-03;12.50
+2026-09-17;40.00
+2026-10-02;8.75

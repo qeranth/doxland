@@ -1,0 +1,20 @@
+-module(relay).
+-export([start/0, loop/1]).
+
+start() ->
+    Pid = spawn(?MODULE, loop, [0]),
+    Pid ! {self(), hello},
+    receive
+        {reply, Count} -> io:format("got reply ~p~n", [Count])
+    after 1000 ->
+        io:format("timeout~n")
+    end.
+
+loop(Count) ->
+    receive
+        {From, hello} ->
+            From ! {reply, Count + 1},
+            loop(Count + 1);
+        stop ->
+            ok
+    end.

@@ -1,0 +1,16 @@
+async function fetchJson(url, { retries = 3, timeout = 5000 } = {}) {
+  for (let attempt = 1; attempt <= retries; attempt++) {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), timeout);
+    try {
+      const res = await fetch(url, { signal: controller.signal });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      return await res.json();
+    } catch (err) {
+      if (attempt === retries) throw err;
+      await new Promise((r) => setTimeout(r, 300 * attempt));
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+}

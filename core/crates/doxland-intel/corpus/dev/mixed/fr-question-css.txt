@@ -1,0 +1,13 @@
+Bonjour, sur la page des niveaux du parking, le tableau dépasse de
+l'écran sur téléphone et on ne peut plus lire la dernière colonne. Sur
+ordinateur, tout s'affiche correctement.
+
+```css
+table.levels {
+  width: 900px;
+  border-collapse: collapse;
+}
+```
+
+Je pense que la largeur fixe pose problème. Quelle est la meilleure
+façon de rendre ce tableau lisible sur un petit écran ?

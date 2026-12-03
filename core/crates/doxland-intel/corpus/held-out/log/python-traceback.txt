@@ -1,0 +1,12 @@
+2026-10-28 22:10:31,551 INFO worker: processing upload 8812
+2026-10-28 22:10:31,804 ERROR worker: unhandled exception
+Traceback (most recent call last):
+  File "/srv/app/worker.py", line 88, in run
+    result = handle(job)
+  File "/srv/app/handlers.py", line 41, in handle
+    image = Image.open(job.path)
+  File "/srv/app/venv/lib/python3.12/site-packages/PIL/Image.py", line 3498, in open
+    raise UnidentifiedImageError(msg)
+PIL.UnidentifiedImageError: cannot identify image file '/tmp/upload-8812'
+2026-10-28 22:10:31,806 INFO worker: job 8812 marked as failed
+2026-10-28 22:10:32,000 INFO worker: waiting for jobs

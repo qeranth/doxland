@@ -1,0 +1,6 @@
+.card {
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+.card h2 { margin: 0 0 .5rem; font-size: 1.1rem; }

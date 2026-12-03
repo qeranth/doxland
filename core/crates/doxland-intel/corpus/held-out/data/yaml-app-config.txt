@@ -1,0 +1,15 @@
+server:
+  host: 0.0.0.0
+  port: 8000
+  read_timeout: 15s
+database:
+  url_file: /run/secrets/db_url
+  pool: 10
+features:
+  waitlist: true
+  reminders: false
+reminders:
+  hour: 7
+  channels:
+    - push
+    - digest

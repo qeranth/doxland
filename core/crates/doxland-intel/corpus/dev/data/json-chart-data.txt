@@ -1,0 +1,1 @@
+{"labels": ["mon", "tue", "wed", "thu", "fri"], "series": [{"name": "cars", "data": [312, 298, 330, 341, 402]}]}

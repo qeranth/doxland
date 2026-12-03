@@ -1,0 +1,6 @@
+(defclass animal ()
+  ((name :initarg :name :accessor animal-name)))
+
+(defgeneric speak (a))
+(defmethod speak ((a animal))
+  (format nil "~a makes a sound" (animal-name a)))

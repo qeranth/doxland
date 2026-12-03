@@ -1,0 +1,10 @@
+@echo off
+setlocal
+for /f "tokens=1,2 delims==" %%a in (settings.ini) do (
+    if /i "%%a"=="port" set PORT=%%b
+    if /i "%%a"=="host" set HOST=%%b
+)
+echo connecting to %HOST%:%PORT%
+ping -n 1 %HOST% > nul
+if %errorlevel% neq 0 echo host unreachable
+endlocal

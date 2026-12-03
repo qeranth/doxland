@@ -1,0 +1,5 @@
+[32m2026-10-30 08:00:01 INFO[0m server started on :8000
+[32m2026-10-30 08:00:02 INFO[0m connected to cache
+[33m2026-10-30 08:01:13 WARN[0m slow request /api/plots 1204 ms
+[31m2026-10-30 08:02:40 ERROR[0m booking conflict plot=14
+[32m2026-10-30 08:02:41 INFO[0m conflict reported to client

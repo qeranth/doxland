@@ -1,0 +1,18 @@
+Posting this here so the rest of the team can review it before Friday.
+It is a small change, but it touches the code that the night shift
+relies on, so a second pair of eyes would help.
+
+```cpp
+#include <iostream>
+#include <string>
+#include <variant>
+#include <vector>
+
+using Value = std::variant<int, double, std::string>;
+
+struct Printer {
+    void operator()(int i) const { std::cout << "int " << i << '\n'; }
+```
+
+Comments in the thread please, not by mail, so we keep everything in one
+place.

@@ -1,0 +1,1 @@
+Коллеги, после обновления до Postgres 18 упал billing-service: ошибка "relation does not exist" на старте. Оказалось, миграции запускаются раньше, чем поднимается pgbouncer. Временно поставил sleep 10 в entrypoint, но это костыль. Предлагаю сделать нормальный healthcheck и depends_on в compose. Кто возьмёт задачу?

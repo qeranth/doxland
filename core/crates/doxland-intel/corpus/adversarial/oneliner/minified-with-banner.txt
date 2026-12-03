@@ -1,0 +1,2 @@
+/*! tinytabs v2.3.1 | MIT License | example.org/tinytabs */
+(function(w,d){var t=d.querySelectorAll('[role=tab]'),p=d.querySelectorAll('[role=tabpanel]');function s(i){for(var k=0;k<t.length;k++){t[k].setAttribute('aria-selected',k===i);p[k].hidden=k!==i}}for(var j=0;j<t.length;j++)(function(i){t[i].addEventListener('click',function(){s(i)})})(j);s(0)})(window,document);

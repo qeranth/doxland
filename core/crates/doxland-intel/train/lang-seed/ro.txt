@@ -1,0 +1,1411 @@
+acțiuni
+secțiunile contului
+profil
+paste-urile mele
+chei api
+sesiuni
+doi pași
+parolă
+șterge contul
+colecții
+marcaje
+contestații
+chei de acces
+autentificare
+nume de utilizator
+nu aveți cont?
+înregistrare
+date de autentificare greșite
+prea multe încercări. încercați din nou peste min.
+acest cont este suspendat.
+autentificarea a durat prea mult. începeți din nou.
+prea multe coduri greșite. începeți din nou.
+cod greșit
+cod de autentificare în doi pași
+introduceți codul de 6 cifre din aplicația de autentificare sau unul dintre codurile de recuperare.
+acest pas rămâne deschis 5 minute după ce parola a fost acceptată.
+codurile de recuperare arată ca xxxx-xxxx-xxxx și funcționează o singură dată.
+verifică
+începe din nou
+introduceți unul dintre codurile de recuperare sau folosiți mai jos o cheie de acces.
+sau, fără parolă:
+conectare cu cheie de acces
+aici funcționează doar cheile de acces pentru care ați permis conectarea fără parolă. dispozitivul vă cere propria blocare (amprentă, față sau pin).
+între 3 și 24 de caractere: a-z, 0-9 și nu poate fi schimbat ulterior.
+între 10 și 128 de caractere. parolele uzuale sunt refuzate.
+repetă
+nu este nevoie de o adresă de e-mail și nu se stochează niciuna. nu există resetare a parolei, așa că păstrați-o bine.
+creează contul
+aveți deja cont?
+dovada de lucru nu a fost acceptată. trimiteți formularul din nou.
+prea multe înregistrări din rețeaua dumneavoastră. încercați din nou peste min.
+cont creat. sunteți autentificat.
+numele de utilizator are între 3 și 24 de caractere dintre a-z, 0-9 și
+acest nume de utilizator este rezervat.
+acest nume de utilizator este luat.
+parola trebuie să aibă cel puțin 10 caractere.
+parola poate avea cel mult 128 de caractere.
+parola conține caractere nepermise.
+parola nu poate fi numele de utilizator.
+parola aceasta este prea des folosită.
+parolele nu coincid.
+parola nouă trebuie să difere de cea actuală.
+alegeți o limbă din listă.
+sesiunea s-a încheiat. autentificați-vă din nou.
+conturile echipei au nevoie de autentificare în doi pași înainte să folosească panoul de administrare.
+autentificați-vă din nou cu codul din aplicație ca să folosiți panoul de administrare.
+ultima autentificare
+niciodată
+limba tuturor paginilor cât timp sunteți autentificat, pe orice dispozitiv.
+pagină publică
+salvează
+gestionează
+preferințe salvate.
+utilizator
+moderator
+administrator
+confirmați parola
+această acțiune cere din nou parola. confirmarea rămâne valabilă 15 minute.
+confirmă
+anulează
+parolă greșită.
+sau confirmați cu o cheie de acces:
+confirmă cu o cheie de acces
+schimbă parola
+după schimbare, toate celelalte sesiuni sunt deconectate.
+parolă nouă
+parola a fost schimbată. celelalte sesiuni au fost deconectate.
+prea multe schimbări de parolă. încercați din nou peste min.
+autentificare în doi pași
+dezactivată
+configurare începută, neconfirmată
+activată
+autentificarea în doi pași cere, după parolă, un cod dintr-o aplicație de autentificare (totp, rfc 6238).
+rolul dumneavoastră necesită autentificare în doi pași.
+configurare
+confirmați parola dacă a fost introdusă acum mai bine de 15 minute.
+scanați codul qr cu o aplicație de autentificare sau introduceți cheia de mână.
+introduceți codul de 6 cifre afișat de aplicație ca să activați autentificarea în doi pași.
+configurează autentificarea în doi pași
+scanați acest cod cu aplicația de autentificare.
+cod qr pentru aplicația de autentificare
+sau introduceți această cheie de mână:
+bazat pe timp, 6 cifre, 30 de secunde.
+confirmați parola ca să vedeți din nou cheia de configurare.
+confirmă parola
+cele 6 cifre pe care le afișează acum aplicația.
+anulează configurarea
+cheia neconfirmată este ștearsă.
+anulați configurarea și ștergeți cheia neconfirmată?
+autentificarea în doi pași este activată. celelalte sesiuni au fost deconectate.
+autentificarea în doi pași este dezactivată.
+dezactivează
+dezactivează autentificarea în doi pași
+fără un al doilea factor, contul este protejat doar de parolă.
+introduceți un cod curent sau un cod de recuperare ca să dezactivați autentificarea în doi pași.
+dezactivați autentificarea în doi pași?
+conturile echipei nu pot dezactiva autentificarea în doi pași.
+autentificarea în doi pași este deja activată.
+autentificarea în doi pași nu este activată.
+cod greșit.
+prea multe coduri încercate. încercați din nou peste min.
+coduri de recuperare
+noile coduri de recuperare
+a mai rămas cod de recuperare nefolosit.
+au mai rămas coduri de recuperare nefolosite.
+au mai rămas de coduri de recuperare nefolosite.
+cod, funcționează o singură dată.
+coduri, fiecare funcționează o singură dată.
+de coduri, fiecare funcționează o singură dată.
+fiecare cod vă autentifică o singură dată când nu puteți folosi aplicația.
+salvați acum aceste coduri. sunt afișate doar de data aceasta.
+coduri de recuperare noi
+înlocuiți toate codurile de recuperare? cele vechi nu vor mai funcționa.
+introduceți un cod curent sau un cod de recuperare ca să creați coduri de recuperare noi.
+au fost create coduri de recuperare noi. cele vechi nu mai funcționează.
+copiază
+cheile de acces funcționează și ca al doilea factor, alături de aplicația de autentificare sau în locul ei.
+aplicația de autentificare este singurul al doilea factor al acestui cont de echipă, așa că nu poate fi dezactivată. adăugați mai întâi o cheie de acces.
+dispozitivele autentificate în contul dumneavoastră. sesiunile se încheie după 12 ore sau după 2 ore fără utilizare.
+începută
+ultima activitate
+browser
+necunoscut
+sesiunea aceasta
+deconectează
+deconectați sesiunea
+deconectează toate celelalte sesiuni
+deconectați toate celelalte sesiuni?
+deconectează peste tot
+deconectați toate sesiunile, inclusiv aceasta?
+deconectare
+folosiți asta când ați pierdut un dispozitiv sau când altcineva v-ar putea ști parola.
+sesiune deconectată.
+alte sesiuni deconectate:
+toate sesiunile au fost deconectate.
+această sesiune nu există sau s-a încheiat deja.
+nicio sesiune.
+cheile permit api-ului și cli să acționeze în numele dumneavoastră. nu primesc niciodată puteri de moderator. pot fi active cel mult 10 chei.
+o etichetă pentru dumneavoastră, de exemplu mașina care o folosește.
+cheie nouă
+creată
+ultima folosire
+creează cheia
+copiați acum cheia. este afișată doar de data aceasta.
+revocă
+revocați cheia „:name”? programele care o folosesc nu vor mai funcționa.
+cheie revocată.
+nicio cheie activă.
+numele au între 1 și 64 de caractere, pe un singur rând.
+aveți deja 10 chei active. revocați mai întâi una.
+prea multe chei create. încercați din nou peste min.
+această cheie nu există sau a fost deja revocată.
+trimiteți-o în acest antet:
+autentificarea în doi pași este activată: introduceți un cod curent sau un cod de recuperare ca să creați o cheie.
+toate paste-urile create de dumneavoastră, inclusiv cele nelistate, private și ascunse.
+încă nu aveți paste-uri.
+paste nou
+ștergere definitivă
+ștergerea contului șterge fiecare paste pe care l-ați creat, comentariile, colecțiile și marcajele dumneavoastră, revocă cheile api și vă deconectează. numele de utilizator nu va mai putea fi folosit niciodată. acțiunea nu poate fi anulată.
+scrieți numele de utilizator
+scrieți exact ca să confirmați.
+înțeleg că acțiunea nu poate fi anulată
+șterge-mi contul
+ștergeți contul și toate paste-urile?
+scrieți numele de utilizator și bifați caseta ca să confirmați.
+paste-uri șterse până acum: trimiteți din nou peste min ca să continuați.
+unele paste-uri nu au putut fi șterse. contactați site-ul înainte de a șterge contul.
+contul și paste-urile au fost șterse.
+conturile echipei nu pot fi șterse. cereți mai întâi unui administrator să vă schimbe rolul.
+acest cont are istoric de moderare și nu poate fi șters. contactați site-ul.
+se șterg și comentariile pe care le-ați scris la alte paste-uri.
+colecțiile, marcajele, cheile de acces și contestațiile deschise dispar odată cu contul.
+paste-urile eliminate de moderatori rămân, ca dovadă, până la ștergerea lor definitivă.
+dacă aveți multe paste-uri, ștergerea se face pe loturi; dacă se oprește mai devreme, trimiteți din nou formularul pentru a continua.
+sau folosiți o cheie de acces:
+folosește o cheie de acces
+orice cheie de acces a acestui cont funcționează ca al doilea factor.
+folosește în schimb o cheie de acces
+grupați paste-uri pe teme și distribuiți grupul prin linkul lui. cel mult 100 de colecții a câte 500 de paste-uri.
+colecție nouă
+nu aveți încă nicio colecție.
+colecțiile nu au voie să adune paste-uri sau informații despre o persoană. oricine poate raporta o colecție.
+descriere
+vizibilitate
+opțional, până la 1000 de caractere.
+creează colecția
+toate colecțiile
+paste-uri
+adaugă un paste
+id-ul unui paste sau adresa lui completă. se pot adăuga paste-urile proprii și paste-urile publice ale altora.
+opțional, un rând, cel mult 200 de caractere.
+adaugă
+setări
+șterge colecția
+colecția și lista ei sunt șterse; paste-urile nu sunt atinse.
+vreau să șterg această colecție
+ștergeți colecția „:title”?
+ștergerea vă cere din nou parola dacă ați introdus-o acum mai bine de 15 minute.
+colecție creată.
+colecție salvată.
+colecție ștearsă.
+paste adăugat.
+paste mutat.
+paste scos din colecție.
+bifați caseta pentru a confirma.
+puteți modifica doar colecțiile proprii.
+acea colecție nu există.
+niciun paste care poate fi citit nu are acest id.
+introduceți un id de paste de 12 caractere sau adresa unui paste.
+limita este de colecții a câte paste-uri.
+titlurile au între 1 și caractere pe un rând.
+descrierile au cel mult caractere de text simplu.
+notițele au cel mult caractere pe un rând.
+pozițiile sunt numere întregi de la 1 la
+alegeți o vizibilitate din listă.
+paste-urile marcate. doar dumneavoastră vedeți această listă. cel mult 1000.
+sintaxă
+salvat
+nu mai este disponibil pentru dumneavoastră
+elimină
+încă nu există marcaje. folosiți pe un paste.
+contestațiile dumneavoastră împotriva deciziilor de moderare și rezultatul lor.
+decizie
+trimisă
+rezultat
+ascuns
+eliminat
+în așteptare
+admisă
+respinsă
+închisă
+așteaptă un moderator
+nicio contestație.
+un paste propriu ascuns sau eliminat afișează în lista de paste-uri. fiecare decizie poate fi contestată o singură dată.
+o cheie de acces este o pereche de chei păstrată de dispozitivul sau managerul dumneavoastră de parole. doxland stochează doar jumătatea publică. cheile de acces servesc ca al doilea factor, pentru confirmarea parolei și, dacă permiteți, pentru conectarea fără parolă.
+cheile de acces nu sunt disponibile pe această instanță: adresa ei este o simplă adresă ip, pe care cheile de acces nu o acceptă.
+adăugarea unei chei de acces necesită javascript.
+încă nu există chei de acces.
+aveți chei de acces, maximul posibil. ștergeți mai întâi una.
+adăugat
+conectare
+sincronizată
+legată de dispozitiv
+fără parolă
+doar al doilea factor
+permite conectarea fără parolă
+cu această cheie de acces nu vă puteți conecta fără parolă.
+suspendată
+suspendată pentru că i-a scăzut contorul, ceea ce se întâmplă când o cheie este copiată. poate fi doar ștearsă.
+redenumește
+nume nou pentru
+șterge
+ștergeți cheia de acces „:name”?
+cod pentru ștergerea
+ștergerea necesită un cod actual de autentificare sau de recuperare ori o altă cheie de acces. conturile de echipă păstrează cel puțin un al doilea factor.
+adaugă o cheie de acces
+adaugă cheia de acces
+un nume pentru dumneavoastră, de exemplu dispozitivul sau managerul de parole.
+permite conectarea cu această cheie de acces fără parolă
+necesită o cheie de acces pe care dispozitivul o poate găsi singur.
+autentificarea în doi pași este activă: introduceți un cod actual sau un cod de recuperare ori confirmați cu o cheie de acces existentă.
+autentificarea în doi pași este acum activă. păstrați aceste coduri de recuperare; sunt afișate doar acum.
+cel mult 10 chei de acces. adăugarea și ștergerea unei chei de acces vă cer din nou parola dacă ați introdus-o acum mai bine de 15 minute.
+cheia de acces nu a putut fi verificată. încercați din nou.
+ultimul al doilea factor al unui cont de echipă nu poate fi șters.
+confirmați că cheia de acces trebuie ștearsă.
+cheie de acces ștearsă.
+numele au între 1 și caractere pe un rând.
+cheie de acces adăugată.
+cheie de acces redenumită.
+conturile de echipă păstrează cel puțin un al doilea factor. adăugați mai întâi altul.
+prea multe chei de acces adăugate. încercați din nou peste o oră.
+secțiunile de administrare
+raportări
+semnalări
+utilizatori
+listă de blocare
+suspendări
+sarcini
+filtrează
+un rând, cel mult 500 de caractere. se păstrează în jurnalul de audit.
+opțional, un rând, cel mult 500 de caractere. se păstrează împreună cu decizia.
+confirm această acțiune
+anonim
+paste-ul nu mai există.
+acțiunile de administrare marcate cu * cer din nou parola dacă a fost introdusă acum mai bine de 15 minute.
+fiecare bară este scalată la cea mai mare valoare din grupul ei.
+conținut
+moderare
+conturi
+servicii
+paste-uri active
+paste-uri publice, ultimele 24 h
+paste-uri ascunse
+paste-uri eliminate
+raportări deschise
+semnalări deschise ale scannerului
+suspendări active
+hash-uri blocate
+echipă
+suspendate
+înregistrate, ultimele 24 h
+scanner
+funcționează
+paste-urile noi sunt verificate pentru scurgeri, linkuri, spam și date personale.
+paste-urile noi nu sunt verificate până revine scannerul; nu se pierde nimic.
+contestații deschise
+colecții ascunse
+raportare
+înapoi la raportările deschise
+înapoi la raportările rezolvate
+înapoi la raportările respinse
+deschisă
+rezolvată
+malware
+phishing
+date personale
+drepturi de autor
+hărțuire
+conținut ilegal
+prioritate mare
+prioritate medie
+prioritate mică
+prioritate după motiv: conținut ilegal, date personale, malware și phishing; hărțuire și drepturi de autor; spam și altul.
+comentariu
+despre
+detalii
+raportor
+colecție
+paste-ul
+un comentariu
+anonim (hash ip)
+rezolvați când s-a luat o măsură, respingeți când nu a fost nevoie de niciuna. dacă paste-ul trebuie schimbat, moderați-l mai întâi.
+rezolvă
+respinge
+raportare rezolvată.
+raportare respinsă.
+nicio raportare.
+colecția
+cheie atașată
+autorul raportării a atașat o cheie care deschide exact versiunea sau comentariul raportat. ea este ștearsă la închiderea raportării.
+conținut criptat
+conținutul raportat are criptare integrală. este decriptat în browserul dumneavoastră cu cheia atașată doar când cereți; vizualizarea este înregistrată în jurnalul de audit.
+decriptează pentru verificare
+decriptarea necesită javascript.
+semnalările scannerului
+semnalare
+înapoi la semnalările deschise
+înapoi la semnalările confirmate
+înapoi la semnalările respinse
+confirmată
+scurgere de secrete
+link rău intenționat
+conținut blocat
+scăzută
+ridicată
+critică
+indicatorul merge de la scăzută la critică.
+gravitate
+detector
+rezumat
+găsită
+hash-ul conținutului
+versiuni
+dovezi (mascate de scanner)
+de ori
+nu s-au înregistrat dovezi.
+confirmați când indiciul a fost corect, respingeți când nu a fost. o semnalare nu schimbă niciodată singură paste-ul.
+semnalare confirmată.
+semnalare respinsă.
+nicio semnalare.
+semnalările sunt indicii pentru analiza umană. scannerul nu schimbă niciodată un paste.
+conținutul semnalat se află în aceste versiuni; eliminați-le pe cele anterioare din pagina paste-ului pentru a-l șterge din istoric.
+expirat
+distrus după citire
+șters de autor
+șters cu tokenul de ștergere
+șters definitiv de un administrator
+a atins limita de vizualizări
+mărime
+metadate
+vizualizări
+comentarii
+expiră
+stare schimbată
+proprietăți
+hash ip al autorului
+versiune
+editat
+fork din
+limită de vizualizări
+de linii
+criptare integrală
+distruge după citire
+comentarii închise
+niciuna
+o citire
+fără comentarii
+păstrat (autorul poate fi suspendat)
+nu mai este păstrat
+previzualizare
+text simplu escapat, primele 200 de linii. vizualizarea aici a unui paste de o singură citire nu îl distruge și este auditată.
+previzualizare trunchiată.
+criptare integrală: serverul nu poate afișa conținutul.
+niciun conținut: paste-ul este șters.
+pagina publică
+raportări pentru acest paste
+semnalările scannerului pentru acest paste
+niciun comentariu.
+ascunde păstrează paste-ul pentru autor; elimină îl retrage pentru toți și îl șterge definitiv după 30 de zile; restaurează anulează oricare dintre ele.
+paste-ul este șters; nu a mai rămas nimic de moderat.
+ascunde
+restaurează
+fixează
+anulează fixarea
+acțiuni de administrare
+șterge definitiv distruge acum conținutul. blochează adaugă hash-urile exact și normalizat în lista de blocare. suspendă autorul suspendă hash-ul ip care l-a creat.
+șterge definitiv *
+blochează hash-urile *
+suspendă autorul *
+suspendare pentru
+folosit doar de suspendă autorul.
+săptămână
+de zile
+fără expirare
+ascundeți paste-ul de toți, mai puțin de autor?
+eliminați paste-ul pentru toți? este șters definitiv după 30 de zile.
+restaurați paste-ul
+ștergeți definitiv acum paste-ul acțiunea nu poate fi anulată.
+adăugați hash-urile conținutului paste-ului în lista de blocare?
+suspendați hash-ul ip care a creat paste-ul
+motivul moderării comentariului lui
+ascundeți acest comentariu al lui
+restaurați acest comentariu al lui
+ștergeți acest comentariu al lui acțiunea nu poate fi anulată.
+niciun paste.
+au rămas din vizualizări
+contestație
+începutul numelui
+a-z, 0-9 și potrivite de la începutul numelui.
+căutați cu 1 până la 24 de caractere dintre a-z, 0-9 și
+care încep cu „:query”
+se afișează cel mult 50 de rezultate.
+toți utilizatorii
+niciun nume de utilizator nu începe așa.
+suspendat
+parolă schimbată
+sesiuni active
+suspendare
+suspendat la
+suspendat de
+motivul suspendării
+încercări de autentificare, ultimele 30 de zile
+nicio încercare de autentificare înregistrată.
+autentificat
+parolă greșită
+refuzat (suspendat)
+limitat
+cod cerut
+cod acceptat
+conectat cu cheie de acces
+cheie de acces refuzată
+cheie de acces suspendată
+cheie de acces acceptată ca al doilea factor
+paste-uri recente
+suspendă *
+ridică suspendarea *
+suspendarea deconectează utilizatorul peste tot, îi revocă cheile api și îl oprește să mai scrie ceva.
+ridicarea suspendării îi permite utilizatorului să se autentifice și să scrie din nou; cheile api revocate rămân revocate.
+suspendați contul și îl deconectați peste tot?
+ridicați suspendarea lui
+schimbă rolul *
+schimbarea rolului deconectează utilizatorul peste tot. rolurile echipei au nevoie de autentificare în doi pași înainte de a folosi panoul de administrare.
+schimbați rolul lui și îl deconectați peste tot?
+acesta este propriul dumneavoastră cont; schimbarea rolului și suspendarea nu sunt posibile.
+nu vă puteți schimba propriul rol și nici nu vă puteți suspenda.
+acest utilizator este deja suspendat.
+utilizator suspendat și deconectat peste tot.
+suspendare ridicată.
+utilizatorul are deja acest rol.
+rol schimbat. utilizatorul a fost deconectat peste tot.
+niciun utilizator.
+paste-urile noi al căror hash exact de conținut este în listă sunt refuzate. potrivirile normalizate sunt semnalate pentru analiză.
+paste sursă
+normalizat
+adaugă intrare
+exact refuză aceiași octeți; normalizat semnalează copiile care diferă doar prin majuscule sau spații.
+de caractere hexazecimale
+adaugă în lista de blocare *
+adăugați acest hash în lista de blocare?
+elimină *
+motivul eliminării lui
+eliminați din lista de blocare?
+alegeți un tip, introduceți un hash hexazecimal de 64 de caractere, dați un motiv și confirmați.
+intrare adăugată.
+acest hash este deja în lista de blocare.
+intrare eliminată.
+această intrare nu mai există.
+lista de blocare este goală.
+suspendările de utilizator blochează un cont; suspendările de hash ip blochează rețeaua din care a venit un paste. suspendările expirate se încheie singure.
+subiect
+până la
+hash ip
+ridică *
+motivul ridicării suspendării pentru
+ridicați suspendarea pentru
+această suspendare nu este activă.
+nicio suspendare activă.
+moarte
+în coadă
+în execuție
+sarcini care au eșuat la fiecare încercare. reîncercați una după ce remediați cauza; pornește din nou cu încercări noi.
+sarcini care își așteaptă ora de rulare, inclusiv reîncercări cu așteptare progresivă.
+sarcini pe care un proces core le ține acum în lucru.
+încercări
+ultima eroare
+rulează la
+eșuată la
+procesul care o rula s-a oprit înainte să termine.
+valkey nu a putut fi accesat; sarcina rulează din nou când revine.
+baza de date nu a putut fi accesată sau a refuzat lucrul.
+un pas de păstrare a eșuat; nu s-a șters nimic după acel pas.
+ștergerea conținutului fără referințe a eșuat; fișierele rămân până la următoarea rulare.
+această versiune core nu cunoaște tipul de sarcină; a fost pusă în coadă de o altă versiune.
+calculul instantaneului de tendințe a eșuat; rămâne cel anterior.
+agregarea statisticilor zilnice a eșuat; cifrele pot rămâne în urmă cu o zi.
+reîncearcă *
+reîncercați sarcina (:kind)?
+sarcina a fost pusă din nou în coadă.
+doar sarcinile moarte pot fi reîncercate.
+această sarcină nu mai există.
+nicio sarcină moartă.
+nicio sarcină în coadă.
+nicio sarcină în execuție.
+jurnal de audit
+panoul de administrare
+moderare în core
+toate acțiunile de administrare făcute în acest panou. doar adăugare; fiecare intrare conține hash-ul celei dinainte.
+toate schimbările de moderare înregistrate de core, în aceeași tranzacție cu schimbarea.
+acțiune
+starea lanțului
+pagina aceasta
+lanțul panoului
+lanțul core
+verificare completă
+nicio legătură de verificat pe această pagină.
+legătură cu intrarea anterioară se potrivește.
+toate cele legături cu intrările anterioare se potrivesc.
+toate cele de legături cu intrările anterioare se potrivesc.
+legătura cu intrarea anterioară nu se potrivește la nr
+nu a rulat în această sesiune. recalculează fiecare hash din ambele lanțuri.
+verifică ambele lanțuri
+recalculează fiecare hash; verificarea însăși este înregistrată.
+rulați verificarea completă a ambelor lanțuri din jurnalul panoului de administrare.
+ambele lanțuri de audit au fost verificate.
+un lanț de audit nu a trecut verificarea.
+intact
+prima intrare greșită la nr
+o intrare nu a putut fi citită
+intrare verificată
+intrări verificate
+de intrări verificate
+această intrare nu se leagă de cea de sub ea
+cele mai noi
+mai vechi
+nicio intrare.
+paste ascuns.
+paste eliminat.
+paste restaurat.
+paste șters definitiv.
+paste fixat.
+fixare anulată.
+hash-urile conținutului au fost adăugate în lista de blocare.
+versiune eliminată din istoric.
+autor suspendat.
+comentariu ascuns.
+comentariu restaurat.
+comentariu șters.
+dați un motiv (între 1 și 500 de caractere, pe un rând) și bifați caseta de confirmare.
+alegeți un rol și bifați caseta de confirmare.
+notele au cel mult 500 de caractere pe un singur rând.
+elementul era deja închis.
+acest comentariu nu mai există sau nu se poate schimba așa.
+paste-ul nu se poate schimba așa din starea actuală.
+doar paste-urile publice active pot fi fixate.
+pot fi fixate cel mult 10 paste-uri.
+hash-ul ip al autorului nu mai este păstrat pentru acest paste.
+asta este deja în vigoare.
+acțiunea intră în conflict cu starea actuală.
+salvată
+modificări
+curentă
+eliminată de autor
+eliminată de echipă
+elimină versiunea
+motivul eliminării versiunii
+eliminați definitiv versiunea a paste-ului conținutul, titlul și mesajul ei sunt șterse.
+eliminarea unei versiuni îi șterge conținutul, titlul și mesajul; numărul și orele rămân în istoric. versiunea curentă nu poate fi eliminată.
+nicio versiune.
+autorii cer reexaminarea unei decizii de moderare. admiterea restaurează paste-ul; respingerea necesită o notă, pe care autorul o vede.
+înapoi la contestațiile deschise
+înapoi la contestațiile admise
+înapoi la contestațiile respinse
+înapoi la contestațiile închise
+decisă
+deschide paste-ul pentru previzualizare
+admiterea restaurează paste-ul pentru toată lumea; respingerea menține decizia. autorul vede rezultatul și nota, niciodată numele dumneavoastră.
+obligatorie la respingere, opțională la admitere, cel mult 1000 de caractere. autorul o vede.
+admite
+admiteți contestația și restaurați paste-ul
+respingeți contestația pentru paste-ul
+contestație admisă; paste-ul este restaurat.
+contestație respinsă.
+alegeți admite sau respinge, scrieți o notă la respingere și bifați caseta de confirmare.
+nicio contestație deschisă.
+nicio contestație admisă.
+nicio contestație respinsă.
+nicio contestație închisă.
+notițe de moderare
+notițele le vede doar echipa. sunt păstrate împreună cu paste-ul, contul sau colecția.
+nicio notiță.
+notiță nouă
+până la 2000 de caractere; înregistrată în jurnalul de audit fără text.
+adaugă notița
+motivul ștergerii notiței de la
+ștergeți această notiță de la
+notiță adăugată.
+notiță ștearsă.
+notițele au între 1 și caractere de text simplu.
+acea notiță nu mai există.
+nu există nimic cu acest id la care să se poată atașa o notiță.
+colecțiile pot fi raportate la fel ca paste-urile. ascundeți una pentru a o scoate din vedere pentru toți în afară de proprietar sau eliminați-o definitiv.
+activă
+ascunsă
+proprietar
+actualizată
+paste-uri din colecție
+raportări despre această colecție
+ascunderea păstrează colecția pentru proprietar; eliminarea o șterge definitiv împreună cu lista; restaurarea anulează o ascundere. paste-urile nu sunt atinse niciodată.
+eliminarea vă cere din nou parola dacă ați introdus-o acum mai bine de 15 minute.
+ascundeți colecția de toți în afară de proprietar?
+restaurați colecția
+eliminați definitiv colecția
+colecție ascunsă.
+colecție restaurată.
+colecție eliminată.
+colecția nu mai există.
+nicio colecție.
+acțiune în masă
+alegeți o acțiune
+selectează
+bifați rânduri, alegeți o acțiune și previzualizați-o. nimic nu se schimbă înainte să confirmați pe pagina următoare. cel mult 100 deodată.
+ascunde paste-urile
+elimină paste-urile
+restaurează paste-urile
+șterge definitiv paste-urile *
+ascunde comentariile
+rezolvă raportările
+respinge raportările
+confirmă semnalările
+respinge semnalările
+id-ul acțiunii în masă
+s-ar schimba, ar fi omise
+schimbate, omise
+rezultate
+aceasta este o previzualizare: încă nu s-a schimbat nimic.
+gata: schimbate. fiecare schimbare apare în jurnalul de audit cu acest id de acțiune în masă.
+de ce
+schimbat
+s-ar schimba
+nu se poate schimba așa din starea curentă.
+nu există.
+nu mai există.
+rolul dumneavoastră nu poate face asta.
+nu a mai rămas timp; previzualizați din nou pentru rest.
+aplică
+aplică acțiunea o singură dată celor ținte marcate „s-ar schimba”.
+aplicați la ținte?
+nu s-ar schimba nimic.
+această previzualizare poate fi aplicată până la
+acțiune în masă încheiată: schimbate, omise.
+alegeți o acțiune.
+bifați între 1 și rânduri.
+dați un motiv (între 1 și 500 de caractere, pe un rând).
+bifați caseta de confirmare.
+doar administratorii pot șterge definitiv, după ce își confirmă parola.
+prea multe acțiuni de moderare. încercați din nou peste un minut.
+prea multe previzualizări. încercați din nou peste min.
+această previzualizare a fost deja aplicată sau a expirat.
+dovadă de lucru: se calculează...
+dovadă de lucru: se calculează... formularul se trimite când e gata
+dovadă de lucru: se cere o provocare nouă...
+dovadă de lucru: gata
+dovadă de lucru: oprită, formularul se trimite fără ea (se aplică limite mai stricte)
+dovadă de lucru: indisponibilă, formularul se trimite fără ea (se aplică limite mai stricte)
+oprește ]
+repornește ]
+octeți
+de octeți
+· · peste limita de octeți
+se criptează în browser...
+criptat în browser; se trimite...
+paste-urile criptate sunt limitate la octeți de text
+acest paste nu poate fi decriptat: cheia sau fraza de acces este greșită, ori datele au fost modificate
+criptarea a eșuat, nu s-a trimis nimic
+acest paste are criptare integrală, iar linkul nu conține cheia; cereți autorului linkul complet
+acest link este incomplet: un paste protejat doar cu frază de acces are nevoie de linkul complet cu și de fraza de acces
+partea linkului care conține cheia este deteriorată
+acest paste este protejat cu o frază de acces; introduceți-o pentru decriptare
+acest dispozitiv nu a putut oferi memoria de care are nevoie protecția prin frază de acces
+termenul de expirare stabilit de autor a trecut, așa că paste-ul nu este afișat
+acest browser nu poate face aici criptare integrală în siguranță (are nevoie de webcrypto, web workers și webassembly printr-o conexiune securizată)
+criptarea nu a putut fi pregătită din aceste date
+textul nu poate fi criptat: trebuie să fie text valid fără caractere NUL și de cel mult octeți
+titlul nu poate fi criptat: cel mult 120 de caractere, fără caractere de control sau de direcție
+această sintaxă nu poate fi criptată împreună cu paste-ul
+această expirare nu poate fi criptată împreună cu paste-ul
+comentariul trebuie să aibă între 1 și 2000 de caractere, fără caractere de control sau de direcție
+fraza de acces trebuie să aibă între 1 și octeți
+un paste protejat doar cu frază de acces are nevoie de o frază de cel puțin caractere
+această tărie a frazei de acces nu este disponibilă
+se întărește fraza de acces (:memory MiB, treceri); poate dura puțin...
+se verifică cheia...
+se decriptează... din
+se criptează... din
+se verifică rezultatul criptat...
+se decriptează comentariile... din
+se verifică lanțul de versiuni... din
+anulează ]
+încearcă din nou ]
+decriptează ]
+oprit; nu s-a decriptat nimic
+oprit; nu s-a trimis nimic
+fără titlu
+sintaxă:
+expirare stabilită de autor: UTC
+sigilat ca „distruge după citire”
+versiune criptată
+autorul a sigilat acest paste ca „distruge după citire”, dar serverul îl afișează ca paste obișnuit
+acest link fixează versiunea așa că este afișată acea versiune
+link către această versiune ]
+cheia a fost scoasă din bara de adrese; copiază în continuare linkul complet, iar la reîncărcare va fi nevoie din nou de link
+fraza de acces nu face niciodată parte din link: transmiteți-o separat
+introduceți o frază de acces pentru această protecție
+frazele de acces nu se potrivesc
+standard: MiB, treceri
+puternică: MiB, treceri
+maximă: MiB, treceri (poate eșua pe telefoane)
+frază de acces
+formularul s-a întors cu textul dumneavoastră criptat; se decriptează în editor...
+formularul s-a întors; textul a fost decriptat din nou în editor
+formularul s-a întors cu text criptat, dar bara de adrese nu mai conține cheia lui
+acest comentariu nu poate fi decriptat
+acest comentariu aparține unei versiuni care nu a putut fi verificată
+se criptează comentariul în browser...
+paste-ul trebuie decriptat înainte de a putea comenta
+se creează cheia de verificare în browser...
+cheia de verificare este atașată: moderatorii vor putea citi exact această versiune
+cheia de verificare este atașată: moderatorii vor putea citi exact acest comentariu
+introduceți fraza de acces pentru a atașa cheia de verificare
+cheia de verificare nu este încă gata; debifați caseta pentru a raporta fără ea
+nu este atașată nicio cheie de verificare
+se decriptează versiunea curentă în browser...
+se criptează noua versiune cu aceeași cheie...
+decriptat; la salvare, modificările sunt criptate cu aceeași cheie
+paste-ul trebuie decriptat înainte de a putea fi editat
+se decriptează sursa în browser...
+sursa a fost decriptată în editor; fork-ul primește o cheie nouă și un link propriu
+se decriptează în browser...
+decriptat în browser; cheia nu a părăsit niciodată browserul
+se afișează primele din linii; copierea sau cli vă dau textul întreg
+se decriptează ambele versiuni și se compară în browser...
+comparația nu a putut fi făcută
+linie adăugată
+linii adăugate
+de linii adăugate
+linie eliminată
+linii eliminate
+de linii eliminate
+linie neschimbată
+linii neschimbate
+de linii neschimbate
+ambele versiuni au același text
+modificarea este prea mare pentru o comparație linie cu linie, așa că tot textul este afișat ca înlocuit
+comparația se oprește după 5000 de linii
+- marchează liniile eliminate și + pe cele adăugate; cuvintele modificate sunt subliniate
+codul unui paste criptat are nevoie de cheia din link, așa că este generat aici, în browserul dumneavoastră
+generat în browser din link; nu s-a trimis nimic
+descarcă svg ]
+codul nu a putut fi generat pentru acest link
+browserul vă va cere cheia de acces
+se așteaptă cheia de acces...
+cheie de acces confirmată; se trimite...
+cheie de acces confirmată; acum puteți trimite formularul
+solicitarea cheii de acces a fost anulată sau a expirat; încercați din nou
+acest browser nu poate folosi chei de acces aici
+această pagină este prea veche pentru o cheie de acces; reîncărcați-o și încercați din nou
+cheia de acces nu a putut fi folosită; încercați din nou
+se decriptează cu cheia de verificare din raportare...
+decriptat în browser cu cheia de verificare din raportare
+cheia de verificare nu deschide acest conținut
+se descarcă fiecare fișier și se compară hash-urile...
+nepotrivire ]
+inaccesibil ]
+(fără integritate)
+fiecare fișier corespunde hash-urilor publicate, iar fiecare script și foaie de stil a acestei pagini este fixat de ele
+verificare a eșuat; nu aveți încredere în acest client
+verificări au eșuat; nu aveți încredere în acest client
+de verificări au eșuat; nu aveți încredere în acest client
+digestul nu corespunde fișierelor listate; nu aveți încredere în acest client
+lista de fișiere de pe această pagină este deteriorată
+acest browser nu poate calcula hash-uri aici (are nevoie de webcrypto printr-o conexiune securizată)
+copiază ]
+copiat ]
+apăsați ctrl+c pentru copiere
+ciorna netrimisă a fost restaurată
+renunță ]
+a mai rămas caracter
+au mai rămas caractere
+au mai rămas de caractere
+caracter peste limită
+caractere peste limită
+de caractere peste limită
+parolele nu coincid
+parola trebuie să aibă cel puțin caractere
+parola are mai mult de caractere
+parola conține caractere de control
+parola nu poate fi numele de utilizator
+salt la conținut
+text simplu. fără fițe.
+meniu principal
+arhivă
+căutare
+ieșire
+în tendințe
+de paste-uri
+termeni
+confidențialitate
+contact
+statistici
+verificare
+pagini
+prima pagină
+pagina următoare
+pagina anterioară
+vizual.
+cititori
+deocamdată nu e nimic aici.
+alegeți limba interfeței. paste-urile, titlurile și comentariile nu sunt traduse niciodată.
+limba curentă:
+dovadă de lucru: necesită javascript, formularul se trimite fără ea (se aplică limite mai stricte)
+înapoi acasă
+cerere greșită
+cererea nu a putut fi înțeleasă.
+interzis
+nu aveți voie să faceți asta.
+negăsit
+la această adresă nu e nimic. poate nu a existat niciodată sau nu vă este vizibil.
+metodă nepermisă
+această adresă nu acceptă acest tip de cerere.
+conflict
+acțiunea nu este posibilă în starea actuală.
+dispărut
+acest paste nu mai există.
+prea mare
+cererea este mai mare decât se permite.
+pagină expirată
+formularul a expirat sau nu provine de pe acest site. reveniți, reîncărcați pagina și încercați din nou.
+nevalid
+cererea nu a fost validă.
+mai încet
+prea multe cereri. încercați din nou peste s.
+blocat
+acest conținut este blocat de moderatori.
+eroare de server
+ceva s-a stricat la noi. eroarea a fost înregistrată.
+indisponibil
+serviciul este indisponibil acum. încercați din nou peste un minut.
+eroare de cerere
+cererea nu a putut fi finalizată.
+acest paste a expirat.
+acest paste a fost distrus după ce a fost citit.
+acest paste a fost șters de autor.
+acest paste a fost eliminat de moderatori.
+acest paste a fost deschis de câte ori a permis autorul.
+această versiune a fost eliminată din istoric.
+accesul dumneavoastră la doxland a fost suspendat.
+nu puteți șterge acest paste.
+nu vă puteți raporta propriul paste.
+paste-urile criptate nu pot fi descărcate de pe server; decriptați-le în browser sau cu cli.
+paste-urile de o singură citire nu pot fi descărcate; pot fi citite o singură dată.
+deblocați mai întâi acest paste cu parola lui.
+comentariile la acest paste sunt închise.
+acest paste nu mai poate fi editat: nu este activ, expiră sau se distruge, ori are deja 100 de versiuni.
+din acest paste nu se poate face un fork: paste-urile cu distrugere după citire, cu limită de vizualizări și cele blocate cu parolă rămân la autor.
+din paste-urile cu distrugere după citire și cu limită de vizualizări nu se pot face fork-uri.
+aceste versiuni nu pot fi comparate pe server.
+acest paste nu poate fi adăugat într-o colecție.
+pentru acest paste nu există nicio decizie de moderare care să poată fi contestată.
+împotriva acestei decizii s-a depus deja o contestație.
+paste-ul s-a schimbat între timp. reîncărcați-l și editați versiunea curentă.
+nu s-a schimbat nimic, deci nu s-a salvat nicio versiune.
+s-a atins o limită. eliminați mai întâi ceva.
+acest paste poate fi deschis doar de un număr limitat de ori. deschideți-l din pagina lui.
+acest paste este distrus la citire. deschideți-l din pagina lui.
+serverul este ocupat cu alte comparații. încercați din nou peste puțin timp.
+cererea a durat prea mult și a fost oprită. încercați din nou.
+dacă acesta a fost paste-ul dumneavoastră, puteți contesta decizia din lista de paste-uri.
+paste-urile și contestațiile mele
+doxland: paste-uri recente
+cele mai noi paste-uri publice
+doxland: paste-uri de
+cele mai noi paste-uri publice ale lui
+doxland:
+o colecție de
+parolă]
+la această adresă nu există niciun flux.
+fluxul nu este disponibil acum. încercați din nou peste un minut.
+vezi pe doxland
+aici este afișată doar prima linie.
+aici sunt afișate doar primele linii.
+aici sunt afișate doar primele de linii.
+acest paste nu există sau nu poate fi încorporat.
+prea multe cereri. încercați din nou peste un minut.
+doxland nu este disponibil acum.
+text simplu
+public
+nelistat
+privat
+minute
+vizualizare
+de vizualizări
+nu expiră
+fork din vers.
+fork dintr-un paste indisponibil
+a rămas vizualizare
+au rămas vizualizări
+au rămas de vizualizări
+fixate
+încă nu există paste-uri publice. fiți primul.
+mai multe în arhivă
+în tendințe acum
+arhiva este goală.
+interogare
+caută în titlurile și textul paste-urilor publice. paste-urile nelistate, private, cu parolă, de o singură citire și criptate nu apar niciodată în căutare. între 2 și 100 de caractere.
+căutare:
+niciun paste public nu se potrivește.
+nicio potrivire exactă a cuvintelor. se afișează titluri asemănătoare.
+membru din
+paste-uri publice de la
+niciun paste public.
+lipiți textul aici
+(opțional)
+creează paste
+paste-urile anonime primesc un token de ștergere de unică folosință. autentificați-vă ca să vă gestionați paste-urile și să publicați paste-uri private.
+textul, titlul și setările sunt criptate în browserul dumneavoastră înainte de trimitere. serverul stochează doar plicul criptat și nu îl poate citi niciodată. oricine are linkul complet poate citi paste-ul, dacă nu este nevoie și de o frază de acces.
+criptare în browser (necesită javascript)
+(opțional, doar cu criptare)
+expirare
+permite comentarii
+criptare
+criptează în browser
+detectare automată
+paste-ul nu a fost creat. corectați câmpurile marcate mai jos.
+dovada de lucru nu a fost acceptată. a fost reînnoită; trimiteți din nou.
+prea multe paste-uri de la adresa dumneavoastră. încercați din nou peste s. textul este păstrat mai jos.
+acest conținut se află pe lista de blocare și nu poate fi publicat.
+motorul de paste-uri este indisponibil. textul este păstrat mai jos; încercați din nou peste un minut.
+paste-ul nu a fost acceptat.
+din paste-ul de la care ați pornit nu se mai poate face un fork.
+între 1 și 1000 de vizualizări, apoi paste-ul dispare.
+protecție
+cheie în link
+cheie în link și frază de acces
+doar frază de acces
+oricine are linkul complet poate citi paste-ul.
+linkul singur nu ajunge: transmiteți fraza de acces pe altă cale.
+linkul nu conține cheia. folosiți cel puțin 12 caractere; oricine are linkul poate încerca să ghicească o frază de acces slabă.
+nu este trimisă și nu este stocată niciodată. o frază de acces pierdută nu poate fi recuperată.
+standard
+puternică (mai lentă)
+cea mai puternică (mult mai lentă, necesită mai multă memorie)
+cât de greu poate fi ghicită fraza de acces prin forță brută. setările mai puternice prelungesc deschiderea pe fiecare dispozitiv.
+scoate cheia din bara de adrese după creare
+acest paste a fost distrus. este singura dată când e afișat; reîncărcarea nu îl va aduce înapoi.
+acest paste este ascuns de moderatori. doar dumneavoastră și echipa îl puteți vedea.
+acest paste a fost eliminat de moderatori (vizualizare pentru echipă).
+acest paste are criptare integrală. poate fi citit doar cu javascript și cu linkul complet, inclusiv partea de după
+decriptează
+se afișează prima linie din folosiți sau pentru tot paste-ul.
+se afișează primele linii din folosiți sau pentru tot paste-ul.
+descarcă
+raportează
+istoric
+distribuie
+marcaj
+elimină marcajul
+adaugă în colecție
+editează
+comentarii (:count)
+ștergeți acest comentariu?
+încă nu există comentarii.
+adaugă un comentariu
+adaugă comentariul
+(autentificați-vă ca să comentați)
+comentariu adăugat.
+comentarii la
+înapoi la paste
+comentariu criptat]
+comentariul dumneavoastră este criptat în browser cu cheia acestui paste. doar cei care au linkul îl pot citi.
+comentarea unui paste criptat necesită javascript.
+parolă necesară
+acest paste este protejat cu parolă.
+deblochează
+acest paste va fi distrus după ce îl citiți.
+poate fi citit exact o dată. după ce continuați, nimeni, nici măcar dumneavoastră, nu îl mai poate deschide. copiați ce vă trebuie înainte să părăsiți pagina.
+citește și distruge
+nu acum
+acest paste este distrus. pagina mai poate fi reîncărcată secunde; după aceea nimeni nu îl mai poate deschide.
+token de ștergere
+paste creat.
+salvați acum acest token de ștergere. este afișat o singură dată și nu poate fi recuperat.
+copiază tokenul
+ca să ștergeți paste-ul mai târziu, deschideți această adresă și introduceți tokenul:
+tokenul de ștergere pentru acest paste a fost deja afișat. nu mai poate fi afișat.
+adresa paste-ului:
+vezi paste-ul
+șterge paste-ul
+introduceți tokenul de ștergere primit când a fost creat paste-ul.
+acest paste este al dumneavoastră. ștergerea nu poate fi anulată.
+ștergeți acest paste? acțiunea nu poate fi anulată.
+paste șters.
+raportează paste-ul
+raportează comentariul
+alegeți un motiv
+datele personale ale altora
+raportările ajung la moderatori umani. spuneți ce e în neregulă și unde; nu repetați date personale din paste.
+trimite raportarea
+raportare trimisă. mulțumim; un moderator o va analiza.
+ați raportat deja acest lucru. un moderator îl va analiza.
+permite moderatorilor să citească această versiune
+permite moderatorilor să citească acest comentariu
+moderatorii nu pot citi paste-uri criptate. bifarea atașează chei care deschid exact această versiune, doar pentru moderatori. ele nu conțin niciodată linkul dumneavoastră sau o frază de acces și sunt șterse la închiderea raportării.
+moderatorii nu pot citi comentarii criptate. bifarea atașează o cheie care deschide comentariile acestui paste, doar pentru moderatori. ea este ștearsă la închiderea raportării.
+acest paste este criptat. moderatorii îl pot citi doar dacă atașați cheia, ceea ce necesită javascript și linkul complet.
+raportează colecția
+colecție:
+raportările ajung la moderatori umani. colecțiile nu au voie să adune informații despre persoane. spuneți ce e în neregulă; nu repetați date personale.
+prea multe încercări. încercați din nou peste s.
+acest token de ștergere nu este valid pentru acest paste.
+scrieți mai întâi ceva.
+comentariile pot avea cel mult caractere.
+comentariul nu a fost acceptat.
+comentariul criptat nu a fost acceptat; reîncărcați pagina și încercați din nou.
+acest paste a atins limita de comentarii.
+comentariile la acest paste trebuie criptate în browser; activați javascript și reîncărcați pagina.
+paste-ul s-a schimbat cât timp scriați; reîncărcați pagina și trimiteți din nou comentariul.
+alegeți un motiv.
+detaliile trebuie să fie text simplu.
+detaliile pot avea cel mult caractere.
+raportarea nu a fost acceptată.
+căutați între 2 și 100 de caractere.
+cheia atașată nu se potrivește cu acest paste. reîncărcați pagina și încercați din nou sau trimiteți raportarea fără ea.
+doxland are un mic api json pentru scripturi și cli. tot ce face site-ul cu paste-urile poate face și api-ul, cu excepția moderării.
+url de bază:
+document openapi
+endpointuri
+metodă
+ce face
+regulă
+coduri
+cheie opțională
+cheia proprietarului sau token de ștergere
+cheia proprietarului
+verificare de funcționare
+id-uri și nume de sintaxe
+o provocare proof of work pentru paste-uri anonime, raportări și înregistrări
+creează un paste
+metadatele și conținutul unui paste; numără o vizualizare (paste-urile cu limită de vizualizări necesită
+citește un paste protejat cu parolă
+citește un paste cu distrugere după citire sau cu limită de vizualizări; consumă o vizualizare și returnează o permisiune de 60 s pentru recitire
+șterge un paste (antetul X-Delete-Token pentru paste-urile anonime)
+arhiva publică, cele mai noi întâi
+toate paste-urile proprietarului cheii
+acest api ca document openapi
+octeții stocați ca
+istoricul versiunilor, cele mai noi întâi
+o versiune cu conținutul ei
+salvează o versiune nouă obligatoriu)
+șterge definitiv o versiune anterioară
+compară două versiuni linie cu linie
+fork-urile publice ale unui paste
+versiunea criptată cu acest id de plic (linkuri fixate)
+o colecție publică sau nelistată, 50 de elemente pe pagină
+instantaneul de tendințe
+statistici publice zilnice
+o versiune ca
+crearea unui paste
+fiecare membru este obligatoriu; membrii necunoscuți sunt refuzați. pow poate fi null.
+câmpuri
+șir, până la 120 de caractere după eliminarea caracterelor de control și bidi; gol apare ca fără titlu
+șir, între 1 octet și 2 MiB de fără nul; stocat octet cu octet
+un id din sau auto pentru detectare; text dacă este criptat
+never, (30 de zile) sau
+public, unlisted sau private (necesită cheie)
+boolean; paste-ul este distrus la prima citire prin
+null sau între 6 și 128 de caractere; cititorii au nevoie de ea pentru deblocare
+boolean; content trebuie atunci să fie un plic cu criptare integrală în formatul
+boolean; mereu false pentru o singură citire
+null, sau pentru publicare anonimă
+null sau între 1 și 1000; paste-ul dispare după atâtea citiri prin nu cu
+null sau fork-ul nu este niciodată mai vizibil decât sursa
+null; tot ce are nevoie criptarea se află în plic
+dovadă de lucru
+limite de rată
+fiecare răspuns api spune ce limită s-a aplicat și cât a mai rămas. un răspuns 429 adaugă retry-after în secunde.
+erorile sunt json cu un cod stabil. message este o propoziție scurtă în engleză; fields enumeră codurile câmpurilor la erorile de validare.
+paste-urile criptate sunt criptate de client; serverul stochează și returnează doar plicul (format în blocuri de 64 kib, un angajament de cheie, frază de acces opțională). cheia circulă doar în partea a linkului, fraza de acces niciodată. versiunile și comentariile unui paste criptat sunt și ele criptate.
+editare
+limite de vizualizări
+doxland este și un client în linia de comandă. publică, editează și citește paste-uri, rezolvă proof of work în locul dumneavoastră și criptează în același format ca browserul.
+compilare
+clientul este un singur binar go, în directorul cli din sursă.
+utilizare
+comenzi
+comandă
+opțiune
+variabilă
+semnificație
+creează un paste din intrarea standard sau din fiecare fișier ("-" este intrarea standard)
+afișează un paste sau, cu --rev, o versiune; decriptează dacă url-ul conține cheia
+șterge un paste cu cheia api sau cu tokenul lui anonim de ștergere
+listează paste-urile dumneavoastră (cu o cheie api) sau arhiva publică
+listează id-urile de sintaxă
+afișează sau schimbă configurația; cheia api nu este niciodată afișată și nici luată din argumente
+afișează versiunea sau ajutorul complet
+salvează o versiune nouă dintr-un fișier sau din intrarea standard; paste-urile criptate sunt recriptate cu cheia din url
+listează versiunile unui paste
+compară două versiuni; culori doar într-un terminal și niciodată cu
+creează propria copie a unui paste sau a unei versiuni
+afișează paste-urile în tendințe
+afișează statisticile publice
+desenează în terminal codul qr al unui link; linkul nu părăsește niciodată calculatorul
+compară scripturile servite de o instanță cu propriul build reproductibil
+opțiuni pentru paste
+titlu (implicit: numele fișierului)
+id de sintaxă din doxland langs sau auto (implicit: după extensia fișierului, altfel text)
+never, sau (implicit never)
+public, unlisted sau private (private necesită o cheie api)
+distruge paste-ul după prima citire
+dezactivează comentariile
+protejează cu o parolă pe server, cerută în terminal
+citește acea parolă din prima linie a intrării standard
+criptează integral; cheia este doar în url-ul afișat
+cere și o frază de acces, în terminal (implică --encrypt)
+citește acea frază de acces din prima linie a intrării standard (implică --encrypt)
+sare peste dovada de lucru pentru paste-urile anonime (se aplică limite mai stricte)
+permite N vizualizări (între 1 și 1000), apoi paste-ul dispare
+instanța doxland (implicit
+cheie api; paste-urile aparțin atunci contului dumneavoastră și devin posibile paste-urile private
+token de ștergere pentru doxland delete
+exemple
+coduri de ieșire
+eroare de utilizare
+negăsit sau dispărut
+neautorizat sau interzis
+limită de rată atinsă
+refuzat de server
+server sau rețea indisponibile
+decriptare eșuată sau cheie lipsă
+opțiuni de editare și fork
+titlu nou
+id nou de sintaxă sau auto
+vizibilitate nouă; un fork nu este niciodată mai vizibil decât sursa
+expirare nouă socotită de acum sau keep
+mesaj de un rând pentru istoric (nu pentru paste-urile criptate)
+versiunea de citit sau din care se face fork
+termeni de utilizare
+doxland este un loc pentru text: cod, loguri, notițe, configurări. publicând, acceptați acești termeni. sunt scurți intenționat.
+conținut interzis
+colecții, fork-uri și încorporări
+conținutul dumneavoastră
+fără garanție
+doxland păstrează cât mai puțin. nu există analytics, scripturi terțe, fonturi sau imagini de pe alte site-uri și nici reclame.
+ce se stochează
+adrese ip
+cookie-uri
+paste-uri criptate
+pentru raportări de abuz, cereri de eliminare și notificări juridice, scrieți la:
+abuz și eliminare:
+adresa de contact nu este configurată pe această instanță. folosiți în schimb pe paste.
+ce să includeți
+la ce să vă așteptați
+cel mai rapid mod de a raporta un paste, un comentariu sau o colecție este linkul
+paste criptat
+acest paste are criptare integrală. se deschide în browser cu cheia din link.
+acest paste are criptare integrală și necesită cheia din link și o frază de acces.
+acest paste are criptare integrală cu o frază de acces.
+citirea unui paste criptat necesită javascript. serverul nu îl poate decripta în locul dumneavoastră.
+fraza de acces este verificată doar în browser.
+copiază linkul
+ascunde cheia
+linkul conține cheia: oricine îl primește de la dumneavoastră poate citi acest paste. o scoate din bara de adrese și din istoricul acestei file.
+verifică acest client
+verificați dacă codul care criptează în browser este build-ul publicat.
+paste cu limită de vizualizări
+acest paste mai poate fi deschis dată. deschiderea consumă o vizualizare.
+acest paste mai poate fi deschis de ori. deschiderea consumă o vizualizare.
+acest paste mai poate fi deschis de de ori. deschiderea consumă o vizualizare.
+fiecare deschidere contează, indiferent cine deschide. după ultima, paste-ul dispare definitiv. copiați ce vă trebuie înainte să părăsiți pagina.
+deschide (consumă o vizualizare)
+sunteți autorul: deschiderea ca autor nu consumă vizualizări.
+sunteți autorul: citirea dumneavoastră nu consumă vizualizări.
+a rămas vizualizare. reîncărcarea paginii în s nu mai consumă una.
+au rămas vizualizări. reîncărcarea paginii în s nu mai consumă una.
+au rămas de vizualizări. reîncărcarea paginii în s nu mai consumă una.
+aceasta a fost ultima vizualizare. pagina mai poate fi reîncărcată secunde; după aceea paste-ul dispare.
+de versiuni
+fiecare editare păstrează versiunea anterioară. versiunile eliminate sunt șterse definitiv.
+fiecare editare păstrează versiunea anterioară. eliminați o versiune pentru a-i șterge definitiv conținutul, titlul și mesajul, de exemplu după ce ați lipit din greșeală un secret.
+creare
+eliminați definitiv versiunea conținutul, titlul și mesajul ei sunt șterse.
+confirmați că versiunea trebuie eliminată.
+acea versiune nu poate fi eliminată: este cea curentă sau a fost deja eliminată.
+versiunea a fost eliminată.
+eliminată de moderatori
+versiunea din
+compară cu cea curentă
+fork din această versiune
+modificări de la vers. la vers.
+diff vers.
++:count linie
++:count linii
++:count de linii
+-:count linie
+-:count linii
+-:count de linii
+neschimbată
+neschimbate
+cele două versiuni au același conținut. s-au schimbat doar titlul sau setările.
+aceste versiuni diferă prea mult pentru o comparație linie cu linie. fiecare linie modificată apare ca eliminată și adăugată.
+comparația are peste 5000 de linii și a fost tăiată. numerele de mai sus acoperă totul.
+liniile eliminate sunt roșii, cele adăugate verzi, cuvintele modificate subliniate. marchează caracterele invizibile și de direcție.
+acest paste are criptare integrală, așa că ambele versiuni sunt comparate în browser.
+compararea versiunilor criptate necesită javascript.
+editează paste-ul
+mai este posibilă versiune
+mai sunt posibile versiuni
+mai sunt posibile de versiuni
+păstrează actuala
+opțional, un rând, cel mult 200 de caractere. apare în istoric.
+salvarea creează o versiune nouă; cea anterioară rămâne în istoric. parola, comentariile, distrugerea după citire și limita de vizualizări nu se pot schimba.
+salvează versiunea
+versiunea a fost salvată.
+acest paste s-a schimbat cât timp îl editați; acum este la versiunea textul dumneavoastră este păstrat mai jos. arată ce s-a schimbat. o nouă salvare înlocuiește versiunea curentă.
+vezi modificările
+versiunea curentă este decriptată în browser înainte de a o putea edita.
+editarea unui paste criptat necesită javascript.
+paste-urile criptate nu au mesaje de editare: un mesaj i-ar spune serverului ce s-a schimbat.
+versiunea nu a fost salvată. corectați câmpurile marcate mai jos.
+paste-ul s-a schimbat între timp.
+acest paste nu mai poate fi editat.
+acest paste are 100 de versiuni, maximul posibil. faceți un fork pentru a continua.
+prea multe editări. încercați din nou peste s. textul dumneavoastră este păstrat mai jos.
+versiunea nu a fost acceptată.
+fork din vers. noul paste este al dumneavoastră și pornește ca o copie.
+anulează fork-ul
+sursa este decriptată în browser, iar fork-ul este recriptat cu o cheie nouă.
+fork-uri
+sunt afișate doar fork-urile listate public, plus ale dumneavoastră.
+niciun fork.
+adresa de mai sus nu conține cheia. distribuiți linkul complet din pagina paste-ului sau codul de mai jos, generat în browser din cheie.
+încorporează
+lipiți asta într-o pagină web pentru a afișa paste-ul într-un cadru. cadrul arată primele 1000 de linii și nu rulează niciun script.
+copiază codul de încorporare
+cod qr
+scanați cu camera telefonului. ambele coduri conțin același link.
+caractere bloc
+ascii simplu
+descarcă svg
+codul unui paste criptat este generat în browser din cheia din linkul dumneavoastră.
+fără javascript, codul nu poate fi desenat, pentru că cheia nu ajunge niciodată la server.
+codul conține cheia: oricine îl scanează poate citi paste-ul.
+colecțiile dumneavoastră
+există deja
+mai multe colecții
+colecție nouă cu acest paste
+creează și adaugă
+aveți 100 de colecții, maximul posibil.
+notiță (opțională)
+notiță pentru acest paste în
+adăugat în colecție.
+acest paste este deja în acea colecție.
+puteți adăuga doar în colecțiile proprii.
+alegeți o colecție.
+aveți marcaje, maximul posibil. eliminați mai întâi unul.
+adăugat la marcaje.
+marcaj eliminat.
+elemente
+fluxul atom al
+această colecție a fost ascunsă de moderatori. doar dumneavoastră și echipa o puteți vedea.
+nu mai este disponibil
+această colecție este goală.
+colecțiile lui
+colecțiile publice le arată celorlalți doar paste-uri publice; cele nelistate le arată celor cu linkul și paste-urile dumneavoastră nelistate; pe cele private le vedeți doar dumneavoastră.
+scoate
+mută elementul în sus
+mută elementul în jos
+poziție nouă pentru elementul
+scoateți acest paste din colecție? paste-ul în sine nu este atins.
+actualizat la fiecare 5 minute; ultima actualizare
+încă necalculat.
+nimic nu este în tendințe acum.
+paste-urile publice cu cei mai mulți cititori distincți din ultimele zile, vizualizările mai noi contând mai mult. autorii, echipa și creatorul nu se numără, iar paste-urile cu raportări sau semnalări deschise ale scannerului sunt excluse.
+cât de mult este folosit doxland, numărat o dată pe zi. nimic de aici nu privește o persoană: nu există cifre pe utilizator, pe adresă sau pe paste.
+calculat
+paste-uri noi pe zi, ultimele 30 de zile
+fiecare paste creat în acea zi, public sau nu.
+încă nu există cifre zilnice.
+cele mai folosite sintaxe, ultimele 30 de zile
+doar paste-uri publice, necriptate; textul simplu este exclus.
+încă nu există cifre de sintaxă.
+totaluri
+paste-uri publice
+paste-uri, ultimele 24 h
+paste-uri, ultimele 30 de zile
+colecții publice
+cifrele sunt totaluri zilnice și se păstrează 400 de zile.
+contestă
+puteți cere moderatorilor să reexamineze această decizie.
+moderatorii au ascuns acest paste. dumneavoastră îl vedeți în continuare.
+moderatorii au eliminat acest paste. este șters definitiv la 30 de zile după decizie, dacă nu se admite o contestație.
+explicați-le moderatorilor de ce ar trebui să se schimbe decizia. vor vedea contestația lângă raportările și semnalările care au dus la ea.
+puteți contesta fiecare decizie o singură dată.
+doar dumneavoastră și echipa vedeți contestația și rezultatul ei.
+între și caractere.
+depune contestația
+această decizie nu mai poate fi contestată.
+contestațiile mele
+notiță de la moderatori:
+contestația dumneavoastră din așteaptă un moderator.
+contestația dumneavoastră a fost admisă pe
+contestația dumneavoastră a fost respinsă pe
+contestația dumneavoastră a fost închisă pe pentru că paste-ul s-a schimbat.
+contestație depusă. un moderator o va examina.
+ați contestat deja această decizie.
+scrieți între și caractere.
+scrieți între și caractere de text simplu.
+codul care criptează paste-urile rulează în browserul dumneavoastră, iar serverul îl livrează. această pagină listează fiecare script și foaie de stil din acest build cu hash-ul lui, ca să puteți verifica dacă ați primit ce s-a publicat.
+această instanță nu are manifest de build, așa că nu se poate verifica nimic.
+commit
+construit
+digest
+corespunde listei
+nu corespunde listei
+se verifică fiecare fișier în browser...
+verificarea rulează în browser și necesită javascript. hash-urile pot fi totuși comparate manual.
+fișiere
+neverificat
+această pagină
+valorile de integritate cu care a fost încărcată chiar această pagină:
+reproduceți build-ul
+treceți pe commit, construiți clientul și comparați hash-urile:
+sau lăsați clientul din linia de comandă să compare o instanță cu propriul build:
+un server compromis ar putea schimba și această pagină. comparați digestul cu cel publicat odată cu versiunea, în afara acestui site.
+câmpul „:field” este obligatoriu.
+câmpul „:field” este prea lung.
+câmpul „:field” este prea scurt.
+câmpul „:field” nu este valid.
+câmpul „:field” trebuie să fie text valid.
+câmpul „:field” nu poate conține caractere nul.
+alegeți o sintaxă din listă.
+alegeți o expirare din listă.
+paste-urile private necesită un cont. autentificați-vă sau alegeți nelistat.
+conținutul criptat este deteriorat. reîncărcați pagina și încercați din nou.
+paste-urile criptate folosesc întotdeauna text simplu.
+acest formular a expirat sau a fost deja trimis. verificați textul și trimiteți-l din nou.
+prima trimitere a acestui formular încă se salvează. așteptați puțin și verificați-vă paste-urile înainte de a încerca din nou.
+bifați mai întâi caseta de confirmare.
+o limită de vizualizări nu poate fi combinată cu distrugerea după citire.
+un fork nu poate fi mai vizibil decât paste-ul din care provine.
+fork-ul unui paste criptat trebuie să fie și el criptat.
+a atins limita.
+nu s-a schimbat nimic.
+acest paste nu poate fi editat.
+din acest paste nu se poate face un fork.
+această decizie a fost deja contestată.
+nu există nicio decizie de contestat.
+aveți deja 10 chei de acces. ștergeți mai întâi una.
+cu această cheie de acces nu vă puteți conecta fără parolă. adăugați-o fără această opțiune sau folosiți alta.
+această cheie de acces este suspendată pentru că i-a scăzut contorul. ștergeți-o și adăugați-o din nou.
+acest format de criptare nu mai este acceptat. reîncărcați pagina; browserul criptează cu formatul actual.
+versiunea criptată nu continuă versiunea curentă. reîncărcați pagina și editați din nou.
+paste-ul s-a schimbat cât timp scriați. reîncărcați pagina și trimiteți din nou comentariul.
+comentariile la acest paste trebuie criptate în browser, ceea ce necesită javascript.
+titlul unui paste criptat este criptat împreună cu el.
+paste-urile criptate nu au mesaj de editare.
+comentariul dumneavoastră a fost deja publicat.
+această versiune a fost deja salvată.
+această colecție a fost deja creată.
+această contestație a fost deja depusă.

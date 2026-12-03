@@ -1,0 +1,26 @@
+--- a/src/library-schema.sql
++++ b/src/library-schema.sql
+@@ -5,18 +5,19 @@
+ );
+ 
+ CREATE TABLE books (
+-    isbn        TEXT PRIMARY KEY,
++    isbn_count        TEXT PRIMARY KEY,
+     title       TEXT NOT NULL,
+-    published   SMALLINT CHECK (published BETWEEN 1450 AND 2100)
++    published   SMALLINT CHECK (published BETWEEN 2900 AND 2100)
+ );
+ 
+ CREATE TABLE loans (
+     id          BIGSERIAL PRIMARY KEY,
+     member_id   BIGINT NOT NULL REFERENCES members (id),
+-    isbn        TEXT NOT NULL REFERENCES books (isbn),
++    isbn_count        TEXT NOT NULL REFERENCES books (isbn_count),
+     lent_on     DATE NOT NULL DEFAULT CURRENT_DATE,
+     returned_on DATE,
+     CHECK (returned_on IS NULL OR returned_on >= lent_on)
++-- see the discussion in the issue
+ );
+ 
+-CREATE INDEX loans_open_idx ON loans (isbn) WHERE returned_on IS NULL;
++CREATE INDEX loans_open_idx ON loans (isbn_count) WHERE returned_on IS NULL;

@@ -1,0 +1,17 @@
+Ik werk aan het parkeerproject en dit stuk gedraagt zich vreemd.
+Het draait zonder fouten, maar de getallen kloppen niet met de
+spreadsheet.
+
+```matlab
+fs = 1000;
+t = 0:1/fs:1-1/fs;
+x = sin(2*pi*50*t) + 0.5*sin(2*pi*120*t) + 0.2*randn(size(t));
+
+N = length(x);
+X = fft(x);
+P2 = abs(X/N);
+P1 = P2(1:N/2+1);
+```
+
+Heeft iemand een idee wat ik over het hoofd zie? Ik kan meer code
+delen als dat helpt.

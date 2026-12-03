@@ -1,0 +1,605 @@
+input[type="text"],
+input[type="password"],
+input[type="search"],
+input[type="email"],
+input[type="number"],
+input[type="url"],
+select,
+textarea {
+    max-width: 100%;
+    min-block-size: var(--doxland-target-min);
+    margin: 0;
+    padding: 3px 6px;
+    background: var(--doxland-bg);
+    color: var(--doxland-title);
+    border: 1px solid var(--doxland-border-strong);
+    border-radius: var(--doxland-radius);
+    font: inherit;
+    line-height: 1.5;
+    text-shadow: inherit;
+}
+
+select {
+    padding-block: 3px;
+    padding-inline: 6px var(--doxland-space-5);
+    appearance: none;
+    cursor: pointer;
+}
+
+.select {
+    position: relative;
+    display: inline-block;
+    max-width: 100%;
+    vertical-align: baseline;
+}
+
+.select > select {
+    width: 100%;
+}
+
+.select::after {
+    content: "v";
+    content: "v" / "";
+    position: absolute;
+    inset-block: 0;
+    inset-inline-end: var(--doxland-space-2);
+    display: flex;
+    align-items: center;
+    color: var(--doxland-meta);
+    pointer-events: none;
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+    :where(.select)::after {
+        transition: color var(--doxland-ease);
+    }
+}
+
+.select:focus-within::after {
+    color: var(--doxland-accent);
+}
+
+.select:has(> select:disabled)::after {
+    color: var(--doxland-border-strong);
+}
+
+textarea {
+    display: block;
+    width: 100%;
+    resize: vertical;
+}
+
+textarea.paste-input {
+    min-block-size: calc(14 * 1.45em + 8px);
+    font-size: var(--doxland-fs-content);
+    line-height: 1.45;
+    tab-size: 4;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.home-box textarea.paste-input {
+    min-block-size: calc(8 * 1.45em + 8px);
+}
+
+textarea.comment-input {
+    font-size: var(--doxland-fs-content);
+    min-block-size: calc(4 * 1.5em + 8px);
+    max-block-size: calc(12 * 1.5em + 8px);
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+    inline-size: 16px;
+    block-size: 16px;
+    margin-block: 0;
+    margin-inline: 0 var(--doxland-space-2);
+    vertical-align: -3px;
+    accent-color: var(--doxland-accent);
+    flex: none;
+}
+
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid var(--doxland-accent);
+    outline-offset: 2px;
+    border-color: var(--doxland-accent);
+}
+
+@media (hover: hover) {
+    input[type="text"]:hover,
+    input[type="password"]:hover,
+    input[type="search"]:hover,
+    input[type="email"]:hover,
+    input[type="number"]:hover,
+    input[type="url"]:hover,
+    select:hover,
+    textarea:hover {
+        border-color: var(--doxland-meta);
+    }
+}
+
+input[aria-invalid="true"],
+select[aria-invalid="true"],
+textarea[aria-invalid="true"] {
+    border-color: var(--doxland-danger);
+}
+
+input:disabled,
+select:disabled,
+textarea:disabled {
+    color: var(--doxland-meta);
+    border-color: var(--doxland-border);
+    cursor: not-allowed;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: var(--doxland-meta);
+    opacity: 1;
+}
+
+fieldset {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+legend {
+    padding: 0;
+    color: var(--doxland-title);
+}
+
+.form {
+    max-width: calc(var(--doxland-label) + 1ch + 80ch);
+    margin-block: 0 var(--doxland-space-3);
+}
+
+.form.narrow {
+    max-width: var(--doxland-form);
+}
+
+.form .row {
+    display: grid;
+    grid-template-columns: var(--doxland-label) minmax(0, 1fr);
+    gap: var(--doxland-space-1) 1ch;
+    align-items: baseline;
+    margin-block: 0 var(--doxland-space-3);
+}
+
+.form .row > label,
+.form .row > .label {
+    color: var(--doxland-text);
+    overflow-wrap: anywhere;
+    hyphens: auto;
+}
+
+.form .row input[type="text"],
+.form .row input[type="password"],
+.form .row input[type="search"],
+.form .row input[type="email"],
+.form .row .select,
+.form .row textarea {
+    width: 100%;
+    max-width: 60ch;
+}
+
+.form .row .select {
+    display: block;
+}
+
+.form .row textarea {
+    max-width: 80ch;
+}
+
+.form .row .hint,
+.form .row .field-error {
+    grid-column: 2;
+}
+
+.field {
+    margin-block: 0 var(--doxland-space-3);
+}
+
+.field > label,
+.field > .label {
+    display: block;
+    margin-block-end: var(--doxland-space-1);
+    color: var(--doxland-text);
+}
+
+.field input[type="text"],
+.field input[type="password"],
+.field input[type="search"],
+.field input[type="email"] {
+    width: 100%;
+    max-width: var(--doxland-form);
+}
+
+.field > .hint {
+    display: block;
+    margin-block-start: var(--doxland-space-1);
+}
+
+.field.big input {
+    font-size: var(--doxland-fs-title);
+    letter-spacing: 0.2em;
+    max-width: 14ch;
+}
+
+.ctl {
+    display: block;
+    min-width: 0;
+}
+
+.counter {
+    display: block;
+    margin-block-start: var(--doxland-space-1);
+    color: var(--doxland-meta);
+    font-size: var(--doxland-fs-small);
+    font-variant-numeric: tabular-nums;
+}
+
+.counter.over {
+    color: var(--doxland-danger);
+}
+
+fieldset.radios:has(input[value="code"]:not(:checked)) + .field:has(select > option[value="auto"]:checked) {
+    display: none;
+}
+
+.checks {
+    display: flex;
+    flex-direction: column;
+    gap: var(--doxland-space-1);
+    margin-block: var(--doxland-space-3);
+}
+
+.check {
+    display: block;
+    min-block-size: var(--doxland-target-min);
+    padding-block: 2px;
+    padding-inline-start: calc(16px + var(--doxland-space-2));
+    cursor: pointer;
+}
+
+.check > input[type="checkbox"],
+.check > input[type="radio"] {
+    margin-inline-start: calc(-16px - var(--doxland-space-2));
+}
+
+.check input[type="number"] {
+    inline-size: 9ch;
+}
+
+.check .hint {
+    display: block;
+}
+
+.submit {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--doxland-space-2) 2ch;
+    margin-block: var(--doxland-space-4) var(--doxland-space-2);
+}
+
+.submit .status {
+    color: var(--doxland-meta);
+    overflow-wrap: anywhere;
+}
+
+.submit a {
+    display: inline-block;
+    padding-block: 3px;
+}
+
+.form > .hint {
+    margin-block-start: var(--doxland-space-2);
+}
+
+.field-error {
+    display: block;
+    color: var(--doxland-danger);
+    overflow-wrap: anywhere;
+}
+
+.error-summary:focus {
+    outline: 2px solid var(--doxland-danger);
+    outline-offset: 2px;
+}
+
+.error-summary a {
+    color: var(--doxland-danger);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    white-space: normal;
+}
+
+.inline-ctl {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--doxland-space-2) 1ch;
+    min-width: 0;
+}
+
+.inline-ctl input[type="search"],
+.inline-ctl input[type="text"],
+.inline-ctl input[type="password"] {
+    flex: 1 1 24ch;
+    width: auto;
+    min-width: 0;
+}
+
+.inline-ctl .select {
+    flex: none;
+}
+
+.who {
+    margin-block: var(--doxland-space-3);
+}
+
+.radios {
+    margin-block: 0 var(--doxland-space-3);
+}
+
+.who > legend,
+.radios > legend {
+    margin-block-end: var(--doxland-space-2);
+}
+
+.cards:not(table) {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 24ch), 1fr));
+    gap: var(--doxland-space-2);
+}
+
+.card {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: baseline;
+    column-gap: var(--doxland-space-1);
+    padding: var(--doxland-space-2) var(--doxland-space-3);
+    border: 1px solid var(--doxland-border-strong);
+    border-radius: var(--doxland-radius);
+    cursor: pointer;
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    z-index: -1;
+    background: var(--doxland-head-bg);
+    border: 1px solid var(--doxland-accent);
+    border-radius: var(--doxland-radius);
+    opacity: 0;
+    pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    :where(.card)::before {
+        transition: opacity var(--doxland-pop-in) var(--doxland-fade-ease);
+    }
+}
+
+.card > input {
+    align-self: center;
+}
+
+.card:not(:has(> .card-hint)) {
+    align-content: start;
+}
+
+.card .card-name {
+    color: var(--doxland-title);
+}
+
+.card .card-hint {
+    grid-column: 2;
+    color: var(--doxland-meta);
+    font-size: var(--doxland-fs-small);
+}
+
+.card:has(> input:checked)::before {
+    opacity: 1;
+}
+
+.card:has(> input:focus-visible) {
+    outline: 2px solid var(--doxland-accent);
+    outline-offset: 2px;
+}
+
+.card:has(> input:disabled) {
+    border-style: dashed;
+    border-color: var(--doxland-border);
+    cursor: not-allowed;
+}
+
+.card:has(> input:disabled) .card-name {
+    color: var(--doxland-meta);
+}
+
+.card .card-hint a {
+    display: inline-block;
+    padding-block: 5px;
+    color: var(--doxland-accent);
+}
+
+.radios {
+    display: flex;
+    flex-direction: column;
+    gap: var(--doxland-space-1);
+}
+
+.radios.inline {
+    flex-direction: row;
+    flex-wrap: wrap;
+    column-gap: 2ch;
+}
+
+.who-note {
+    margin-block: var(--doxland-space-2) 0;
+    color: var(--doxland-text);
+}
+
+.who-note .linkish,
+.ctl .hint a {
+    display: inline-block;
+    min-block-size: 24px;
+}
+
+.opts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 32ch), 1fr));
+    gap: var(--doxland-space-3) var(--doxland-space-6);
+}
+
+.opts-grid > div > .field:last-child,
+.opts-grid .checks {
+    margin-block-end: 0;
+}
+
+.opts-grid .checks {
+    margin-block-start: 0;
+}
+
+.pw-fields {
+    display: grid;
+    gap: var(--doxland-space-2);
+    margin-block: var(--doxland-space-1) 0;
+    padding-inline-start: calc(16px + var(--doxland-space-2));
+}
+
+.pw-fields input {
+    width: 100%;
+    max-width: 40ch;
+}
+
+.form-paste {
+    max-width: none;
+}
+
+.form-paste .submit {
+    margin-block-start: var(--doxland-space-3);
+}
+
+.fork-bar {
+    max-width: none;
+}
+
+@media (min-width: 900px) {
+    .form-paste .submit .status {
+        margin-inline-start: auto;
+    }
+}
+
+@media (max-width: 479.98px) {
+    .home-box textarea.paste-input {
+        min-block-size: calc(6 * 1.45em + 8px);
+    }
+
+    .form .row {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .form .row .hint,
+    .form .row .field-error {
+        grid-column: 1;
+    }
+
+    input[type="text"],
+    input[type="password"],
+    input[type="search"],
+    input[type="email"],
+    input[type="number"]:not(.check input),
+    .select,
+    textarea,
+    .form .row input[type="text"],
+    .form .row input[type="password"],
+    .form .row input[type="search"],
+    .form .row .select,
+    .form .row textarea {
+        width: 100%;
+        max-width: none;
+    }
+
+    .select {
+        display: block;
+    }
+
+    .submit > .btn.primary {
+        flex: 1 1 100%;
+        justify-content: center;
+        text-align: center;
+    }
+}
+
+@media (pointer: coarse) {
+    :is(input:not([type="checkbox"], [type="radio"], [type="submit"], [type="button"], [type="hidden"]), select, textarea) {
+        font-size: max(16px, 1em);
+    }
+
+    input[type="text"],
+    input[type="password"],
+    input[type="search"],
+    input[type="email"],
+    input[type="number"],
+    input[type="url"],
+    select {
+        min-block-size: var(--doxland-touch);
+    }
+
+    .check,
+    .card {
+        min-block-size: var(--doxland-touch);
+        align-items: center;
+    }
+
+    .card .card-hint a {
+        display: inline-flex;
+        align-items: center;
+        min-block-size: var(--doxland-touch);
+    }
+
+    .submit > a {
+        display: inline-block;
+        max-inline-size: 100%;
+        padding-block: calc((var(--doxland-touch) - 1lh) / 2);
+    }
+
+    .check {
+        padding-block: calc(var(--doxland-touch) / 2 - 0.75em);
+        padding-inline-start: calc(20px + var(--doxland-space-2));
+    }
+
+    .check > input[type="checkbox"],
+    .check > input[type="radio"] {
+        margin-inline-start: calc(-20px - var(--doxland-space-2));
+        vertical-align: -5px;
+    }
+
+    input[type="checkbox"],
+    input[type="radio"] {
+        inline-size: 20px;
+        block-size: 20px;
+    }
+
+    .checks,
+    .radios {
+        gap: var(--doxland-space-2);
+    }
+}
+
+@media (max-width: 639.98px) {
+    #options > summary {
+        display: block;
+        min-block-size: 0;
+        padding-block: calc((var(--doxland-touch) - 1lh) / 2);
+    }
+}

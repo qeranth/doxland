@@ -1,0 +1,15 @@
+#import <Foundation/Foundation.h>
+
+NS_ASSUME_NONNULL_BEGIN
+
+@interface NoteStore : NSObject
+
+@property (nonatomic, readonly) NSUInteger count;
+
+- (void)addNote:(NSString *)text;
+- (NSArray<NSString *> *)allNotes;
+- (void)removeAllNotes;
+
+@end
+
+NS_ASSUME_NONNULL_END

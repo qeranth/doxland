@@ -1,0 +1,1407 @@
+account
+actions
+account sections
+profile
+my pastes
+api keys
+sessions
+two-factor
+password
+delete account
+collections
+bookmarks
+appeals
+passkeys
+username
+no account?
+register
+invalid credentials
+too many attempts. try again in min.
+this account is banned.
+the sign-in took too long. start again.
+too many wrong codes. start again.
+invalid code
+two-factor code
+enter the code from your authenticator app, or one of your recovery codes.
+this step stays open for 5 minutes after your password was accepted.
+recovery codes look like xxxx-xxxx-xxxx and work once.
+verify
+start over
+enter one of your recovery codes, or use a passkey below.
+or, without a password:
+sign in with a passkey
+only passkeys you allowed for passwordless sign-in work here. your device asks for its own lock (fingerprint, face or pin).
+to 24 characters: a-z, 0-9 and it cannot be changed later.
+to 128 characters. common passwords are refused.
+repeat
+no email address is needed or stored. there is no password reset, so keep your password safe.
+create account
+already registered?
+the proof of work was not accepted. submit the form again.
+too many registrations from your network. try again in min.
+account created. you are signed in.
+usernames are 3 to 24 characters of a-z, 0-9 and
+that username is reserved.
+that username is taken.
+the password must be at least 10 characters.
+the password must be at most 128 characters.
+the password contains characters that are not allowed.
+the password must not be your username.
+that password is too common.
+the passwords do not match.
+the new password must differ from the current one.
+choose a language from the list.
+your session ended. sign in again.
+staff accounts need two-factor authentication before using the admin panel.
+sign in again with your authenticator code to use the admin panel.
+created
+last login
+language
+the language of every page while you are signed in, on any device.
+public page
+manage
+preferences saved.
+moderator
+confirm your password
+this action needs your password again. it stays confirmed for 15 minutes.
+confirm
+cancel
+wrong password.
+or confirm with a passkey:
+confirm with a passkey
+change password
+every other session is signed out after the change.
+new password
+password changed. other sessions were signed out.
+too many password changes. try again in min.
+two-factor authentication
+set-up started, not confirmed
+status
+two-factor authentication asks for a code from an authenticator app (totp, rfc 6238) after your password.
+your role requires two-factor authentication.
+set up
+confirm your password if it was entered more than 15 minutes ago.
+scan the qr code with an authenticator app, or type the key by hand.
+enter the code the app shows to switch two-factor on.
+set up two-factor
+scan this code with your authenticator app.
+qr code for your authenticator app
+or type this key by hand:
+time-based, 6 digits, 30 seconds.
+confirm your password to see the set-up key again.
+confirm password
+the 6 digits your app shows now.
+cancel set-up
+the unconfirmed key is deleted.
+cancel the set-up and delete the unconfirmed key?
+two-factor authentication is on. other sessions were signed out.
+two-factor authentication is off.
+turn off
+turn off two-factor
+without a second factor, your password alone protects the account.
+enter a current code or a recovery code to turn two-factor off.
+turn off two-factor authentication?
+staff accounts cannot turn off two-factor authentication.
+two-factor authentication is already on.
+two-factor authentication is not on.
+invalid code.
+too many codes tried. try again in min.
+recovery codes
+your new recovery codes
+unused recovery code left.
+unused recovery codes left.
+code, each works once.
+codes, each works once.
+each code signs you in once when you cannot use the app.
+save these codes now. they are shown only this once.
+new recovery codes
+replace all recovery codes? the old ones stop working.
+enter a current code or a recovery code to create new recovery codes.
+new recovery codes created. the old ones no longer work.
+passkeys work as a second factor too, next to or instead of the authenticator app.
+the authenticator app is the only second factor of this staff account, so it cannot be turned off. add a passkey first.
+devices signed in to your account. sessions end after 12 hours or 2 hours without use.
+started
+last seen
+browser
+unknown
+this session
+sign out
+sign out the session of
+sign out all other sessions
+sign out every other session?
+sign out everywhere
+sign out every session, including this one?
+use this when a device was lost or someone else may know your password.
+session signed out.
+other sessions signed out:
+all sessions signed out.
+that session does not exist or has already ended.
+no sessions.
+keys let the api and the cli act as you. they never get moderator powers. at most 10 keys can be active.
+a label for you, for example the machine that uses it.
+new key
+last used
+create key
+copy the key now. it is shown only this once.
+revoke
+revoke the key ":name"? programs using it stop working.
+key revoked.
+no active keys.
+names are 1 to 64 characters on one line.
+you already have 10 active keys. revoke one first.
+too many keys created. try again in min.
+that key does not exist or was already revoked.
+send it in this header:
+two-factor is on: enter a current code or a recovery code to create a key.
+every paste you created, including unlisted, private and hidden ones.
+you have no pastes yet.
+new paste
+delete for good
+deleting your account deletes every paste you created, your comments, collections and bookmarks, revokes your api keys and signs you out. your username can never be used again. this cannot be undone.
+type your username
+type exactly to confirm.
+i understand this cannot be undone
+delete my account
+delete your account and all of your pastes?
+type your username and tick the box to confirm.
+pastes deleted so far: submit again in min to continue.
+some pastes could not be deleted. contact the site before deleting the account.
+your account and pastes were deleted.
+staff accounts cannot be deleted. ask an admin to change your role first.
+this account has moderation history and cannot be deleted. contact the site.
+comments you wrote on other pastes are deleted too.
+your collections, bookmarks, passkeys and open appeals go with the account.
+pastes the moderators removed stay until their purge, as evidence.
+with many pastes the deletion runs in batches; if it stops early, submit the form again to continue.
+or use a passkey:
+use a passkey
+any passkey of this account works as a second factor.
+use a passkey instead
+group pastes by topic and share the group by its link. at most 100 collections with 500 pastes each.
+new collection
+you have no collections yet.
+collections must not gather pastes or information about a person. everyone can report a collection.
+description
+visibility
+optional, up to 1000 characters.
+create collection
+all collections
+pastes
+add a paste
+a paste id or its full address. your own pastes and other people's public pastes can be added.
+optional, one line, at most 200 characters.
+settings
+delete collection
+the collection and its list are deleted; the pastes are not touched.
+i want to delete this collection
+delete the collection ":title"?
+deleting asks for your password again when it was entered more than 15 minutes ago.
+collection created.
+collection saved.
+collection deleted.
+paste added.
+paste moved.
+paste removed from the collection.
+tick the box to confirm.
+you can only change your own collections.
+that collection does not exist.
+no readable paste has that id.
+enter a paste id or the address of a paste.
+the limit is collections with pastes each.
+titles are 1 to characters on one line.
+descriptions are at most characters of plain text.
+notes are at most characters on one line.
+positions are whole numbers from 1 to
+choose a visibility from the list.
+pastes you bookmarked. only you see this list. at most 1000.
+author
+no longer available to you
+remove
+no bookmarks yet. use on a paste.
+your appeals against moderation decisions and their outcome.
+decision
+outcome
+hidden
+removed
+waiting
+granted
+denied
+closed
+waiting for a moderator
+no appeals.
+a hidden or removed paste of yours shows in your paste list. each decision can be appealed once.
+a passkey is a key pair kept by your device or password manager. doxland stores only the public half. passkeys work as a second factor, for confirming your password, and, when you allow it, for signing in without a password.
+passkeys are not available on this instance: its address is a bare ip address, which passkeys do not accept.
+adding a passkey needs javascript.
+no passkeys yet.
+you have passkeys, the most you can have. delete one first.
+sign-in
+synced
+device-bound
+without password
+second factor only
+allow sign-in without password
+this passkey cannot sign in without a password.
+suspended
+suspended because its counter went backwards, which happens when a key is copied. it can only be deleted.
+rename
+new name for
+delete
+delete the passkey ":name"?
+code to delete
+deleting needs a current authenticator or recovery code, or another passkey. staff accounts keep at least one second factor.
+add a passkey
+add passkey
+a name for you, for example the device or password manager.
+allow signing in with this passkey without a password
+needs a passkey your device can find by itself.
+two-factor is on: enter a current code or a recovery code, or confirm with an existing passkey.
+two-factor authentication is on now. save these recovery codes; they are shown only this once.
+at most 10 passkeys. adding and deleting a passkey asks for your password again when it was entered more than 15 minutes ago.
+the passkey could not be verified. try again.
+the last second factor of a staff account cannot be deleted.
+confirm that the passkey should be deleted.
+passkey deleted.
+names are 1 to characters on one line.
+passkey added.
+passkey renamed.
+staff accounts keep at least one second factor. add another one first.
+too many passkeys added. try again in an hour.
+admin sections
+dashboard
+reports
+blocklist
+filter
+reason
+one line, at most 500 characters. it is kept in the audit log.
+optional, one line, at most 500 characters. it is kept with the decision.
+i confirm this action
+anonymous
+the paste no longer exists.
+admin actions marked * ask for your password again when it was entered more than 15 minutes ago.
+each bar is scaled to the largest value in its group.
+content
+queues
+moderation
+accounts
+services
+active pastes
+public pastes, last 24 h
+hidden pastes
+removed pastes
+open reports
+open scanner flags
+active bans
+blocked hashes
+banned
+registered, last 24 h
+scanner
+new pastes are checked for leaks, links, spam and personal data.
+new pastes are not checked until the scanner is back; nothing is lost.
+open appeals
+hidden collections
+report
+back to open reports
+back to resolved reports
+back to dismissed reports
+resolved
+dismissed
+malware
+phishing
+personal data
+copyright
+harassment
+illegal content
+high priority
+medium priority
+low priority
+priority by reason: illegal content, personal data, malware and phishing; harassment and copyright; spam and other.
+comment
+details
+reporter
+collection
+the paste
+one comment
+anonymous (ip hash)
+resolve when action was taken, dismiss when none was needed. moderate the paste first if it must change.
+resolve
+dismiss
+report resolved.
+report dismissed.
+no reports.
+the collection
+key attached
+the reporter attached a key that opens exactly the reported revision or comment. it is erased when the report is closed.
+encrypted content
+the reported content is end-to-end encrypted. it is decrypted in your browser with the attached key only when you ask; viewing is recorded in the audit log.
+decrypt for review
+decrypting needs javascript.
+scanner flags
+back to open flags
+back to confirmed flags
+back to dismissed flags
+confirmed
+secret leak
+malicious link
+blocked content
+medium
+critical
+the gauge runs from low to critical.
+severity
+detector
+summary
+content hash
+revisions
+evidence (redacted by the scanner)
+no evidence recorded.
+confirm when the hint was right, dismiss when it was not. a flag never changes the paste by itself.
+flag confirmed.
+flag dismissed.
+no flags.
+flags are hints for human review. the scanner never changes a paste.
+the flagged content is in these revisions; remove the earlier ones on the paste page to erase it from the history.
+active
+deleted
+expired
+burned after reading
+deleted by its author
+deleted with its delete token
+purged by an admin
+reached its view limit
+metadata
+display
+direction
+syntax
+comments
+expires
+status changed
+pinned
+properties
+creator ip hash
+revision
+edited
+forked from
+view limit
+end-to-end encrypted
+burn after read
+comments off
+no comments
+kept (a ban on the creator is possible)
+no longer kept
+preview
+escaped plain text, first 200 lines. viewing a burn-after-read paste here does not burn it and is audited.
+preview truncated.
+end-to-end encrypted: the server cannot show the content.
+no content: the paste is deleted.
+reports on this paste
+scanner flags on this paste
+no comments.
+moderate
+hide keeps the paste for its author; remove takes it down for everyone and purges it after 30 days; restore undoes either.
+the paste is deleted; nothing is left to moderate.
+restore
+admin actions
+purge destroys the content now. block adds its exact and normalised hashes to the blocklist. ban creator bans the ip hash that created it.
+purge *
+block hashes *
+ban creator *
+ban for
+used only by ban creator.
+no expiry
+hide paste from everyone but its author?
+remove paste for everyone? it is purged after 30 days.
+restore paste
+purge paste now? this cannot be undone.
+add the content hashes of paste to the blocklist?
+ban the ip hash that created paste
+reason for moderating the comment by
+hide this comment by
+restore this comment by
+delete this comment by this cannot be undone.
+no pastes.
+of views left
+appeal
+search
+username prefix
+a-z, 0-9 and matched from the start of the name.
+search with 1 to 24 characters of a-z, 0-9 and
+starting with ":query"
+at most 50 matches are shown.
+all users
+no username starts with that.
+password changed
+active sessions
+banned by
+ban reason
+sign-in attempts, last 30 days
+no sign-in attempts recorded.
+signed in
+wrong password
+refused (banned)
+throttled
+asked for a code
+wrong code
+code accepted
+signed in with a passkey
+passkey refused
+passkey suspended
+passkey accepted as second factor
+recent pastes
+lift ban *
+a ban signs the user out everywhere, revokes their api keys and stops them writing anything.
+lifting the ban lets the user sign in and write again; revoked api keys stay revoked.
+ban and sign them out everywhere?
+lift the ban on
+change role *
+a role change signs the user out everywhere. staff roles need two-factor authentication before using the admin panel.
+change the role of and sign them out everywhere?
+this is your own account; role and ban changes are not possible.
+you cannot change your own role or ban yourself.
+that user is already banned.
+user banned and signed out everywhere.
+ban lifted.
+the user already has that role.
+role changed. the user was signed out everywhere.
+no users.
+new pastes whose exact content hash is listed are refused. normalised matches are flagged for review.
+source paste
+normalised
+add entry
+exact refuses the same bytes; normalised flags copies that differ only in case or spacing.
+hex characters
+add to blocklist *
+add this hash to the blocklist?
+remove *
+reason for removing
+remove from the blocklist?
+choose a kind, enter a hex hash, give a reason and confirm.
+entry added.
+that hash is already on the blocklist.
+entry removed.
+that entry no longer exists.
+the blocklist is empty.
+user bans block an account; ip hash bans block the network a paste came from. expired bans stop on their own.
+subject
+ip hash
+lift *
+reason for lifting the ban on
+that ban is not active.
+no active bans.
+queued
+running
+jobs that failed every attempt. retry one after fixing the cause; it starts again with fresh attempts.
+jobs waiting for their run time, including retries with back-off.
+jobs a core process holds a lease on right now.
+attempts
+last error
+run at
+failed
+the process running it stopped before it finished.
+valkey could not be reached; the job runs again when it is back.
+the database could not be reached or refused the work.
+a retention step failed; nothing past that step was deleted.
+deleting unreferenced content failed; the files stay until the next run.
+this core version does not know the job kind; it was queued by another version.
+computing the trending snapshot failed; the previous snapshot stays.
+rolling up the daily statistics failed; the figures may lag a day.
+analysing pastes with the content engine failed; they are tried again on the next run and shown as plain text until then.
+retry *
+retry job (:kind)?
+job queued again.
+only dead jobs can be retried.
+that job no longer exists.
+no dead jobs.
+no queued jobs.
+no running jobs.
+audit log
+admin panel
+core moderation
+every admin action taken in this panel. append-only; each entry hashes the one before it.
+every moderation change recorded by core, in the same transaction as the change.
+action
+target
+chain status
+this page
+admin panel chain
+core chain
+full check
+no links to check on this page.
+link to the previous entry matches.
+all links to the previous entries match.
+the link to the previous entry does not match at seq
+not run in this session. it recomputes every hash of both chains.
+verify both chains
+recomputes every hash; the check itself is recorded.
+run the full check of both chains from the admin panel log.
+both audit chains verified.
+an audit chain failed verification.
+broken
+intact
+first bad entry at seq
+an entry could not be read
+entry checked
+entries checked
+this entry does not link to the one below it
+newest
+no entries.
+paste hidden.
+paste removed.
+paste restored.
+paste purged.
+paste pinned.
+paste unpinned.
+content hashes added to the blocklist.
+revision removed from the history.
+creator banned.
+comment hidden.
+comment restored.
+comment deleted.
+give a reason (1 to 500 characters, one line) and tick the confirmation box.
+choose a role and tick the confirmation box.
+notes are at most 500 characters on one line.
+that item was already closed.
+that comment no longer exists or cannot change that way.
+the paste cannot change that way from its current state.
+only active public pastes can be pinned.
+at most 10 pastes can be pinned.
+the creator ip hash is no longer kept for this paste.
+that is already in place.
+the action conflicts with the current state.
+changes
+current
+removed by the author
+removed by staff
+remove revision
+reason for removing revision
+remove revision of paste for good? its content, title and message are erased.
+removing a revision erases its content, title and message; its number and times stay in the history. the current revision cannot be removed.
+no revisions.
+authors ask for a moderation decision to be reviewed. granting restores the paste; denying needs a note, which the author sees.
+back to open appeals
+back to granted appeals
+back to denied appeals
+back to closed appeals
+decided
+open the paste for its preview
+grant restores the paste for everyone; deny keeps the decision. the author sees the outcome and the note, never your name.
+required when denying, optional when granting, at most 1000 characters. the author sees it.
+grant the appeal and restore paste
+deny the appeal for paste
+appeal granted; the paste is restored.
+appeal denied.
+choose grant or deny, write a note when denying, and tick the confirmation box.
+no open appeals.
+no granted appeals.
+no denied appeals.
+no closed appeals.
+moderator notes
+only staff see notes. they are kept with the paste, account or collection.
+no notes.
+new note
+up to 2000 characters; recorded in the audit log without its text.
+add note
+reason for deleting the note by
+delete this note by
+note added.
+note deleted.
+notes are 1 to characters of plain text.
+that note no longer exists.
+there is nothing with that id to attach a note to.
+collections can be reported like pastes. hide one to take it out of view for everyone but its owner, or remove it for good.
+updated
+pastes in the collection
+reports on this collection
+hide keeps the collection for its owner; remove deletes it and its list for good; restore undoes a hide. pastes are never touched.
+remove asks for your password again when it was entered more than 15 minutes ago.
+hide collection from everyone but its owner?
+restore collection
+remove collection for good?
+collection hidden.
+collection restored.
+collection removed.
+the collection no longer exists.
+no collections.
+bulk action
+choose an action
+select
+tick rows, choose an action and preview it. nothing changes before you confirm on the next page. at most 100 at once.
+hide pastes
+remove pastes
+restore pastes
+purge pastes *
+hide comments
+resolve reports
+dismiss reports
+confirm flags
+dismiss flags
+targets
+bulk id
+would change, would be skipped
+changed, skipped
+results
+this is a preview: nothing has changed yet.
+done: changed. every change is in the audit log with this bulk id.
+changed
+would change
+skipped
+it cannot change that way from its current state.
+it does not exist.
+it is already gone.
+your role cannot do this.
+there was no time left; preview again for the rest.
+applies the action to the targets marked "would change", once.
+apply to targets?
+nothing would change.
+this preview can be applied until
+bulk action done: changed, skipped.
+choose an action.
+tick 1 to rows.
+give a reason (1 to 500 characters, one line).
+tick the confirmation box.
+only admins can purge, after confirming their password.
+too many moderation actions. try again in a minute.
+too many previews. try again in min.
+this preview was already applied or has expired.
+proof of work: solving...
+proof of work: solving... the form is sent when it is done
+proof of work: fetching a new challenge...
+proof of work: done
+proof of work: stopped, the form is sent without it (stricter limits apply)
+proof of work: not available, the form is sent without it (stricter limits apply)
+stop ]
+restart ]
+· · over the limit of bytes
+encrypting in your browser...
+encrypted in your browser; sending...
+encrypted pastes are limited to bytes of text
+this paste cannot be decrypted: the key or passphrase is wrong, or the data was changed
+encryption failed, nothing was sent
+this paste is end-to-end encrypted and the link has no key; ask the author for the full link
+this link is incomplete: a passphrase-only paste needs the full link with and the passphrase
+the key part of the link is malformed
+this paste is protected by a passphrase; enter it to decrypt
+this device could not provide the memory the passphrase protection needs
+the author's expiry for this paste has passed, so it is not shown
+this browser cannot do end-to-end encryption safely here (it needs webcrypto, web workers and webassembly on a secure connection)
+the encryption could not be prepared from this input
+the text cannot be encrypted: it must be valid text without NUL characters and at most bytes
+the title cannot be encrypted: at most 120 characters, without control or direction characters
+this syntax cannot be encrypted with the paste
+this expiry cannot be encrypted with the paste
+the comment needs 1 to 2000 characters, without control or direction characters
+the passphrase must be 1 to bytes long
+a passphrase-only paste needs a passphrase of at least characters
+this passphrase strength is not available
+stretching the passphrase (:memory MiB, passes); this can take a while...
+checking the key...
+decrypting... of
+encrypting... of
+checking the encrypted result...
+decrypting comments... of
+checking the revision chain... of
+cancel ]
+try again ]
+decrypt ]
+stopped; nothing was decrypted
+stopped; nothing was sent
+untitled
+syntax:
+author's expiry: UTC
+sealed as burn after read
+encrypted revision
+the author sealed this paste as burn after read, but the server shows it as an ordinary paste
+this link pins revision so that revision is shown
+link to this revision ]
+the key was removed from the address bar; still copies the full link, and a reload needs the link again
+the passphrase is never part of the link: share it separately
+enter a passphrase for this protection
+the passphrases do not match
+standard: MiB, passes
+strong: MiB, passes
+maximum: MiB, passes (may fail on phones)
+passphrase
+the form came back with your encrypted text; decrypting it into the editor...
+the form came back; your text was decrypted into the editor again
+the form came back with encrypted text, but the address bar no longer has its key
+this comment cannot be decrypted
+this comment belongs to a revision that could not be verified
+encrypting your comment in your browser...
+the paste has to be decrypted before you can comment
+building the review key in your browser...
+the review key is attached: moderators will be able to read exactly this revision
+the review key is attached: moderators will be able to read exactly this comment
+enter the passphrase to attach the review key
+the review key is not ready yet; untick the box to report without it
+no review key is attached
+decrypting the current revision in your browser...
+encrypting the new revision with the same key...
+decrypted; your changes are encrypted with the same key when you save
+the paste has to be decrypted before it can be edited
+decrypting the source in your browser...
+the source was decrypted into the editor; the fork gets a new key and its own link
+decrypting in your browser...
+decrypted in your browser; the key never left it
+showing the first of lines; copy or the cli give you the whole text
+decrypting both revisions and comparing them in your browser...
+the comparison could not be made
+line added
+lines added
+line removed
+lines removed
+line unchanged
+lines unchanged
+both revisions have the same text
+the change is too large for a line-by-line comparison, so the whole text is shown as replaced
+the comparison is cut after 5000 lines
+- marks removed lines and + added lines; changed words are underlined
+the code of an encrypted paste needs the key from the link, so it is built here in your browser
+built in your browser from the link; nothing was sent
+download svg ]
+the code could not be built for this link
+your browser will ask for your passkey
+waiting for your passkey...
+passkey confirmed; sending...
+passkey confirmed; you can submit the form now
+the passkey prompt was cancelled or timed out; try again
+this browser cannot use passkeys here
+this page is too old for a passkey; reload it and try again
+the passkey could not be used; try again
+decrypting with the reporter's review key...
+decrypted in your browser with the reporter's review key
+the review key does not open this content
+fetching every asset and comparing its hashes...
+mismatch ]
+unreachable ]
+(no integrity)
+every asset matches the published hashes, and every script and stylesheet of this page is pinned by them
+check failed; do not trust this client
+checks failed; do not trust this client
+the digest does not match the listed assets; do not trust this client
+the asset list on this page is malformed
+this browser cannot compute hashes here (it needs webcrypto on a secure connection)
+copy ]
+copied ]
+press ctrl+c to copy
+restored your unsent draft
+discard ]
+character left
+characters left
+character over the limit
+characters over the limit
+the passwords do not match
+the password needs at least characters
+the password is longer than characters
+the password contains control characters
+the password must not be your username
+recognising the shape of the text in your browser...
+the content engine could not read this text, so it is shown as plain lines
+parts of this paste are shown simplified. the code view and copy give you every line as it is.
+lines to copied
+the code view setting could not be saved; it is back to how it was
+plain text
+markdown
+ascii art
+min read
+error at line column
+unexpected character
+unexpected end
+invalid escape
+invalid number
+control character in a string
+nested too deeply
+content after the end
+unclosed tag
+mismatched closing tag
+malformed attribute
+duplicate attribute
+unknown character reference
+tab in the indentation
+inconsistent indentation
+unclosed quote
+unclosed bracket
+duplicate key
+malformed mapping
+stray quote
+wrong number of fields
+column
+columns
+delimiter
+semicolon
+showing of row
+showing of rows
+errors
+warning
+warnings
+outline:
+wrap: on
+wrap: off
+line numbers: on
+line numbers: off
+starts with a byte order mark
+windows line endings
+mixed line endings
+invisible character
+invisible characters
+bidi control
+bidi controls
+these can reorder how the text reads
+control character
+control characters
+skip to content
+plain text. no frills.
+archive
+logout
+trending
+privacy
+contact
+first page
+next page
+previous page
+viewers
+nothing here yet.
+choose the language of the interface. pastes, titles and comments are never translated.
+current language:
+proof of work: needs javascript, the form is sent without it (stricter limits apply)
+back to home
+bad request
+the request could not be understood.
+forbidden
+you are not allowed to do that.
+not found
+there is nothing at this address. it may never have existed, or it is not visible to you.
+method not allowed
+this address does not accept that kind of request.
+conflict
+that action is not possible in the current state.
+this paste is gone.
+too large
+the request is larger than allowed.
+page expired
+the form expired or did not come from this site. go back, reload the page and try again.
+invalid
+the request was not valid.
+slow down
+too many requests. try again in s.
+blocked
+this content is blocked by the moderators.
+server error
+something broke on our side. the error was logged.
+unavailable
+the service is unavailable right now. try again in a minute.
+request error
+the request could not be completed.
+this paste has expired.
+this paste was burned after it was read.
+this paste was deleted by its author.
+this paste was removed by the moderators.
+this paste was opened as many times as its author allowed.
+this revision was removed from the history.
+your access to doxland has been suspended.
+you cannot delete this paste.
+you cannot report your own paste.
+encrypted pastes cannot be downloaded from the server; decrypt them in the browser or with the cli.
+burn-after-read pastes cannot be downloaded; they can only be read once.
+unlock this paste with its password first.
+comments are closed on this paste.
+this paste cannot be edited any more: it is not active, it expires or burns, or it already has 100 revisions.
+this paste cannot be forked: burn-after-read, view-limited and locked pastes stay with their author.
+burn-after-read and view-limited pastes cannot be forked.
+these revisions cannot be compared on the server.
+this paste cannot be added to a collection.
+there is no moderation decision to appeal on this paste.
+an appeal against this decision was already filed.
+the paste was changed in the meantime. reload it and edit the current revision.
+nothing changed, so no revision was saved.
+a limit was reached. remove something first.
+this paste can only be opened a limited number of times. open it from its page.
+this paste is destroyed when it is read. open it from its page.
+the server is busy with other comparisons. try again in a moment.
+the request took too long and was stopped. try again.
+if this was your paste, you can appeal the decision from your paste list.
+my pastes and appeals
+doxland: recent pastes
+the newest public pastes
+doxland: pastes by
+the newest public pastes of
+doxland:
+a collection by
+no feed at this address.
+the feed is unavailable right now. try again in a minute.
+view on doxland
+only the first line is shown here.
+only the first lines are shown here.
+this paste does not exist or cannot be embedded.
+too many requests. try again in a minute.
+doxland is unavailable right now.
+still being analysed
+code view settings
+public
+unlisted
+private
+minutes
+expires never
+forked from rev
+forked from a paste that is not available
+view left
+views left
+language of the text
+no public pastes yet. be the first.
+more in the archive
+trending now
+the archive is empty.
+archive:
+searches titles and the text of public pastes. unlisted, private, password, burn-after-read and encrypted pastes are never searchable. 2 to 100 characters.
+search:
+no public paste matches.
+no exact word matches. showing titles that look similar.
+joined
+public pastes by
+no public pastes.
+paste your text here
+(optional)
+create paste
+anonymous pastes get a one-time delete token. log in to manage your pastes and to post private ones.
+the text, title and settings are encrypted in your browser before they are sent. the server stores only the encrypted envelope and can never read it. whoever has the full link can read the paste, unless a passphrase is also needed.
+encrypt in browser (needs javascript)
+(optional, encryption only)
+expiry
+allow comments
+encryption
+encrypt in browser
+auto-detect
+auto shows your text as readable text and recognises code, data, logs and diffs in it. the syntax only applies to the code display.
+the paste was not created. fix the fields marked below.
+the proof of work was not accepted. it has been renewed; submit again.
+too many pastes from your address. try again in s. your text is kept below.
+this content is on the blocklist and cannot be posted.
+the paste engine is unavailable. your text is kept below; try again in a minute.
+the paste was not accepted.
+the paste you started from cannot be forked any more.
+to 1000 views, then the paste is gone.
+protection
+key in the link
+key in the link and a passphrase
+passphrase only
+anyone who has the full link can read the paste.
+the link alone is not enough: share the passphrase another way.
+the link holds no key. use at least 12 characters; anyone with the link can try to guess a weak passphrase.
+never sent and never stored. lost passphrases cannot be recovered.
+strength
+standard
+strong (slower)
+strongest (much slower, needs more memory)
+how hard the passphrase is to guess by brute force. stronger settings take longer to open on every device.
+remove the key from the address bar after creating
+this paste has been destroyed. this is the only time it is shown; reloading will not bring it back.
+this paste is hidden by moderators. only you and the staff can see it.
+this paste was removed by moderators (staff view).
+this paste is end-to-end encrypted. it can only be read with javascript and the full link, including the part after
+decrypt
+showing the first of line. use or for the whole paste.
+showing the first of lines. use or for the whole paste.
+parts of this paste are shown simplified. the code view and the raw text show every line as it is.
+download
+history
+bookmark
+remove bookmark
+add to collection
+comments (:count)
+delete this comment?
+no comments yet.
+add comment
+(log in to comment)
+comment added.
+comments on
+back to paste
+encrypted comment]
+your comment is encrypted in your browser with this paste's key. only people with the link can read it.
+commenting on an encrypted paste needs javascript.
+password required
+this paste is protected by a password.
+unlock
+this paste will be destroyed after you read it.
+it can be read exactly once. after you continue, nobody, including you, can open it again. copy what you need before you leave the page.
+read and destroy
+not now
+this paste is destroyed. this page can be reloaded for more seconds; after that nobody can open it again.
+delete token
+paste created.
+save this delete token now. it is shown only once and cannot be recovered.
+copy token
+to delete the paste later, open this address and enter the token:
+the delete token for this paste was already shown. it cannot be shown again.
+paste address:
+view paste
+delete paste
+enter the delete token you received when the paste was created.
+you own this paste. deleting it cannot be undone.
+delete this paste? this cannot be undone.
+paste deleted.
+report paste
+report comment
+choose a reason
+personal data of others
+reports go to human moderators. say what is wrong and where; do not repeat personal data from the paste.
+file report
+report filed. thank you; a moderator will look at it.
+you already reported this. a moderator will look at it.
+let moderators read this revision
+let moderators read this comment
+moderators cannot read encrypted pastes. ticking this attaches keys that open exactly this revision, for moderators only. it never includes your link or a passphrase, and it is deleted when the report is closed.
+moderators cannot read encrypted comments. ticking this attaches a key that opens the comments of this paste, for moderators only. it is deleted when the report is closed.
+this paste is encrypted. moderators can only read it if you attach the key, which needs javascript and the full link.
+report collection
+collection:
+reports go to human moderators. collections must not gather information about people. say what is wrong; do not repeat personal data.
+too many attempts. try again in s.
+that delete token is not valid for this paste.
+write something first.
+comments can be at most characters.
+the comment was not accepted.
+the encrypted comment was not accepted; reload the page and try again.
+this paste has reached its comment limit.
+comments on this paste must be encrypted in your browser; enable javascript and reload the page.
+the paste changed while you were writing; reload the page and send the comment again.
+choose a reason.
+the details must be plain text.
+details can be at most characters.
+the report was not accepted.
+search for 2 to 100 characters.
+the attached key does not fit this paste. reload the page and try again, or send the report without it.
+doxland has a small json api for scripts and the cli. everything the site does with pastes, the api can do too, except moderation.
+base url:
+openapi document:
+endpoints
+method
+what it does
+optional key
+owner key or delete token
+owner key
+liveness check
+syntax ids and names
+a proof-of-work challenge for anonymous pastes, reports and registrations
+create a paste
+paste metadata and content; counts a view (view-limited pastes need
+read a password-protected paste
+read a burn-after-read or view-limited paste; uses one view and returns a 60 s grant to read it again
+delete a paste (X-Delete-Token header for anonymous pastes)
+the public archive, newest first
+every paste of the key owner
+this api as an openapi document
+the stored bytes as
+the revision history, newest first
+one revision with its content
+save a new revision required)
+erase an earlier revision for good
+compare two revisions line by line
+public forks of a paste
+the encrypted revision with this envelope id (pinned links)
+a public or unlisted collection, 50 items per page
+the trending snapshot
+daily public statistics
+one revision as
+creating a paste
+every member is required; unknown members are refused. pow may be null.
+fields
+string, up to 120 characters after control and bidi characters are removed; empty shows as untitled
+string, 1 byte to 2 MiB of without nul; stored byte for byte
+an id from or auto to detect it; text when encrypted
+never, (30 days) or
+public, unlisted, or private (needs a key)
+boolean; the paste is destroyed by its first read through
+null or 6 to 128 characters; readers need it to unlock
+boolean; content must then be an end-to-end envelope of format
+boolean; always false for burn-after-read
+null, or for anonymous posting
+null or 1 to 1000; the paste is gone after that many reads through not with
+null or the fork is never more visible than its source
+null; everything encryption needs is inside the envelope
+proof of work
+rate limits
+every api response says which limit applied and how much is left. a 429 answer adds retry-after in seconds.
+errors are json with a stable code. message is a short english sentence; fields lists field codes for validation errors.
+end-to-end encryption
+encrypted pastes are encrypted by the client; the server stores and returns only the envelope (format in 64 kib chunks, a key commitment, optional passphrase). the key travels only in the part of the link, a passphrase never. revisions and comments of an encrypted paste are encrypted too.
+editing
+view limits
+doxland is also a command-line client. it posts, edits and reads pastes, solves the proof of work for you, and encrypts in the same format as the browser.
+the client is a single go binary in the cli directory of the source.
+commands
+command
+variable
+meaning
+create a paste from standard input or from each file ("-" is standard input)
+print a paste or, with --rev, one revision; decrypts when the url carries the key
+delete a paste with your api key or with its anonymous delete token
+list your pastes (with an api key) or the public archive
+list the syntax ids
+show or change the configuration; the api key is never printed and never taken from arguments
+print the version or the full help
+save a new revision from a file or standard input; encrypted pastes are encrypted again with the key from the url
+list the revisions of a paste
+compare two revisions; colour only on a terminal and never with
+create your own copy of a paste or of one revision
+erase one earlier revision for good
+show the trending pastes
+show the public statistics
+draw a qr code of a link in the terminal; the link never leaves your machine
+compare the scripts a deployment serves with your own reproducible build
+paste flags
+title (default: the file name)
+syntax id from doxland langs, or auto (default: from the file extension, else text)
+never, or (default never)
+public, unlisted or private (private needs an api key)
+destroy the paste after it is read once
+disable comments
+protect with a server-side password, asked on the terminal
+read that password from the first line of standard input
+encrypt end to end; the key is only in the printed url
+also require a passphrase, asked on the terminal (implies --encrypt)
+read that passphrase from the first line of standard input (implies --encrypt)
+skip the proof of work for anonymous pastes (stricter limits apply)
+allow N views (1 to 1000), then the paste is gone
+environment
+the doxland instance (default
+api key; pastes are then owned by your account and private pastes become possible
+delete token for doxland delete
+examples
+exit codes
+failure
+usage error
+not found or gone
+unauthorised or forbidden
+rate limited
+rejected by the server
+server or network unavailable
+decryption failed or key missing
+edit and fork flags
+new title
+new syntax id, or auto
+new visibility; a fork is never more visible than its source
+new expiry counted from now, or keep
+one-line message for the history (not for encrypted pastes)
+the revision to read or fork
+terms of service
+doxland is a place for text: code, logs, notes, configs. by posting you agree to these terms. they are short on purpose.
+forbidden content
+collections, forks and embeds
+your content
+no warranty
+doxland keeps as little as it can. there are no analytics, no third-party scripts, no fonts or images from other sites, and no advertising.
+what is stored
+ip addresses
+cookies
+encrypted pastes
+statistics
+for abuse reports, takedown requests and legal notices, write to:
+abuse and takedown:
+the contact address is not configured on this instance. use on the paste instead.
+what to include
+what to expect
+the fastest way to flag a single paste, comment or collection is its link; it goes straight to the moderation queue.
+encrypted paste
+this paste is end-to-end encrypted. it opens in your browser with the key from the link.
+this paste is end-to-end encrypted and needs the key from the link and a passphrase.
+this paste is end-to-end encrypted with a passphrase.
+reading an encrypted paste needs javascript. the server cannot decrypt it for you.
+the passphrase is checked in your browser only.
+copy link
+hide key
+the link contains the key: anyone you give it to can read this paste. removes it from the address bar and the history of this tab.
+verify this client
+check that the code encrypting in your browser is the published build.
+view-limited paste
+this paste can be opened more time. opening it uses one.
+this paste can be opened more times. opening it uses one.
+every opening counts, whoever opens it. after the last one the paste is gone for good. copy what you need before you leave the page.
+open (uses one view)
+you are the author: opening it as the author uses no view.
+you are the author: reading it uses no view.
+view is left. reloading this page within s does not use another.
+views are left. reloading this page within s does not use another.
+that was the last view. this page can be reloaded for more seconds; after that the paste is gone.
+every edit keeps the earlier revision. removed revisions are erased for good.
+every edit keeps the earlier revision. remove a revision to erase its content, title and message for good, for example after pasting a secret by mistake.
+message
+remove revision for good? its content, title and message are erased.
+confirm that the revision should be removed.
+that revision cannot be removed: it is the current one or already removed.
+revision removed.
+removed by the moderators
+revision of
+diff with current
+fork this revision
+message:
+changes from rev to rev
+diff rev to
++:count line
++:count lines
+-:count line
+-:count lines
+unchanged
+the two revisions have the same content. only the title or the settings changed.
+these revisions differ too much for a line-by-line comparison. every changed line is shown as removed and added.
+the comparison is longer than 5000 lines and was cut. the counts above cover all of it.
+removed lines are red, added lines green, changed words underlined. marks invisible and direction characters.
+this paste is end-to-end encrypted, so both revisions are compared in your browser.
+comparing encrypted revisions needs javascript.
+edit paste
+more revision possible
+more revisions possible
+keep current
+optional, one line, at most 200 characters. shown in the history.
+saving creates a new revision; the earlier one stays in the history. the password, comments, burn after read and view limit cannot change.
+save revision
+revision saved.
+this paste changed while you were editing; it is now at revision your text is kept below. shows what changed. saving again replaces the current revision.
+see the changes
+the current revision is decrypted in your browser before you can edit it.
+editing an encrypted paste needs javascript.
+encrypted pastes have no edit messages: a message would tell the server what changed.
+the revision was not saved. fix the fields marked below.
+the paste was changed in the meantime.
+this paste cannot be edited any more.
+this paste has 100 revisions, the most it can have. fork it to continue.
+too many edits. try again in s. your text is kept below.
+the revision was not accepted.
+forking rev the new paste is yours and starts as a copy.
+cancel fork
+the source is decrypted in your browser and the fork is encrypted again with a new key.
+only forks that are listed publicly are shown, plus your own.
+no forks.
+the address above has no key. share the full link from the paste page, or the code below, which is built in your browser from the key.
+paste this into a web page to show the paste in a frame. the frame shows the first 1000 lines and runs no script.
+copy embed code
+qr code
+scan with a phone camera. both codes hold the same link.
+block characters
+plain ascii
+download svg
+the code of an encrypted paste is built from the key in your link, in your browser.
+without javascript the code cannot be drawn, because the key never reaches the server.
+the code contains the key: anyone who scans it can read the paste.
+your collections
+already in
+more collections
+new collection with this paste
+create and add
+you have 100 collections, the most you can have.
+back to the paste
+note (optional)
+note for this paste in
+added to the collection.
+this paste is already in that collection.
+you can only add to your own collections.
+choose a collection.
+you have bookmarks, the most you can have. remove one first.
+bookmarked.
+bookmark removed.
+atom feed of
+this collection is hidden by the moderators. only you and the staff can see it.
+no longer available
+this collection is empty.
+collections by
+public collections show only public pastes to others; unlisted ones also show your own unlisted pastes to people with the link; private ones only you see.
+move item up
+move item down
+new position for item
+remove this paste from the collection? the paste itself is not touched.
+updated every 5 minutes; last update
+not computed yet.
+nothing is trending right now.
+public pastes with the most different viewers over the last days, newer views counting more. authors, staff and the creator do not count, and pastes with open reports or scanner flags are left out.
+how much doxland is used, counted once a day. nothing here is about a person: there are no figures per user, per address or per paste.
+computed
+new pastes per day, last 30 days
+every paste created that day, public or not.
+no daily figures yet.
+top syntaxes, last 30 days
+public, unencrypted pastes only; plain text is left out.
+no syntax figures yet.
+pastes by kind, last 30 days
+public, unencrypted pastes only, by the shape of their content.
+more paste is still being analysed.
+more pastes are still being analysed.
+no kind figures yet.
+totals
+public pastes
+pastes, last 24 h
+pastes, last 30 days
+public collections
+figures are daily totals and are kept for 400 days.
+you can ask the moderators to review this decision.
+the moderators hid this paste. it is still visible to you.
+the moderators removed this paste. it is purged 30 days after the decision unless an appeal is granted.
+tell the moderators why the decision should change. they see your appeal next to the reports and flags that led to it.
+you can appeal each decision once.
+only you and the staff see the appeal and its outcome.
+to characters.
+file appeal
+this decision can no longer be appealed.
+my appeals
+note from the moderators:
+your appeal from is waiting for a moderator.
+your appeal was granted
+your appeal was denied
+your appeal was closed because the paste changed.
+appeal filed. a moderator will look at it.
+you already appealed this decision.
+write to characters.
+write to characters of plain text.
+the code that encrypts pastes runs in your browser, and the server delivers it. this page lists every script and stylesheet of this build with its hash, so you can check that what you received is what was published.
+this instance has no build manifest, so nothing can be checked.
+version
+commit
+digest
+matches the list
+does not match the list
+checking every file in your browser...
+the check runs in your browser and needs javascript. the hashes can still be compared by hand.
+result
+not checked
+the integrity values this page itself was loaded with:
+reproduce the build
+check out the commit, build the client and compare the hashes:
+or let the command-line client compare a deployment with your own build:
+a compromised server could also change this page. compare the digest with the one published with the release, outside this site.
+is required.
+is too long.
+is too short.
+is invalid.
+must be valid text.
+must not contain nul characters.
+pick a syntax from the list.
+pick an expiry from the list.
+pick a visibility from the list.
+private pastes need an account. log in, or choose unlisted.
+the encrypted content is damaged. reload the page and try again.
+encrypted pastes always use plain text.
+pick auto, plain text or code.
+a syntax other than plain text needs the code display.
+encrypted pastes always use the auto display; the browser recognises the content after decrypting it.
+this form has expired or was already sent. check the text and submit it again.
+the first submission of this form is still being saved. wait a moment, then open your pastes before trying again.
+tick the confirmation box first.
+a view limit cannot be combined with burn after read.
+a fork cannot be more visible than the paste it comes from.
+a fork of an encrypted paste must be encrypted too.
+has reached its limit.
+nothing changed.
+this paste cannot be edited.
+this paste cannot be forked.
+this decision was already appealed.
+there is no decision to appeal.
+you already have 10 passkeys. delete one first.
+this passkey cannot sign in without a password. add it without that option, or use another one.
+this passkey is suspended because its counter went backwards. delete it and add it again.
+this encrypted format is no longer accepted. reload the page; your browser encrypts with the current one.
+the encrypted revision does not follow the current one. reload the page and edit again.
+the paste changed while you wrote. reload the page and post the comment again.
+comments on this paste must be encrypted in the browser, which needs javascript.
+the title of an encrypted paste is encrypted with it.
+encrypted pastes take no edit message.
+your comment was already posted.
+this revision was already saved.
+this collection was already created.
+this appeal was already filed.

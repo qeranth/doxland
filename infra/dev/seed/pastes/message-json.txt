@@ -1,0 +1,11 @@
+Hi, the weather station stopped showing the rain total since last night. I captured one of the messages it sends to the dashboard:
+
+{
+  "station": "garden-1",
+  "time": "2026-11-01T06:00:00Z",
+  "temp_c": 7.4,
+  "rain_mm": null,
+  "battery_v": 3.71
+}
+
+Every other value looks fine, only rain_mm is null. Maybe the rain gauge cable came loose in the wind again. I can check it on Saturday.

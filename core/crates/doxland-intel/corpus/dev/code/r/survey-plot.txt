@@ -1,0 +1,15 @@
+library(ggplot2)
+library(tidyr)
+
+answers <- read.csv("survey_counts.csv", stringsAsFactors = FALSE)
+long <- pivot_longer(answers, cols = c(agree, neutral, disagree),
+                     names_to = "answer", values_to = "n")
+
+ggplot(long, aes(x = question, y = n, fill = answer)) +
+  geom_col(position = "fill") +
+  coord_flip() +
+  scale_y_continuous(labels = scales::percent) +
+  labs(x = NULL, y = "share of answers", fill = NULL) +
+  theme_minimal()
+
+ggsave("survey.png", width = 7, height = 4)

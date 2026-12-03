@@ -1,0 +1,290 @@
+[package]
+name = "doxland-fuzz"
+version = "0.0.0"
+edition = "2024"
+rust-version = "1.97"
+license = "LicenseRef-proprietary"
+publish = false
+
+[package.metadata]
+cargo-fuzz = true
+
+[workspace]
+members = ["."]
+
+[dependencies]
+libfuzzer-sys = "=0.4.13"
+doxland-store = { path = "../crates/doxland-store", features = ["fuzzing"] }
+doxland-core = { path = "../crates/doxland-core" }
+doxland-text = { path = "../crates/doxland-text" }
+doxland-intel = { path = "../crates/doxland-intel", features = ["highlight"] }
+doxland-seal = { path = "../crates/doxland-seal" }
+doxland-keyd = { path = "../crates/doxland-keyd" }
+doxland-media = { path = "../crates/doxland-media", features = ["codecs"] }
+doxland-messages = { path = "../crates/doxland-messages", default-features = false, features = ["server"] }
+uuid = "=1.29.0"
+time = "=0.3.55"
+serde_json = "=1.0.154"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+all = { level = "deny", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+
+[profile.release]
+debug = 1
+overflow-checks = true
+
+[[bin]]
+name = "cursor"
+path = "fuzz_targets/cursor.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "blob"
+path = "fuzz_targets/blob.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "canonical"
+path = "fuzz_targets/canonical.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "pow"
+path = "fuzz_targets/pow.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "snippet"
+path = "fuzz_targets/snippet.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "diff"
+path = "fuzz_targets/diff.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "fields"
+path = "fuzz_targets/fields.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "e2e_seam"
+path = "fuzz_targets/e2e_seam.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "intel_analyze"
+path = "fuzz_targets/intel_analyze.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "intel_links"
+path = "fuzz_targets/intel_links.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "intel_data"
+path = "fuzz_targets/intel_data.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "intel_detect"
+path = "fuzz_targets/intel_detect.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "intel_json"
+path = "fuzz_targets/intel_json.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "round5"
+path = "fuzz_targets/round5.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "keyd_frame"
+path = "fuzz_targets/keyd_frame.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "dxs1_open"
+path = "fuzz_targets/dxs1_open.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "dxw1_parse"
+path = "fuzz_targets/dxw1_parse.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "keyring_parse"
+path = "fuzz_targets/keyring_parse.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "share_parse"
+path = "fuzz_targets/share_parse.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "search_query"
+path = "fuzz_targets/search_query.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "social_mentions"
+path = "fuzz_targets/social_mentions.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "social_banner"
+path = "fuzz_targets/social_banner.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "media_run"
+path = "fuzz_targets/media_run.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "media_response"
+path = "fuzz_targets/media_response.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "media_capability"
+path = "fuzz_targets/media_capability.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "media_file_open"
+path = "fuzz_targets/media_file_open.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "dm_envelope"
+path = "fuzz_targets/dm_envelope.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "crew_name"
+path = "fuzz_targets/crew_name.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "group_log_parse"
+path = "fuzz_targets/group_log_parse.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "group_epoch_parse"
+path = "fuzz_targets/group_epoch_parse.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "group_state_parse"
+path = "fuzz_targets/group_state_parse.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "dxgk_parse"
+path = "fuzz_targets/dxgk_parse.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "dxgm_parse"
+path = "fuzz_targets/dxgm_parse.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "api_cursor"
+path = "fuzz_targets/api_cursor.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "api_fingerprint"
+path = "fuzz_targets/api_fingerprint.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "api_events"
+path = "fuzz_targets/api_events.rs"
+test = false
+doc = false
+bench = false

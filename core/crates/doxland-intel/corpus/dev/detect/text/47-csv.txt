@@ -1,0 +1,5 @@
+sku,name,qty,location
+A-100,blue widget,40,shelf 3
+A-101,red widget,12,shelf 3
+B-200,large crate,4,floor
+C-300,small screw,5000,drawer 7

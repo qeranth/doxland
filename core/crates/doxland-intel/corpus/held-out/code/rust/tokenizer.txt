@@ -1,0 +1,32 @@
+#[derive(Debug, Clone, PartialEq)]
+pub enum Token {
+    Number(i64),
+    Ident(String),
+    Op(char),
+}
+
+pub fn tokenize(input: &str) -> Result<Vec<Token>, String> {
+    let mut tokens = Vec::new();
+    let mut chars = input.chars().peekable();
+    while let Some(&c) = chars.peek() {
+        if c.is_whitespace() {
+            chars.next();
+        } else if c.is_ascii_digit() {
+            let mut n = 0i64;
+            while let Some(d) = chars.peek().and_then(|c| c.to_digit(10)) {
+                n = n.checked_mul(10).and_then(|n| n.checked_add(d as i64)).ok_or("overflow")?;
+                chars.next();
+            }
+            tokens.push(Token::Number(n));
+        } else if c.is_alphabetic() {
+            let ident: String = std::iter::from_fn(|| chars.next_if(|c| c.is_alphanumeric())).collect();
+            tokens.push(Token::Ident(ident));
+        } else if "+-*/()".contains(c) {
+            tokens.push(Token::Op(c));
+            chars.next();
+        } else {
+            return Err(format!("unexpected {c:?}"));
+        }
+    }
+    Ok(tokens)
+}

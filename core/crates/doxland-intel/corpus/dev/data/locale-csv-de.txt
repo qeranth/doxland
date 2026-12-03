@@ -1,0 +1,8 @@
+item,qty
+"Würstchen, Halloumi und Gemüsespieße",4
+"Kartoffelsalat, den mache ich selbst",1
+"Baguette und Kräuterbutter",3
+"Ketchup, Senf, Grillsoße",5
+"Kohle und Anzünder, die alten sind feucht geworden",2
+"Servietten und Pappteller",4
+"Mückenspray, unbedingt",1

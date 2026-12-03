@@ -1,0 +1,85 @@
+{
+  "body": {
+    "contest": {
+      "accepted": 0,
+      "entries": [
+        {
+          "head": [
+            "a short contest poem",
+            "with two lines"
+          ],
+          "paste": {
+            "burn_after_read": false,
+            "comment_count": 0,
+            "comments_enabled": true,
+            "consumed": false,
+            "created_at": "2026-01-05T00:00:00Z",
+            "dir": "ltr",
+            "discoverable": false,
+            "display": "code",
+            "e2e": null,
+            "encrypted": false,
+            "expires_at": "2026-01-05T00:00:00Z",
+            "forked_from": null,
+            "has_password": false,
+            "id": "AAAAAAAAAAAA",
+            "kind": "text",
+            "lang": "und",
+            "line_count": 2,
+            "max_views": null,
+            "owner_id": "00000000-0000-0000-0000-000000000000",
+            "owner_name": "contest_entrant",
+            "owner_rank": "elite",
+            "owner_ref": {
+              "crew": null,
+              "rank": "elite",
+              "role": "user",
+              "style": null,
+              "username": "contest_entrant"
+            },
+            "photo_count": 0,
+            "pinned": false,
+            "purpose": null,
+            "reactions": {},
+            "revision": 1,
+            "revision_changes": [
+              "created"
+            ],
+            "revision_message": "",
+            "size_bytes": 36,
+            "status": "active",
+            "status_changed_at": null,
+            "syntax": "python",
+            "syntax_detected": false,
+            "title": "entry",
+            "tombstone_reason": null,
+            "updated_at": null,
+            "views": 0,
+            "views_left": null,
+            "visibility": "public"
+          },
+          "place": null,
+          "state": "pending",
+          "votes": 0
+        }
+      ],
+      "entry_closes_at": "2026-01-10T00:00:00Z",
+      "final_at": "2026-01-12T12:00:00Z",
+      "mine": {
+        "can_enter": false,
+        "can_vote": false,
+        "entry": null,
+        "reason": null,
+        "vote": null
+      },
+      "opens_at": "2026-01-05T00:00:00Z",
+      "state": "entry",
+      "theme": "friends",
+      "voting_closes_at": "2026-01-12T00:00:00Z",
+      "week": "2026-w02"
+    },
+    "held": []
+  },
+  "route": "GET /internal/v1/mod/contests/{week}",
+  "status": 200
+}

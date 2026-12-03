@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Garden club news</title>
+    <link>https://example.org/garden</link>
+    <description>Updates from the allotments</description>
+    <item>
+      <title>Seed swap on Saturday</title>
+      <link>https://example.org/garden/seed-swap</link>
+      <pubDate>Sat, 01 Nov 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>New water tank installed</title>
+      <link>https://example.org/garden/water-tank</link>
+      <pubDate>Mon, 27 Oct 2026 18:30:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

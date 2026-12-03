@@ -1,0 +1,25 @@
+2026/10/26 02:05:28 [warn] 829#0: *2198 client intended to send too large body: 12582912 bytes, client: 192.0.2.58
+2026/10/26 02:06:55 [error] 866#0: *31833 open() "/srv/www/garden/favicon.ico" failed (2: No such file or directory), client: 198.51.100.33, server: garden.example.org
+2026/10/26 02:08:19 [error] 878#0: *72691 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 203.0.113.5
+2026/10/26 02:12:21 [error] 849#0: *91512 open() "/srv/www/garden/favicon.ico" failed (2: No such file or directory), client: 198.51.100.33, server: garden.example.org
+2026/10/26 02:16:56 [error] 880#0: *58955 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 203.0.113.5
+2026/10/26 02:19:53 [warn] 830#0: *59234 client intended to send too large body: 12582912 bytes, client: 192.0.2.58
+2026/10/26 02:21:05 [crit] 895#0: *64994 connect() failed (111: Connection refused) while connecting to upstream, client: 192.0.2.101
+2026/10/26 02:22:09 [error] 833#0: *45644 open() "/srv/www/garden/favicon.ico" failed (2: No such file or directory), client: 198.51.100.33, server: garden.example.org
+2026/10/26 02:25:50 [crit] 879#0: *26676 connect() failed (111: Connection refused) while connecting to upstream, client: 192.0.2.101
+2026/10/26 02:30:33 [error] 805#0: *98388 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 203.0.113.5
+2026/10/26 02:33:42 [error] 823#0: *1367 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 203.0.113.5
+2026/10/26 02:35:24 [warn] 887#0: *97327 client intended to send too large body: 12582912 bytes, client: 192.0.2.58
+2026/10/26 02:39:15 [crit] 881#0: *95997 connect() failed (111: Connection refused) while connecting to upstream, client: 192.0.2.101
+2026/10/26 02:41:39 [warn] 892#0: *79970 client intended to send too large body: 12582912 bytes, client: 192.0.2.58
+2026/10/26 02:43:49 [error] 844#0: *81787 open() "/srv/www/garden/favicon.ico" failed (2: No such file or directory), client: 198.51.100.33, server: garden.example.org
+2026/10/26 02:47:02 [error] 841#0: *52827 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 203.0.113.5
+2026/10/26 02:50:51 [error] 836#0: *23916 open() "/srv/www/garden/favicon.ico" failed (2: No such file or directory), client: 198.51.100.33, server: garden.example.org
+2026/10/26 02:55:36 [error] 837#0: *99710 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 203.0.113.5
+2026/10/26 02:59:51 [error] 825#0: *70761 open() "/srv/www/garden/favicon.ico" failed (2: No such file or directory), client: 198.51.100.33, server: garden.example.org
+2026/10/26 03:00:00 [error] 855#0: *46622 open() "/srv/www/garden/favicon.ico" failed (2: No such file or directory), client: 198.51.100.33, server: garden.example.org
+2026/10/26 03:01:20 [warn] 810#0: *4328 client intended to send too large body: 12582912 bytes, client: 192.0.2.58
+2026/10/26 03:02:41 [error] 844#0: *10754 open() "/srv/www/garden/favicon.ico" failed (2: No such file or directory), client: 198.51.100.33, server: garden.example.org
+2026/10/26 03:07:19 [error] 829#0: *74687 open() "/srv/www/garden/favicon.ico" failed (2: No such file or directory), client: 198.51.100.33, server: garden.example.org
+2026/10/26 03:10:02 [warn] 891#0: *64916 client intended to send too large body: 12582912 bytes, client: 192.0.2.58
+2026/10/26 03:13:26 [error] 828#0: *63069 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 203.0.113.5

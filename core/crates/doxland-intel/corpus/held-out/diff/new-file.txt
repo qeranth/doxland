@@ -1,0 +1,12 @@
+diff --git a/CONTRIBUTING.md b/CONTRIBUTING.md
+new file mode 100644
+index 0000000..5c1d2e3
+--- /dev/null
++++ b/CONTRIBUTING.md
+@@ -0,0 +1,6 @@
++# Contributing
++
++1. Open an issue first for larger changes.
++2. Keep pull requests small.
++3. Run the tests before pushing.
++4. Be kind in reviews.

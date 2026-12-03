@@ -1,0 +1,5 @@
+Test run summary for the release branch:
+412 passed, 3 failed, 11 skipped in 4 min 32 s.
+The 3 failures are all in the export module (timezone again).
+Skipped ones are the GPU tests, as usual, since the CI box has no GPU.
+Flaky this week: test_upload_retry (failed 2 of 10 runs), test_cache_eviction (1 of 10).

@@ -1,0 +1,23 @@
+public enum Light {
+    RED(30) {
+        @Override Light next() { return GREEN; }
+    },
+    GREEN(25) {
+        @Override Light next() { return YELLOW; }
+    },
+    YELLOW(5) {
+        @Override Light next() { return RED; }
+    };
+
+    private final int seconds;
+
+    Light(int seconds) {
+        this.seconds = seconds;
+    }
+
+    public int seconds() {
+        return seconds;
+    }
+
+    abstract Light next();
+}

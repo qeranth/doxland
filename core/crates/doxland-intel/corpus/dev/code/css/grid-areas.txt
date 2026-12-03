@@ -1,0 +1,15 @@
+.page {
+  display: grid;
+  min-height: 100vh;
+  grid-template-columns: 220px 1fr;
+  grid-template-rows: auto 1fr auto;
+  grid-template-areas:
+    "header header"
+    "sidebar main"
+    "footer footer";
+}
+
+.page > header { grid-area: header; }
+.page > aside { grid-area: sidebar; }
+.page > main { grid-area: main; }
+.page > footer { grid-area: footer; }

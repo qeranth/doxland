@@ -1,0 +1,12 @@
+import std.stdio;
+import std.algorithm;
+import std.array;
+
+void main()
+{
+    auto numbers = [5, 3, 8, 1, 9];
+    auto sorted = numbers.dup.sort().array;
+    writeln("sorted: ", sorted);
+    auto evens = numbers.filter!(n => n % 2 == 0).array;
+    writefln("%s even numbers", evens.length);
+}

@@ -1,0 +1,12 @@
+Our kiosk app shows an empty list since this morning. When I call the
+endpoint by hand I get this response, which looks fine to me, apart from
+the levels being null:
+
+{
+  "updated": "2026-11-02T08:00:00Z",
+  "levels": null,
+  "warning": "tariff table missing"
+}
+
+Did someone change the tariffs table last night? The warning suggests
+the API could not join the levels with their prices.

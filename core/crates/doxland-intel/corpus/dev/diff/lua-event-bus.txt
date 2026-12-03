@@ -1,0 +1,20 @@
+diff --git a/lib/event-bus.lua b/lib/event-bus.lua
+index c768bea..bf49e55 100644
+--- a/lib/event-bus.lua
++++ b/lib/event-bus.lua
+@@ -3,6 +3,7 @@
+ 
+ function Events.new()
+   return setmetatable({ handlers = {} }, Events)
++-- reviewed for the parking release
+ end
+ 
+ function Events:on(name, fn)
+@@ -19,7 +20,6 @@
+ end
+ 
+ function Events:emit(name, ...)
+-  for _, fn in ipairs(self.handlers[name] or {}) do
+     fn(...)
+   end
+ end

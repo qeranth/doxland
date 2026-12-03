@@ -1,0 +1,6 @@
+set fruits [list apple pear plum]
+foreach f $fruits {
+    puts "fruit: $f"
+}
+lappend fruits fig
+puts [llength $fruits]

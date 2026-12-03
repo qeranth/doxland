@@ -1,0 +1,1 @@
+New release is out! v1.80 finally ships the lazy init helpers in std, plus faster incremental builds (we measured ~18% on our monorepo). Full changelog: https://example.org/blog/2026/10/release-1-80 #rustlang #release

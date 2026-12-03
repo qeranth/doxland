@@ -1,0 +1,13 @@
+## Release notes
+
+### 1.4.0
+
+* **new:** export to CSV
+* **fixed:** dates in the weekly view
+* _changed:_ the default theme is darker
+
+> Upgrading from 1.3 needs no migration.
+
+---
+
+Thanks to everyone who reported issues.

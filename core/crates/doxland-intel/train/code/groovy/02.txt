@@ -1,0 +1,15 @@
+class Book {
+    String title
+    String author
+    int pages
+
+    String toString() {
+        "${title} by ${author} (${pages} pages)"
+    }
+}
+
+def shelf = [
+    new Book(title: 'River', author: 'Ann', pages: 210),
+    new Book(title: 'Stone', author: 'Ben', pages: 120),
+]
+shelf.sort { it.pages }.each { println it }

@@ -1,0 +1,20 @@
+# Kurulum
+
+Bu belge, bahçe sitesinin yerel bilgisayarda nasıl çalıştırılacağını anlatır. Herhangi bir sorunda **önce** sık sorulan sorulara bakın.
+
+## Gereksinimler
+
+- Node 22 veya daha yeni bir sürüm
+- Git
+- Yaklaşık 500 MB boş disk alanı
+
+## Adımlar
+
+```bash
+git clone https://example.org/garden-site.git
+cd garden-site
+npm ci
+npm run dev
+```
+
+Tarayıcıda `http://localhost:5173` adresini açın. Değişiklikleriniz sayfa yenilenmeden görünür.

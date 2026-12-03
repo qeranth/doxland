@@ -1,0 +1,5 @@
+city	country	population
+Ankara	Türkiye	5900000
+Lisbon	Portugal	545000
+Nairobi	Kenya	4400000
+Hanoi	Vietnam	8000000

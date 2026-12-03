@@ -1,0 +1,15 @@
+#Software: Microsoft Internet Information Services 10.0
+#Version: 1.0
+#Fields: date time s-ip cs-method cs-uri-stem cs-uri-query s-port c-ip sc-status time-taken
+2026-11-02 07:30:53 192.0.2.5 GET /login.aspx - 443 192.0.2.66 404 24
+2026-11-02 07:31:06 192.0.2.5 GET /login.aspx - 443 198.51.100.150 302 223
+2026-11-02 07:31:15 192.0.2.5 GET /css/site.css - 443 192.0.2.9 302 814
+2026-11-02 07:31:28 192.0.2.5 GET /parking/status - 443 198.51.100.2 404 734
+2026-11-02 07:31:37 192.0.2.5 GET /default.aspx - 443 203.0.113.180 200 82
+2026-11-02 07:31:43 192.0.2.5 GET /parking/status - 443 192.0.2.88 404 649
+2026-11-02 07:32:03 192.0.2.5 GET /css/site.css - 443 192.0.2.66 404 181
+2026-11-02 07:32:12 192.0.2.5 GET /parking/status - 443 192.0.2.31 302 389
+2026-11-02 07:32:28 192.0.2.5 GET /parking/status - 443 198.51.100.45 404 615
+2026-11-02 07:32:32 192.0.2.5 GET /login.aspx - 443 192.0.2.9 200 100
+2026-11-02 07:32:41 192.0.2.5 GET /api/levels - 443 203.0.113.180 302 783
+2026-11-02 07:32:46 192.0.2.5 GET /parking/status - 443 203.0.113.12 404 394

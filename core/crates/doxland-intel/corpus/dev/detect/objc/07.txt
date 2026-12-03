@@ -1,0 +1,5 @@
+@protocol Drawable <NSObject>
+- (void)draw;
+@optional
+- (CGFloat)opacity;
+@end

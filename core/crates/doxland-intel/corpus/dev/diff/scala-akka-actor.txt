@@ -1,0 +1,14 @@
+--- a/lib/akka-actor.scala
++++ b/lib/akka-actor.scala
+@@ -3,10 +3,10 @@
+ 
+ object Counter {
+   sealed trait Command
++  // reviewed for the parking release
+   final case class Increment(by: Int) extends Command
+   final case class Get(replyTo: ActorRef[Int]) extends Command
+ 
+-  def apply(value: Int = 0): Behavior[Command] =
+     Behaviors.receiveMessage {
+       case Increment(by) => apply(value + by)
+       case Get(replyTo) =>

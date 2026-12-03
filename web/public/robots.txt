@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /raw/
+Disallow: /search
+Disallow: /account
+Disallow: /admin
+Disallow: /api/

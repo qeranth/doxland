@@ -1,0 +1,95 @@
+{
+  "paths": {
+    "/api/v1/events": {
+      "get": {
+        "description": "Server-sent events (text/event-stream) for the topics of an event token (Authorization: Bearer dxe_\u2026, from POST /api/v1/events/tokens). Frames: ready {topics, resumed, server_time} first; then events with an opaque id: inbox.count, notification {id, kind}, session {reason}, dm.message {device}, group.message {gid, device}, group.state {gid}, paste.comment {paste_id, comment_id}, paste.reaction {paste_id, target, comment_id, counts}, paste.revision {paste_id, revision}, photo.state {paste_id, position, state}, live.item {seq}, staff.queue {open_reports, open_flags, open_appeals}; control frames reset {topics}, topic_closed {topic, reason}, bye {retry_ms}; a comment line every 25 s. Events are hints with ids, counts and states only; refetch through the ordinary operations. Reconnect with Last-Event-ID after bye; an unknown or too old id answers reset. At most 2 streams per token, 8 per account, 4 per anonymous address; a stream lives 10 minutes.",
+        "operationId": "streamEvents",
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Last-Event-ID",
+            "required": false,
+            "schema": {
+              "maxLength": 64,
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "text/event-stream": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "The event stream.",
+            "headers": {
+              "Cache-Control": {
+                "schema": {
+                  "const": "no-store, no-transform",
+                  "type": "string"
+                }
+              },
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "429": {
+            "$ref": "#/components/responses/RateLimited"
+          },
+          "500": {
+            "$ref": "#/components/responses/Internal"
+          },
+          "503": {
+            "$ref": "#/components/responses/Unavailable"
+          },
+          "504": {
+            "$ref": "#/components/responses/GatewayTimeout"
+          }
+        },
+        "security": [
+          {
+            "eventToken": []
+          }
+        ],
+        "summary": "Stream events",
+        "tags": [
+          "events"
+        ],
+        "x-doxland-auth": [
+          "anon",
+          "session"
+        ],
+        "x-doxland-cache": "none",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": false,
+        "x-doxland-owner": "core",
+        "x-doxland-rate-class": "events_stream",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.1.0",
+        "x-doxland-step-up": "none"
+      }
+    }
+  },
+  "tags": [
+    {
+      "description": "Tokens for the server-sent event stream.",
+      "name": "events"
+    }
+  ]
+}

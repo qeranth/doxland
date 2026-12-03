@@ -1,0 +1,9 @@
+@echo off
+title cleanup
+cd /d %~dp0
+del /q /f temp\*.tmp 2>nul
+for /d %%d in (logs\*) do (
+    rd /s /q "%%d"
+)
+echo cleaned %cd%
+timeout /t 3 > nul

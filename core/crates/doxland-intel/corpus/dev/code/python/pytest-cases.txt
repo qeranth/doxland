@@ -1,0 +1,20 @@
+from datetime import datetime, timedelta
+
+import pytest
+
+from parking import Ticket, fee
+
+
+@pytest.mark.parametrize(
+    "minutes, expected",
+    [(10, 0.0), (15, 0.0), (16, 2.5), (60, 2.5), (61, 5.0)],
+)
+def test_fee_for_cars(minutes, expected):
+    start = datetime(2026, 1, 1, 9, 0)
+    ticket = Ticket("X", "car", start)
+    assert fee(ticket, start + timedelta(minutes=minutes)) == expected
+
+
+def test_unknown_vehicle():
+    with pytest.raises(KeyError):
+        fee(Ticket("X", "bus", datetime(2026, 1, 1)), datetime(2026, 1, 1, 2))

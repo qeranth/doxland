@@ -1,0 +1,8 @@
+item,qty
+"salgadinhos, coxinhas e pão de queijo",3
+"brigadeiro, beijinho e um bolo grande",5
+"velas de número",2
+"refrigerante, suco e muito gelo",4
+"guardanapos, copos e pratinhos",1
+"balões coloridos",3
+"uma caixa de som emprestada",5

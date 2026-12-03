@@ -1,0 +1,13 @@
+@interface ViewController : UIViewController <UITableViewDataSource>
+@property (nonatomic, strong) NSArray<NSString *> *items;
+@end
+
+@implementation ViewController
+- (NSInteger)tableView:(UITableView *)tableView numberOfRowsInSection:(NSInteger)section {
+    return self.items.count;
+}
+- (void)viewDidLoad {
+    [super viewDidLoad];
+    self.items = @[@"one", @"two"];
+}
+@end

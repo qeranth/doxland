@@ -1,0 +1,29 @@
+#include <iostream>
+#include <vector>
+#include <algorithm>
+
+class Inventory {
+public:
+    void add(const std::string& name, int count) {
+        items_.push_back({name, count});
+    }
+
+    int total() const {
+        int sum = 0;
+        for (const auto& item : items_) {
+            sum += item.second;
+        }
+        return sum;
+    }
+
+private:
+    std::vector<std::pair<std::string, int>> items_;
+};
+
+int main() {
+    Inventory inv;
+    inv.add("bolts", 40);
+    inv.add("nuts", 25);
+    std::cout << inv.total() << std::endl;
+    return 0;
+}

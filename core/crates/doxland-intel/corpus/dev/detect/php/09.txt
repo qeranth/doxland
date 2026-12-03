@@ -1,0 +1,6 @@
+$numbers = [1, 2, 3, 4];
+$doubled = array_map(fn($n) => $n * 2, $numbers);
+$even = array_filter($numbers, function ($n) {
+    return $n % 2 === 0;
+});
+print_r($doubled);

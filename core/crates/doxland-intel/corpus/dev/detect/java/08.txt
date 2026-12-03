@@ -1,0 +1,7 @@
+public enum Status {
+    ACTIVE, HIDDEN, REMOVED;
+
+    public boolean visible() {
+        return this == ACTIVE;
+    }
+}

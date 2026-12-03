@@ -1,0 +1,16 @@
+public String cityOf(Order order) {
+    return Optional.ofNullable(order)
+            .map(Order::customer)
+            .map(Customer::address)
+            .map(Address::city)
+            .filter(city -> !city.isBlank())
+            .orElse("unknown");
+}
+
+public List<String> overdueIds(List<Invoice> invoices, LocalDate today) {
+    return invoices.stream()
+            .filter(i -> !i.paid() && i.due().isBefore(today))
+            .sorted(Comparator.comparing(Invoice::due))
+            .map(Invoice::id)
+            .toList();
+}

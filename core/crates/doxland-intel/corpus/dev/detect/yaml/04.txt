@@ -1,0 +1,11 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: doxland
+spec:
+  replicas: 2
+  template:
+    spec:
+      containers:
+        - name: core
+          image: doxland/core:1.0

@@ -1,0 +1,8 @@
+raw <- read.csv("export.csv", na.strings = c("", "NA", "-"))
+names(raw) <- tolower(gsub("[^A-Za-z0-9]+", "_", names(raw)))
+
+clean <- subset(raw, !is.na(amount) & amount > 0)
+clean$date <- as.Date(clean$date, format = "%d.%m.%Y")
+clean$month <- format(clean$date, "%Y-%m")
+
+aggregate(amount ~ month, data = clean, FUN = sum)

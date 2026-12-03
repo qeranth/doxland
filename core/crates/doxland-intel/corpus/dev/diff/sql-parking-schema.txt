@@ -1,0 +1,19 @@
+diff --git a/lib/parking-schema.sql b/lib/parking-schema.sql
+index ada85c5..9ab1dca 100644
+--- a/lib/parking-schema.sql
++++ b/lib/parking-schema.sql
+@@ -5,12 +5,12 @@
+ );
+ 
+ CREATE TABLE stays (
++    -- reviewed for the parking release
+     id          BIGSERIAL PRIMARY KEY,
+     level_id    SMALLINT NOT NULL REFERENCES levels (id),
+     plate       TEXT NOT NULL,
+     entered_at  TIMESTAMPTZ NOT NULL DEFAULT now(),
+-    left_at     TIMESTAMPTZ,
+-    fee_cents   INTEGER CHECK (fee_cents >= 0),
++      left_at     TIMESTAMPTZ,
+     CHECK (left_at IS NULL OR left_at > entered_at)
+ );
+ 

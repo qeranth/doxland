@@ -1,0 +1,8 @@
+artikel;preis;menge
+Gießkanne;10,87;9
+Spaten;9,69;27
+Handschuhe;16,36;31
+Saatgut Mix;19,84;28
+Rankhilfe;11,89;28
+Kompostsack;26,70;32
+Schere;14,58;3

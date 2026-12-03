@@ -1,0 +1,5 @@
+<div class="toolbar">
+  <button id="save">Save</button>
+  <button id="undo">Undo</button>
+  <span id="status">&nbsp;</span>
+</div>

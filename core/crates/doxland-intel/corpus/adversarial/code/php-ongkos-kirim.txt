@@ -1,0 +1,26 @@
+<?php
+
+declare(strict_types=1);
+
+// Menghitung ongkos kirim berdasarkan berat dan zona tujuan.
+final class OngkosKirim
+{
+    private const TARIF_PER_KG = [
+        'dalam_kota' => 9000,
+        'luar_kota' => 15000,
+        'luar_pulau' => 28000,
+    ];
+
+    public function hitung(float $beratKg, string $zona): int
+    {
+        if (!isset(self::TARIF_PER_KG[$zona])) {
+            throw new InvalidArgumentException("Zona tidak dikenal: {$zona}");
+        }
+        // berat dibulatkan ke atas, minimal 1 kg
+        $berat = max(1, (int) ceil($beratKg));
+        return $berat * self::TARIF_PER_KG[$zona];
+    }
+}
+
+$kurir = new OngkosKirim();
+echo $kurir->hitung(2.3, 'luar_kota') . PHP_EOL;

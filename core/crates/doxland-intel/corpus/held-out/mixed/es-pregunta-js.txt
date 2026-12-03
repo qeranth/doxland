@@ -1,0 +1,14 @@
+Hola, estoy intentando cargar la lista de parcelas libres desde la
+API, pero la variable siempre sale vacía aunque en la pestaña de red
+veo que la respuesta llega bien.
+
+```js
+let parcelas = [];
+fetch('/api/v1/plots?free=1')
+  .then((res) => res.json())
+  .then((data) => { parcelas = data.plots; });
+console.log(parcelas.length);
+```
+
+Siempre imprime cero. ¿Tiene que ver con que la petición es
+asíncrona? ¿Cuál sería la forma correcta de esperar a que termine?

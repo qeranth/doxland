@@ -1,0 +1,39 @@
+#include <stdlib.h>
+#include <string.h>
+
+#define BUCKETS 64
+
+struct entry {
+    char *key;
+    int value;
+    struct entry *next;
+};
+
+static struct entry *table[BUCKETS];
+
+static unsigned hash(const char *s) {
+    unsigned h = 5381;
+    while (*s) {
+        h = h * 33 + (unsigned char)*s++;
+    }
+    return h % BUCKETS;
+}
+
+int put(const char *key, int value) {
+    unsigned b = hash(key);
+    for (struct entry *e = table[b]; e; e = e->next) {
+        if (strcmp(e->key, key) == 0) {
+            e->value = value;
+            return 0;
+        }
+    }
+    struct entry *e = malloc(sizeof *e);
+    if (!e || !(e->key = strdup(key))) {
+        free(e);
+        return -1;
+    }
+    e->value = value;
+    e->next = table[b];
+    table[b] = e;
+    return 0;
+}

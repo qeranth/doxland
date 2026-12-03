@@ -1,0 +1,6 @@
+val pairs = for {
+  x <- 1 to 3
+  y <- 1 to 3
+  if x != y
+} yield (x, y)
+pairs.foreach(println)

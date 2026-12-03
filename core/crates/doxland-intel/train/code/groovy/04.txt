@@ -1,0 +1,14 @@
+def config = new ConfigSlurper().parse('''
+    server {
+        port = 8080
+        host = 'localhost'
+    }
+''')
+println config.server.port
+
+def file = new File('report.txt')
+file.withWriter { w ->
+    ['alpha', 'beta'].eachWithIndex { item, i ->
+        w << "${i}: ${item}\n"
+    }
+}

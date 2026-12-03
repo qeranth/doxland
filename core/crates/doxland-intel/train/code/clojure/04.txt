@@ -1,0 +1,15 @@
+(defmacro unless [test & body]
+  `(if ~test nil (do ~@body)))
+
+(defprotocol Shape
+  (area [this]))
+
+(defrecord Circle [r]
+  Shape
+  (area [_] (* Math/PI r r)))
+
+(defrecord Rect [w h]
+  Shape
+  (area [_] (* w h)))
+
+(map area [(->Circle 1) (->Rect 2 3)])

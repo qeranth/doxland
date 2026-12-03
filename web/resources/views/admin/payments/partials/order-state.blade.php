@@ -1,0 +1,1 @@
+<span @class(['tag-danger' => in_array($state, ['underpaid', 'review', 'reversed'], true), 'meta' => in_array($state, ['expired', 'cancelled'], true)])>{{ __('admin.payments.order_states.'.$state) }}</span>

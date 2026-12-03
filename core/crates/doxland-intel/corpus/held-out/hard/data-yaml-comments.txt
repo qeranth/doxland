@@ -1,0 +1,10 @@
+# default values for the booking chart
+replicaCount: 2
+image:
+  repository: registry.example.org/booking-api
+  tag: "2.3.1"
+service:
+  type: ClusterIP
+  port: 8000
+# resources are set per environment
+resources: {}

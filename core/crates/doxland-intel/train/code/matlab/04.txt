@@ -1,0 +1,8 @@
+data = readtable('growth.csv');
+mask = data.days > 30 & data.height > 0.5;
+selected = data(mask, :);
+avg = mean(selected.height);
+fprintf('average height: %.2f\n', avg);
+if isempty(selected)
+    warning('no rows matched');
+end

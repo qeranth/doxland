@@ -1,0 +1,8 @@
+item,qty
+"two big bags of crisps and something healthy so we feel better",5
+"lemons, limes and a lot of ice",2
+"bread rolls, hummus, the good olives",4
+"paper plates (the strong ones, last time they folded)",1
+"candles for the cake, number 3 and number 0",3
+"fairy lights for the garden if they are cheap",5
+"bin bags",2

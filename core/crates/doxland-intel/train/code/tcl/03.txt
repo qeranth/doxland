@@ -1,0 +1,8 @@
+package require Tk
+
+button .greet -text "Say hello" -command {
+    tk_messageBox -message "hello"
+}
+entry .name -textvariable name
+pack .name .greet -side top -fill x
+bind .name <Return> { .greet invoke }

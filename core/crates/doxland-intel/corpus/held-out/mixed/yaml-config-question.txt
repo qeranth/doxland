@@ -1,0 +1,15 @@
+My compose setup starts the API before the database is ready and the first
+requests fail. I added depends_on but it did not help. The relevant part:
+
+```yaml
+services:
+  db:
+    image: postgres:17
+  api:
+    build: .
+    depends_on:
+      - db
+```
+
+Is there a way to make it wait for the database to accept connections, not
+only for the container to start?

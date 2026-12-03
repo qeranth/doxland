@@ -1,0 +1,14 @@
+paste rules (short version)
+===========================
+
+1. no personal data of other people: no addresses, phone numbers, ID numbers,
+   private photos or "dox" of any kind.
+2. no credentials of others: leaked passwords, tokens, keys, combo lists.
+3. no malware, phishing kits or links to them.
+4. no spam or link farms.
+5. nothing illegal where you are or where we are.
+
+pastes that break these rules are hidden or removed by moderators. repeat
+offenders are banned. takedown and abuse requests: see /contact.
+
+the full terms are at /tos.

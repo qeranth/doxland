@@ -1,0 +1,3 @@
+# vim: ft=yaml
+name: doxland
+port: 8080

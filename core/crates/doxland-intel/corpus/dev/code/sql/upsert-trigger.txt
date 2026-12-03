@@ -1,0 +1,16 @@
+CREATE OR REPLACE FUNCTION touch_updated_at() RETURNS trigger AS $$
+BEGIN
+    NEW.updated_at := now();
+    RETURN NEW;
+END;
+$$ LANGUAGE plpgsql;
+
+CREATE TRIGGER products_touch
+    BEFORE UPDATE ON products
+    FOR EACH ROW EXECUTE FUNCTION touch_updated_at();
+
+INSERT INTO products (sku, name, price_cents)
+VALUES ('AB-123', 'Desk lamp', 2490)
+ON CONFLICT (sku) DO UPDATE
+SET name = EXCLUDED.name,
+    price_cents = EXCLUDED.price_cents;

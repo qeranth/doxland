@@ -1,0 +1,10 @@
+Horaires d'ouverture de la piscine municipale
+
+jour      matin   midi     soir
+--------  ------  -------  -------
+lundi     fermé   12h-14h  17h-20h
+mardi     7h-9h   12h-14h  17h-21h
+mercredi  7h-9h   10h-18h  18h-20h
+samedi    9h-12h  12h-18h  fermé
+
+Le bonnet de bain est obligatoire. Pendant les vacances scolaires, les horaires changent.

@@ -1,0 +1,1371 @@
+account
+mga aksyon
+mga seksyon ng account
+profile
+mga paste ko
+mga api key
+mga session
+two-factor
+password
+burahin ang account
+mga koleksyon
+mga bookmark
+mga apela
+mga passkey
+mag-log in
+username
+walang account?
+magparehistro
+maling credential
+sobrang daming pagsubok. subukan ulit pagkalipas ng min.
+naka-ban ang account na ito.
+masyadong natagalan ang pag-log in. magsimula ulit.
+sobrang daming maling code. magsimula ulit.
+hindi valid na code
+two-factor na code
+ilagay ang na code mula sa authenticator app mo, o isa sa mga recovery code mo.
+bukas ang hakbang na ito nang 5 minuto matapos tanggapin ang password mo.
+mukhang xxxx-xxxx-xxxx ang mga recovery code at minsan lang gumagana.
+i-verify
+magsimula ulit
+ilagay ang isa sa mga recovery code mo, o gumamit ng passkey sa ibaba.
+o, nang walang password:
+mag-sign in gamit ang passkey
+ang mga passkey lang na pinayagan mong mag-sign in nang walang password ang gagana rito. hihingin ng device mo ang sarili nitong lock (fingerprint, mukha o pin).
+hanggang 24 na character: a-z, 0-9 at hindi na ito mababago.
+hanggang 128 character. tinatanggihan ang mga karaniwang password.
+ulitin
+hindi kailangan at hindi iniimbak ang email address. walang pag-reset ng password, kaya ingatan mo ito.
+gumawa ng account
+nakarehistro na?
+hindi tinanggap ang proof of work. ipadala ulit ang form.
+sobrang daming pagpaparehistro mula sa network mo. subukan ulit pagkalipas ng min.
+nagawa ang account. naka-log in ka na.
+ang username ay 3 hanggang 24 na character ng a-z, 0-9 at
+nakareserba ang username na iyan.
+may gumagamit na ng username na iyan.
+dapat hindi bababa sa 10 character ang password.
+dapat hindi lalampas sa 128 character ang password.
+may mga hindi pinapayagang character ang password.
+hindi dapat ang username mo ang password.
+masyadong karaniwan ang password na iyan.
+hindi magkatugma ang mga password.
+dapat iba ang bagong password sa kasalukuyan.
+pumili ng wika mula sa listahan.
+natapos ang session mo. mag-log in ulit.
+kailangan ng two-factor authentication ang mga staff account bago gamitin ang admin panel.
+mag-log in ulit gamit ang authenticator code mo para magamit ang admin panel.
+ginawa
+huling pag-log in
+hindi kailanman
+ang wika ng bawat pahina habang naka-log in ka, sa anumang device.
+pampublikong pahina
+pamahalaan
+na-save ang mga kagustuhan.
+moderator
+kumpirmahin ang password mo
+kailangan ulit ng aksyong ito ang password mo. mananatili itong kumpirmado nang 15 minuto.
+kumpirmahin
+kanselahin
+maling password.
+o kumpirmahin gamit ang passkey:
+kumpirmahin gamit ang passkey
+palitan ang password
+mala-log out ang lahat ng ibang session pagkatapos ng pagpapalit.
+bagong password
+napalitan ang password. na-log out ang ibang session.
+sobrang daming pagpapalit ng password. subukan ulit pagkalipas ng min.
+two-factor authentication
+naka-off
+sinimulan ang setup, hindi pa kumpirmado
+naka-on
+status
+humihingi ang two-factor authentication ng code mula sa authenticator app (totp, rfc 6238) pagkatapos ng password mo.
+kailangan ng two-factor authentication ang role mo.
+kumpirmahin ang password mo kung inilagay ito mahigit 15 minuto na ang nakalipas.
+i-scan ang qr code gamit ang authenticator app, o i-type nang mano-mano ang key.
+ilagay ang na code na ipinapakita ng app para i-on ang two-factor.
+i-set up ang two-factor
+i-scan ang code na ito gamit ang authenticator app mo.
+qr code para sa authenticator app mo
+o i-type nang mano-mano ang key na ito:
+batay sa oras, 6 na digit, 30 segundo.
+kumpirmahin ang password mo para makita ulit ang setup key.
+kumpirmahin ang password
+ang 6 na digit na ipinapakita ngayon ng app mo.
+kanselahin ang setup
+buburahin ang hindi kumpirmadong key.
+kanselahin ang setup at burahin ang hindi kumpirmadong key?
+naka-on ang two-factor authentication. na-log out ang ibang session.
+naka-off ang two-factor authentication.
+i-off ang two-factor
+kung walang ikalawang factor, password mo lang ang poprotekta sa account.
+maglagay ng kasalukuyang code o recovery code para i-off ang two-factor.
+i-off ang two-factor authentication?
+hindi maaaring i-off ng mga staff account ang two-factor authentication.
+naka-on na ang two-factor authentication.
+hindi naka-on ang two-factor authentication.
+hindi valid na code.
+sobrang daming code na sinubukan. subukan ulit pagkalipas ng min.
+mga recovery code
+ang mga bago mong recovery code
+hindi pa nagagamit na recovery code ang natitira.
+code, minsan lang gumagana ang bawat isa.
+bawat code ay minsang magla-log in sa iyo kapag hindi mo magamit ang app.
+i-save ngayon ang mga code na ito. ngayon lang sila ipapakita.
+mga bagong recovery code
+palitan ang lahat ng recovery code? hindi na gagana ang mga luma.
+maglagay ng kasalukuyang code o recovery code para gumawa ng mga bagong recovery code.
+nagawa ang mga bagong recovery code. hindi na gumagana ang mga luma.
+kopyahin
+gumagana rin bilang second factor ang mga passkey, kasabay o kapalit ng authenticator app.
+ang authenticator app ang tanging second factor ng staff account na ito, kaya hindi ito maaaring patayin. magdagdag muna ng passkey.
+mga device na naka-log in sa account mo. natatapos ang session pagkalipas ng 12 oras o 2 oras na hindi ginagamit.
+nagsimula
+huling nakita
+browser
+hindi kilala
+ang session na ito
+i-log out
+i-log out ang session ng
+i-log out ang lahat ng ibang session
+i-log out ang bawat ibang session?
+mag-log out sa lahat
+i-log out ang bawat session, kasama ang isang ito?
+mag-log out
+gamitin ito kapag nawala ang isang device o baka may ibang nakakaalam ng password mo.
+na-log out ang session.
+na-log out na ibang session:
+na-log out ang lahat ng session.
+wala ang session na iyan o natapos na ito.
+walang session.
+pinapayagan ng mga key ang api at ang cli na kumilos bilang ikaw. hindi sila kailanman nagkakaroon ng kapangyarihan ng moderator. hanggang 10 key lang ang maaaring aktibo.
+pangalan
+isang label para sa iyo, halimbawa ang makinang gumagamit nito.
+bagong key
+huling ginamit
+gumawa ng key
+kopyahin ngayon ang key. ngayon lang ito ipapakita.
+bawiin
+bawiin ang key na ":name"? titigil sa paggana ang mga program na gumagamit nito.
+nabawi ang key.
+walang aktibong key.
+ang pangalan ay 1 hanggang 64 na character sa iisang linya.
+may 10 aktibong key ka na. bawiin muna ang isa.
+sobrang daming key ang nagawa. subukan ulit pagkalipas ng min.
+wala ang key na iyan o nabawi na ito.
+ipadala ito sa header na ito:
+naka-on ang two-factor: maglagay ng kasalukuyang code o recovery code para gumawa ng key.
+lahat ng paste na ginawa mo, kasama ang mga hindi nakalista, pribado at nakatago.
+wala ka pang paste.
+bagong paste
+burahin nang tuluyan
+kapag binura mo ang account mo, mabubura ang bawat paste na ginawa mo, ang mga komento, koleksyon at bookmark mo, babawiin ang mga api key mo at ila-log out ka. hindi na kailanman magagamit ulit ang username mo. hindi na ito maibabalik.
+i-type ang username mo
+i-type nang eksakto ang para kumpirmahin.
+naiintindihan kong hindi na ito maibabalik
+burahin ang account ko
+burahin ang account mo at lahat ng paste mo?
+i-type ang username mo at lagyan ng tsek ang kahon para kumpirmahin.
+mga paste na nabura na: ipadala ulit pagkalipas ng min para magpatuloy.
+may mga paste na hindi nabura. makipag-ugnayan sa site bago burahin ang account.
+nabura ang account at mga paste mo.
+hindi maaaring burahin ang mga staff account. hilingin muna sa isang admin na palitan ang role mo.
+may kasaysayan ng moderation ang account na ito at hindi ito maaaring burahin. makipag-ugnayan sa site.
+mabubura rin ang mga komentong isinulat mo sa ibang paste.
+kasamang mawawala ng account ang mga koleksyon, bookmark, passkey at bukas na apela mo.
+nananatili bilang ebidensya ang mga paste na tinanggal ng mga moderator hanggang ma-purge ang mga ito.
+kapag maraming paste, nangyayari ang pagbura nang paisa-isang batch; kung huminto ito nang maaga, isumite ulit ang form para ituloy.
+o gumamit ng passkey:
+gumamit ng passkey
+gumagana bilang second factor ang alinmang passkey ng account na ito.
+gumamit na lang ng passkey
+pagpangkatin ang mga paste ayon sa paksa at ibahagi ang grupo gamit ang link nito. hanggang 100 koleksyon na may paste.
+bagong koleksyon
+wala ka pang koleksyon.
+hindi dapat mangalap ang mga koleksyon ng mga paste o impormasyon tungkol sa isang tao. kahit sino ay maaaring mag-report ng koleksyon.
+pamagat
+paglalarawan
+visibility
+opsyonal, hanggang 1000 character.
+gumawa ng koleksyon
+pamahalaan ang
+lahat ng koleksyon
+mga paste
+magdagdag ng paste
+id ng paste o ang buong address nito. maaaring idagdag ang sarili mong mga paste at ang mga pampublikong paste ng iba.
+opsyonal, isang linya, hanggang 200 character.
+idagdag
+mga setting
+burahin ang koleksyon
+mabubura ang koleksyon at ang listahan nito; hindi gagalawin ang mga paste.
+gusto kong burahin ang koleksyong ito
+burahin ang koleksyong “:title”?
+hihingin ulit ang password mo kapag binura kung naipasok ito mahigit 15 minuto na ang nakalipas.
+nagawa ang koleksyon.
+naisave ang koleksyon.
+nabura ang koleksyon.
+naidagdag ang paste.
+nailipat ang paste.
+inalis ang paste sa koleksyon.
+lagyan ng tsek ang kahon para kumpirmahin.
+ang sarili mong mga koleksyon lang ang mababago mo.
+walang ganoong koleksyon.
+walang mababasang paste na may ganoong id.
+maglagay ng na id ng paste o address ng paste.
+ang limit ay koleksyon na may tig-:items paste.
+hanggang character sa isang linya ang mga pamagat.
+hanggang character ng plain text ang mga paglalarawan.
+hanggang character sa isang linya ang mga tala.
+buong numero mula 1 hanggang ang mga posisyon.
+pumili ng visibility mula sa listahan.
+mga paste na na-bookmark mo. ikaw lang ang nakakakita ng listahang ito. hanggang 1000.
+may-akda
+syntax
+naisave
+hindi mo na ma-access
+alisin
+wala pang bookmark. gamitin ang sa isang paste.
+ang mga apela mo laban sa mga desisyon ng moderasyon at ang kinalabasan.
+desisyon
+isinampa
+kinalabasan
+nakatago
+tinanggal
+naghihintay
+tinanggap
+tinanggihan
+isinara
+naghihintay ng moderator
+walang apela.
+may sa listahan ng mga paste mo ang nakatago o tinanggal mong paste. maaaring iapela nang isang beses ang bawat desisyon.
+ang passkey ay isang pares ng key na iniingatan ng device o password manager mo. ang pampublikong kalahati lang ang iniimbak ng doxland. gumagana ang mga passkey bilang second factor, para kumpirmahin ang password mo, at, kung papayagan mo, para mag-sign in nang walang password.
+hindi available ang mga passkey sa instance na ito: payak na ip address ang address nito, na hindi tinatanggap ng mga passkey.
+kailangan ng javascript para magdagdag ng passkey.
+wala pang passkey.
+mayroon kang passkey, ang pinakamarami. magbura muna ng isa.
+idinagdag
+sign-in
+naka-sync
+nakatali sa device
+walang password
+second factor lang
+payagan ang pag-sign in nang walang password
+hindi makakapag-sign in nang walang password ang passkey na ito.
+suspendido
+suspendido dahil umatras ang counter nito, na nangyayari kapag kinopya ang key. maaari na lang itong burahin.
+palitan ang pangalan
+bagong pangalan para sa
+burahin
+burahin ang passkey na “:name”?
+code para burahin ang
+kailangan sa pagbura ng kasalukuyang authenticator o recovery code, o ibang passkey. laging may kahit isang second factor ang mga staff account.
+magdagdag ng passkey
+idagdag ang passkey
+pangalan para sa iyo, halimbawa ang device o password manager.
+payagan ang pag-sign in gamit ang passkey na ito nang walang password
+kailangan ng passkey na kayang hanapin ng device mo nang mag-isa.
+naka-on ang two-factor: maglagay ng kasalukuyang code o recovery code, o kumpirmahin gamit ang isang kasalukuyang passkey.
+naka-on na ang two-factor authentication. i-save ang mga recovery code na ito; ngayon lang sila ipapakita.
+hanggang 10 passkey. hihingin ulit ang password mo kapag nagdagdag o nagbura ng passkey kung naipasok ito mahigit 15 minuto na ang nakalipas.
+hindi ma-verify ang passkey. subukan ulit.
+hindi maaaring burahin ang huling second factor ng staff account.
+kumpirmahing buburahin ang passkey.
+nabura ang passkey.
+hanggang character sa isang linya ang mga pangalan.
+naidagdag ang passkey.
+napalitan ang pangalan ng passkey.
+laging may kahit isang second factor ang mga staff account. magdagdag muna ng iba.
+sobrang daming passkey ang naidagdag. subukan ulit pagkalipas ng isang oras.
+mga seksyon ng admin
+dashboard
+mga report
+mga flag
+mga user
+blocklist
+mga ban
+mga job
+i-filter
+dahilan
+isang linya, hanggang 500 character. itinatago ito sa audit log.
+opsyonal, isang linya, hanggang 500 character. itinatago ito kasama ng desisyon.
+kinukumpirma ko ang aksyong ito
+anonimo
+wala na ang paste.
+humihingi ulit ng password mo ang mga admin na aksyong may * kapag inilagay ito mahigit 15 minuto na ang nakalipas.
+naka-scale ang bawat bar sa pinakamalaking halaga ng grupo nito.
+nilalaman
+mga pila
+moderation
+mga account
+mga serbisyo
+aktibong paste
+pampublikong paste, huling 24 h
+nakatagong paste
+tinanggal na paste
+bukas na report
+bukas na flag ng scanner
+aktibong ban
+naka-block na hash
+naka-ban
+nagparehistro, huling 24 h
+scanner
+gumagana
+sinusuri ang mga bagong paste para sa leak, link, spam at personal na data.
+hindi sinusuri ang mga bagong paste hanggang bumalik ang scanner; walang nawawala.
+mga bukas na apela
+mga nakatagong koleksyon
+report
+bumalik sa mga bukas na report
+bumalik sa mga naresolbang report
+bumalik sa mga ibinasurang report
+nalutas
+ibinasura
+malware
+phishing
+personal na data
+copyright
+panliligalig
+ilegal na nilalaman
+iba pa
+mataas na priyoridad
+katamtamang priyoridad
+mababang priyoridad
+priyoridad ayon sa dahilan: ilegal na nilalaman, personal na data, malware at phishing; panliligalig at copyright; spam at iba pa.
+komento
+tungkol sa
+detalye
+nag-report
+koleksyon
+ang paste
+isang komento
+anonimo (ip hash)
+lutasin kapag may ginawang aksyon, ibasura kapag walang kailangan. i-moderate muna ang paste kung kailangan itong magbago.
+lutasin
+ibasura
+nalutas ang report.
+ibinasura ang report.
+walang report.
+ang koleksyon
+may nakalakip na key
+naglakip ang nag-report ng key na eksaktong nagbubukas sa ini-report na rebisyon o komento. buburahin ito kapag isinara ang report.
+naka-encrypt na nilalaman
+end-to-end na naka-encrypt ang ini-report na nilalaman. dine-decrypt lang ito sa browser mo gamit ang nakalakip na key kapag hiniling mo; nakatala sa audit log ang pagtingin.
+i-decrypt para sa pagsusuri
+kailangan ng javascript sa pag-decrypt.
+mga flag ng scanner
+bumalik sa mga bukas na flag
+bumalik sa mga nakumpirmang flag
+bumalik sa mga ibinasurang flag
+kumpirmado
+leak ng lihim
+mapanganib na link
+naka-block na nilalaman
+mababa
+katamtaman
+mataas
+kritikal
+mula mababa hanggang kritikal ang gauge.
+detector
+nakita
+hash ng nilalaman
+mga rebisyon
+ebidensya (tinakpan ng scanner)
+walang naitalang ebidensya.
+kumpirmahin kapag tama ang hinala, ibasura kapag hindi. hindi kailanman binabago ng flag ang paste nang kusa.
+nakumpirma ang flag.
+ibinasura ang flag.
+walang flag.
+mga hinala para sa pagsusuri ng tao ang mga flag. hindi kailanman binabago ng scanner ang paste.
+nasa mga rebisyong ito ang na-flag na nilalaman; alisin ang mga mas naunang rebisyon sa pahina ng paste para mabura ito sa kasaysayan.
+aktibo
+binura
+nag-expire
+sinunog pagkabasa
+binura ng may-akda
+binura gamit ang token pambura
+tuluyang binura ng admin
+naabot ang limit ng view
+metadata
+mga komento
+mag-e-expire
+nagbago ang status
+naka-pin
+mga katangian
+ip hash ng gumawa
+rebisyon
+na-edit
+fork mula sa
+limit ng view
+end-to-end na naka-encrypt
+sunugin pagkabasa
+sarado ang komento
+minsanan
+walang koment.
+nakatabi (posibleng i-ban ang gumawa)
+hindi na nakatabi
+may-akdang
+preview
+na-escape na payak na teksto, unang 200 linya. hindi nasusunog ang minsanang paste kapag tiningnan dito at naitatala ito sa audit.
+pinutol ang preview.
+end-to-end na naka-encrypt: hindi maipakita ng server ang nilalaman.
+walang nilalaman: binura na ang paste.
+mga report sa paste na ito
+mga flag ng scanner sa paste na ito
+walang komento.
+i-moderate
+ang itago ay nagpapanatili sa paste para sa may-akda nito; ang tanggalin ay nag-aalis dito para sa lahat at tuluyang binubura pagkalipas ng 30 araw; ang ibalik ay nagpapawalang-bisa sa alinman.
+binura na ang paste; wala nang mamo-moderate.
+tanggalin
+ibalik
+i-unpin
+mga admin na aksyon
+sinisira agad ng purge ang nilalaman. idinadagdag ng pag-block ang eksakto at normalized na hash nito sa blocklist. bina-ban ng pag-ban sa gumawa ang ip hash na lumikha nito.
+purge *
+i-block ang hash *
+i-ban ang gumawa *
+ban nang
+para lang sa i-ban ang gumawa.
+linggo
+walang expiry
+itago ang paste sa lahat maliban sa may-akda nito?
+tanggalin ang paste para sa lahat? tuluyan itong buburahin pagkalipas ng 30 araw.
+ibalik ang paste
+i-purge ngayon ang paste hindi na ito maibabalik.
+idagdag sa blocklist ang mga hash ng nilalaman ng paste
+i-ban ang ip hash na gumawa ng paste
+dahilan ng pag-moderate sa komento ni
+itago ang komentong ito ni
+ibalik ang komentong ito ni
+burahin ang komentong ito ni hindi na ito maibabalik.
+walang paste.
+sa view ang natitira
+hanapin
+simula ng username
+a-z, 0-9 at itinutugma mula sa simula ng pangalan.
+maghanap gamit ang 1 hanggang 24 na character ng a-z, 0-9 at
+nagsisimula sa ":query"
+hanggang 50 tugma lang ang ipinapakita.
+lahat ng user
+walang username na nagsisimula diyan.
+estado
+napalitan ang password
+aktibong session
+na-ban noong
+na-ban ni
+dahilan ng ban
+mga pagsubok mag-log in, huling 30 araw
+walang naitalang pagsubok mag-log in.
+naka-log in
+maling password
+tinanggihan (naka-ban)
+pinabagal
+humingi ng code
+maling code
+tinanggap ang code
+nag-sign in gamit ang passkey
+tinanggihan ang passkey
+sinuspinde ang passkey
+tinanggap ang passkey bilang second factor
+mga bagong paste
+i-ban *
+alisin ang ban *
+nila-log out ng ban ang user sa lahat, binabawi ang mga api key niya at pinipigilan siyang magsulat ng anuman.
+kapag inalis ang ban, makakapag-log in at makakapagsulat ulit ang user; mananatiling bawi ang mga nabawing api key.
+i-ban si at i-log out siya sa lahat?
+alisin ang ban kay
+palitan ang role *
+nila-log out ng pagpapalit ng role ang user sa lahat. kailangan ng two-factor authentication ng mga staff role bago gamitin ang admin panel.
+palitan ang role ni at i-log out siya sa lahat?
+sarili mong account ito; hindi mababago ang role at ban.
+hindi mo mapapalitan ang sarili mong role o maba-ban ang sarili mo.
+naka-ban na ang user na iyan.
+na-ban ang user at na-log out sa lahat.
+inalis ang ban.
+nasa role na iyan na ang user.
+napalitan ang role. na-log out sa lahat ang user.
+walang user.
+tinatanggihan ang mga bagong paste na nasa listahan ang eksaktong hash ng nilalaman. fina-flag para suriin ang mga normalized na tugma.
+pinagmulang paste
+eksakto
+normalized
+magdagdag ng entry
+tinatanggihan ng eksakto ang parehong byte; fina-flag ng normalized ang mga kopyang nagkakaiba lang sa malaki o maliit na titik o sa espasyo.
+na hex character
+idagdag sa blocklist *
+idagdag sa blocklist ang hash na ito?
+alisin *
+dahilan ng pag-alis sa
+alisin ang sa blocklist?
+pumili ng uri, maglagay ng hex hash na may 64 na character, magbigay ng dahilan at kumpirmahin.
+naidagdag ang entry.
+nasa blocklist na ang hash na iyan.
+naalis ang entry.
+wala na ang entry na iyan.
+walang laman ang blocklist.
+mga aktibong ban
+hinaharangan ng user ban ang isang account; hinaharangan ng ip hash ban ang network na pinagmulan ng paste. kusang natatapos ang mga nag-expire na ban.
+apektado
+hanggang
+ip hash
+dahilan ng pag-alis ng ban kay
+hindi aktibo ang ban na iyan.
+walang aktibong ban.
+nakapila
+tumatakbo
+mga job na pumalya sa bawat pagsubok. subukan ulit ang isa matapos ayusin ang sanhi; magsisimula itong muli na may mga bagong pagsubok.
+mga job na naghihintay sa oras ng pagtakbo nila, kasama ang mga retry na may back-off.
+mga job na may lease ngayon ang isang core process.
+pagsubok
+huling error
+tatakbo sa
+pumalya
+huminto ang process na nagpapatakbo nito bago ito natapos.
+hindi maabot ang valkey; tatakbo ulit ang job kapag bumalik ito.
+hindi maabot ang database o tinanggihan nito ang trabaho.
+pumalya ang isang hakbang ng retention; walang nabura lampas sa hakbang na iyon.
+pumalya ang pagbura ng nilalamang walang reference; mananatili ang mga file hanggang sa susunod na takbo.
+hindi kilala ng bersyong ito ng core ang uri ng job; ibang bersyon ang nagpila nito.
+pumalya ang pag-compute ng trending snapshot; nananatili ang naunang snapshot.
+pumalya ang pagbuo ng araw-araw na istatistika; maaaring mahuli nang isang araw ang mga numero.
+subukan ulit *
+subukan ulit ang job (:kind)?
+naipila ulit ang job.
+patay na job lang ang maaaring subukan ulit.
+wala na ang job na iyan.
+walang patay na job.
+walang nakapilang job.
+walang tumatakbong job.
+audit log
+admin panel
+core moderation
+bawat admin na aksyon sa panel na ito. dagdag lang ang tinatanggap; bawat entry ay nagha-hash sa nauna rito.
+bawat pagbabago sa moderation na itinatala ng core, sa parehong transaction ng pagbabago.
+gumawa
+aksyon
+target
+status ng chain
+pahinang ito
+chain ng admin panel
+core chain
+buong pagsusuri
+walang link na susuriin sa pahinang ito.
+tugma ang link sa naunang entry.
+tugma ang lahat ng link sa mga naunang entry.
+hindi tugma ang link sa naunang entry sa seq
+hindi pinatakbo sa session na ito. kinukuwenta nitong muli ang bawat hash ng dalawang chain.
+i-verify ang dalawang chain
+kinukuwentang muli ang bawat hash; naitatala rin ang mismong pagsusuri.
+patakbuhin ang buong pagsusuri ng dalawang chain mula sa log ng admin panel.
+na-verify ang dalawang audit chain.
+pumalya sa verification ang isang audit chain.
+unang sirang entry sa seq
+may entry na hindi mabasa
+entry ang nasuri
+hindi naka-link ang entry na ito sa nasa ibaba nito
+pinakabago
+mas luma
+walang entry.
+naitago ang paste.
+natanggal ang paste.
+naibalik ang paste.
+na-purge ang paste.
+na-pin ang paste.
+na-unpin ang paste.
+naidagdag sa blocklist ang mga hash ng nilalaman.
+inalis ang rebisyon sa kasaysayan.
+na-ban ang gumawa.
+naitago ang komento.
+naibalik ang komento.
+nabura ang komento.
+magbigay ng dahilan (1 hanggang 500 character, isang linya) at lagyan ng tsek ang kahon ng kumpirmasyon.
+pumili ng role at lagyan ng tsek ang kahon ng kumpirmasyon.
+hanggang 500 character sa iisang linya lang ang mga tala.
+naisara na ang item na iyan.
+wala na ang komentong iyan o hindi ito mababago sa ganoong paraan.
+hindi mababago ang paste sa ganoong paraan mula sa kasalukuyang estado nito.
+aktibong pampublikong paste lang ang maaaring i-pin.
+hanggang 10 paste lang ang maaaring naka-pin.
+hindi na nakatabi ang ip hash ng gumawa para sa paste na ito.
+nandiyan na iyan.
+sumasalungat ang aksyon sa kasalukuyang estado.
+mga pagbabago
+kasalukuyan
+inalis ng may-akda
+inalis ng staff
+alisin ang rebisyon
+dahilan ng pag-alis ng rebisyon
+tuluyang alisin ang rebisyon ng paste mabubura ang nilalaman, pamagat at mensahe nito.
+binubura ng pag-alis ng rebisyon ang nilalaman, pamagat at mensahe nito; nananatili sa kasaysayan ang numero at mga oras nito. hindi maaaring alisin ang kasalukuyang rebisyon.
+walang rebisyon.
+hinihiling ng mga may-akda na suriin muli ang isang desisyon ng moderasyon. ibinabalik ng pagtanggap ang paste; kailangan ng tala ang pagtanggi, na makikita ng may-akda.
+bumalik sa mga bukas na apela
+bumalik sa mga tinanggap na apela
+bumalik sa mga tinanggihang apela
+bumalik sa mga isinarang apela
+napagpasyahan
+buksan ang paste para sa preview nito
+ibinabalik ng pagtanggap ang paste para sa lahat; pinananatili ng pagtanggi ang desisyon. nakikita ng may-akda ang kinalabasan at ang tala, pero hindi kailanman ang pangalan mo.
+kailangan kapag tumatanggi, opsyonal kapag tumatanggap, hanggang 1000 character. makikita ito ng may-akda.
+tanggapin
+tanggihan
+tanggapin ang apela at ibalik ang paste
+tanggihan ang apela para sa paste
+tinanggap ang apela; naibalik ang paste.
+tinanggihan ang apela.
+pumili ng tanggapin o tanggihan, sumulat ng tala kapag tumatanggi, at lagyan ng tsek ang kahon ng kumpirmasyon.
+walang bukas na apela.
+walang tinanggap na apela.
+walang tinanggihang apela.
+walang isinarang apela.
+mga tala ng moderator
+staff lang ang nakakakita ng mga tala. iniingatan ang mga ito kasama ng paste, account o koleksyon.
+walang tala.
+bagong tala
+hanggang 2000 character; itinatala sa audit log nang wala ang teksto nito.
+idagdag ang tala
+dahilan ng pagbura sa tala ni
+burahin ang talang ito ni
+naidagdag ang tala.
+nabura ang tala.
+hanggang character ng plain text ang mga tala.
+wala na ang talang iyon.
+walang anumang may ganoong id na mapaglalakipan ng tala.
+maaaring i-report ang mga koleksyon gaya ng mga paste. itago ang isa para hindi ito makita ng lahat maliban sa may-ari, o tuluyang alisin.
+may-ari
+na-update
+mga paste sa koleksyon
+mga report tungkol sa koleksyong ito
+pinananatili ng pagtatago ang koleksyon para sa may-ari; tuluyang binubura ng pag-alis ito kasama ang listahan; binabawi ng pagbabalik ang pagtatago. hindi kailanman ginagalaw ang mga paste.
+hihingin ulit ang password mo kapag nag-alis kung naipasok ito mahigit 15 minuto na ang nakalipas.
+itago ang koleksyon sa lahat maliban sa may-ari?
+ibalik ang koleksyon
+tuluyang alisin ang koleksyon
+naitago ang koleksyon.
+naibalik ang koleksyon.
+inalis ang koleksyon.
+wala na ang koleksyon.
+walang koleksyon.
+bulk action
+pumili ng aksyon
+piliin
+piliin ang
+lagyan ng tsek ang mga row, pumili ng aksyon at i-preview ito. walang magbabago hangga't hindi ka nagkukumpirma sa susunod na pahina. hanggang 100 nang sabay-sabay.
+itago ang mga paste
+alisin ang mga paste
+ibalik ang mga paste
+i-purge ang mga paste *
+itago ang mga komento
+resolbahin ang mga report
+ibasura ang mga report
+kumpirmahin ang mga flag
+ibasura ang mga flag
+mga target
+bulk id
+ang magbabago, ang lalaktawan
+ang nagbago, ang nilaktawan
+mga resulta
+preview ito: wala pang nagbabago.
+tapos: ang nagbago. nasa audit log ang bawat pagbabago kasama ang bulk id na ito.
+nagbago
+magbabago
+nilaktawan
+hindi ito maaaring magbago nang ganoon mula sa kasalukuyang estado nito.
+wala ito.
+wala na ito.
+hindi ito magagawa ng role mo.
+naubos ang oras; mag-preview ulit para sa natitira.
+ilapat
+inilalapat ang aksyon nang isang beses sa target na may markang “magbabago”.
+ilapat sa target?
+walang magbabago.
+maaaring ilapat ang preview na ito hanggang
+tapos ang bulk action: ang nagbago, ang nilaktawan.
+pumili ng aksyon.
+lagyan ng tsek ang 1 hanggang row.
+magbigay ng dahilan (1 hanggang 500 character, isang linya).
+lagyan ng tsek ang kahon ng kumpirmasyon.
+mga admin lang ang makakapag-purge, pagkatapos kumpirmahin ang kanilang password.
+sobrang daming aksyon ng moderasyon. subukan ulit pagkalipas ng isang minuto.
+sobrang daming preview. subukan ulit pagkalipas ng min.
+nailapat na o nag-expire na ang preview na ito.
+proof of work: nilulutas...
+proof of work: nilulutas... ipapadala ang form kapag tapos na
+proof of work: kumukuha ng bagong challenge...
+proof of work: tapos na
+proof of work: itinigil, ipapadala ang form nang wala nito (mas mahigpit na limit ang ilalapat)
+proof of work: hindi available, ipapadala ang form nang wala nito (mas mahigpit na limit ang ilalapat)
+itigil ]
+simulan ulit ]
+· · lampas sa limit na byte
+nag-e-encrypt sa browser mo...
+na-encrypt sa browser mo; ipinapadala...
+hanggang byte ng teksto lang ang mga naka-encrypt na paste
+hindi ma-decrypt ang paste na ito: mali ang key o passphrase, o binago ang data
+pumalya ang encryption, walang naipadala
+end-to-end na naka-encrypt ang paste na ito at walang key ang link; hingin sa may-akda ang buong link
+kulang ang link na ito: kailangan ng paste na passphrase lang ang proteksyon ang buong link na may at ang passphrase
+sira ang bahagi ng link na may key
+protektado ng passphrase ang paste na ito; ilagay ito para ma-decrypt
+hindi maibigay ng device na ito ang memory na kailangan ng proteksyon ng passphrase
+lumipas na ang expiry na itinakda ng may-akda para sa paste na ito, kaya hindi ito ipinapakita
+hindi ligtas na makakapag-end-to-end encryption ang browser na ito rito (kailangan nito ang webcrypto, web worker at webassembly sa secure na koneksyon)
+hindi maihanda ang encryption mula sa input na ito
+hindi ma-encrypt ang teksto: dapat itong wastong teksto na walang NUL na character at hindi lalampas sa byte
+hindi ma-encrypt ang pamagat: hanggang 120 character, walang control o direction na character
+hindi ma-encrypt kasama ng paste ang syntax na ito
+hindi ma-encrypt kasama ng paste ang expiry na ito
+kailangan ng komento ng 1 hanggang 2000 character, walang control o direction na character
+dapat 1 hanggang byte ang haba ng passphrase
+kailangan ng paste na passphrase lang ang proteksyon ng passphrase na hindi bababa sa character
+hindi available ang lakas ng passphrase na ito
+pinapatibay ang passphrase (:memory MiB, pass); maaaring matagalan ito...
+sinusuri ang key...
+dine-decrypt... sa
+ine-encrypt... sa
+sinusuri ang naka-encrypt na resulta...
+dine-decrypt ang mga komento... sa
+sinusuri ang kadena ng rebisyon... sa
+kanselahin ]
+subukan ulit ]
+i-decrypt ]
+itinigil; walang na-decrypt
+itinigil; walang naipadala
+walang pamagat
+syntax:
+expiry ng may-akda: UTC
+tinatakan bilang sunugin pagkabasa
+naka-encrypt na rebisyon
+tinatakan ng may-akda ang paste na ito bilang sunugin pagkabasa, pero ipinapakita ito ng server bilang karaniwang paste
+naka-pin ang link na ito sa rebisyon kaya iyon ang ipinapakita
+link sa rebisyong ito ]
+inalis ang key sa address bar; kinokopya pa rin ng ang buong link, at kakailanganin ulit ang link kapag nag-reload
+hindi kailanman bahagi ng link ang passphrase: ibahagi ito nang hiwalay
+maglagay ng passphrase para sa proteksyong ito
+hindi magkatugma ang mga passphrase
+standard: MiB, pass
+malakas: MiB, pass
+pinakamataas: MiB, pass (maaaring pumalya sa phone)
+passphrase
+bumalik ang form kasama ang naka-encrypt mong teksto; dine-decrypt ito pabalik sa editor...
+bumalik ang form; na-decrypt ulit sa editor ang teksto mo
+bumalik ang form kasama ang naka-encrypt na teksto, pero wala na sa address bar ang key nito
+hindi ma-decrypt ang komentong ito
+kabilang ang komentong ito sa rebisyong hindi na-verify
+ine-encrypt ang komento mo sa browser mo...
+kailangang ma-decrypt muna ang paste bago ka makapagkomento
+binubuo ang review key sa browser mo...
+nakalakip na ang review key: eksaktong rebisyong ito lang ang mababasa ng mga moderator
+nakalakip na ang review key: eksaktong komentong ito lang ang mababasa ng mga moderator
+ilagay ang passphrase para ilakip ang review key
+hindi pa handa ang review key; alisin ang tsek para mag-report nang wala ito
+walang nakalakip na review key
+dine-decrypt ang kasalukuyang rebisyon sa browser mo...
+ine-encrypt ang bagong rebisyon gamit ang parehong key...
+na-decrypt na; ie-encrypt ang mga pagbabago mo gamit ang parehong key kapag nag-save ka
+kailangang ma-decrypt muna ang paste bago ito ma-edit
+dine-decrypt ang pinagmulan sa browser mo...
+na-decrypt ang pinagmulan sa editor; magkakaroon ang fork ng bagong key at sariling link
+nagde-decrypt sa browser mo...
+na-decrypt sa browser mo; hindi kailanman lumabas dito ang key
+ipinapakita ang unang sa linya; makukuha ang buong teksto sa pagkopya o sa cli
+dine-decrypt ang dalawang rebisyon at inihahambing sa browser mo...
+hindi nagawa ang paghahambing
+linya ang idinagdag
+linya ang inalis
+linya ang hindi nagbago
+pareho ang teksto ng dalawang rebisyon
+masyadong malaki ang pagbabago para sa paghahambing nang linya-linya, kaya ipinapakita ang buong teksto bilang pinalitan
+pinuputol ang paghahambing pagkatapos ng 5000 linya
+ang - ay mga inalis na linya at ang + ay mga idinagdag; may salungguhit ang mga nabagong salita
+kailangan ng code ng naka-encrypt na paste ang key mula sa link, kaya rito ito binubuo, sa browser mo
+binuo sa browser mo mula sa link; walang naipadala
+i-download ang svg ]
+hindi mabuo ang code para sa link na ito
+hihingin ng browser mo ang passkey mo
+hinihintay ang passkey mo...
+nakumpirma ang passkey; ipinapadala...
+nakumpirma ang passkey; maaari mo nang isumite ang form
+nakansela o nag-time out ang hiling ng passkey; subukan ulit
+hindi makagamit ng passkey ang browser na ito rito
+masyadong luma ang pahinang ito para sa passkey; i-reload ito at subukan ulit
+hindi nagamit ang passkey; subukan ulit
+dine-decrypt gamit ang review key ng nag-report...
+na-decrypt sa browser mo gamit ang review key ng nag-report
+hindi nabubuksan ng review key ang nilalamang ito
+kinukuha ang bawat file at inihahambing ang mga hash nito...
+hindi tugma ]
+hindi maabot ]
+(walang integrity)
+tugma ang bawat file sa mga inilathalang hash, at naka-pin sa mga ito ang bawat script at stylesheet ng pahinang ito
+pagsusuri ang pumalya; huwag pagkatiwalaan ang client na ito
+hindi tugma ang digest sa mga nakalistang file; huwag pagkatiwalaan ang client na ito
+sira ang listahan ng file sa pahinang ito
+hindi makapag-compute ng hash ang browser na ito rito (kailangan nito ang webcrypto sa secure na koneksyon)
+kopyahin ]
+nakopya ]
+pindutin ang ctrl+c para kopyahin
+naibalik ang hindi mo naipadalang draft
+itapon ]
+character na lang
+lampas ng character sa limit
+hindi magkatugma ang mga password
+kailangan ng password ng hindi bababa sa character
+lampas sa character ang password
+may control character ang password
+hindi dapat ang username mo ang password
+lumaktaw sa nilalaman
+payak na teksto. walang palamuti.
+pangunahin
+archive
+trending
+ngayon
+mga tuntunin
+privacy
+kontak
+istatistika
+mga pahina
+unang pahina
+susunod na pahina
+nakaraang pahina
+koment.
+mambabasa
+wala pang laman dito.
+piliin ang wika ng interface. hindi kailanman isinasalin ang mga paste, pamagat at komento.
+kasalukuyang wika:
+proof of work: kailangan ng javascript, ipapadala ang form nang wala nito (mas mahigpit na limit ang ilalapat)
+bumalik sa home
+maling request
+hindi maintindihan ang request.
+hindi ka pinapayagang gawin iyan.
+hindi nahanap
+walang laman ang address na ito. baka hindi ito kailanman umiral, o hindi ito nakikita mo.
+hindi pinapayagang method
+hindi tumatanggap ang address na ito ng ganoong klase ng request.
+salungatan
+hindi posible ang aksyong iyan sa kasalukuyang estado.
+wala na
+wala na ang paste na ito.
+masyadong malaki
+mas malaki ang request kaysa sa pinapayagan.
+nag-expire ang pahina
+nag-expire ang form o hindi ito galing sa site na ito. bumalik, i-reload ang pahina at subukan ulit.
+hindi valid
+hindi valid ang request.
+dahan-dahan
+sobrang dami ng request. subukan ulit pagkalipas ng s.
+naka-block
+binlock ng mga moderator ang nilalamang ito.
+error sa server
+may nasira sa panig namin. naitala na ang error.
+hindi available
+hindi available ang serbisyo ngayon. subukan ulit pagkalipas ng isang minuto.
+error sa request
+hindi nakumpleto ang request.
+nag-expire na ang paste na ito.
+sinunog ang paste na ito pagkatapos itong mabasa.
+binura ng may-akda ang paste na ito.
+tinanggal ng mga moderator ang paste na ito.
+nabuksan na ang paste na ito nang ilang beses na pinayagan ng may-akda.
+tinanggal na ang rebisyong ito sa kasaysayan.
+sinuspinde ang access mo sa doxland.
+hindi mo maaaring burahin ang paste na ito.
+hindi mo maaaring i-report ang sarili mong paste.
+hindi mada-download sa server ang mga naka-encrypt na paste; i-decrypt ang mga ito sa browser o gamit ang cli.
+hindi mada-download ang mga minsanang paste; minsan lang silang mababasa.
+i-unlock muna ang paste na ito gamit ang password nito.
+sarado ang mga komento sa paste na ito.
+hindi na mae-edit ang paste na ito: hindi ito aktibo, mag-e-expire o masusunog ito, o mayroon na itong 100 rebisyon.
+hindi mafo-fork ang paste na ito: nananatili sa may-akda ang mga paste na sinusunog pagkabasa, may limit ng view, at naka-lock.
+hindi mafo-fork ang mga paste na sinusunog pagkabasa at may limit ng view.
+hindi maihahambing sa server ang mga rebisyong ito.
+hindi maidaragdag sa koleksyon ang paste na ito.
+walang desisyon ng moderasyon sa paste na ito na maaaring iapela.
+may naisampa nang apela laban sa desisyong ito.
+nagbago ang paste habang ginagawa mo ito. i-reload ito at i-edit ang kasalukuyang rebisyon.
+walang nagbago, kaya walang naisave na rebisyon.
+naabot na ang limit. mag-alis muna ng isa.
+ilang beses lang mabubuksan ang paste na ito. buksan ito mula sa pahina nito.
+masisira ang paste na ito kapag nabasa. buksan ito mula sa pahina nito.
+abala ang server sa ibang paghahambing. subukan ulit mamaya.
+masyadong natagalan ang request kaya itinigil. subukan ulit.
+kung sa iyo ang paste na ito, maaari mong iapela ang desisyon mula sa listahan ng mga paste mo.
+mga paste at apela ko
+doxland: mga bagong paste
+ang pinakabagong mga pampublikong paste
+doxland: mga paste ni
+ang pinakabagong mga pampublikong paste ni
+doxland:
+isang koleksyon ni
+walang feed sa address na ito.
+hindi available ang feed ngayon. subukan ulit pagkalipas ng isang minuto.
+tingnan sa doxland
+ang unang linya lang ang ipinapakita rito.
+wala ang paste na ito o hindi ito maaaring i-embed.
+sobrang daming request. subukan ulit pagkalipas ng isang minuto.
+hindi available ang doxland ngayon.
+payak na teksto
+pampubliko
+hindi nakalista
+pribado
+minuto
+beses natingnan
+hindi mag-e-expire
+fork mula sa rev
+fork mula sa paste na hindi available
+view na lang ang natitira
+wala pang pampublikong paste. ikaw na ang mauna.
+iba pa sa archive
+trending ngayon
+walang laman ang archive.
+hahanapin
+hinahanap sa mga pamagat at teksto ng mga pampublikong paste. hindi kailanman lumalabas sa paghahanap ang mga hindi nakalista, pribado, may password, minsanan at naka-encrypt na paste. 2 hanggang 100 character.
+hanapin:
+walang tumugmang pampublikong paste.
+walang eksaktong tugma ng salita. ipinapakita ang mga kahawig na pamagat.
+sumali noong
+mga pampublikong paste ni
+walang pampublikong paste.
+i-paste dito ang teksto mo
+(opsyonal)
+gumawa ng paste
+may minsanang token pambura ang mga anonimong paste. mag-log in para mapamahalaan ang mga paste mo at makapag-post ng pribado.
+ine-encrypt sa browser mo ang teksto, pamagat at mga setting bago ipadala. ang naka-encrypt na envelope lang ang iniimbak ng server at hindi nito ito kailanman mababasa. kahit sino na may buong link ay makakabasa ng paste, maliban kung kailangan din ng passphrase.
+i-encrypt sa browser (kailangan ng javascript)
+(opsyonal, para sa encryption lang)
+pag-expire
+payagan ang komento
+pag-encrypt
+i-encrypt sa browser
+auto-detect
+hindi nagawa ang paste. ayusin ang mga field na may marka sa ibaba.
+hindi tinanggap ang proof of work. na-renew na ito; ipadala ulit.
+sobrang daming paste mula sa address mo. subukan ulit pagkalipas ng s. nasa ibaba pa rin ang teksto mo.
+nasa blocklist ang nilalamang ito at hindi ito maipo-post.
+hindi available ang paste engine. nasa ibaba pa rin ang teksto mo; subukan ulit pagkalipas ng isang minuto.
+hindi tinanggap ang paste.
+hindi na mafo-fork ang paste na pinagsimulan mo.
+hanggang 1000 view, pagkatapos ay mawawala ang paste.
+proteksyon
+key sa link
+key sa link at passphrase
+passphrase lang
+kahit sino na may buong link ay makakabasa ng paste.
+hindi sapat ang link lang: ibahagi ang passphrase sa ibang paraan.
+walang key ang link. gumamit ng hindi bababa sa 12 character; kahit sino na may link ay maaaring hulaan ang mahinang passphrase.
+hindi kailanman ipinapadala o iniimbak. hindi na mababawi ang nawalang passphrase.
+standard
+malakas (mas mabagal)
+pinakamalakas (mas mabagal pa, kailangan ng mas maraming memory)
+kung gaano kahirap hulaan ang passphrase sa brute force. mas matagal mabuksan sa bawat device ang mas malakas na setting.
+alisin ang key sa address bar pagkagawa
+nasira na ang paste na ito. ito na lang ang pagkakataong maipapakita ito; hindi na ito babalik kahit i-reload.
+itinago ng mga moderator ang paste na ito. ikaw at ang staff lang ang nakakakita nito.
+tinanggal ng mga moderator ang paste na ito (view ng staff).
+end-to-end na naka-encrypt ang paste na ito. mababasa lang ito gamit ang javascript at ang buong link, kasama ang bahagi pagkatapos ng
+i-decrypt
+ipinapakita ang unang sa linya. gamitin ang o para sa buong paste.
+i-download
+i-report
+kasaysayan
+ibahagi
+i-bookmark
+alisin ang bookmark
+idagdag sa koleksyon
+mga komento (:count)
+burahin ang komentong ito?
+wala pang komento.
+magdagdag ng komento
+idagdag ang komento
+(mag-log in para magkomento)
+naidagdag ang komento.
+mga komento sa
+bumalik sa paste
+naka-encrypt na komento]
+ine-encrypt sa browser mo ang komento mo gamit ang key ng paste na ito. ang mga may link lang ang makakabasa nito.
+kailangan ng javascript para magkomento sa naka-encrypt na paste.
+kailangan ng password
+protektado ng password ang paste na ito.
+i-unlock
+sisirain ang paste na ito pagkatapos mo itong basahin.
+eksaktong isang beses lang ito mababasa. kapag nagpatuloy ka, wala nang makakapagbukas nito ulit, kahit ikaw. kopyahin ang kailangan mo bago umalis sa pahina.
+basahin at sirain
+hindi muna
+nasira na ang paste na ito. maaari pang i-reload ang pahinang ito sa loob ng segundo; pagkatapos noon, wala nang makakapagbukas nito.
+token pambura
+nagawa ang paste.
+i-save ngayon ang token pambura na ito. isang beses lang itong ipapakita at hindi na mababawi.
+kopyahin ang token
+para burahin ang paste sa ibang araw, buksan ang address na ito at ilagay ang token:
+naipakita na ang token pambura ng paste na ito. hindi na ito maipapakita ulit.
+address ng paste:
+tingnan ang paste
+burahin ang paste
+ilagay ang token pambura na natanggap mo nang gawin ang paste.
+iyo ang paste na ito. hindi na maibabalik kapag binura.
+burahin ang paste na ito? hindi na ito maibabalik.
+nabura ang paste.
+i-report ang paste
+i-report ang komento
+pumili ng dahilan
+personal na data ng iba
+napupunta ang mga report sa mga taong moderator. sabihin kung ano ang mali at saan; huwag ulitin ang personal na data mula sa paste.
+ipadala ang report
+naipadala ang report. salamat; titingnan ito ng isang moderator.
+nai-report mo na ito. titingnan ito ng isang moderator.
+payagan ang mga moderator na basahin ang rebisyong ito
+payagan ang mga moderator na basahin ang komentong ito
+hindi mabasa ng mga moderator ang mga naka-encrypt na paste. kapag nilagyan ito ng tsek, maglalakip ito ng mga key na eksaktong nagbubukas sa rebisyong ito, para sa mga moderator lang. hindi nito kailanman isinasama ang link mo o passphrase, at buburahin ito kapag isinara ang report.
+hindi mabasa ng mga moderator ang mga naka-encrypt na komento. kapag nilagyan ito ng tsek, maglalakip ito ng key na nagbubukas sa mga komento ng paste na ito, para sa mga moderator lang. buburahin ito kapag isinara ang report.
+naka-encrypt ang paste na ito. mababasa lang ito ng mga moderator kung ilalakip mo ang key, na nangangailangan ng javascript at ng buong link.
+i-report ang koleksyon
+koleksyon:
+napupunta ang mga report sa mga taong moderator. hindi dapat mangalap ang mga koleksyon ng impormasyon tungkol sa mga tao. sabihin kung ano ang mali; huwag ulitin ang personal na data.
+sobrang daming pagsubok. subukan ulit pagkalipas ng s.
+hindi valid ang token pambura na iyan para sa paste na ito.
+magsulat ka muna.
+hanggang character lang ang mga komento.
+hindi tinanggap ang komento.
+hindi tinanggap ang naka-encrypt na komento; i-reload ang pahina at subukan ulit.
+naabot na ng paste na ito ang limit ng komento.
+dapat i-encrypt sa browser mo ang mga komento sa paste na ito; i-on ang javascript at i-reload ang pahina.
+nagbago ang paste habang nagsusulat ka; i-reload ang pahina at ipadala ulit ang komento.
+pumili ng dahilan.
+dapat payak na teksto ang detalye.
+hanggang character lang ang detalye.
+hindi tinanggap ang report.
+maghanap gamit ang 2 hanggang 100 character.
+hindi tugma sa paste na ito ang nakalakip na key. i-reload ang pahina at subukan ulit, o ipadala ang report nang wala ito.
+may maliit na json api ang doxland para sa mga script at sa cli. lahat ng ginagawa ng site sa mga paste ay kaya rin ng api, maliban sa moderation.
+base url:
+openapi na dokumento:
+mga endpoint
+method
+ginagawa
+tuntunin
+mga code
+opsyonal na key
+key ng may-ari o token pambura
+owner key
+pagsuri kung buhay
+mga syntax id at pangalan
+isang proof-of-work na hamon para sa mga anonymous na paste, report at pagpaparehistro
+metadata at nilalaman ng paste; binibilang na isang view (kailangan ng ang mga paste na may limit ng view)
+basahin ang paste na may password
+basahin ang paste na sinusunog pagkabasa o may limit ng view; gumagamit ng isang view at nagbabalik ng 60 s na grant para basahin itong muli
+burahin ang paste (header na X-Delete-Token para sa mga anonimong paste)
+ang pampublikong archive, pinakabago muna
+lahat ng paste ng may-ari ng key
+ang api na ito bilang openapi na dokumento
+ang naka-imbak na byte bilang
+ang kasaysayan ng rebisyon, pinakabago muna
+isang rebisyon kasama ang nilalaman nito
+mag-save ng bagong rebisyon (kailangan ang
+tuluyang burahin ang isang mas naunang rebisyon
+ihambing ang dalawang rebisyon nang linya-linya
+mga pampublikong fork ng isang paste
+ang naka-encrypt na rebisyon na may ganitong envelope id (mga naka-pin na link)
+isang pampubliko o hindi nakalistang koleksyon, 50 item bawat pahina
+ang trending snapshot
+araw-araw na pampublikong istatistika
+isang rebisyon bilang
+paggawa ng paste
+kailangan ang bawat member; tinatanggihan ang mga hindi kilalang member. maaaring null ang pow.
+mga field
+string, hanggang 120 character matapos alisin ang mga control at bidi character; ipinapakita bilang walang pamagat kapag walang laman
+string, 1 byte hanggang 2 MiB ng na walang nul; iniimbak nang byte por byte
+isang id mula sa o auto para i-detect ito; text kapag naka-encrypt
+never, (30 araw) o
+public, unlisted, o private (kailangan ng key)
+boolean; sinisira ang paste sa unang pagbasa nito sa
+null o 6 hanggang 128 character; kailangan ito ng mga mambabasa para ma-unlock
+boolean; dapat noon ay end-to-end na envelope na format ang content
+boolean; laging false para sa minsanan
+null, o para sa anonimong pag-post
+null o 1 hanggang 1000; mawawala ang paste pagkatapos ng ganoon karaming pagbasa sa hindi kasama ng
+null o hindi kailanman mas nakikita ang fork kaysa sa pinagmulan nito
+null; nasa loob ng envelope ang lahat ng kailangan ng encryption
+proof of work
+mga rate limit
+sinasabi ng bawat sagot ng api kung aling limit ang inilapat at kung gaano pa karami ang natitira. may kasamang retry-after sa segundo ang sagot na 429.
+mga error
+json ang mga error na may matatag na code. maikling pangungusap sa english ang message; inililista ng fields ang mga code ng field para sa mga error sa validation.
+end-to-end na encryption
+ang client ang nag-e-encrypt ng mga naka-encrypt na paste; ang envelope lang ang iniimbak at ibinabalik ng server (format sa mga chunk na 64 kib, isang key commitment, opsyonal na passphrase). naglalakbay lang ang key sa bahaging ng link, ang passphrase ay hindi kailanman. naka-encrypt din ang mga rebisyon at komento ng naka-encrypt na paste.
+pag-edit
+mga limit ng view
+command-line client din ang doxland. nagpo-post, nag-e-edit at nagbabasa ito ng mga paste, nilulutas ang proof of work para sa iyo, at nag-e-encrypt sa parehong format ng browser.
+pag-build
+iisang go binary ang client sa cli na direktoryo ng source.
+paggamit
+mga command
+command
+variable
+kahulugan
+gumawa ng paste mula sa standard input o mula sa bawat file ("-" ang standard input)
+i-print ang isang paste o, gamit ang --rev, isang rebisyon; nagde-decrypt kapag may key ang url
+burahin ang paste gamit ang api key mo o ang anonimong token pambura nito
+ilista ang mga paste mo (may api key) o ang pampublikong archive
+ilista ang mga syntax id
+ipakita o baguhin ang configuration; hindi kailanman pini-print ang api key at hindi kinukuha sa mga argument
+i-print ang version o ang buong tulong
+mag-save ng bagong rebisyon mula sa isang file o standard input; ine-encrypt ulit ang mga naka-encrypt na paste gamit ang key mula sa url
+ilista ang mga rebisyon ng isang paste
+ihambing ang dalawang rebisyon; may kulay lang sa terminal at hindi kailanman kapag may
+gumawa ng sarili mong kopya ng isang paste o ng isang rebisyon
+ipakita ang mga trending na paste
+ipakita ang pampublikong istatistika
+gumuhit ng qr code ng isang link sa terminal; hindi kailanman umaalis sa makina mo ang link
+ihambing ang mga script na ibinibigay ng isang instance sa sarili mong reproducible build
+mga flag ng paste
+pamagat (default: ang pangalan ng file)
+syntax id mula sa doxland langs, o auto (default: mula sa file extension, kung hindi ay text)
+never, o (default never)
+public, unlisted o private (kailangan ng api key ang private)
+sirain ang paste pagkatapos itong mabasa nang isang beses
+i-disable ang mga komento
+protektahan gamit ang password sa server, itatanong sa terminal
+basahin ang password na iyon mula sa unang linya ng standard input
+i-encrypt nang end to end; nasa na-print na url lang ang key
+humingi rin ng passphrase, itatanong sa terminal (kasama ang --encrypt)
+basahin ang passphrase na iyon mula sa unang linya ng standard input (kasama ang --encrypt)
+laktawan ang proof of work para sa mga anonimong paste (mas mahigpit na limit ang ilalapat)
+payagan ang N view (1 hanggang 1000), pagkatapos ay mawawala ang paste
+environment
+ang instance ng doxland (default
+api key; magiging pag-aari ng account mo ang mga paste at magiging posible ang mga pribadong paste
+token pambura para sa doxland delete
+mga halimbawa
+mga exit code
+mali ang paggamit
+hindi nahanap o wala na
+hindi awtorisado o bawal
+naabot ang rate limit
+tinanggihan ng server
+hindi available ang server o network
+pumalya ang decryption o walang key
+mga tala
+mga flag ng edit at fork
+bagong pamagat
+bagong syntax id, o auto
+bagong visibility; hindi kailanman mas nakikita ang fork kaysa sa pinagmulan nito
+bagong expiry na binibilang mula ngayon, o keep
+isang linyang mensahe para sa kasaysayan (hindi para sa mga naka-encrypt na paste)
+ang rebisyong babasahin o ifo-fork
+mga tuntunin ng serbisyo
+lugar para sa teksto ang doxland: code, log, tala, config. sa pag-post, sumasang-ayon ka sa mga tuntuning ito. sinadyang maikli ang mga ito.
+bawal na nilalaman
+mga koleksyon, fork at embed
+ang nilalaman mo
+walang warranty
+kaunti hangga’t maaari ang itinatabi ng doxland. walang analytics, walang third-party na script, walang font o larawan mula sa ibang site, at walang advertising.
+ano ang iniimbak
+mga ip address
+cookies
+mga naka-encrypt na paste
+para sa mga report ng abuso, kahilingang mag-takedown at legal na abiso, sumulat sa:
+abuso at takedown:
+hindi naka-configure ang contact address sa instance na ito. gamitin na lang ang sa paste.
+ano ang isasama
+ano ang aasahan
+ang pinakamabilis na paraan para i-flag ang isang paste, komento o koleksyon ay ang link nitong
+naka-encrypt na paste
+end-to-end na naka-encrypt ang paste na ito. bumubukas ito sa browser mo gamit ang key mula sa link.
+end-to-end na naka-encrypt ang paste na ito at kailangan nito ang key mula sa link at isang passphrase.
+end-to-end na naka-encrypt ang paste na ito gamit ang passphrase.
+kailangan ng javascript para mabasa ang naka-encrypt na paste. hindi ito made-decrypt ng server para sa iyo.
+sa browser mo lang sinusuri ang passphrase.
+kopyahin ang link
+itago ang key
+may key ang link: kahit sino na bibigyan mo nito ay makakabasa ng paste na ito. inaalis ng ito sa address bar at sa history ng tab na ito.
+i-verify ang client na ito
+tiyakin na ang code na nag-e-encrypt sa browser mo ay ang inilathalang build.
+paste na may limit ng view
+mabubuksan pa ang paste na ito nang beses. isang beses ang nagagamit sa bawat pagbukas.
+binibilang ang bawat pagbukas, sinuman ang magbukas. pagkatapos ng huli, tuluyang mawawala ang paste. kopyahin ang kailangan mo bago umalis sa pahina.
+buksan (gagamit ng isang view)
+ikaw ang may-akda: hindi gumagamit ng view ang pagbukas bilang may-akda.
+ikaw ang may-akda: hindi gumagamit ng view ang pagbasa mo.
+view na lang ang natitira. hindi gagamit ng isa pa ang pag-reload ng pahinang ito sa loob ng s.
+iyon ang huling view. maaari pang i-reload ang pahinang ito sa loob ng segundo; pagkatapos noon, mawawala na ang paste.
+itinatago ng bawat edit ang naunang rebisyon. tuluyang binubura ang mga inalis na rebisyon.
+itinatago ng bawat edit ang naunang rebisyon. alisin ang isang rebisyon para tuluyang burahin ang nilalaman, pamagat at mensahe nito, halimbawa pagkatapos makapag-paste ng sikreto nang hindi sinasadya.
+mensahe
+tingnan
+tuluyang alisin ang rebisyon mabubura ang nilalaman, pamagat at mensahe nito.
+kumpirmahing aalisin ang rebisyon.
+hindi maaaring alisin ang rebisyong iyon: ito ang kasalukuyan o inalis na ito.
+inalis ang rebisyon
+inalis ng mga moderator
+rebisyon ng
+rebisyon sa
+ihambing sa kasalukuyan
+i-fork ang rebisyong ito
+mensahe:
+mga pagbabago mula rev hanggang rev
+diff rev hanggang
++:count linya
+-:count linya
+hindi nagbago
+pareho ang nilalaman ng dalawang rebisyon. ang pamagat o mga setting lang ang nagbago.
+masyadong magkaiba ang mga rebisyong ito para sa paghahambing nang linya-linya. ipinapakita ang bawat nabagong linya bilang inalis at idinagdag.
+lumampas sa 5000 linya ang paghahambing kaya pinutol. saklaw ng mga bilang sa itaas ang kabuuan nito.
+pula ang mga inalis na linya, berde ang mga idinagdag, may salungguhit ang mga nabagong salita. minamarkahan ng ang mga hindi nakikita at direction na character.
+end-to-end na naka-encrypt ang paste na ito, kaya sa browser mo inihahambing ang dalawang rebisyon.
+kailangan ng javascript para ihambing ang mga naka-encrypt na rebisyon.
+i-edit ang paste
+pang rebisyon ang posible
+panatilihin ang kasalukuyan
+opsyonal, isang linya, hanggang 200 character. makikita sa kasaysayan.
+gumagawa ng bagong rebisyon ang pag-save; nananatili sa kasaysayan ang nauna. hindi mababago ang password, mga komento, sunugin pagkabasa at limit ng view.
+i-save ang rebisyon
+naisave ang rebisyon
+nagbago ang paste na ito habang nag-e-edit ka; nasa rebisyon na ito ngayon. naiwan sa ibaba ang teksto mo. ipinapakita ng kung ano ang nagbago. papalitan ng muling pag-save ang kasalukuyang rebisyon.
+tingnan ang mga pagbabago
+dine-decrypt muna sa browser mo ang kasalukuyang rebisyon bago mo ito ma-edit.
+kailangan ng javascript para mag-edit ng naka-encrypt na paste.
+walang edit message ang mga naka-encrypt na paste: masasabi ng mensahe sa server kung ano ang nagbago.
+hindi naisave ang rebisyon. ayusin ang mga field na may marka sa ibaba.
+nagbago ang paste habang ginagawa mo ito.
+hindi na mae-edit ang paste na ito.
+may 100 rebisyon na ang paste na ito, ang pinakamarami. i-fork ito para magpatuloy.
+sobrang daming edit. subukan ulit pagkalipas ng s. naiwan sa ibaba ang teksto mo.
+hindi tinanggap ang rebisyon.
+fino-fork ang rev sa iyo ang bagong paste at nagsisimula ito bilang kopya.
+kanselahin ang fork
+dine-decrypt sa browser mo ang pinagmulan at ine-encrypt ulit ang fork gamit ang bagong key.
+mga fork
+ang mga fork lang na pampublikong nakalista ang ipinapakita, pati ang sa iyo.
+walang fork.
+walang key ang address sa itaas. ibahagi ang buong link mula sa pahina ng paste, o ang code sa ibaba, na binuo sa browser mo mula sa key.
+i-embed
+i-paste ito sa isang web page para ipakita ang paste sa isang frame. ipinapakita ng frame ang unang 1000 linya at hindi ito nagpapatakbo ng anumang script.
+kopyahin ang embed code
+qr code
+i-scan gamit ang camera ng phone. parehong link ang laman ng dalawang code.
+block na character
+plain ascii
+i-download ang svg
+binubuo sa browser mo ang code ng naka-encrypt na paste mula sa key sa link mo.
+kung walang javascript, hindi maiguguhit ang code, dahil hindi kailanman umaabot sa server ang key.
+may key ang code: kahit sino na mag-scan nito ay makakabasa ng paste.
+mga koleksyon mo
+naroon na
+iba pang koleksyon
+bagong koleksyon kasama ang paste na ito
+gumawa at idagdag
+mayroon kang 100 koleksyon, ang pinakamarami.
+tala (opsyonal)
+tala para sa paste na ito sa
+naidagdag sa koleksyon.
+nasa koleksyong iyon na ang paste na ito.
+sa sarili mong mga koleksyon ka lang makakapagdagdag.
+pumili ng koleksyon.
+mayroon kang bookmark, ang pinakamarami. mag-alis muna ng isa.
+naidagdag sa mga bookmark.
+naalis ang bookmark.
+mga item
+atom feed ng
+itinago ng mga moderator ang koleksyong ito. ikaw at ang staff lang ang nakakakita nito.
+hindi na available
+walang laman ang koleksyong ito.
+mga koleksyon ni
+ipinapakita lang ng mga pampublikong koleksyon sa iba ang mga pampublikong paste; ipinapakita rin ng mga hindi nakalista ang sarili mong mga hindi nakalistang paste sa mga may link; ikaw lang ang nakakakita ng mga pribado.
+ilipat
+ilipat pataas ang item
+ilipat pababa ang item
+bagong posisyon para sa item
+alisin ang paste na ito sa koleksyon? hindi gagalawin ang paste mismo.
+ina-update bawat 5 minuto; huling update
+hindi pa nako-compute.
+walang trending ngayon.
+mga pampublikong paste na may pinakamaraming iba't ibang mambabasa sa nakaraang ilang araw, mas mabigat ang bilang ng mas bagong view. hindi binibilang ang mga may-akda, staff at gumawa, at hindi isinasama ang mga paste na may bukas na report o flag ng scanner.
+kung gaano kadalas ginagamit ang doxland, binibilang isang beses kada araw. walang anumang tungkol sa isang tao rito: walang numero bawat user, bawat address o bawat paste.
+na-compute
+mga bagong paste bawat araw, nakaraang 30 araw
+bawat paste na ginawa noong araw na iyon, pampubliko man o hindi.
+wala pang araw-araw na numero.
+mga nangungunang syntax, nakaraang 30 araw
+mga pampubliko at hindi naka-encrypt na paste lang; hindi kasama ang plain text.
+wala pang numero ng syntax.
+mga kabuuan
+mga pampublikong paste
+mga paste, nakaraang 24 h
+mga paste, nakaraang 30 araw
+mga pampublikong koleksyon
+mga araw-araw na kabuuan ang mga numero at iniingatan sa loob ng 400 araw.
+iapela
+maaari mong hilingin sa mga moderator na suriin muli ang desisyong ito.
+itinago ng mga moderator ang paste na ito. nakikita mo pa rin ito.
+tinanggal ng mga moderator ang paste na ito. ipu-purge ito 30 araw pagkatapos ng desisyon maliban kung tatanggapin ang isang apela.
+sabihin sa mga moderator kung bakit dapat magbago ang desisyon. makikita nila ang apela mo katabi ng mga report at flag na humantong dito.
+maaari mong iapela nang isang beses ang bawat desisyon.
+ikaw at ang staff lang ang nakakakita ng apela at ng kinalabasan nito.
+hanggang character.
+isampa ang apela
+hindi na maaaring iapela ang desisyong ito.
+mga apela ko
+tala mula sa mga moderator:
+naghihintay ng moderator ang apela mo mula
+tinanggap ang apela mo noong
+tinanggihan ang apela mo noong
+isinara ang apela mo noong dahil nagbago ang paste.
+naisampa ang apela. titingnan ito ng isang moderator.
+naiapela mo na ang desisyong ito.
+sumulat ng hanggang character.
+sumulat ng hanggang character ng plain text.
+tumatakbo sa browser mo ang code na nag-e-encrypt ng mga paste, at ang server ang naghahatid nito. inililista ng pahinang ito ang bawat script at stylesheet ng build na ito kasama ang hash nito, para matiyak mong ang natanggap mo ay ang inilathala.
+walang build manifest ang instance na ito, kaya walang masusuri.
+bersyon
+commit
+na-build
+digest
+tugma sa listahan
+hindi tugma sa listahan
+sinusuri ang bawat file sa browser mo...
+tumatakbo sa browser mo ang pagsusuri at kailangan nito ng javascript. maaari pa ring ihambing nang mano-mano ang mga hash.
+mga file
+resulta
+hindi nasuri
+ang pahinang ito
+ang mga integrity value na ginamit sa pag-load ng pahinang ito mismo:
+i-reproduce ang build
+i-check out ang commit, i-build ang client at ihambing ang mga hash:
+o ipahambing sa command-line client ang isang instance sa sarili mong build:
+maaari ring baguhin ng isang na-compromise na server ang pahinang ito. ihambing ang digest sa inilathala kasama ng release, sa labas ng site na ito.
+kailangan ang
+masyadong mahaba ang
+masyadong maikli ang
+hindi valid ang
+dapat valid na na teksto ang
+hindi dapat magkaroon ng nul character ang
+pumili ng syntax mula sa listahan.
+pumili ng expiry mula sa listahan.
+kailangan ng account para sa mga pribadong paste. mag-log in, o piliin ang hindi nakalista.
+sira ang naka-encrypt na nilalaman. i-reload ang pahina at subukan ulit.
+payak na teksto lagi ang gamit ng mga naka-encrypt na paste.
+nag-expire o naipadala na ang form na ito. suriin ang teksto at ipadala ulit.
+sine-save pa ang unang pagpapadala ng form na ito. maghintay sandali, saka buksan ang mga paste mo bago sumubok ulit.
+lagyan muna ng tsek ang kahon ng kumpirmasyon.
+hindi maaaring pagsamahin ang limit ng view at ang sunugin pagkabasa.
+hindi maaaring mas nakikita ang fork kaysa sa paste na pinagmulan nito.
+dapat naka-encrypt din ang fork ng isang naka-encrypt na paste.
+naabot na ng ang limit nito.
+walang nagbago.
+hindi mae-edit ang paste na ito.
+hindi mafo-fork ang paste na ito.
+naiapela na ang desisyong ito.
+walang desisyong maaaring iapela.
+mayroon ka nang 10 passkey. magbura muna ng isa.
+hindi makakapag-sign in nang walang password ang passkey na ito. idagdag ito nang walang opsyong iyon, o gumamit ng iba.
+sinuspinde ang passkey na ito dahil umatras ang counter nito. burahin ito at idagdag ulit.
+hindi na tinatanggap ang format ng encryption na ito. i-reload ang pahina; ie-encrypt ito ng browser mo sa kasalukuyang format.
+hindi kasunod ng kasalukuyang rebisyon ang naka-encrypt na rebisyon. i-reload ang pahina at mag-edit ulit.
+nagbago ang paste habang nagsusulat ka. i-reload ang pahina at i-post ulit ang komento.
+dapat i-encrypt sa browser ang mga komento sa paste na ito, at kailangan dito ang javascript.
+kasama ang pamagat ng naka-encrypt na paste sa encryption nito.
+walang edit message ang mga naka-encrypt na paste.
+naipost na ang komento mo.
+naisave na ang rebisyong ito.
+nagawa na ang koleksyong ito.
+naisampa na ang apelang ito.

@@ -1,0 +1,17 @@
+I am working on the parking project and this part behaves strangely.
+It runs without errors, but the numbers it prints are not what I
+expect when I compare them with the spreadsheet.
+
+```cs
+var words = File.ReadAllText("book.txt")
+    .Split(new[] { ' ', '\n', '\r', '\t' }, StringSplitOptions.RemoveEmptyEntries)
+    .Select(w => w.Trim('.', ',', ';', '!', '?').ToLowerInvariant())
+    .Where(w => w.Length > 3);
+
+var top = words
+    .GroupBy(w => w)
+    .OrderByDescending(g => g.Count())
+    .Take(10)
+```
+
+Any idea what I am missing? I can share more of the code if needed.

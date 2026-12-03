@@ -1,0 +1,5 @@
+config = { host: 'localhost', port: 8080 }
+config.each do |key, value|
+  puts "#{key}: #{value}"
+end
+puts config.fetch(:timeout, 30)

@@ -1,0 +1,10 @@
+local Account = {}
+Account.__index = Account
+
+function Account.new(balance)
+  return setmetatable({balance = balance or 0}, Account)
+end
+
+function Account:deposit(v)
+  self.balance = self.balance + v
+end

@@ -1,0 +1,8 @@
+(ns doxland.core
+  (:require [clojure.string :as str]))
+
+(defn shout [s]
+  (str (str/upper-case s) "!"))
+
+(defn -main [& args]
+  (println (shout (first args))))

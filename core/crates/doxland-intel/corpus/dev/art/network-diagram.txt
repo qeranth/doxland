@@ -1,0 +1,5 @@
+   [ modem ]
+       |
+   [ router ]-------( wifi )
+    |      |          |
+ [ pc ]  [ nas ]   [ phone ]

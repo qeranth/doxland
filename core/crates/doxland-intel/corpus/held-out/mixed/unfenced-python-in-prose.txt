@@ -1,0 +1,11 @@
+Why does this print the last value three times instead of 0, 1 and 2? I
+thought each lambda would remember its own number.
+
+funcs = []
+for i in range(3):
+    funcs.append(lambda: i)
+for f in funcs:
+    print(f())
+
+I found a workaround with a default argument, but I would like to understand
+what is actually happening here before I use it everywhere.

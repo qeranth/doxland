@@ -1,0 +1,7 @@
+module Greeting
+  def self.hello(name)
+    "Hello, #{name}!"
+  end
+end
+
+puts Greeting.hello('doxland')

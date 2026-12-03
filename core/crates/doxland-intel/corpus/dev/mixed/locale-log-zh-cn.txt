@@ -1,0 +1,7 @@
+我在做停车场的项目，这一部分的表现很奇怪。程序没有报错，但是输出的数字和表格里的对不上。
+
+[02/Nov/2026 09:15:24] WARNING django.request: Not Found: /favicon.ico
+[02/Nov/2026 09:15:27] INFO django.server: "POST /parking/enter HTTP/1.1" 302 0
+[02/Nov/2026 09:15:33] DEBUG django.db.backends: (0.%03d) SELECT "parking_stay"."id" FROM "parking_stay"; args=()
+
+有人知道我漏掉了什么吗？需要的话我可以把其余的代码也发上来。

@@ -1,0 +1,2 @@
+plain words that are not a query at all, just a sentence about lunch plans.
+we will meet near the old fountain and walk to the park together.

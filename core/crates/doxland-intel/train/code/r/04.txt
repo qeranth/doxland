@@ -1,0 +1,8 @@
+df <- data.frame(
+  day = c("mon", "tue", "wed"),
+  rain = c(0.0, 2.5, 1.1)
+)
+df$wet <- df$rain > 1
+for (i in seq_len(nrow(df))) {
+  message(sprintf("%s: %s", df$day[i], ifelse(df$wet[i], "wet", "dry")))
+}

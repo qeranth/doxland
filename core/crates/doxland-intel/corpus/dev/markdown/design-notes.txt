@@ -1,0 +1,20 @@
+# Design notes: occupancy history
+
+## Goal
+
+Keep an hourly history of occupancy per level for a year without letting the table grow without bounds.
+
+## Approach
+
+1. Write one row per level per hour.
+2. Aggregate rows older than 30 days into daily rows.
+3. Drop daily rows older than a year.
+
+## Risks
+
+- Clock changes produce one hour twice a year
+- Aggregation must not run during the nightly backup
+
+---
+
+*Comments welcome before Friday.*

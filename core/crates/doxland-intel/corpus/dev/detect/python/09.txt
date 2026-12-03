@@ -1,0 +1,6 @@
+def chunks(items, size):
+    for start in range(0, len(items), size):
+        yield items[start:start + size]
+
+for part in chunks(list(range(10)), 3):
+    print(part)

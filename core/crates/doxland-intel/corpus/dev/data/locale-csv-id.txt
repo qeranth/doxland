@@ -1,0 +1,8 @@
+item,qty
+"keripik, kacang, dan kerupuk",1
+"roti, keju, dan sosis untuk roti lapis",3
+"kue tart cokelat yang besar",5
+"lilin berbentuk angka",2
+"sirup, air mineral, dan banyak es batu",4
+"tisu, gelas plastik, dan piring kertas",1
+"balon warna-warni",3

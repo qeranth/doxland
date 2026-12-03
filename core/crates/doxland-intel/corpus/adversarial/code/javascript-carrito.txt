@@ -1,0 +1,26 @@
+// Calcula el precio final de un carrito con descuentos e IVA.
+const IVA = 0.21;
+
+function calcularSubtotal(productos) {
+  return productos.reduce((suma, p) => suma + p.precio * p.cantidad, 0);
+}
+
+function aplicarDescuento(subtotal, cupon) {
+  if (!cupon) return subtotal;
+  switch (cupon.tipo) {
+    case 'porcentaje':
+      return subtotal * (1 - cupon.valor / 100);
+    case 'fijo':
+      return Math.max(0, subtotal - cupon.valor);
+    default:
+      // cupón desconocido: no se aplica nada
+      return subtotal;
+  }
+}
+
+export function precioFinal(carrito) {
+  const subtotal = calcularSubtotal(carrito.productos);
+  const conDescuento = aplicarDescuento(subtotal, carrito.cupon);
+  const total = conDescuento * (1 + IVA);
+  return Math.round(total * 100) / 100;
+}

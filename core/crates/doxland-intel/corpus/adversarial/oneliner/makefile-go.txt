@@ -1,0 +1,9 @@
+APP := bin/app
+GOFLAGS := -trimpath
+
+build:
+	go build $(GOFLAGS) -o $(APP) ./cmd/app
+	strip $(APP)
+
+clean:
+	rm -f $(APP)

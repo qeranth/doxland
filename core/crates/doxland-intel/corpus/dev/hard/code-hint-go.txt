@@ -1,0 +1,42 @@
+package shortener
+
+import (
+	"crypto/rand"
+	"encoding/base32"
+	"errors"
+	"strings"
+	"sync"
+)
+
+var ErrNotFound = errors.New("not found")
+
+type Store struct {
+	mu    sync.RWMutex
+	links map[string]string
+}
+
+func NewStore() *Store {
+	return &Store{links: make(map[string]string)}
+}
+
+func (s *Store) Shorten(url string) (string, error) {
+	buf := make([]byte, 5)
+	if _, err := rand.Read(buf); err != nil {
+		return "", err
+	}
+	code := strings.ToLower(base32.StdEncoding.WithPadding(base32.NoPadding).EncodeToString(buf))
+	s.mu.Lock()
+	s.links[code] = url
+	s.mu.Unlock()
+	return code, nil
+}
+
+func (s *Store) Resolve(code string) (string, error) {
+	s.mu.RLock()
+	defer s.mu.RUnlock()
+	url, ok := s.links[code]
+	if !ok {
+		return "", ErrNotFound
+	}
+	return url, nil
+}

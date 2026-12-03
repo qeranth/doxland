@@ -1,0 +1,13 @@
+<nav>
+  <ul>
+    <li><a href="/">home</a></li>
+    <li><a href="/archive">archive</a></li>
+    <li><a href="/about">about</a></li>
+  </ul>
+</nav>
+<section id="news">
+  <article>
+    <h2>New beds</h2>
+    <p>Two raised beds were built near the fence.</p>
+  </article>
+</section>

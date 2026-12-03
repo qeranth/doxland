@@ -1,0 +1,59 @@
+[Unit]
+Description=doxland web (PHP-FPM, dedicated master)
+After=network-online.target postgresql.service doxland-valkey.service doxland-keyd.socket
+Wants=doxland-keyd.socket
+PartOf=doxland.target
+
+[Service]
+Type=notify
+User=doxland-web
+Group=doxland-web
+SupplementaryGroups=doxland-websock doxland-keyd-clients
+EnvironmentFile=/etc/doxland/web.env
+ExecStartPre=/usr/sbin/php-fpm8.3 --test --force-stderr --fpm-config /etc/doxland/php-fpm/doxland-web-fpm.conf --php-ini /etc/doxland/php/doxland-web.ini
+ExecStart=/usr/sbin/php-fpm8.3 --nodaemonize --force-stderr --fpm-config /etc/doxland/php-fpm/doxland-web-fpm.conf --php-ini /etc/doxland/php/doxland-web.ini
+ExecReload=/bin/kill -USR2 $MAINPID
+Restart=on-failure
+RestartSec=2
+TimeoutStopSec=35
+KillMode=mixed
+RuntimeDirectory=doxland-web
+RuntimeDirectoryMode=0755
+UMask=0027
+LimitNOFILE=16384
+MemoryMax=1G
+TasksMax=128
+ReadWritePaths=/var/lib/doxland/web
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+PrivateIPC=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+ProtectProc=invisible
+ProcSubset=pid
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+MemoryDenyWriteExecute=no
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+SystemCallErrorNumber=EPERM
+CapabilityBoundingSet=
+AmbientCapabilities=
+IPAddressDeny=any
+IPAddressAllow=localhost
+DevicePolicy=closed
+KeyringMode=private
+RemoveIPC=yes
+
+[Install]
+WantedBy=doxland.target

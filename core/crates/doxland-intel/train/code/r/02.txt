@@ -1,0 +1,10 @@
+square <- function(x) {
+  x^2
+}
+
+values <- c(1, 4, 9, 16)
+roots <- sapply(values, sqrt)
+names(roots) <- paste0("v", seq_along(roots))
+if (all(square(roots) == values)) {
+  cat("all good\n")
+}

@@ -1,0 +1,45 @@
+# Controle simples de tarefas da casa
+class Tarefa
+  attr_reader :descricao, :feita
+
+  def initialize(descricao)
+    @descricao = descricao
+    @feita = false
+  end
+
+  def concluir!
+    @feita = true
+  end
+
+  def to_s
+    marcador = feita ? "[x]" : "[ ]"
+    "#{marcador} #{descricao}"
+  end
+end
+
+class ListaDeTarefas
+  include Enumerable
+
+  def initialize
+    @tarefas = []
+  end
+
+  def adicionar(descricao)
+    @tarefas << Tarefa.new(descricao)
+    self
+  end
+
+  def each(&bloco)
+    @tarefas.each(&bloco)
+  end
+
+  def pendentes
+    reject(&:feita)
+  end
+end
+
+lista = ListaDeTarefas.new
+lista.adicionar("lavar a louça").adicionar("regar as plantas")
+lista.first.concluir!
+puts lista.map(&:to_s)
+puts "Pendentes: #{lista.pendentes.size}"

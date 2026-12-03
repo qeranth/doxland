@@ -1,0 +1,40 @@
+package org.example.parking;
+
+import java.util.ArrayDeque;
+import java.util.Deque;
+import java.util.HashMap;
+import java.util.Map;
+import java.util.Optional;
+
+public final class ParkingLot {
+    private final Deque<Integer> freeSlots = new ArrayDeque<>();
+    private final Map<String, Integer> parked = new HashMap<>();
+
+    public ParkingLot(int slots) {
+        for (int i = 1; i <= slots; i++) {
+            freeSlots.add(i);
+        }
+    }
+
+    public synchronized Optional<Integer> enter(String plate) {
+        if (parked.containsKey(plate) || freeSlots.isEmpty()) {
+            return Optional.empty();
+        }
+        int slot = freeSlots.poll();
+        parked.put(plate, slot);
+        return Optional.of(slot);
+    }
+
+    public synchronized boolean leave(String plate) {
+        Integer slot = parked.remove(plate);
+        if (slot == null) {
+            return false;
+        }
+        freeSlots.addFirst(slot);
+        return true;
+    }
+
+    public synchronized int free() {
+        return freeSlots.size();
+    }
+}

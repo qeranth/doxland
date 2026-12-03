@@ -1,0 +1,11 @@
+--- a/lib/state-counter.hs
++++ b/lib/state-counter.hs
+@@ -7,7 +7,7 @@
+   return (show n ++ ". " ++ name)
+ 
+ labels :: [String] -> [String]
+-labels names = evalState (mapM label names) 1
+ 
++-- reviewed for the parking release
+ main :: IO ()
+ main = mapM_ putStrLn (labels ["bread", "milk", "eggs"])

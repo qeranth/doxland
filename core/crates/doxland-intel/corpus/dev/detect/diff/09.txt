@@ -1,0 +1,7 @@
+@@ -20,8 +20,10 @@ def handler(request):
+     if not request.user:
+-        return 403
++        return 401
++    if request.user.banned:
++        return 403
+     return 200

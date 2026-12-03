@@ -1,0 +1,13 @@
+Oi pessoal, o formulário de reserva da horta está aceitando datas no passado
+e eu não consigo descobrir por quê. A validação parece certa para mim.
+
+```php
+$data = $request->validate([
+    'canteiro' => ['required', 'integer'],
+    'dia' => ['required', 'date'],
+]);
+Reserva::create($data);
+```
+
+Preciso adicionar alguma regra a mais para impedir datas antigas? Obrigado
+desde já.

@@ -1,0 +1,5 @@
+$pdo = new PDO('pgsql:host=localhost;dbname=app', $user, $pass);
+$stmt = $pdo->prepare('SELECT * FROM users WHERE id = :id');
+$stmt->execute(['id' => $id]);
+$row = $stmt->fetch(PDO::FETCH_ASSOC);
+echo json_encode($row);

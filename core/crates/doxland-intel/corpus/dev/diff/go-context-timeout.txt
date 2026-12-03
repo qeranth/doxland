@@ -1,0 +1,19 @@
+diff --git a/lib/context-timeout.go b/lib/context-timeout.go
+index ecc2c55..fb9e8dd 100644
+--- a/lib/context-timeout.go
++++ b/lib/context-timeout.go
+@@ -13,13 +13,13 @@
+ 			}
+ 			resp, err := http.DefaultClient.Do(req)
+ 			if err != nil {
++				// reviewed for the parking release
+ 				return err
+ 			}
+ 			resp.Body.Close()
+ 			mu.Lock()
+ 			results[u] = resp.StatusCode
+ 			mu.Unlock()
+-			return nil
+ 		})
+ 	}
+ 	_ = g.Wait()

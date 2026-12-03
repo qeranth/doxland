@@ -1,0 +1,16 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: planner
+  labels:
+    app: planner
+spec:
+  replicas: 2
+  template:
+    spec:
+      containers:
+        - name: app
+          image: planner:1.4.0
+          env:
+            - name: MODE
+              value: production

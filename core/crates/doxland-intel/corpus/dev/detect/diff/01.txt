@@ -1,0 +1,8 @@
+--- a/src/main.c
++++ b/src/main.c
+@@ -10,7 +10,7 @@ int main(void)
+ {
+-    printf("helo\n");
++    printf("hello\n");
+     return 0;
+ }

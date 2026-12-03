@@ -1,0 +1,18 @@
+public enum Status {
+    OPEN, CLOSED, PENDING;
+
+    public boolean isFinal() {
+        return this == CLOSED;
+    }
+}
+
+class Ticket {
+    private Status status = Status.OPEN;
+
+    synchronized void close() {
+        if (status.isFinal()) {
+            return;
+        }
+        status = Status.CLOSED;
+    }
+}

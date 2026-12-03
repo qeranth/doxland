@@ -1,0 +1,5 @@
+http://mirror1.example.org/debian/
+http://mirror2.example.org/debian/
+http://ftp.example.net/pub/debian/
+http://debian.example.com/
+www.example.org/mirror

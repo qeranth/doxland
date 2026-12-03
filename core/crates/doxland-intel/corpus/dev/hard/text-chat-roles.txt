@@ -1,0 +1,6 @@
+me: hi, is the blue bike ready?
+shop: almost, the new chain is on, just checking the brakes
+me: great, can I pick it up after five?
+shop: yes, we close at six
+me: perfect, see you then
+shop: bring the receipt please

@@ -1,0 +1,11 @@
+use App\Http\Controllers\Controller;
+use Illuminate\Http\Request;
+
+class PasteController extends Controller
+{
+    public function show(Request $request, string $id)
+    {
+        $paste = $this->pastes->find($id);
+        return view('paste.show', ['paste' => $paste]);
+    }
+}

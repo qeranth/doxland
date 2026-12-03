@@ -1,0 +1,16 @@
+Estou trabalhando no projeto do estacionamento e essa parte está
+estranha. Roda sem erro, mas os números não batem com a planilha.
+
+```ocaml
+type vehicle = Car | Motorbike | Van
+
+type ticket = { plate : string; vehicle : vehicle; minutes : int }
+
+let rate = function
+  | Car -> 2.0
+  | Motorbike -> 1.0
+  | Van -> 3.5
+```
+
+Alguém sabe o que estou deixando passar? Posso mandar mais código
+se precisar.

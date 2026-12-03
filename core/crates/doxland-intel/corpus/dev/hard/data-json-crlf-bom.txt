@@ -1,0 +1,4 @@
+﻿{
+  "levels": 3,
+  "open": true
+}

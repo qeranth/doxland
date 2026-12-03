@@ -1,0 +1,1379 @@
+akaunti
+vitendo
+sehemu za akaunti
+wasifu
+mabandiko yangu
+funguo za api
+vipindi
+hatua mbili
+nenosiri
+futa akaunti
+mikusanyiko
+alamisho
+funguo za siri
+jina la mtumiaji
+huna akaunti?
+jisajili
+vitambulisho si sahihi
+majaribio mengi mno. jaribu tena baada ya dakika
+akaunti hii imepigwa marufuku.
+kuingia kumechukua muda mrefu mno. anza upya.
+misimbo isiyo sahihi mingi mno. anza upya.
+msimbo si sahihi
+msimbo wa hatua mbili
+weka msimbo wa tarakimu 6 kutoka programu yako ya uthibitishaji, au mmoja wa misimbo yako mbadala.
+hatua hii hubaki wazi kwa dakika 5 baada ya nenosiri lako kukubaliwa.
+msimbo
+misimbo mbadala inaonekana kama xxxx-xxxx-xxxx na hufanya kazi mara moja.
+thibitisha
+anza upya
+weka mojawapo ya misimbo yako mbadala, au tumia ufunguo wa siri hapa chini.
+au, bila nenosiri:
+ingia kwa ufunguo wa siri
+hapa zinafanya kazi tu funguo za siri ulizoruhusu kuingia bila nenosiri. kifaa chako kitaomba kufuli lake (alama ya kidole, uso au pin).
+herufi 3 hadi 24: a-z, 0-9 na haliwezi kubadilishwa baadaye.
+herufi 10 hadi 128. manenosiri ya kawaida yanakataliwa.
+hakuna anwani ya barua pepe inayohitajika wala kuhifadhiwa. hakuna kuweka upya nenosiri, kwa hiyo lihifadhi nenosiri lako vizuri.
+fungua akaunti
+tayari umesajiliwa?
+uthibitisho wa kazi haukukubaliwa. tuma fomu tena.
+usajili mwingi mno kutoka mtandao wako. jaribu tena baada ya dakika
+akaunti imefunguliwa. umeingia.
+majina ya watumiaji ni herufi 3 hadi 24 za a-z, 0-9 na
+jina hilo la mtumiaji limehifadhiwa.
+jina hilo la mtumiaji limeshachukuliwa.
+nenosiri lazima liwe na angalau herufi 10.
+nenosiri lisizidi herufi 128.
+nenosiri lina herufi zisizoruhusiwa.
+nenosiri lisiwe jina lako la mtumiaji.
+nenosiri hilo ni la kawaida mno.
+manenosiri hayalingani.
+nenosiri jipya lazima liwe tofauti na la sasa.
+chagua lugha kutoka kwenye orodha.
+kipindi chako kimeisha. ingia tena.
+akaunti za wafanyakazi zinahitaji uthibitishaji wa hatua mbili kabla ya kutumia paneli ya usimamizi.
+ingia tena kwa msimbo wa programu yako ya uthibitishaji ili kutumia paneli ya usimamizi.
+jukumu
+iliundwa
+kuingia kwa mwisho
+lugha ya kila ukurasa ukiwa umeingia, kwenye kifaa chochote.
+ukurasa wa umma
+hifadhi
+simamia
+mapendeleo yamehifadhiwa.
+mtumiaji
+msimamizi wa maudhui
+msimamizi mkuu
+thibitisha nenosiri lako
+kitendo hiki kinahitaji nenosiri lako tena. uthibitisho hudumu kwa dakika 15.
+ghairi
+nenosiri si sahihi.
+au thibitisha kwa ufunguo wa siri:
+thibitisha kwa ufunguo wa siri
+badilisha nenosiri
+kila kipindi kingine huondolewa baada ya mabadiliko.
+nenosiri jipya
+nenosiri limebadilishwa. vipindi vingine vimeondolewa.
+mabadiliko mengi mno ya nenosiri. jaribu tena baada ya dakika
+uthibitishaji wa hatua mbili
+umezimwa
+usanidi umeanza, haujathibitishwa
+umewashwa
+uthibitishaji wa hatua mbili huomba msimbo kutoka programu ya uthibitishaji (totp, rfc 6238) baada ya nenosiri lako.
+jukumu lako linahitaji uthibitishaji wa hatua mbili.
+sanidi
+thibitisha nenosiri lako ikiwa uliliweka zaidi ya dakika 15 zilizopita.
+changanua msimbo wa qr kwa programu ya uthibitishaji, au andika ufunguo kwa mkono.
+weka msimbo wa tarakimu 6 unaoonyeshwa na programu ili kuwasha hatua mbili.
+sanidi hatua mbili
+changanua msimbo huu kwa programu yako ya uthibitishaji.
+msimbo wa qr kwa programu yako ya uthibitishaji
+au andika ufunguo huu kwa mkono:
+kwa msingi wa muda, tarakimu 6, sekunde 30.
+thibitisha nenosiri lako ili kuona ufunguo wa usanidi tena.
+thibitisha nenosiri
+tarakimu 6 ambazo programu yako inaonyesha sasa.
+ghairi usanidi
+ufunguo ambao haujathibitishwa unafutwa.
+ghairi usanidi na ufute ufunguo ambao haujathibitishwa?
+uthibitishaji wa hatua mbili umewashwa. vipindi vingine vimeondolewa.
+uthibitishaji wa hatua mbili umezimwa.
+zima hatua mbili
+bila hatua ya pili, nenosiri lako pekee ndilo linalolinda akaunti.
+weka msimbo wa sasa au msimbo mbadala ili kuzima hatua mbili.
+zima uthibitishaji wa hatua mbili?
+akaunti za wafanyakazi haziwezi kuzima uthibitishaji wa hatua mbili.
+uthibitishaji wa hatua mbili tayari umewashwa.
+uthibitishaji wa hatua mbili haujawashwa.
+msimbo si sahihi.
+misimbo mingi mno imejaribiwa. jaribu tena baada ya dakika
+misimbo mbadala
+misimbo yako mipya mbadala
+umebaki msimbo mbadala ambao haujatumika.
+imebaki misimbo mbadala ambayo haijatumika.
+msimbo unafanya kazi mara moja.
+misimbo kila mmoja unafanya kazi mara moja.
+kila msimbo hukuingiza mara moja usipoweza kutumia programu.
+hifadhi misimbo hii sasa. inaonyeshwa mara hii moja tu.
+misimbo mipya mbadala
+badilisha misimbo yote mbadala? ya zamani itaacha kufanya kazi.
+weka msimbo wa sasa au msimbo mbadala ili kuunda misimbo mipya mbadala.
+misimbo mipya mbadala imeundwa. ya zamani haifanyi kazi tena.
+nakili
+funguo za siri pia hufanya kazi kama hatua ya pili, pamoja na au badala ya programu ya uthibitishaji.
+programu ya uthibitishaji ndiyo hatua ya pili pekee ya akaunti hii ya wafanyakazi, kwa hiyo haiwezi kuzimwa. ongeza ufunguo wa siri kwanza.
+vifaa vilivyoingia kwenye akaunti yako. vipindi huisha baada ya saa 12 au saa 2 bila kutumika.
+kilianza
+kilionekana mwisho
+kivinjari
+hakijulikani
+kipindi hiki
+ondoa kipindi cha
+ondoa vipindi vingine vyote
+ondoa kila kipindi kingine?
+ondoka kila mahali
+ondoa kila kipindi, pamoja na hiki?
+ondoka
+tumia hili kifaa kikipotea au mtu mwingine akiweza kujua nenosiri lako.
+kipindi kimeondolewa.
+vipindi vingine vilivyoondolewa:
+vipindi vyote vimeondolewa.
+kipindi hicho hakipo au tayari kimeisha.
+hakuna vipindi.
+funguo huiruhusu api na cli kutenda kwa niaba yako. hazipati kamwe mamlaka ya msimamizi. funguo 10 kwa upeo zinaweza kuwa hai.
+lebo kwa ajili yako, kwa mfano mashine inayoutumia.
+ufunguo mpya
+ufunguo
+uliundwa
+ulitumika mwisho
+unda ufunguo
+nakili ufunguo sasa. unaonyeshwa mara hii moja tu.
+batilisha
+batilisha ufunguo “:name”? programu zinazoutumia zitaacha kufanya kazi.
+ufunguo umebatilishwa.
+hakuna funguo hai.
+majina ni herufi 1 hadi 64 kwenye mstari mmoja.
+tayari una funguo 10 hai. batilisha mmoja kwanza.
+funguo nyingi mno zimeundwa. jaribu tena baada ya dakika
+ufunguo huo haupo au tayari umebatilishwa.
+utume kwenye kichwa hiki:
+hatua mbili zimewashwa: weka msimbo wa sasa au msimbo mbadala ili kuunda ufunguo.
+kila bandiko ulilounda, pamoja na yaliyo nje ya orodha, binafsi na yaliyofichwa.
+bado huna mabandiko.
+bandiko jipya
+futa milele
+kufuta akaunti yako kunafuta kila bandiko ulilounda, maoni yako, mikusanyiko na alamisho, kunabatilisha funguo zako za api na kukutoa. jina lako la mtumiaji haliwezi kutumika tena kamwe. hili haliwezi kutenduliwa.
+andika jina lako la mtumiaji
+andika kama lilivyo ili kuthibitisha.
+naelewa kuwa hili haliwezi kutenduliwa
+futa akaunti yangu
+futa akaunti yako na mabandiko yako yote?
+andika jina lako la mtumiaji na uweke alama kwenye kisanduku ili kuthibitisha.
+mabandiko yaliyofutwa hadi sasa: tuma tena baada ya dakika ili kuendelea.
+baadhi ya mabandiko hayakuweza kufutwa. wasiliana na tovuti kabla ya kufuta akaunti.
+akaunti yako na mabandiko yako yamefutwa.
+akaunti za wafanyakazi haziwezi kufutwa. mwombe msimamizi mkuu abadilishe jukumu lako kwanza.
+akaunti hii ina historia ya usimamizi na haiwezi kufutwa. wasiliana na tovuti.
+maoni uliyoandika kwenye mabandiko mengine pia yanafutwa.
+mikusanyiko, alamisho, funguo za siri na rufaa zako zilizo wazi zinaondoka pamoja na akaunti.
+mabandiko yaliyoondolewa na wasimamizi hubaki kama ushahidi hadi yafutwe kabisa.
+ukiwa na mabandiko mengi, ufutaji hufanyika kwa awamu; ukisimama mapema, wasilisha fomu tena ili kuendelea.
+au tumia ufunguo wa siri:
+tumia ufunguo wa siri
+ufunguo wowote wa siri wa akaunti hii hufanya kazi kama hatua ya pili.
+tumia ufunguo wa siri badala yake
+panga mabandiko kwa mada na ushiriki kikundi kupitia kiungo chake. mikusanyiko 100 kwa juu kabisa, kila mmoja na mabandiko 500.
+mkusanyiko mpya
+bado huna mikusanyiko.
+mikusanyiko haipaswi kukusanya mabandiko au taarifa kuhusu mtu. mtu yeyote anaweza kuripoti mkusanyiko.
+kichwa
+maelezo
+mwonekano
+bandiko
+dokezo
+si lazima, hadi herufi 1000.
+unda mkusanyiko
+mikusanyiko yote
+mabandiko
+ongeza bandiko
+kitambulisho cha bandiko au anwani yake kamili. mabandiko yako mwenyewe na mabandiko ya umma ya wengine yanaweza kuongezwa.
+si lazima, mstari mmoja, herufi 200 kwa juu kabisa.
+ongeza
+mipangilio
+futa mkusanyiko
+mkusanyiko na orodha yake vinafutwa; mabandiko hayaguswi.
+nataka kufuta mkusanyiko huu
+ufute mkusanyiko “:title”?
+kufuta kunaomba nenosiri lako tena ikiwa uliliweka zaidi ya dakika 15 zilizopita.
+mkusanyiko umeundwa.
+mkusanyiko umehifadhiwa.
+mkusanyiko umefutwa.
+bandiko limeongezwa.
+bandiko limehamishwa.
+bandiko limeondolewa kwenye mkusanyiko.
+weka alama kwenye kisanduku kuthibitisha.
+unaweza kubadilisha mikusanyiko yako tu.
+mkusanyiko huo haupo.
+hakuna bandiko linalosomeka lenye kitambulisho hicho.
+weka kitambulisho cha bandiko chenye herufi 12 au anwani ya bandiko.
+kikomo ni mikusanyiko kila mmoja na mabandiko
+vichwa ni herufi 1 hadi kwenye mstari mmoja.
+maelezo ni herufi za maandishi ya kawaida kwa juu kabisa.
+maelezo mafupi ni herufi kwa juu kabisa kwenye mstari mmoja.
+nafasi ni namba kamili kutoka 1 hadi
+chagua mwonekano kutoka kwenye orodha.
+mabandiko uliyowekea alamisho. ni wewe tu unayeiona orodha hii. 1000 kwa juu kabisa.
+mwandishi
+sintaksia
+imehifadhiwa
+halipatikani tena kwako
+bado hakuna alamisho. tumia kwenye bandiko.
+rufaa zako dhidi ya maamuzi ya usimamizi na matokeo yake.
+uamuzi
+ilitumwa
+matokeo
+limefichwa
+limeondolewa
+inasubiri
+imekubaliwa
+imekataliwa
+imefungwa
+inasubiri msimamizi
+hakuna rufaa.
+bandiko lako lililofichwa au kuondolewa linaonyesha kwenye orodha ya mabandiko yako. kila uamuzi unaweza kukatiwa rufaa mara moja.
+ufunguo wa siri ni jozi ya funguo inayotunzwa na kifaa chako au kidhibiti chako cha manenosiri. doxland huhifadhi nusu ya umma tu. funguo za siri hufanya kazi kama hatua ya pili, kuthibitisha nenosiri lako na, ukiruhusu, kuingia bila nenosiri.
+funguo za siri hazipatikani kwenye mfumo huu: anwani yake ni anwani tupu ya ip, ambayo funguo za siri haziikubali.
+kuongeza ufunguo wa siri kunahitaji javascript.
+bado hakuna funguo za siri.
+una funguo za siri kiwango cha juu kabisa. futa mmoja kwanza.
+iliongezwa
+kuingia
+unasawazishwa
+umefungwa kwa kifaa
+bila nenosiri
+hatua ya pili tu
+ruhusu kuingia bila nenosiri
+ufunguo huu wa siri hauwezi kuingia bila nenosiri.
+umesimamishwa
+umesimamishwa kwa sababu kihesabu chake kilirudi nyuma, jambo linalotokea ufunguo unaponakiliwa. unaweza kufutwa tu.
+badilisha jina
+jina jipya la
+ufute ufunguo wa siri “:name”?
+msimbo wa kufuta
+kufuta kunahitaji msimbo wa sasa wa programu ya uthibitishaji au msimbo mbadala, au ufunguo mwingine wa siri. akaunti za wafanyakazi hubaki na angalau hatua moja ya pili.
+ongeza ufunguo wa siri
+jina kwa ajili yako, kwa mfano kifaa au kidhibiti cha manenosiri.
+ruhusu kuingia kwa ufunguo huu wa siri bila nenosiri
+inahitaji ufunguo wa siri ambao kifaa chako kinaweza kuupata chenyewe.
+hatua mbili zimewashwa: weka msimbo wa sasa au msimbo mbadala, au thibitisha kwa ufunguo wa siri uliopo.
+uthibitishaji wa hatua mbili sasa umewashwa. hifadhi misimbo hii mbadala; inaonyeshwa mara hii moja tu.
+funguo za siri 10 kwa juu kabisa. kuongeza na kufuta ufunguo wa siri kunaomba nenosiri lako tena ikiwa uliliweka zaidi ya dakika 15 zilizopita.
+ufunguo wa siri haukuweza kuthibitishwa. jaribu tena.
+hatua ya pili ya mwisho ya akaunti ya wafanyakazi haiwezi kufutwa.
+thibitisha kwamba ufunguo wa siri ufutwe.
+ufunguo wa siri umefutwa.
+majina ni herufi 1 hadi kwenye mstari mmoja.
+ufunguo wa siri umeongezwa.
+jina la ufunguo wa siri limebadilishwa.
+akaunti za wafanyakazi hubaki na angalau hatua moja ya pili. ongeza nyingine kwanza.
+funguo za siri nyingi mno zimeongezwa. jaribu tena baada ya saa moja.
+usimamizi
+sehemu za usimamizi
+dashibodi
+ripoti
+watumiaji
+orodha ya kuzuia
+marufuku
+ukaguzi
+sababu
+mstari mmoja, herufi 500 kwa upeo. huhifadhiwa kwenye kumbukumbu ya ukaguzi.
+si lazima, mstari mmoja, herufi 500 kwa upeo. huhifadhiwa pamoja na uamuzi.
+nathibitisha kitendo hiki
+bila jina
+haijulikani
+hapana
+bandiko halipo tena.
+vitendo vya usimamizi vyenye alama * huomba nenosiri lako tena ikiwa liliwekwa zaidi ya dakika 15 zilizopita.
+kila upau umepimwa kulingana na thamani kubwa zaidi katika kundi lake.
+maudhui
+foleni
+huduma
+mabandiko amilifu
+mabandiko ya umma, saa 24 zilizopita
+mabandiko yaliyofichwa
+mabandiko yaliyoondolewa
+ripoti zilizo wazi
+alama za kichanganuzi zilizo wazi
+marufuku hai
+heshi zilizozuiwa
+wafanyakazi
+waliopigwa marufuku
+waliojisajili, saa 24 zilizopita
+kichanganuzi
+kinafanya kazi
+kimesimama
+mabandiko mapya hukaguliwa kwa uvujaji, viungo, barua taka na data binafsi.
+mabandiko mapya hayakaguliwi hadi kichanganuzi kirudi; hakuna kinachopotea.
+rufaa zilizo wazi
+mikusanyiko iliyofichwa
+rudi kwenye ripoti zilizo wazi
+rudi kwenye ripoti zilizoshughulikiwa
+rudi kwenye ripoti zilizotupiliwa mbali
+imeshughulikiwa
+imetupiliwa mbali
+barua taka
+programu hasidi
+data binafsi
+hakimiliki
+unyanyasaji
+maudhui haramu
+nyingine
+kipaumbele cha juu
+kipaumbele cha kati
+kipaumbele cha chini
+kipaumbele kwa sababu: maudhui haramu, data binafsi, programu hasidi na hadaa; unyanyasaji na hakimiliki; barua taka na nyingine.
+kuhusu
+aliyeripoti
+ilifungwa
+mkusanyiko
+bandiko lenyewe
+maoni moja
+bila jina (heshi ya ip)
+shughulikia hatua ikiwa imechukuliwa, tupilia mbali ikiwa hakuna iliyohitajika. simamia bandiko kwanza ikiwa lazima libadilike.
+shughulikia
+tupilia mbali
+ripoti imeshughulikiwa.
+ripoti imetupiliwa mbali.
+hakuna ripoti.
+mkusanyiko huo
+ufunguo umeambatishwa
+mripoti aliambatisha ufunguo unaofungua toleo au maoni yaliyoripotiwa hasa. unafutwa ripoti inapofungwa.
+maudhui yaliyosimbwa
+maudhui yaliyoripotiwa yamesimbwa kutoka mwanzo hadi mwisho. yanafumbuliwa kwenye kivinjari chako kwa ufunguo ulioambatishwa pale tu unapoomba; kutazama kunarekodiwa kwenye kumbukumbu ya ukaguzi.
+fumbua kwa ukaguzi
+kufumbua kunahitaji javascript.
+alama za kichanganuzi
+rudi kwenye alama zilizo wazi
+rudi kwenye alama zilizothibitishwa
+rudi kwenye alama zilizotupiliwa mbali
+imethibitishwa
+uvujaji wa siri
+kiungo hatari
+maudhui yaliyozuiwa
+hatari kubwa
+kipimo kinaanzia chini hadi hatari kubwa.
+kigunduzi
+muhtasari
+ilipatikana
+heshi ya maudhui
+matoleo
+ushahidi (umefichwa na kichanganuzi)
+mstari
+hakuna ushahidi uliorekodiwa.
+thibitisha ikiwa dokezo lilikuwa sahihi, tupilia mbali ikiwa halikuwa. alama haibadilishi kamwe bandiko yenyewe.
+alama imethibitishwa.
+alama imetupiliwa mbali.
+hakuna alama.
+alama ni madokezo kwa ukaguzi wa binadamu. kichanganuzi hakibadilishi kamwe bandiko.
+maudhui yaliyowekewa alama yamo kwenye matoleo haya; ondoa matoleo ya awali kwenye ukurasa wa bandiko ili kuyafuta kwenye historia.
+amilifu
+limefutwa
+muda umeisha
+liliteketezwa baada ya kusomwa
+lilifutwa na mwandishi wake
+lilifutwa kwa tokeni yake ya kufuta
+lilifutwa kabisa na msimamizi mkuu
+limefikia kikomo cha kutazamwa
+kitambulisho
+ukubwa
+tarehe
+metadata
+kutazamwa
+liliundwa
+linaisha
+hali ilibadilika
+limewekwa juu
+heshi ya ip ya muundaji
+limehaririwa
+tawi kutoka
+kikomo cha kutazamwa
+mistari
+limesimbwa mwanzo hadi mwisho
+futa baada ya kusomwa
+maoni yamezimwa
+hakuna
+mara moja
+bila maoni
+imehifadhiwa (muundaji anaweza kupigwa marufuku)
+haihifadhiwi tena
+onyesho la awali
+maandishi matupu yaliyochujwa, mistari 200 ya kwanza. kutazama hapa bandiko la kusomwa mara moja hakuliteketezi na hurekodiwa kwenye ukaguzi.
+onyesho la awali limekatwa.
+limesimbwa mwanzo hadi mwisho: seva haiwezi kuonyesha maudhui.
+hakuna maudhui: bandiko limefutwa.
+ripoti kuhusu bandiko hili
+alama za kichanganuzi kwenye bandiko hili
+yamefichwa
+hakuna maoni.
+ficha hulibakiza bandiko kwa mwandishi wake; ondoa hulishusha kwa kila mtu na kulifuta kabisa baada ya siku 30; rejesha hutendua kimojawapo.
+bandiko limefutwa; hakuna kilichobaki cha kusimamia.
+rejesha
+weka juu
+ondoa juu
+vitendo vya msimamizi mkuu
+futa kabisa huteketeza maudhui sasa hivi. zuia huongeza heshi zake kamili na zilizosawazishwa kwenye orodha ya kuzuia. piga marufuku muundaji hupiga marufuku heshi ya ip iliyoliunda.
+futa kabisa *
+zuia heshi *
+piga marufuku muundaji *
+marufuku kwa
+hutumiwa tu na piga marufuku muundaji.
+siku 1
+wiki 1
+siku 30
+bila kikomo
+ficha bandiko kwa kila mtu isipokuwa mwandishi wake?
+ondoa bandiko kwa kila mtu? litafutwa kabisa baada ya siku 30.
+rejesha bandiko
+futa kabisa bandiko sasa? hili haliwezi kutenduliwa.
+ongeza heshi za maudhui ya bandiko kwenye orodha ya kuzuia?
+piga marufuku heshi ya ip iliyounda bandiko
+sababu ya kusimamia maoni ya
+ficha maoni haya ya
+rejesha maoni haya ya
+futa maoni haya ya hili haliwezi kutenduliwa.
+hakuna mabandiko.
+yamebaki kati ya ya kutazamwa
+tafuta
+mwanzo wa jina
+a-z, 0-9 na hulinganishwa kuanzia mwanzo wa jina.
+tafuta kwa herufi 1 hadi 24 za a-z, 0-9 na
+yanayoanza na “:query”
+yanaonyeshwa matokeo 50 kwa upeo.
+watumiaji wote
+hakuna jina la mtumiaji linaloanza hivyo.
+amepigwa marufuku
+nenosiri lilibadilishwa
+vipindi hai
+alipigwa marufuku
+alipigwa marufuku na
+sababu ya marufuku
+majaribio ya kuingia, siku 30 zilizopita
+hakuna majaribio ya kuingia yaliyorekodiwa.
+aliingia
+nenosiri si sahihi
+alikataliwa (marufuku)
+alizuiwa kwa muda
+msimbo uliombwa
+msimbo ulikubaliwa
+aliingia kwa ufunguo wa siri
+ufunguo wa siri umekataliwa
+ufunguo wa siri umesimamishwa
+ufunguo wa siri umekubaliwa kama hatua ya pili
+mabandiko ya karibuni
+piga marufuku *
+ondoa marufuku *
+marufuku humwondoa mtumiaji kila mahali, hubatilisha funguo zake za api na humzuia kuandika chochote.
+kuondoa marufuku humruhusu mtumiaji kuingia na kuandika tena; funguo za api zilizobatilishwa hubaki zimebatilishwa.
+mpige marufuku na umwondoe kila mahali?
+ondoa marufuku ya
+badilisha jukumu *
+kubadilisha jukumu humwondoa mtumiaji kila mahali. majukumu ya wafanyakazi yanahitaji uthibitishaji wa hatua mbili kabla ya kutumia paneli ya usimamizi.
+badilisha jukumu la na umwondoe kila mahali?
+hii ni akaunti yako mwenyewe; kubadilisha jukumu na marufuku haiwezekani.
+huwezi kubadilisha jukumu lako mwenyewe wala kujipiga marufuku.
+mtumiaji huyo tayari amepigwa marufuku.
+mtumiaji amepigwa marufuku na kuondolewa kila mahali.
+marufuku imeondolewa.
+mtumiaji tayari ana jukumu hilo.
+jukumu limebadilishwa. mtumiaji ameondolewa kila mahali.
+hakuna watumiaji.
+mabandiko mapya ambayo heshi kamili ya maudhui yake imeorodheshwa yanakataliwa. yanayolingana baada ya kusawazishwa hupewa alama kwa ukaguzi.
+bandiko chanzo
+kamili
+iliyosawazishwa
+ongeza kipengele
+kamili hukataa baiti zilezile; iliyosawazishwa huweka alama kwenye nakala zinazotofautiana kwa herufi kubwa na ndogo au nafasi tu.
+herufi 64 za heksadesimali
+ongeza kwenye orodha ya kuzuia *
+ongeza heshi hii kwenye orodha ya kuzuia?
+ondoa *
+sababu ya kuondoa
+ondoa kwenye orodha ya kuzuia?
+chagua aina, weka heshi ya heksadesimali ya herufi 64, toa sababu na uthibitishe.
+kipengele kimeongezwa.
+heshi hiyo tayari iko kwenye orodha ya kuzuia.
+kipengele kimeondolewa.
+kipengele hicho hakipo tena.
+orodha ya kuzuia ni tupu.
+marufuku ya mtumiaji huzuia akaunti; marufuku ya heshi ya ip huzuia mtandao ambao bandiko lilitoka. marufuku zilizoisha muda hukoma zenyewe.
+mhusika
+heshi ya ip
+sababu ya kuondoa marufuku ya
+marufuku hiyo si hai.
+hakuna marufuku hai.
+zilizokufa
+kwenye foleni
+zinaendelea
+kazi zilizoshindwa katika kila jaribio. jaribu moja tena baada ya kurekebisha chanzo; huanza upya na majaribio mapya.
+kazi zinazosubiri muda wake wa kuendeshwa, pamoja na majaribio ya marudio yenye kusubiri kunakoongezeka.
+kazi ambazo mchakato wa core umezishikilia sasa hivi.
+majaribio
+hitilafu ya mwisho
+itaendeshwa
+ilishindwa
+mchakato uliokuwa ukiiendesha ulisimama kabla ya kumaliza.
+valkey haikufikika; kazi itaendeshwa tena itakaporudi.
+hifadhidata haikufikika au ilikataa kazi hiyo.
+hatua ya uhifadhi ilishindikana; hakuna kilichofutwa baada ya hatua hiyo.
+kufuta maudhui yasiyorejelewa kumeshindikana; faili zinabaki hadi mzunguko unaofuata.
+toleo hili la core halijui aina hii ya kazi; iliwekwa kwenye foleni na toleo jingine.
+kukokotoa picha ya yanayovuma kumeshindikana; picha ya awali inabaki.
+kujumlisha takwimu za kila siku kumeshindikana; takwimu zinaweza kuchelewa siku moja.
+jaribu tena *
+jaribu tena kazi (:kind)?
+kazi imerudishwa kwenye foleni.
+ni kazi zilizokufa tu zinazoweza kujaribiwa tena.
+kazi hiyo haipo tena.
+hakuna kazi zilizokufa.
+hakuna kazi kwenye foleni.
+hakuna kazi zinazoendelea.
+kumbukumbu ya ukaguzi
+paneli ya usimamizi
+usimamizi wa core
+kila kitendo cha usimamizi kilichofanywa kwenye paneli hii. huongezewa tu; kila ingizo lina heshi ya lililotangulia.
+kila badiliko la usimamizi lililorekodiwa na core, katika muamala uleule wa badiliko.
+mtendaji
+kitendo
+hali ya mnyororo
+ukurasa huu
+mnyororo wa paneli
+mnyororo wa core
+ukaguzi kamili
+hakuna viungo vya kukagua kwenye ukurasa huu.
+kiungo cha ingizo lililotangulia kinalingana.
+viungo vyote vya maingizo yaliyotangulia vinalingana.
+kiungo cha ingizo lililotangulia hakilingani kwenye na.
+haujaendeshwa katika kipindi hiki. hukokotoa upya kila heshi ya minyororo yote miwili.
+thibitisha minyororo yote miwili
+hukokotoa upya kila heshi; ukaguzi wenyewe pia hurekodiwa.
+endesha ukaguzi kamili wa minyororo yote miwili kutoka kumbukumbu ya paneli ya usimamizi.
+minyororo yote miwili ya ukaguzi imethibitishwa.
+mnyororo wa ukaguzi umeshindwa uthibitisho.
+umekatika
+ingizo baya la kwanza kwenye na.
+ingizo moja halikuweza kusomwa
+ingizo limekaguliwa
+maingizo yamekaguliwa
+ingizo hili haliungani na lililo chini yake
+mapya zaidi
+ya zamani zaidi
+hakuna maingizo.
+bandiko limefichwa.
+bandiko limeondolewa.
+bandiko limerejeshwa.
+bandiko limefutwa kabisa.
+bandiko limewekwa juu.
+bandiko limeondolewa juu.
+heshi za maudhui zimeongezwa kwenye orodha ya kuzuia.
+toleo limeondolewa kwenye historia.
+muundaji amepigwa marufuku.
+maoni yamefichwa.
+maoni yamerejeshwa.
+maoni yamefutwa.
+toa sababu (herufi 1 hadi 500, mstari mmoja) na uweke alama kwenye kisanduku cha uthibitisho.
+chagua jukumu na uweke alama kwenye kisanduku cha uthibitisho.
+madokezo ni herufi 500 kwa upeo kwenye mstari mmoja.
+kipengele hicho tayari kilifungwa.
+maoni hayo hayapo tena au hayawezi kubadilika hivyo.
+bandiko haliwezi kubadilika hivyo kutoka hali yake ya sasa.
+ni mabandiko amilifu ya umma tu yanayoweza kuwekwa juu.
+mabandiko 10 kwa upeo yanaweza kuwekwa juu.
+heshi ya ip ya muundaji haihifadhiwi tena kwa bandiko hili.
+hilo tayari limewekwa.
+kitendo kinagongana na hali ya sasa.
+limehifadhiwa
+mabadiliko
+la sasa
+limeondolewa na mwandishi
+limeondolewa na wafanyakazi
+ondoa toleo
+sababu ya kuondoa toleo
+uondoe kabisa toleo la bandiko maudhui, kichwa na ujumbe wake vitafutwa.
+kuondoa toleo kunafuta maudhui, kichwa na ujumbe wake; namba na nyakati zake hubaki kwenye historia. toleo la sasa haliwezi kuondolewa.
+hakuna matoleo.
+waandishi huomba uamuzi wa usimamizi upitiwe upya. kukubali kunarudisha bandiko; kukataa kunahitaji maelezo ambayo mwandishi atayaona.
+iko wazi
+rudi kwenye rufaa zilizo wazi
+rudi kwenye rufaa zilizokubaliwa
+rudi kwenye rufaa zilizokataliwa
+rudi kwenye rufaa zilizofungwa
+iliamuliwa
+fungua bandiko kwa onyesho lake
+kukubali kunarudisha bandiko kwa kila mtu; kukataa kunabakiza uamuzi. mwandishi anaona matokeo na maelezo, kamwe si jina lako.
+lazima unapokataa, si lazima unapokubali, herufi 1000 kwa juu kabisa. mwandishi atayaona.
+kubali
+ukubali rufaa na urudishe bandiko
+ukatae rufaa ya bandiko
+rufaa imekubaliwa; bandiko limerudishwa.
+rufaa imekataliwa.
+chagua kubali au kataa, andika maelezo unapokataa, na uweke alama kwenye kisanduku cha uthibitisho.
+hakuna rufaa zilizo wazi.
+hakuna rufaa zilizokubaliwa.
+hakuna rufaa zilizokataliwa.
+hakuna rufaa zilizofungwa.
+maelezo ya wasimamizi
+ni wafanyakazi tu wanaoona maelezo. yanahifadhiwa pamoja na bandiko, akaunti au mkusanyiko.
+hakuna maelezo.
+maelezo mapya
+hadi herufi 2000; yanarekodiwa kwenye kumbukumbu ya ukaguzi bila maandishi yake.
+ongeza maelezo
+sababu ya kufuta maelezo ya
+ufute maelezo haya ya
+maelezo yameongezwa.
+maelezo yamefutwa.
+maelezo ni herufi 1 hadi za maandishi ya kawaida.
+maelezo hayo hayapo tena.
+hakuna chochote chenye kitambulisho hicho cha kuambatishiwa maelezo.
+mikusanyiko inaweza kuripotiwa kama mabandiko. ficha mmoja ili usionekane kwa yeyote isipokuwa mmiliki wake, au uuondoe kabisa.
+umefichwa
+mmiliki
+ulisasishwa
+mabandiko kwenye mkusanyiko
+ripoti kuhusu mkusanyiko huu
+kuficha kunabakiza mkusanyiko kwa mmiliki wake; kuondoa kunaufuta kabisa pamoja na orodha yake; kurejesha kunatendua kuficha. mabandiko hayaguswi kamwe.
+kuondoa kunaomba nenosiri lako tena ikiwa uliliweka zaidi ya dakika 15 zilizopita.
+ufiche mkusanyiko kwa kila mtu isipokuwa mmiliki wake?
+urejeshe mkusanyiko
+uondoe kabisa mkusanyiko
+mkusanyiko umefichwa.
+mkusanyiko umerejeshwa.
+mkusanyiko umeondolewa.
+mkusanyiko huo haupo tena.
+hakuna mikusanyiko.
+kitendo cha jumla
+chagua kitendo
+chagua
+weka alama kwenye safu, chagua kitendo kisha uone onyesho. hakuna kitakachobadilika kabla hujathibitisha kwenye ukurasa unaofuata. 100 kwa juu kabisa kwa wakati mmoja.
+ficha mabandiko
+ondoa mabandiko
+rejesha mabandiko
+futa kabisa mabandiko *
+ficha maoni
+shughulikia ripoti
+tupilia mbali ripoti
+thibitisha alama
+tupilia mbali alama
+walengwa
+kitambulisho cha jumla
+vitabadilika, vitarukwa
+vimebadilika, vimerukwa
+hili ni onyesho: hakuna kilichobadilika bado.
+imekamilika: vimebadilika. kila badiliko liko kwenye kumbukumbu ya ukaguzi pamoja na kitambulisho hiki cha jumla.
+kwa nini
+kimebadilika
+kitabadilika
+kimerukwa
+hakiwezi kubadilika hivyo kutoka hali yake ya sasa.
+hakipo.
+tayari kimeondoka.
+jukumu lako haliwezi kufanya hivi.
+muda umeisha; onyesha tena kwa vilivyobaki.
+tekeleza
+hutekeleza kitendo mara moja kwa walengwa waliowekwa alama “kitabadilika”.
+tekeleza kwa walengwa
+hakuna kitakachobadilika.
+onyesho hili linaweza kutekelezwa hadi
+kitendo cha jumla kimekamilika: vimebadilika, vimerukwa.
+chagua kitendo.
+weka alama kwenye safu 1 hadi
+toa sababu (herufi 1 hadi 500, mstari mmoja).
+weka alama kwenye kisanduku cha uthibitisho.
+ni wasimamizi wakuu tu wanaoweza kufuta kabisa, baada ya kuthibitisha nenosiri lao.
+vitendo vingi mno vya usimamizi. jaribu tena baada ya dakika moja.
+maonyesho mengi mno. jaribu tena baada ya dakika
+onyesho hili tayari limetekelezwa au muda wake umeisha.
+uthibitisho wa kazi: inatatuliwa...
+uthibitisho wa kazi: inatatuliwa... fomu itatumwa ikikamilika
+uthibitisho wa kazi: inaleta changamoto mpya...
+uthibitisho wa kazi: tayari
+uthibitisho wa kazi: umesimamishwa, fomu inatumwa bila huo (vikomo vikali zaidi vinatumika)
+uthibitisho wa kazi: haupatikani, fomu inatumwa bila huo (vikomo vikali zaidi vinatumika)
+simamisha ]
+anza upya ]
+· · zaidi ya kikomo cha baiti
+inasimba kwa njia fiche kwenye kivinjari chako...
+imesimbwa kwenye kivinjari chako; inatuma...
+mabandiko yaliyosimbwa yana kikomo cha baiti za maandishi
+bandiko hili haliwezi kufumbuliwa: ufunguo au kaulisiri si sahihi, au data imebadilishwa
+usimbaji umeshindikana, hakuna kilichotumwa
+bandiko hili limesimbwa kutoka mwanzo hadi mwisho na kiungo hakina ufunguo; mwombe mwandishi kiungo kamili
+kiungo hiki hakijakamilika: bandiko linalolindwa kwa kaulisiri pekee linahitaji kiungo kamili chenye pamoja na kaulisiri
+sehemu ya ufunguo kwenye kiungo imeharibika
+bandiko hili linalindwa kwa kaulisiri; iweke ili kulifumbua
+kifaa hiki hakikuweza kutoa kumbukumbu inayohitajika na ulinzi wa kaulisiri
+muda wa kuisha alioweka mwandishi kwa bandiko hili umepita, kwa hiyo halionyeshwi
+kivinjari hiki hakiwezi kusimba kutoka mwanzo hadi mwisho kwa usalama hapa (kinahitaji webcrypto, web worker na webassembly kwenye muunganisho salama)
+usimbaji haukuweza kuandaliwa kutoka kwa ingizo hili
+maandishi hayawezi kusimbwa: lazima yawe maandishi halali bila herufi za NUL na yasizidi baiti
+kichwa hakiwezi kusimbwa: herufi 120 kwa juu kabisa, bila herufi za udhibiti wala za mwelekeo
+sintaksia hii haiwezi kusimbwa pamoja na bandiko
+muda huu wa kuisha hauwezi kusimbwa pamoja na bandiko
+maoni yanahitaji herufi 1 hadi 2000, bila herufi za udhibiti wala za mwelekeo
+kaulisiri lazima iwe na baiti 1 hadi
+bandiko linalolindwa kwa kaulisiri pekee linahitaji kaulisiri yenye angalau herufi
+nguvu hii ya kaulisiri haipatikani
+inaimarisha kaulisiri (:memory MiB, mizunguko hii inaweza kuchukua muda...
+inakagua ufunguo...
+inafumbua... kati ya
+inasimba... kati ya
+inakagua matokeo yaliyosimbwa...
+inafumbua maoni... kati ya
+inakagua mnyororo wa matoleo... kati ya
+ghairi ]
+jaribu tena ]
+fumbua ]
+imesimamishwa; hakuna kilichofumbuliwa
+imesimamishwa; hakuna kilichotumwa
+bila kichwa
+sintaksia:
+muda wa kuisha wa mwandishi: UTC
+limefungwa kama la kufutwa baada ya kusomwa
+toleo lililosimbwa
+mwandishi alifunga bandiko hili kama la kufutwa baada ya kusomwa, lakini seva inalionyesha kama bandiko la kawaida
+kiungo hiki kimebanwa kwenye toleo kwa hiyo toleo hilo ndilo linaloonyeshwa
+kiungo cha toleo hili ]
+ufunguo umeondolewa kwenye upau wa anwani; bado kinanakili kiungo kamili, na kupakia upya kutahitaji kiungo tena
+kaulisiri si sehemu ya kiungo kamwe: ishiriki kando
+weka kaulisiri kwa ulinzi huu
+kaulisiri hazilingani
+kawaida: MiB, mizunguko
+imara: MiB, mizunguko
+upeo: MiB, mizunguko (inaweza kushindwa kwenye simu)
+kaulisiri
+fomu imerudi na maandishi yako yaliyosimbwa; inayafumbua kurudi kwenye kihariri...
+fomu imerudi; maandishi yako yamefumbuliwa tena kwenye kihariri
+fomu imerudi na maandishi yaliyosimbwa, lakini upau wa anwani hauna tena ufunguo wake
+maoni haya hayawezi kufumbuliwa
+maoni haya ni ya toleo ambalo halikuweza kuthibitishwa
+inasimba maoni yako kwenye kivinjari chako...
+bandiko lazima lifumbuliwe kwanza kabla hujatoa maoni
+inaunda ufunguo wa ukaguzi kwenye kivinjari chako...
+ufunguo wa ukaguzi umeambatishwa: wasimamizi wataweza kusoma toleo hili hasa
+ufunguo wa ukaguzi umeambatishwa: wasimamizi wataweza kusoma maoni haya hasa
+weka kaulisiri ili kuambatisha ufunguo wa ukaguzi
+ufunguo wa ukaguzi bado haujawa tayari; ondoa alama kwenye kisanduku ili uripoti bila huo
+hakuna ufunguo wa ukaguzi ulioambatishwa
+inafumbua toleo la sasa kwenye kivinjari chako...
+inasimba toleo jipya kwa ufunguo uleule...
+limefumbuliwa; mabadiliko yako yatasimbwa kwa ufunguo uleule ukihifadhi
+bandiko lazima lifumbuliwe kwanza kabla ya kuhaririwa
+inafumbua chanzo kwenye kivinjari chako...
+chanzo kimefumbuliwa kwenye kihariri; tawi litapata ufunguo mpya na kiungo chake
+inafumbua kwenye kivinjari chako...
+imefumbuliwa kwenye kivinjari chako; ufunguo haukuwahi kutoka humo
+inaonyesha mistari ya kwanza kati ya nakili au tumia cli kupata maandishi yote
+inafumbua matoleo yote mawili na kuyalinganisha kwenye kivinjari chako...
+ulinganisho haukuweza kufanywa
+mstari umeongezwa
+mistari imeongezwa
+mstari umeondolewa
+mistari imeondolewa
+mstari haujabadilika
+mistari haijabadilika
+matoleo yote mawili yana maandishi yaleyale
+badiliko ni kubwa mno kwa ulinganisho wa mstari kwa mstari, kwa hiyo maandishi yote yanaonyeshwa kama yamebadilishwa
+ulinganisho unakatwa baada ya mistari 5000
+- huonyesha mistari iliyoondolewa na + iliyoongezwa; maneno yaliyobadilika yamepigiwa mstari
+msimbo wa bandiko lililosimbwa unahitaji ufunguo kutoka kiungo, kwa hiyo unatengenezwa hapa kwenye kivinjari chako
+umetengenezwa kwenye kivinjari chako kutoka kiungo; hakuna kilichotumwa
+pakua svg ]
+msimbo haukuweza kutengenezwa kwa kiungo hiki
+kivinjari chako kitaomba ufunguo wako wa siri
+inasubiri ufunguo wako wa siri...
+ufunguo wa siri umethibitishwa; inatuma...
+ufunguo wa siri umethibitishwa; sasa unaweza kuwasilisha fomu
+ombi la ufunguo wa siri limeghairiwa au muda umeisha; jaribu tena
+kivinjari hiki hakiwezi kutumia funguo za siri hapa
+ukurasa huu ni wa zamani mno kwa ufunguo wa siri; upakie upya kisha ujaribu tena
+ufunguo wa siri haukuweza kutumika; jaribu tena
+inafumbua kwa ufunguo wa ukaguzi wa mripoti...
+limefumbuliwa kwenye kivinjari chako kwa ufunguo wa ukaguzi wa mripoti
+ufunguo wa ukaguzi haufungui maudhui haya
+inapakua kila faili na kulinganisha hashi zake...
+sawa ]
+hazilingani ]
+haifikiki ]
+(hakuna uadilifu)
+kila faili linalingana na hashi zilizochapishwa, na kila skripti na laha ya mtindo ya ukurasa huu imebanwa nazo
+ukaguzi umeshindikana; usiamini mteja huyu
+muhtasari haulingani na faili zilizoorodheshwa; usiamini mteja huyu
+orodha ya faili kwenye ukurasa huu imeharibika
+kivinjari hiki hakiwezi kukokotoa hashi hapa (kinahitaji webcrypto kwenye muunganisho salama)
+nakili ]
+imenakiliwa ]
+bonyeza ctrl+c ili kunakili
+rasimu yako ambayo haikutumwa imerejeshwa
+tupa ]
+imebaki herufi
+zimebaki herufi
+herufi zaidi ya kikomo
+manenosiri hayalingani
+nenosiri linahitaji angalau herufi
+nenosiri ni refu kuliko herufi
+nenosiri lina herufi za udhibiti
+nenosiri lisiwe jina lako la mtumiaji
+ruka hadi maudhui
+maandishi matupu. bila mapambo.
+menyu kuu
+mwanzo
+yanayovuma
+masharti
+faragha
+mawasiliano
+takwimu
+kurasa
+ukurasa wa kwanza
+ukurasa unaofuata
+ukurasa uliopita
+wasomaji
+bado hakuna kitu hapa.
+chagua lugha ya kiolesura. mabandiko, vichwa na maoni hayatafsiriwi kamwe.
+lugha ya sasa:
+uthibitisho wa kazi: unahitaji javascript, fomu inatumwa bila huo (vikomo vikali zaidi vinatumika)
+rudi mwanzo
+ombi baya
+ombi halikueleweka.
+hairuhusiwi
+huruhusiwi kufanya hivyo.
+haikupatikana
+hakuna kitu kwenye anwani hii. huenda hakijawahi kuwepo, au hakionekani kwako.
+njia hairuhusiwi
+anwani hii haikubali ombi la aina hiyo.
+mgongano
+kitendo hicho hakiwezekani katika hali ya sasa.
+halipo tena
+bandiko hili halipo tena.
+kubwa mno
+ombi ni kubwa kuliko inavyoruhusiwa.
+ukurasa umepitwa na muda
+muda wa fomu umeisha au fomu haikutoka kwenye tovuti hii. rudi nyuma, pakia upya ukurasa na ujaribu tena.
+si sahihi
+ombi halikuwa sahihi.
+punguza kasi
+maombi mengi mno. jaribu tena baada ya sekunde
+imezuiwa
+maudhui haya yamezuiwa na wasimamizi.
+hitilafu ya seva
+kuna kitu kimeharibika upande wetu. hitilafu imerekodiwa.
+haipatikani
+huduma haipatikani kwa sasa. jaribu tena baada ya dakika moja.
+hitilafu ya ombi
+ombi halikuweza kukamilika.
+muda wa bandiko hili umeisha.
+bandiko hili liliteketezwa baada ya kusomwa.
+bandiko hili limefutwa na mwandishi wake.
+bandiko hili limeondolewa na wasimamizi.
+bandiko hili limefunguliwa mara nyingi kadiri mwandishi alivyoruhusu.
+toleo hili limeondolewa kwenye historia.
+ufikiaji wako wa doxland umesimamishwa.
+huwezi kufuta bandiko hili.
+huwezi kuripoti bandiko lako mwenyewe.
+mabandiko yaliyosimbwa hayawezi kupakuliwa kutoka seva; yafumbue kwenye kivinjari au kwa cli.
+mabandiko ya kusomwa mara moja hayawezi kupakuliwa; yanaweza kusomwa mara moja tu.
+fungua kwanza bandiko hili kwa nenosiri lake.
+maoni yamefungwa kwenye bandiko hili.
+bandiko hili haliwezi kuhaririwa tena: si amilifu, linaisha muda au litateketezwa, au tayari lina matoleo 100.
+bandiko hili haliwezi kutengenezewa tawi: mabandiko ya kufutwa baada ya kusomwa, yenye kikomo cha kutazamwa na yaliyofungwa kwa nenosiri hubaki kwa mwandishi.
+mabandiko ya kufutwa baada ya kusomwa na yenye kikomo cha kutazamwa hayawezi kutengenezewa tawi.
+matoleo haya hayawezi kulinganishwa kwenye seva.
+bandiko hili haliwezi kuongezwa kwenye mkusanyiko.
+hakuna uamuzi wa usimamizi kwenye bandiko hili wa kukatia rufaa.
+rufaa dhidi ya uamuzi huu tayari imewasilishwa.
+bandiko limebadilika wakati huo. pakia upya na uhariri toleo la sasa.
+hakuna kilichobadilika, kwa hiyo hakuna toleo lililohifadhiwa.
+kikomo kimefikiwa. ondoa kitu kwanza.
+bandiko hili linaweza kufunguliwa mara chache tu. lifungue kutoka ukurasa wake.
+bandiko hili huteketezwa linaposomwa. lifungue kutoka ukurasa wake.
+seva ina shughuli za ulinganisho mwingine. jaribu tena baada ya muda mfupi.
+ombi lilichukua muda mrefu mno likasimamishwa. jaribu tena.
+kama bandiko hili lilikuwa lako, unaweza kukata rufaa dhidi ya uamuzi kutoka orodha ya mabandiko yako.
+mabandiko na rufaa zangu
+doxland: mabandiko ya karibuni
+mabandiko mapya kabisa ya umma
+doxland: mabandiko ya
+mabandiko mapya kabisa ya umma ya
+doxland:
+mkusanyiko wa
+hakuna mlisho kwenye anwani hii.
+mlisho haupatikani kwa sasa. jaribu tena baada ya dakika moja.
+tazama kwenye doxland
+hapa unaonyeshwa mstari wa kwanza tu.
+hapa inaonyeshwa mistari ya kwanza tu.
+bandiko hili halipo au haliwezi kupachikwa.
+maombi mengi mno. jaribu tena baada ya dakika moja.
+doxland haipatikani kwa sasa.
+maandishi matupu
+nje ya orodha
+binafsi
+dakika 10
+mwezi 1
+mwaka 1
+imetazamwa mara
+haliishi
+tawi kutoka toleo
+tawi kutoka bandiko lisilopatikana
+imebaki mara ya kutazamwa
+zimebaki mara za kutazamwa
+(otomatiki)
+yaliyowekwa juu
+bado hakuna mabandiko ya umma. kuwa wa kwanza.
+zaidi kwenye hifadhi
+yanayovuma sasa
+hifadhi ni tupu.
+inatafuta kwenye vichwa na maandishi ya mabandiko ya umma. mabandiko ya nje ya orodha, binafsi, yenye nenosiri, ya kusomwa mara moja na yaliyosimbwa hayatafutiki kamwe. herufi 2 hadi 100.
+tafuta:
+hakuna bandiko la umma linalolingana.
+hakuna maneno yanayolingana kikamilifu. vichwa vinavyofanana vinaonyeshwa.
+alijiunga
+mabandiko ya umma ya
+hakuna mabandiko ya umma.
+bandika maandishi yako hapa
+(si lazima)
+unda bandiko
+mabandiko bila jina hupata tokeni ya kufuta ya mara moja. ingia ili kusimamia mabandiko yako na kuchapisha mabandiko binafsi.
+maandishi, kichwa na mipangilio husimbwa kwenye kivinjari chako kabla ya kutumwa. seva huhifadhi bahasha iliyosimbwa tu na haiwezi kuisoma kamwe. yeyote mwenye kiungo kamili anaweza kusoma bandiko, isipokuwa kama kaulisiri pia inahitajika.
+simba kwenye kivinjari (inahitaji javascript)
+(si lazima, kwa usimbaji pekee)
+ruhusu maoni
+usimbaji
+simba kwenye kivinjari
+tambua kiotomatiki
+bandiko halikuundwa. rekebisha sehemu zilizowekwa alama hapa chini.
+uthibitisho wa kazi haukukubaliwa. umesasishwa; tuma tena.
+mabandiko mengi mno kutoka anwani yako. jaribu tena baada ya sekunde maandishi yako yamehifadhiwa hapa chini.
+maudhui haya yako kwenye orodha ya kuzuia na hayawezi kuchapishwa.
+injini ya mabandiko haipatikani. maandishi yako yamehifadhiwa hapa chini; jaribu tena baada ya dakika moja.
+bandiko halikukubaliwa.
+bandiko ulilotokea haliwezi kutengenezewa tawi tena.
+mara 1 hadi 1000 za kutazamwa, kisha bandiko linatoweka.
+ulinzi
+ufunguo kwenye kiungo
+ufunguo kwenye kiungo na kaulisiri
+kaulisiri pekee
+yeyote mwenye kiungo kamili anaweza kusoma bandiko.
+kiungo pekee hakitoshi: shiriki kaulisiri kwa njia nyingine.
+kiungo hakina ufunguo. tumia angalau herufi 12; yeyote mwenye kiungo anaweza kujaribu kubahatisha kaulisiri dhaifu.
+haitumwi wala haihifadhiwi kamwe. kaulisiri iliyopotea haiwezi kurejeshwa.
+kawaida
+imara (polepole zaidi)
+imara zaidi (polepole sana, inahitaji kumbukumbu zaidi)
+jinsi ilivyo vigumu kubahatisha kaulisiri kwa kujaribu kila uwezekano. mipangilio imara zaidi huchelewesha kufungua kwenye kila kifaa.
+ondoa ufunguo kwenye upau wa anwani baada ya kuunda
+bandiko hili limeteketezwa. hii ndiyo mara pekee linaonyeshwa; kupakia upya hakutalirudisha.
+bandiko hili limefichwa na wasimamizi. ni wewe na wafanyakazi tu mnaoweza kuliona.
+bandiko hili limeondolewa na wasimamizi (mwonekano wa wafanyakazi).
+bandiko hili limesimbwa kutoka mwanzo hadi mwisho. linaweza kusomwa tu kwa javascript na kiungo kamili, pamoja na sehemu iliyo baada ya
+fumbua
+inaonyesha mstari wa kwanza kati ya tumia au kwa bandiko zima.
+inaonyesha mistari ya kwanza kati ya tumia au kwa bandiko zima.
+historia
+shiriki
+ondoa alamisho
+ongeza kwenye mkusanyiko
+hariri
+maoni (:count)
+futa maoni haya?
+bado hakuna maoni.
+ongeza maoni
+(ingia ili kutoa maoni)
+maoni yameongezwa.
+maoni kuhusu
+rudi kwenye bandiko
+maoni yaliyosimbwa]
+maoni yako husimbwa kwenye kivinjari chako kwa ufunguo wa bandiko hili. ni wenye kiungo tu wanaoweza kuyasoma.
+kutoa maoni kwenye bandiko lililosimbwa kunahitaji javascript.
+nenosiri linahitajika
+bandiko hili linalindwa kwa nenosiri.
+fungua
+bandiko hili litateketezwa baada ya wewe kulisoma.
+linaweza kusomwa mara moja tu. ukiendelea, hakuna mtu, hata wewe, atakayeweza kulifungua tena. nakili unachohitaji kabla ya kuondoka kwenye ukurasa.
+soma na uteketeze
+si sasa
+bandiko hili limeteketezwa. ukurasa huu unaweza kupakiwa upya kwa sekunde zaidi; baada ya hapo hakuna atakayeweza kulifungua tena.
+tokeni ya kufuta
+bandiko limeundwa.
+hifadhi tokeni hii ya kufuta sasa. inaonyeshwa mara moja tu na haiwezi kurejeshwa.
+nakili tokeni
+ili kufuta bandiko baadaye, fungua anwani hii na uweke tokeni:
+tokeni ya kufuta ya bandiko hili ilishaonyeshwa. haiwezi kuonyeshwa tena.
+anwani ya bandiko:
+tazama bandiko
+futa bandiko
+weka tokeni ya kufuta uliyopata bandiko lilipoundwa.
+bandiko hili ni lako. kulifuta hakuwezi kutenduliwa.
+futa bandiko hili? hili haliwezi kutenduliwa.
+bandiko limefutwa.
+ripoti bandiko
+ripoti maoni
+bandiko:
+chagua sababu
+data binafsi za wengine
+ripoti huenda kwa wasimamizi binadamu. eleza kosa ni nini na liko wapi; usirudie data binafsi kutoka kwenye bandiko.
+tuma ripoti
+ripoti imetumwa. asante; msimamizi ataiangalia.
+tayari umeripoti hili. msimamizi ataliangalia.
+waruhusu wasimamizi wasome toleo hili
+waruhusu wasimamizi wasome maoni haya
+wasimamizi hawawezi kusoma mabandiko yaliyosimbwa. ukiweka alama hapa unaambatisha funguo zinazofungua toleo hili hasa, kwa wasimamizi tu. hazijumuishi kiungo chako wala kaulisiri kamwe, na zinafutwa ripoti inapofungwa.
+wasimamizi hawawezi kusoma maoni yaliyosimbwa. ukiweka alama hapa unaambatisha ufunguo unaofungua maoni ya bandiko hili, kwa wasimamizi tu. unafutwa ripoti inapofungwa.
+bandiko hili limesimbwa. wasimamizi wanaweza kulisoma tu ukiambatisha ufunguo, jambo linalohitaji javascript na kiungo kamili.
+ripoti mkusanyiko
+mkusanyiko:
+ripoti huenda kwa wasimamizi binadamu. mikusanyiko haipaswi kukusanya taarifa kuhusu watu. eleza kosa ni nini; usirudie data binafsi.
+majaribio mengi mno. jaribu tena baada ya sekunde
+tokeni hiyo ya kufuta si halali kwa bandiko hili.
+andika kitu kwanza.
+maoni yanaweza kuwa na herufi kwa upeo.
+maoni hayakukubaliwa.
+maoni yaliyosimbwa hayakukubaliwa; pakia ukurasa upya kisha ujaribu tena.
+bandiko hili limefikia kikomo cha maoni.
+maoni kwenye bandiko hili lazima yasimbwe kwenye kivinjari chako; washa javascript kisha upakie ukurasa upya.
+bandiko lilibadilika ulipokuwa ukiandika; pakia ukurasa upya kisha utume maoni tena.
+chagua sababu.
+maelezo lazima yawe maandishi matupu.
+maelezo yanaweza kuwa na herufi kwa upeo.
+ripoti haikukubaliwa.
+tafuta kwa herufi 2 hadi 100.
+ufunguo ulioambatishwa haulingani na bandiko hili. pakia ukurasa upya ujaribu tena, au tuma ripoti bila huo.
+doxland ina api ndogo ya json kwa hati za amri na cli. kila kitu tovuti inachofanya na mabandiko, api inaweza kukifanya pia, isipokuwa usimamizi.
+url ya msingi:
+hati ya openapi
+idhini
+kinachofanya
+sehemu
+kanuni
+misimbo
+ufunguo wa hiari
+ufunguo wa mmiliki au tokeni ya kufuta
+ufunguo wa mmiliki
+ukaguzi wa uhai
+vitambulisho na majina ya sintaksia
+changamoto ya uthibitisho wa kazi kwa mabandiko yasiyo na jina, ripoti na usajili
+metadata na maudhui ya bandiko; huhesabu kutazamwa mara moja (mabandiko yenye kikomo cha kutazamwa yanahitaji
+soma bandiko linalolindwa kwa nenosiri
+soma bandiko la kufutwa baada ya kusomwa au lenye kikomo cha kutazamwa; hutumia mara moja ya kutazamwa na kurudisha ruhusa ya sekunde 60 ya kulisoma tena
+futa bandiko (kichwa X-Delete-Token kwa mabandiko bila jina)
+hifadhi ya umma, mapya kwanza
+mabandiko yote ya mmiliki wa ufunguo
+api hii kama hati ya openapi
+baiti zilizohifadhiwa kama
+historia ya matoleo, jipya kwanza
+toleo moja pamoja na maudhui yake
+hifadhi toleo jipya inahitajika)
+futa kabisa toleo la awali
+linganisha matoleo mawili mstari kwa mstari
+matawi ya umma ya bandiko
+toleo lililosimbwa lenye kitambulisho hiki cha bahasha (viungo vilivyobanwa)
+mkusanyiko wa umma au usioorodheshwa, vipengee 50 kwa kila ukurasa
+picha ya yanayovuma
+takwimu za umma za kila siku
+toleo moja kama
+kuunda bandiko
+kila sehemu inahitajika; sehemu zisizojulikana zinakataliwa. pow inaweza kuwa null.
+mfuatano, hadi herufi 120 baada ya kuondoa herufi za udhibiti na bidi; tupu huonyeshwa kama bila kichwa
+mfuatano, baiti 1 hadi 2 MiB za bila nul; huhifadhiwa baiti kwa baiti
+kitambulisho kutoka au auto ili kukitambua; text likiwa limesimbwa
+never, (siku 30) au
+public, unlisted au private (inahitaji ufunguo)
+boolean; bandiko huteketezwa linaposomwa mara ya kwanza kupitia
+null au herufi 6 hadi 128; wasomaji wanalihitaji ili kufungua
+boolean; hapo content lazima iwe bahasha ya usimbaji kutoka mwanzo hadi mwisho ya muundo
+boolean; daima false kwa mabandiko ya kusomwa mara moja
+null, au kwa kuchapisha bila jina
+null au 1 hadi 1000; bandiko linatoweka baada ya kusomwa mara hizo kupitia si pamoja na
+null au tawi haliwezi kuonekana zaidi ya chanzo chake kamwe
+null; kila kitu kinachohitajika na usimbaji kimo ndani ya bahasha
+uthibitisho wa kazi
+vikomo vya kasi
+kila jibu la api linaeleza kikomo kipi kilitumika na kiasi gani kimebaki. jibu la 429 huongeza retry-after kwa sekunde.
+hitilafu
+hitilafu ni json yenye msimbo thabiti. message ni sentensi fupi ya kiingereza; fields huorodhesha misimbo ya sehemu kwa hitilafu za uthibitishaji.
+usimbaji wa mwanzo hadi mwisho
+mabandiko yaliyosimbwa husimbwa na mteja; seva huhifadhi na kurudisha bahasha tu (muundo kwa vipande vya kib 64, ahadi ya ufunguo, kaulisiri ya ya hiari). ufunguo husafiri tu kwenye sehemu ya ya kiungo, kaulisiri kamwe. matoleo na maoni ya bandiko lililosimbwa pia husimbwa.
+kuhariri
+vikomo vya kutazamwa
+doxland pia ni mteja wa mstari wa amri. huchapisha, huhariri na husoma mabandiko, hutatua uthibitisho wa kazi kwa niaba yako, na husimba kwa muundo uleule wa kivinjari.
+kujenga
+mteja ni faili moja ya binari ya go kwenye saraka ya cli ya msimbo chanzo.
+matumizi
+bendera
+unda bandiko kutoka ingizo la kawaida au kutoka kila faili ("-" ni ingizo la kawaida)
+chapisha bandiko au, kwa --rev, toleo moja; hufumbua kiungo kikiwa na ufunguo
+futa bandiko kwa ufunguo wako wa api au kwa tokeni yake ya kufuta ya bila jina
+orodhesha mabandiko yako (ukiwa na ufunguo wa api) au hifadhi ya umma
+orodhesha vitambulisho vya sintaksia
+onyesha au badilisha usanidi; ufunguo wa api hauchapishwi kamwe na hauchukuliwi kamwe kutoka hoja
+chapisha toleo au msaada kamili
+hifadhi toleo jipya kutoka faili au ingizo la kawaida; mabandiko yaliyosimbwa husimbwa upya kwa ufunguo kutoka kwenye url
+orodhesha matoleo ya bandiko
+linganisha matoleo mawili; rangi kwenye terminal tu na kamwe ikiwepo
+unda nakala yako mwenyewe ya bandiko au ya toleo moja
+onyesha mabandiko yanayovuma
+onyesha takwimu za umma
+chora msimbo wa qr wa kiungo kwenye terminal; kiungo hakitoki kwenye mashine yako kamwe
+linganisha skripti zinazotolewa na mfumo na uundaji wako mwenyewe unaoweza kurudiwa
+bendera za paste
+kichwa (chaguomsingi: jina la faili)
+kitambulisho cha sintaksia kutoka doxland langs, au auto (chaguo-msingi: kutoka kiendelezi cha faili, vinginevyo text)
+never, au (chaguomsingi never)
+public, unlisted au private (private inahitaji ufunguo wa api)
+teketeza bandiko baada ya kusomwa mara moja
+zima maoni
+linda kwa nenosiri la upande wa seva, linaloulizwa kwenye terminal
+soma nenosiri hilo kutoka mstari wa kwanza wa ingizo la kawaida
+simba kutoka mwanzo hadi mwisho; ufunguo uko kwenye url iliyochapishwa pekee
+pia hitaji kaulisiri, inayoulizwa kwenye terminal (inamaanisha --encrypt)
+soma kaulisiri hiyo kutoka mstari wa kwanza wa ingizo la kawaida (inamaanisha --encrypt)
+ruka uthibitisho wa kazi kwa mabandiko bila jina (vikomo vikali zaidi vinatumika)
+ruhusu kutazamwa mara N (1 hadi 1000), kisha bandiko linatoweka
+mazingira
+seva ya doxland (chaguomsingi
+ufunguo wa api; hapo mabandiko ni mali ya akaunti yako na mabandiko binafsi yanawezekana
+tokeni ya kufuta kwa doxland delete
+mifano
+misimbo ya kutoka
+imeshindikana
+hitilafu ya matumizi
+haikupatikana au haipo tena
+hakuna idhini au hairuhusiwi
+kikomo cha kasi kimefikiwa
+imekataliwa na seva
+seva au mtandao haupatikani
+kufumbua kumeshindikana au ufunguo haupo
+chaguo za kuhariri na tawi
+kichwa kipya
+kitambulisho kipya cha sintaksia, au auto
+mwonekano mpya; tawi haliwezi kuonekana zaidi ya chanzo chake kamwe
+muda mpya wa kuisha unaohesabiwa kuanzia sasa, au keep
+ujumbe wa mstari mmoja kwa historia (si kwa mabandiko yaliyosimbwa)
+toleo la kusoma au la kutengenezea tawi
+masharti ya huduma
+doxland ni mahali pa maandishi: msimbo, kumbukumbu, madokezo, usanidi. kwa kuchapisha unakubali masharti haya. ni mafupi kwa makusudi.
+maudhui yaliyokatazwa
+mikusanyiko, matawi na upachikaji
+maudhui yako
+hakuna dhamana
+doxland huhifadhi kidogo iwezekanavyo. hakuna takwimu za ufuatiliaji, hakuna hati za watu wengine, hakuna fonti wala picha kutoka tovuti nyingine, na hakuna matangazo.
+kinachohifadhiwa
+anwani za ip
+vidakuzi
+mabandiko yaliyosimbwa
+kwa ripoti za matumizi mabaya, maombi ya kuondoa maudhui na notisi za kisheria, andika kwa:
+matumizi mabaya na kuondoa:
+anwani ya mawasiliano haijawekwa kwenye mfumo huu. tumia kwenye bandiko badala yake.
+cha kujumuisha
+cha kutarajia
+njia ya haraka zaidi ya kuripoti bandiko, maoni au mkusanyiko mmoja ni kiungo chake cha
+bandiko lililosimbwa
+bandiko hili limesimbwa kutoka mwanzo hadi mwisho. linafunguka kwenye kivinjari chako kwa ufunguo kutoka kwenye kiungo.
+bandiko hili limesimbwa kutoka mwanzo hadi mwisho na linahitaji ufunguo kutoka kwenye kiungo pamoja na kaulisiri.
+bandiko hili limesimbwa kutoka mwanzo hadi mwisho kwa kaulisiri.
+kusoma bandiko lililosimbwa kunahitaji javascript. seva haiwezi kulifumbua kwa niaba yako.
+kaulisiri hukaguliwa kwenye kivinjari chako tu.
+nakili kiungo
+ficha ufunguo
+kiungo kina ufunguo: yeyote utakayempa anaweza kusoma bandiko hili. huuondoa kwenye upau wa anwani na historia ya kichupo hiki.
+thibitisha mteja huyu
+hakikisha kwamba msimbo unaosimba kwenye kivinjari chako ndio uundaji uliochapishwa.
+bandiko lenye kikomo cha kutazamwa
+bandiko hili linaweza kufunguliwa mara zaidi. kulifungua kunatumia mara moja.
+kila ufunguaji unahesabiwa, yeyote anayefungua. baada ya wa mwisho, bandiko linatoweka kabisa. nakili unachohitaji kabla ya kuondoka kwenye ukurasa.
+fungua (inatumia mara moja)
+wewe ndiye mwandishi: kufungua kama mwandishi hakutumii mara yoyote.
+wewe ndiye mwandishi: usomaji wako hautumii mara yoyote.
+imebaki mara ya kutazamwa. kupakia upya ukurasa huu ndani ya sekunde hakutumii nyingine.
+zimebaki mara za kutazamwa. kupakia upya ukurasa huu ndani ya sekunde hakutumii nyingine.
+hiyo ilikuwa mara ya mwisho. ukurasa huu unaweza kupakiwa upya kwa sekunde zaidi; baada ya hapo bandiko linatoweka.
+kila uhariri hubakiza toleo la awali. matoleo yaliyoondolewa hufutwa kabisa.
+kila uhariri hubakiza toleo la awali. ondoa toleo ili kufuta kabisa maudhui, kichwa na ujumbe wake, kwa mfano baada ya kubandika siri kimakosa.
+ujumbe
+tazama
+tofauti
+uondoe kabisa toleo maudhui, kichwa na ujumbe wake vitafutwa.
+thibitisha kwamba toleo liondolewe.
+toleo hilo haliwezi kuondolewa: ni la sasa au tayari limeondolewa.
+toleo limeondolewa.
+limeondolewa na wasimamizi
+toleo la
+toleo kati ya
+linganisha na la sasa
+tengeneza tawi la toleo hili
+ujumbe:
+mabadiliko kutoka toleo hadi toleo
+tofauti toleo hadi
++mstari
++mistari
+-mstari
+-mistari
+haujabadilika
+haijabadilika
+matoleo mawili yana maudhui yaleyale. kichwa au mipangilio tu ndivyo vilivyobadilika.
+matoleo haya yanatofautiana mno kwa ulinganisho wa mstari kwa mstari. kila mstari uliobadilika unaonyeshwa kama umeondolewa na kuongezwa.
+ulinganisho una mistari zaidi ya 5000 na umekatwa. hesabu zilizo juu zinahusu wote.
+mistari iliyoondolewa ni nyekundu, iliyoongezwa ni kijani, maneno yaliyobadilika yamepigiwa mstari. huonyesha herufi zisizoonekana na za mwelekeo.
+bandiko hili limesimbwa kutoka mwanzo hadi mwisho, kwa hiyo matoleo yote mawili yanalinganishwa kwenye kivinjari chako.
+kulinganisha matoleo yaliyosimbwa kunahitaji javascript.
+hariri bandiko
+toleo zaidi linawezekana
+matoleo zaidi yanawezekana
+bakiza la sasa
+si lazima, mstari mmoja, herufi 200 kwa juu kabisa. huonyeshwa kwenye historia.
+kuhifadhi huunda toleo jipya; la awali linabaki kwenye historia. nenosiri, maoni, kufuta baada ya kusomwa na kikomo cha kutazamwa haviwezi kubadilika.
+hifadhi toleo
+toleo limehifadhiwa.
+bandiko hili lilibadilika ulipokuwa ukihariri; sasa liko kwenye toleo maandishi yako yamebaki hapa chini. huonyesha kilichobadilika. kuhifadhi tena kutachukua nafasi ya toleo la sasa.
+tazama mabadiliko
+toleo la sasa hufumbuliwa kwenye kivinjari chako kabla hujaweza kulihariri.
+kuhariri bandiko lililosimbwa kunahitaji javascript.
+mabandiko yaliyosimbwa hayana jumbe za uhariri: ujumbe ungeiambia seva kilichobadilika.
+toleo halikuhifadhiwa. rekebisha sehemu zilizowekewa alama hapa chini.
+bandiko limebadilika wakati huo.
+bandiko hili haliwezi kuhaririwa tena.
+bandiko hili lina matoleo 100, kiwango cha juu kabisa. litengenezee tawi ili kuendelea.
+uhariri mwingi mno. jaribu tena baada ya sekunde maandishi yako yamebaki hapa chini.
+toleo halikukubaliwa.
+unatengeneza tawi la toleo bandiko jipya ni lako na linaanza kama nakala.
+ghairi tawi
+chanzo hufumbuliwa kwenye kivinjari chako na tawi husimbwa upya kwa ufunguo mpya.
+matawi
+yanaonyeshwa matawi yaliyoorodheshwa hadharani tu, pamoja na yako mwenyewe.
+hakuna matawi.
+kiungo
+anwani iliyo juu haina ufunguo. shiriki kiungo kamili kutoka ukurasa wa bandiko, au msimbo ulio hapa chini, unaotengenezwa kwenye kivinjari chako kutoka kwa ufunguo.
+pachika
+bandika hii kwenye ukurasa wa wavuti ili kuonyesha bandiko ndani ya fremu. fremu huonyesha mistari 1000 ya kwanza na haiendeshi skripti yoyote.
+nakili msimbo wa kupachika
+msimbo wa qr
+changanua kwa kamera ya simu. misimbo yote miwili ina kiungo kilekile.
+herufi za vitalu
+ascii ya kawaida
+pakua svg
+msimbo wa bandiko lililosimbwa hutengenezwa kwenye kivinjari chako kutoka kwa ufunguo ulio kwenye kiungo chako.
+bila javascript msimbo hauwezi kuchorwa, kwa sababu ufunguo haufiki kwenye seva kamwe.
+msimbo una ufunguo: yeyote atakayeuchanganua anaweza kusoma bandiko.
+mikusanyiko yako
+tayari limo
+umejaa
+mikusanyiko zaidi
+mkusanyiko mpya wenye bandiko hili
+unda na uongeze
+una mikusanyiko 100, kiwango cha juu kabisa.
+maelezo (si lazima)
+maelezo ya bandiko hili kwenye
+limeongezwa kwenye mkusanyiko.
+bandiko hili tayari limo kwenye mkusanyiko huo.
+unaweza kuongeza kwenye mikusanyiko yako tu.
+chagua mkusanyiko.
+una alamisho kiwango cha juu kabisa. ondoa moja kwanza.
+limeongezwa kwenye alamisho.
+alamisho limeondolewa.
+vipengee
+mlisho wa atom wa
+mkusanyiko huu umefichwa na wasimamizi. ni wewe na wafanyakazi tu mnaoweza kuuona.
+haupatikani tena
+mkusanyiko huu ni mtupu.
+mikusanyiko ya
+mikusanyiko ya umma huwaonyesha wengine mabandiko ya umma tu; isiyoorodheshwa pia huwaonyesha wenye kiungo mabandiko yako yasiyoorodheshwa; ya faragha unaiona wewe tu.
+ilisasishwa
+hamisha
+pandisha kipengee
+shusha kipengee
+nafasi mpya ya kipengee
+uondoe bandiko hili kwenye mkusanyiko? bandiko lenyewe haliguswi.
+husasishwa kila dakika 5; sasisho la mwisho
+bado haijakokotolewa.
+hakuna kinachovuma kwa sasa.
+mabandiko ya umma yenye wasomaji tofauti wengi zaidi katika siku za karibuni, huku kutazamwa kwa karibuni kukihesabiwa zaidi. waandishi, wafanyakazi na muundaji hawahesabiwi, na mabandiko yenye ripoti au alama za skana zilizo wazi huachwa nje.
+jinsi doxland inavyotumika, huhesabiwa mara moja kwa siku. hakuna chochote hapa kinachomhusu mtu: hakuna takwimu kwa kila mtumiaji, kila anwani wala kila bandiko.
+ilikokotolewa
+mabandiko mapya kwa siku, siku 30 zilizopita
+kila bandiko lililoundwa siku hiyo, la umma au la.
+bado hakuna takwimu za kila siku.
+sintaksia zinazoongoza, siku 30 zilizopita
+mabandiko ya umma yasiyosimbwa tu; maandishi ya kawaida yameachwa nje.
+bado hakuna takwimu za sintaksia.
+mabandiko ya umma
+mabandiko, saa 24 zilizopita
+mabandiko, siku 30 zilizopita
+mikusanyiko ya umma
+takwimu ni jumla za kila siku na huhifadhiwa kwa siku 400.
+kata rufaa
+unaweza kuwaomba wasimamizi wapitie upya uamuzi huu.
+wasimamizi wameficha bandiko hili. wewe bado unaweza kuliona.
+wasimamizi wameondoa bandiko hili. litafutwa kabisa siku 30 baada ya uamuzi isipokuwa rufaa ikubaliwe.
+waeleze wasimamizi kwa nini uamuzi unapaswa kubadilika. wataona rufaa yako kando ya ripoti na alama zilizosababisha uamuzi huo.
+unaweza kukata rufaa dhidi ya kila uamuzi mara moja.
+ni wewe na wafanyakazi tu mnaoona rufaa na matokeo yake.
+herufi hadi
+wasilisha rufaa
+uamuzi huu hauwezi kukatiwa rufaa tena.
+rufaa zangu
+maelezo kutoka kwa wasimamizi:
+rufaa yako ya inamsubiri msimamizi.
+rufaa yako ilikubaliwa
+rufaa yako ilikataliwa
+rufaa yako ilifungwa kwa sababu bandiko lilibadilika.
+rufaa imewasilishwa. msimamizi ataiangalia.
+tayari umekata rufaa dhidi ya uamuzi huu.
+andika herufi hadi
+andika herufi hadi za maandishi ya kawaida.
+msimbo unaosimba mabandiko huendeshwa kwenye kivinjari chako, na seva ndiyo inayouleta. ukurasa huu unaorodhesha kila skripti na laha ya mtindo ya uundaji huu pamoja na hashi yake, ili uweze kuhakikisha kwamba ulichopokea ndicho kilichochapishwa.
+mfumo huu hauna faili ya maelezo ya uundaji, kwa hiyo hakuna kinachoweza kukaguliwa.
+uundaji
+commit
+unalingana na orodha
+haulingani na orodha
+inakagua kila faili kwenye kivinjari chako...
+ukaguzi huendeshwa kwenye kivinjari chako na unahitaji javascript. hashi bado zinaweza kulinganishwa kwa mkono.
+haijakaguliwa
+thamani za uadilifu ambazo ukurasa huu wenyewe ulipakiwa nazo:
+rudia uundaji
+hamia kwenye commit, unda mteja kisha ulinganishe hashi:
+au mwache mteja wa mstari wa amri alinganishe mfumo na uundaji wako mwenyewe:
+seva iliyoingiliwa inaweza pia kubadilisha ukurasa huu. linganisha muhtasari na ule uliochapishwa pamoja na toleo, nje ya tovuti hii.
+sehemu ya “:field” inahitajika.
+sehemu ya “:field” ni ndefu mno.
+sehemu ya “:field” ni fupi mno.
+sehemu ya “:field” si sahihi.
+sehemu ya “:field” lazima iwe maandishi halali ya
+sehemu ya “:field” isiwe na herufi za nul.
+chagua sintaksia kutoka kwenye orodha.
+chagua muda wa kuisha kutoka kwenye orodha.
+mabandiko binafsi yanahitaji akaunti. ingia, au chagua nje ya orodha.
+maudhui yaliyosimbwa yameharibika. pakia upya ukurasa na ujaribu tena.
+mabandiko yaliyosimbwa daima hutumia maandishi matupu.
+muda wa fomu hii umeisha au tayari imetumwa. kagua maandishi na uyatume tena.
+utumaji wa kwanza wa fomu hii bado unahifadhiwa. subiri kidogo, kisha angalia mabandiko yako kabla ya kujaribu tena.
+weka alama kwenye kisanduku cha uthibitisho kwanza.
+kikomo cha kutazamwa hakiwezi kuunganishwa na kufuta baada ya kusomwa.
+tawi haliwezi kuonekana zaidi ya bandiko lilikotoka.
+tawi la bandiko lililosimbwa lazima nalo lisimbwe.
+kimefikia kikomo chake.
+hakuna kilichobadilika.
+bandiko hili haliwezi kuhaririwa.
+bandiko hili haliwezi kutengenezewa tawi.
+uamuzi huu tayari umekatiwa rufaa.
+hakuna uamuzi wa kukatia rufaa.
+tayari una funguo za siri 10. futa mmoja kwanza.
+ufunguo huu wa siri hauwezi kuingia bila nenosiri. uongeze bila chaguo hilo, au tumia mwingine.
+ufunguo huu wa siri umesimamishwa kwa sababu kihesabu chake kilirudi nyuma. ufute kisha uuongeze tena.
+muundo huu wa usimbaji haukubaliwi tena. pakia ukurasa upya; kivinjari chako kitasimba kwa muundo wa sasa.
+toleo lililosimbwa haliendelei toleo la sasa. pakia ukurasa upya kisha uhariri tena.
+bandiko lilibadilika ulipokuwa ukiandika. pakia ukurasa upya kisha uchapishe maoni tena.
+maoni kwenye bandiko hili lazima yasimbwe kwenye kivinjari, jambo linalohitaji javascript.
+kichwa cha bandiko lililosimbwa husimbwa pamoja nalo.
+mabandiko yaliyosimbwa hayana ujumbe wa uhariri.
+maoni yako tayari yamechapishwa.
+toleo hili tayari limehifadhiwa.
+mkusanyiko huu tayari umeundwa.
+rufaa hii tayari imewasilishwa.

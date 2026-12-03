@@ -1,0 +1,5 @@
+shelf	item	count
+A1	screws, small	400
+A2	screws, large	150
+B1	wall plugs	320
+B2	hooks	60

@@ -1,0 +1,10 @@
+try (BufferedReader reader = Files.newBufferedReader(Path.of("data.txt"))) {
+    String line;
+    int total = 0;
+    while ((line = reader.readLine()) != null) {
+        total += Integer.parseInt(line.trim());
+    }
+    System.out.println("total = " + total);
+} catch (IOException | NumberFormatException e) {
+    System.err.println("could not read: " + e.getMessage());
+}

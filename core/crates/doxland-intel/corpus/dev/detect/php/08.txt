@@ -1,0 +1,14 @@
+class Config
+{
+    private static array $values = [];
+
+    public static function set(string $key, mixed $value): void
+    {
+        self::$values[$key] = $value;
+    }
+
+    public static function get(string $key): mixed
+    {
+        return static::$values[$key] ?? null;
+    }
+}

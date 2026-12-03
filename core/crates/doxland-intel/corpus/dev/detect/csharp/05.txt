@@ -1,0 +1,15 @@
+[ApiController]
+[Route("api/[controller]")]
+public class PastesController : ControllerBase
+{
+    private readonly IPasteStore _store;
+
+    public PastesController(IPasteStore store) => _store = store;
+
+    [HttpGet("{id}")]
+    public IActionResult Get(string id)
+    {
+        var paste = _store.Find(id);
+        return paste is null ? NotFound() : Ok(paste);
+    }
+}

@@ -1,0 +1,8 @@
+type user = { name : string; mutable age : int }
+
+let birthday u = u.age <- u.age + 1
+
+let () =
+  let u = { name = "ada"; age = 36 } in
+  birthday u;
+  Printf.printf "%s is %d\n" u.name u.age

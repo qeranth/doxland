@@ -1,0 +1,17 @@
+Saya sedang membangunkan projek tempat letak kereta dan bahagian
+ini berkelakuan pelik. Ia berjalan tanpa ralat, tetapi nombornya
+tidak sama dengan hamparan.
+
+```lua
+local Events = {}
+Events.__index = Events
+
+function Events.new()
+  return setmetatable({ handlers = {} }, Events)
+end
+
+function Events:on(name, fn)
+```
+
+Ada sesiapa tahu apa yang saya terlepas pandang? Saya boleh kongsi
+kod lain jika perlu.

@@ -1,0 +1,35 @@
+<?php
+
+declare(strict_types=1);
+
+namespace App\Library;
+
+use PDO;
+
+final class BookRepository
+{
+    public function __construct(private readonly PDO $db)
+    {
+    }
+
+    public function findByIsbn(string $isbn): ?Book
+    {
+        $stmt = $this->db->prepare('SELECT isbn, title, year FROM books WHERE isbn = :isbn');
+        $stmt->execute(['isbn' => $isbn]);
+        $row = $stmt->fetch(PDO::FETCH_ASSOC);
+
+        return $row === false ? null : new Book($row['isbn'], $row['title'], (int) $row['year']);
+    }
+
+    /** @return list<Book> */
+    public function publishedAfter(int $year): array
+    {
+        $stmt = $this->db->prepare('SELECT isbn, title, year FROM books WHERE year > ? ORDER BY year');
+        $stmt->execute([$year]);
+
+        return array_map(
+            fn (array $r): Book => new Book($r['isbn'], $r['title'], (int) $r['year']),
+            $stmt->fetchAll(PDO::FETCH_ASSOC)
+        );
+    }
+}

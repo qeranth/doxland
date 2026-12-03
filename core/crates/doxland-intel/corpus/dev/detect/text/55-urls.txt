@@ -1,0 +1,5 @@
+news: https://news.example.org
+weather: https://weather.example.org/ankara
+maps: https://maps.example.org
+music: https://radio.example.org/jazz
+library: https://library.example.org/catalog

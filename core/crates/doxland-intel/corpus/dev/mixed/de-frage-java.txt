@@ -1,0 +1,15 @@
+Hallo, mein kleines Programm zur Parkhausverwaltung wirft manchmal
+eine Ausnahme, wenn zwei Autos gleichzeitig hinausfahren. Ich
+vermute, dass die Liste nicht threadsicher ist.
+
+```java
+private final List<String> parked = new ArrayList<>();
+
+public void leave(String plate) {
+    parked.remove(plate);
+    freeSlots++;
+}
+```
+
+Reicht es, die Methode synchronized zu machen, oder sollte ich eine
+andere Datenstruktur verwenden? Danke für jeden Hinweis.

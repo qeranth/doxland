@@ -1,0 +1,6 @@
+classify(N) ->
+    case N of
+        0 -> zero;
+        X when X > 0 -> positive;
+        _ -> negative
+    end.

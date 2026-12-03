@@ -1,0 +1,16 @@
+diff --git a/static/site.css b/static/site.css
+index 4a5b6c7..8d9e0f1 100644
+--- a/static/site.css
++++ b/static/site.css
+@@ -4,9 +4,10 @@ body {
+   margin: 0;
+-  font: 16px/1.5 Georgia, serif;
++  font: 17px/1.6 Georgia, serif;
+   color: #222;
+ }
+
+ .plot.free {
+-  background: #e8f5e9;
++  background: #dff0d8;
++  border: 1px solid #b2d8a8;
+ }

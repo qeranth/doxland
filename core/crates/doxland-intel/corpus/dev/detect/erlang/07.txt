@@ -1,0 +1,9 @@
+start() ->
+    Pid = spawn(fun() -> worker(0) end),
+    Pid ! {work, 5},
+    ok.
+
+worker(Done) ->
+    receive
+        {work, N} -> worker(Done + N)
+    end.

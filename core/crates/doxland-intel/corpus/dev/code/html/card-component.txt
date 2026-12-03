@@ -1,0 +1,14 @@
+<section class="cards">
+  <article class="card">
+    <img src="/img/lake.jpg" alt="A lake at sunrise" loading="lazy">
+    <h3>Lake walk</h3>
+    <p>Five kilometres, flat, good for families.</p>
+    <a class="button" href="/walks/lake">Details</a>
+  </article>
+  <article class="card">
+    <img src="/img/ridge.jpg" alt="A ridge above the clouds" loading="lazy">
+    <h3>Ridge path</h3>
+    <p>Twelve kilometres, steep in places.</p>
+    <a class="button" href="/walks/ridge">Details</a>
+  </article>
+</section>

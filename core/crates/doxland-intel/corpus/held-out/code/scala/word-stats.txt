@@ -1,0 +1,25 @@
+package stats
+
+import scala.io.Source
+import scala.util.Using
+
+object WordStats {
+  def frequencies(lines: Iterator[String]): Map[String, Int] =
+    lines
+      .flatMap(_.toLowerCase.split("\\W+"))
+      .filter(_.nonEmpty)
+      .foldLeft(Map.empty[String, Int]) { (acc, w) =>
+        acc.updated(w, acc.getOrElse(w, 0) + 1)
+      }
+
+  def main(args: Array[String]): Unit = {
+    val path = args.headOption.getOrElse("input.txt")
+    Using(Source.fromFile(path)) { src =>
+      frequencies(src.getLines())
+        .toSeq
+        .sortBy { case (w, n) => (-n, w) }
+        .take(10)
+        .foreach { case (w, n) => println(f"$n%5d $w") }
+    }
+  }
+}

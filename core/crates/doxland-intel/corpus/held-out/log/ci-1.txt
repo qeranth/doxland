@@ -1,0 +1,14 @@
+2026-10-25T16:00:58.0762479Z ##[group]Run actions/checkout@v4
+2026-10-25T16:01:01.7931778Z Syncing repository: example/garden-site
+2026-10-25T16:01:04.4086302Z ##[endgroup]
+2026-10-25T16:01:05.2533650Z ##[group]Run npm ci
+2026-10-25T16:01:06.8544018Z added 412 packages in 9s
+2026-10-25T16:01:08.3124371Z ##[endgroup]
+2026-10-25T16:01:08.1662106Z ##[group]Run npm test
+2026-10-25T16:01:08.9326616Z > garden-site@1.2.0 test
+2026-10-25T16:01:08.3595071Z > vitest run
+2026-10-25T16:01:10.2969461Z  ✓ src/plots.test.ts (12 tests) 41ms
+2026-10-25T16:01:10.8721677Z  ✓ src/booking.test.ts (8 tests) 22ms
+2026-10-25T16:01:13.6480089Z Test Files  2 passed (2)
+2026-10-25T16:01:16.2826823Z ##[endgroup]
+2026-10-25T16:01:18.9771063Z Post job cleanup.

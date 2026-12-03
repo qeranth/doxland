@@ -1,0 +1,18 @@
+Estoy trabajando en el proyecto del aparcamiento y esta parte se
+comporta de forma rara. Funciona sin errores, pero los números no
+coinciden con la hoja de cálculo.
+
+```haskell
+module Fee (Ticket (..), fee, describe) where
+
+data Ticket = Ticket
+  { plate   :: String
+  , minutes :: Int
+  , weekend :: Bool
+  }
+
+hourly :: Bool -> Double
+```
+
+¿Alguna idea de qué se me escapa? Puedo compartir más código si hace
+falta.

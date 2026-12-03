@@ -1,0 +1,1 @@
+[{"city":"Lisbon","temp":19.5,"rain":false},{"city":"Porto","temp":16.0,"rain":true},{"city":"Faro","temp":22.1,"rain":false}]

@@ -1,0 +1,17 @@
+trait Logging {
+  protected def log(msg: String): Unit = println(s"[${getClass.getSimpleName}] $msg")
+}
+
+trait Retry { self: Logging =>
+  def retry[A](times: Int)(op: => A): A =
+    try op
+    catch {
+      case e: Exception if times > 1 =>
+        log(s"retrying after ${e.getMessage}")
+        retry(times - 1)(op)
+    }
+}
+
+class Uploader extends Logging with Retry {
+  def upload(name: String): String = retry(3) { s"uploaded $name" }
+}

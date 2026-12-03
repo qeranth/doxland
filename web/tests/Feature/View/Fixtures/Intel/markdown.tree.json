@@ -1,0 +1,230 @@
+[
+    "div",
+    {
+        "class": "doc",
+        "data-kind": "markdown",
+        "data-user-content": "",
+        "data-view": "auto",
+        "dir": "ltr",
+        "id": "doc"
+    },
+    [
+        "h3",
+        {
+            "class": "b-h",
+            "data-level": "1",
+            "dir": "ltr",
+            "id": "L1"
+        },
+        "Release notes"
+    ],
+    [
+        "p",
+        {
+            "class": "b-p",
+            "dir": "ltr",
+            "lang": "en"
+        },
+        [
+            "span",
+            {
+                "class": "ln-t",
+                "id": "L3"
+            },
+            "Some ",
+            [
+                "em",
+                {},
+                "emphasis"
+            ],
+            ", ",
+            [
+                "strong",
+                {},
+                "strong"
+            ],
+            ", ",
+            [
+                "strong",
+                {},
+                [
+                    "em",
+                    {},
+                    "both"
+                ]
+            ],
+            " and ",
+            [
+                "code",
+                {
+                    "class": "b-ic"
+                },
+                "code"
+            ],
+            " here. See ",
+            [
+                "a",
+                {
+                    "href": "https://example.org/guide",
+                    "rel": "nofollow ugc noopener noreferrer"
+                },
+                "the guide (example.org)"
+            ],
+            "."
+        ]
+    ],
+    [
+        "h4",
+        {
+            "class": "b-h",
+            "data-level": "2",
+            "dir": "ltr",
+            "id": "L5"
+        },
+        "Changes"
+    ],
+    [
+        "ol",
+        {
+            "class": "b-list",
+            "start": "3"
+        },
+        [
+            "li",
+            {
+                "class": "b-li d0",
+                "dir": "ltr"
+            },
+            [
+                "span",
+                {
+                    "class": "ln-t",
+                    "id": "L7"
+                },
+                "fixed the importer"
+            ]
+        ],
+        [
+            "li",
+            {
+                "class": "b-li d0",
+                "dir": "ltr"
+            },
+            [
+                "span",
+                {
+                    "class": "task"
+                },
+                "[x] "
+            ],
+            [
+                "span",
+                {
+                    "class": "ln-t",
+                    "id": "L8"
+                },
+                "wrote tests"
+            ]
+        ],
+        [
+            "li",
+            {
+                "class": "b-li d1",
+                "dir": "ltr"
+            },
+            [
+                "span",
+                {
+                    "class": "task"
+                },
+                "[ ] "
+            ],
+            [
+                "span",
+                {
+                    "class": "ln-t",
+                    "id": "L9"
+                },
+                "nested open task"
+            ]
+        ]
+    ],
+    [
+        "ul",
+        {
+            "class": "b-list"
+        },
+        [
+            "li",
+            {
+                "class": "b-li d0",
+                "dir": "ltr"
+            },
+            [
+                "span",
+                {
+                    "class": "ln-t",
+                    "id": "L11"
+                },
+                "plain item"
+            ],
+            [
+                "br",
+                {}
+            ],
+            [
+                "span",
+                {
+                    "class": "ln-t",
+                    "id": "L12"
+                },
+                "continued"
+            ]
+        ]
+    ],
+    [
+        "blockquote",
+        {
+            "class": "b-quote",
+            "data-depth": "2",
+            "dir": "ltr"
+        },
+        [
+            "span",
+            {
+                "class": "ln-t",
+                "id": "L14"
+            },
+            "quoted"
+        ],
+        [
+            "br",
+            {}
+        ],
+        [
+            "span",
+            {
+                "class": "ln-t",
+                "id": "L15"
+            },
+            "deeper"
+        ]
+    ],
+    [
+        "h6",
+        {
+            "class": "b-h",
+            "data-level": "4",
+            "dir": "ltr",
+            "id": "L17"
+        },
+        "Small heading"
+    ],
+    [
+        "hr",
+        {
+            "class": "b-rule",
+            "id": "L19"
+        }
+    ]
+]

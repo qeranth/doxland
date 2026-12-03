@@ -1,0 +1,5 @@
+Counter *counter = [[Counter alloc] init];
+[counter increment];
+[counter increment];
+NSLog(@"count = %ld", (long)[counter value]);
+[counter reset];

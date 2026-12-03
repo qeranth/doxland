@@ -1,0 +1,10 @@
+Turnos de riego del huerto comunitario
+
+parcela  lunes   miércoles  viernes
+-------  ------  ---------  -------
+1 a 4    mañana  tarde      mañana
+5 a 8    tarde   mañana     tarde
+9 a 12   mañana  mañana     tarde
+13 a 16  tarde   tarde      mañana
+
+Si llueve más de una hora no hace falta regar. La llave del grifo está en la caseta.

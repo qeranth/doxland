@@ -1,0 +1,6 @@
+sku|name|qty
+P-001|lamp|29
+P-002|chair|80
+P-003|desk|4
+P-004|shelf|78
+P-005|rug|74

@@ -1,0 +1,18 @@
+require 'rake/clean'
+
+CLEAN.include('build/**/*')
+
+desc 'Build the site into build/'
+task :build do
+  mkdir_p 'build'
+  Dir['pages/*.md'].each do |page|
+    sh "pandoc #{page} -o build/#{File.basename(page, '.md')}.html"
+  end
+end
+
+desc 'Run the test suite'
+task :test do
+  ruby 'test/run_all.rb'
+end
+
+task default: %i[build test]

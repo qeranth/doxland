@@ -1,0 +1,12 @@
+<?php declare(strict_types=1); ?>
+<ul class="events">
+<?php foreach ($events as $event): ?>
+    <li>
+        <strong><?= htmlspecialchars($event['title'], ENT_QUOTES) ?></strong>
+        <time><?= date('j M', strtotime($event['date'])) ?></time>
+    </li>
+<?php endforeach; ?>
+</ul>
+<?php if (count($events) === 0): ?>
+<p>No events planned.</p>
+<?php endif; ?>

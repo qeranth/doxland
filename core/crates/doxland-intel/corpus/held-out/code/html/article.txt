@@ -1,0 +1,13 @@
+<article class="post">
+  <header>
+    <h2><a href="/posts/winter-soup">Three winter soups</a></h2>
+    <time datetime="2026-01-12">12 January</time>
+  </header>
+  <p>Cheap, warm and easy to make in a big pot on Sunday.</p>
+  <ul>
+    <li>Red lentil with cumin</li>
+    <li>Leek and potato</li>
+    <li>Tomato and white bean</li>
+  </ul>
+  <a class="more" href="/posts/winter-soup">Read more</a>
+</article>

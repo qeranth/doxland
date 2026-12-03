@@ -1,0 +1,15 @@
+Salut, am un mic server în Go care primește rezervări pentru grădină.
+Uneori două cereri care vin în același timp modifică aceeași hartă și
+programul se oprește cu o eroare.
+
+```go
+var bookings = map[int]string{}
+
+func book(w http.ResponseWriter, r *http.Request) {
+	id, _ := strconv.Atoi(r.FormValue("plot"))
+	bookings[id] = r.FormValue("day")
+}
+```
+
+Am citit că hărțile nu sunt sigure pentru acces concurent. Ar trebui să
+folosesc un mutex sau există o soluție mai simplă?

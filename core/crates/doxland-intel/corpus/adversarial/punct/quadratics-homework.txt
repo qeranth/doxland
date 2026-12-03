@@ -1,0 +1,8 @@
+Homework 7, problem 3 (quadratics)
+
+f(x) = 2x^2 - 8x + 6, so a = 2, b = -8, c = 6.
+Discriminant: b^2 - 4ac = 64 - 48 = 16 > 0, two real roots.
+x = (8 ± 4) / 4, which gives x = 3 or x = 1.
+Vertex at x = -b/2a = 2; f(2) = 8 - 16 + 6 = -2, so the minimum is (2, -2).
+Check: f(1) = 2 - 8 + 6 = 0 and f(3) = 18 - 24 + 6 = 0. Both fine!
+Remember for the test: if the discriminant < 0 there are no real solutions (only complex ones).

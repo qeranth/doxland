@@ -1,0 +1,19 @@
+# Release 2.3.0
+
+This release focuses on the **booking calendar** and fixes a few long-standing annoyances.
+
+## Added
+
+- Waitlist for fully booked plots
+- Weekly reminder digest
+- Dark theme for the calendar
+
+## Fixed
+
+- Off-by-one error when a week started on Sunday
+- Duplicate reminders after changing the time zone
+- `ics` export missing the plot number
+
+## Upgrade notes
+
+Run the migrations before starting the new version. The old `REMINDER_HOUR` setting is now `reminders.hour` in the config file.

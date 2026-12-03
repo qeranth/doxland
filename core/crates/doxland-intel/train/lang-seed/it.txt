@@ -1,0 +1,1415 @@
+account
+azioni
+sezioni dell’account
+profilo
+i miei paste
+chiavi api
+sessioni
+due fattori
+password
+elimina account
+raccolte
+segnalibri
+ricorsi
+passkey
+accedi
+nome utente
+non hai un account?
+registrati
+credenziali non valide
+troppi tentativi. riprova tra min.
+questo account è bannato.
+l’accesso ha richiesto troppo tempo. ricomincia.
+troppi codici errati. ricomincia.
+codice non valido
+codice a due fattori
+inserisci il codice a 6 cifre della tua app di autenticazione, oppure uno dei tuoi codici di recupero.
+questo passaggio resta aperto per 5 minuti dopo l’accettazione della password.
+codice
+i codici di recupero hanno la forma xxxx-xxxx-xxxx e valgono una volta sola.
+verifica
+ricomincia
+inserisci uno dei tuoi codici di recupero, oppure usa una passkey qui sotto.
+oppure, senza password:
+accedi con una passkey
+qui funzionano solo le passkey per cui hai consentito l’accesso senza password. il tuo dispositivo chiede il suo blocco (impronta, volto o pin).
+da 3 a 24 caratteri: a-z, 0-9 e non si può cambiare in seguito.
+da 10 a 128 caratteri. le password comuni vengono rifiutate.
+ripeti
+non serve né viene conservato alcun indirizzo email. non c’è recupero della password, quindi custodiscila bene.
+crea account
+già registrato?
+il proof of work non è stato accettato. invia di nuovo il modulo.
+troppe registrazioni dalla tua rete. riprova tra min.
+account creato. hai effettuato l’accesso.
+i nomi utente hanno da 3 a 24 caratteri tra a-z, 0-9 e
+quel nome utente è riservato.
+quel nome utente è già in uso.
+la password deve avere almeno 10 caratteri.
+la password deve avere al massimo 128 caratteri.
+la password contiene caratteri non consentiti.
+la password non deve essere il tuo nome utente.
+quella password è troppo comune.
+le password non coincidono.
+la nuova password deve essere diversa da quella attuale.
+scegli una lingua dall’elenco.
+la tua sessione è terminata. accedi di nuovo.
+gli account dello staff devono attivare l’autenticazione a due fattori prima di usare il pannello di amministrazione.
+accedi di nuovo con il codice della tua app di autenticazione per usare il pannello di amministrazione.
+creato
+ultimo accesso
+lingua
+la lingua di ogni pagina mentre hai effettuato l’accesso, su qualsiasi dispositivo.
+pagina pubblica
+gestisci
+preferenze salvate.
+utente
+moderatore
+conferma la tua password
+questa azione richiede di nuovo la tua password. la conferma resta valida per 15 minuti.
+conferma
+annulla
+password errata.
+oppure conferma con una passkey:
+conferma con una passkey
+cambia password
+dopo il cambio tutte le altre sessioni vengono disconnesse.
+nuova password
+password cambiata. le altre sessioni sono state disconnesse.
+troppi cambi di password. riprova tra min.
+autenticazione a due fattori
+disattivata
+configurazione avviata, non confermata
+attiva
+l’autenticazione a due fattori chiede, dopo la password, un codice da un’app di autenticazione (totp, rfc 6238).
+il tuo ruolo richiede l’autenticazione a due fattori.
+configura
+conferma la password se l’hai inserita più di 15 minuti fa.
+scansiona il codice qr con un’app di autenticazione, oppure digita la chiave a mano.
+inserisci il codice a 6 cifre mostrato dall’app per attivare i due fattori.
+configura i due fattori
+scansiona questo codice con la tua app di autenticazione.
+codice qr per la tua app di autenticazione
+oppure digita questa chiave a mano:
+basato sul tempo, 6 cifre, 30 secondi.
+conferma la password per rivedere la chiave di configurazione.
+conferma password
+le 6 cifre che la tua app mostra adesso.
+annulla configurazione
+la chiave non confermata viene eliminata.
+annullare la configurazione ed eliminare la chiave non confermata?
+l’autenticazione a due fattori è attiva. le altre sessioni sono state disconnesse.
+l’autenticazione a due fattori è disattivata.
+disattiva
+disattiva i due fattori
+senza un secondo fattore, solo la password protegge l’account.
+inserisci un codice attuale o un codice di recupero per disattivare i due fattori.
+disattivare l’autenticazione a due fattori?
+gli account dello staff non possono disattivare l’autenticazione a due fattori.
+l’autenticazione a due fattori è già attiva.
+l’autenticazione a due fattori non è attiva.
+codice non valido.
+troppi codici provati. riprova tra min.
+codici di recupero
+i tuoi nuovi codici di recupero
+resta codice di recupero non usato.
+restano di codici di recupero non usati.
+restano codici di recupero non usati.
+codice, vale una volta sola.
+di codici, ognuno vale una volta sola.
+codici, ognuno vale una volta sola.
+ogni codice ti fa accedere una volta quando non puoi usare l’app.
+salva subito questi codici. vengono mostrati solo questa volta.
+nuovi codici di recupero
+sostituire tutti i codici di recupero? quelli vecchi smetteranno di funzionare.
+inserisci un codice attuale o un codice di recupero per creare nuovi codici di recupero.
+nuovi codici di recupero creati. quelli vecchi non funzionano più.
+le passkey funzionano anche come secondo fattore, insieme all’app di autenticazione o al suo posto.
+l’app di autenticazione è l’unico secondo fattore di questo account dello staff, quindi non si può disattivare. aggiungi prima una passkey.
+i dispositivi collegati al tuo account. le sessioni terminano dopo 12 ore, o dopo 2 ore di inattività.
+iniziata
+ultima attività
+browser
+sconosciuto
+questa sessione
+disconnetti
+disconnettere la sessione di
+disconnetti tutte le altre sessioni
+disconnettere tutte le altre sessioni?
+disconnetti ovunque
+disconnettere tutte le sessioni, compresa questa?
+disconnessione
+usalo quando hai perso un dispositivo o qualcun altro potrebbe conoscere la tua password.
+sessione disconnessa.
+altre sessioni disconnesse:
+tutte le sessioni sono state disconnesse.
+quella sessione non esiste o è già terminata.
+nessuna sessione.
+le chiavi permettono all’api e alla cli di agire per conto tuo. non hanno mai poteri da moderatore. possono essere attive al massimo 10 chiavi.
+un’etichetta per te, per esempio la macchina che la usa.
+nuova chiave
+chiave
+creata
+ultimo uso
+crea chiave
+copia subito la chiave. viene mostrata solo questa volta.
+revoca
+revocare la chiave «:name»? i programmi che la usano smetteranno di funzionare.
+chiave revocata.
+nessuna chiave attiva.
+i nomi hanno da 1 a 64 caratteri su una sola riga.
+hai già 10 chiavi attive. revocane prima una.
+troppe chiavi create. riprova tra min.
+quella chiave non esiste o è già stata revocata.
+inviala in questo header:
+i due fattori sono attivi: inserisci un codice attuale o un codice di recupero per creare una chiave.
+tutti i paste che hai creato, compresi quelli non elencati, privati e nascosti.
+non hai ancora paste.
+nuovo paste
+eliminazione definitiva
+eliminare l’account elimina ogni paste che hai creato, i tuoi commenti, raccolte e segnalibri, revoca le tue chiavi api e ti disconnette. il tuo nome utente non potrà mai più essere usato. non si può annullare.
+digita il tuo nome utente
+digita esattamente per confermare.
+capisco che non si può annullare
+elimina il mio account
+eliminare il tuo account e tutti i tuoi paste?
+digita il tuo nome utente e spunta la casella per confermare.
+paste eliminati finora: invia di nuovo tra min per continuare.
+alcuni paste non sono stati eliminati. contatta il sito prima di eliminare l’account.
+il tuo account e i tuoi paste sono stati eliminati.
+gli account dello staff non si possono eliminare. chiedi prima a un admin di cambiarti ruolo.
+questo account ha uno storico di moderazione e non si può eliminare. contatta il sito.
+vengono eliminati anche i commenti che hai scritto su altri paste.
+le tue raccolte, i segnalibri, le passkey e i ricorsi aperti se ne vanno con l’account.
+i paste rimossi dai moderatori restano fino alla loro eliminazione definitiva, come prova.
+con molti paste l’eliminazione procede a blocchi; se si ferma prima, invia di nuovo il modulo per continuare.
+oppure usa una passkey:
+usa una passkey
+qualsiasi passkey di questo account funziona come secondo fattore.
+usa invece una passkey
+raggruppa i paste per argomento e condividi il gruppo con il suo link. al massimo 100 raccolte da 500 paste ciascuna.
+nuova raccolta
+non hai ancora raccolte.
+le raccolte non devono riunire paste o informazioni su una persona. chiunque può segnalare una raccolta.
+titolo
+descrizione
+visibilità
+facoltativa, fino a 1000 caratteri.
+crea raccolta
+tutte le raccolte
+aggiungi un paste
+un id di paste o il suo indirizzo completo. puoi aggiungere i tuoi paste e i paste pubblici degli altri.
+facoltativa, una riga, al massimo 200 caratteri.
+aggiungi
+impostazioni
+elimina raccolta
+la raccolta e il suo elenco vengono eliminati; i paste non vengono toccati.
+voglio eliminare questa raccolta
+eliminare la raccolta «:title»?
+l’eliminazione richiede di nuovo la password se l’hai inserita più di 15 minuti fa.
+raccolta creata.
+raccolta salvata.
+raccolta eliminata.
+paste aggiunto.
+paste spostato.
+paste tolto dalla raccolta.
+spunta la casella per confermare.
+puoi modificare solo le tue raccolte.
+quella raccolta non esiste.
+nessun paste leggibile ha quell’id.
+inserisci un id di paste di 12 caratteri o l’indirizzo di un paste.
+il limite è di raccolte da paste ciascuna.
+i titoli vanno da 1 a caratteri su una riga.
+le descrizioni hanno al massimo caratteri di testo semplice.
+le note hanno al massimo caratteri su una riga.
+le posizioni sono numeri interi da 1 a
+scegli una visibilità dall’elenco.
+i paste che hai salvato nei segnalibri. solo tu vedi questo elenco. al massimo 1000.
+autore
+sintassi
+salvato
+non più disponibile per te
+rimuovi
+ancora nessun segnalibro. usa su un paste.
+i tuoi ricorsi contro le decisioni di moderazione e il loro esito.
+decisione
+inviata
+nascosto
+rimosso
+in attesa
+accolto
+respinto
+chiuso
+in attesa di un moderatore
+nessun ricorso.
+un tuo paste nascosto o rimosso mostra nel tuo elenco di paste. contro ogni decisione si può fare ricorso una volta.
+una passkey è una coppia di chiavi custodita dal tuo dispositivo o dal tuo gestore di password. doxland conserva solo la metà pubblica. le passkey servono come secondo fattore, per confermare la password e, se lo consenti, per accedere senza password.
+le passkey non sono disponibili su questa istanza: il suo indirizzo è un semplice indirizzo ip, che le passkey non accettano.
+per aggiungere una passkey serve javascript.
+ancora nessuna passkey.
+hai passkey, il massimo possibile. eliminane prima una.
+aggiunto
+accesso
+sincronizzata
+legata al dispositivo
+senza password
+solo secondo fattore
+consenti l’accesso senza password
+questa passkey non può accedere senza password.
+sospesa
+sospesa perché il suo contatore è tornato indietro, cosa che succede quando una chiave viene copiata. si può solo eliminare.
+rinomina
+nuovo nome per
+elimina
+eliminare la passkey «:name»?
+codice per eliminare
+per eliminare serve un codice attuale dell’app o di recupero, oppure un’altra passkey. gli account dello staff conservano almeno un secondo fattore.
+aggiungi una passkey
+aggiungi passkey
+un nome per te, per esempio il dispositivo o il gestore di password.
+consenti l’accesso con questa passkey senza password
+serve una passkey che il tuo dispositivo sappia trovare da solo.
+l’autenticazione a due fattori è attiva: inserisci un codice attuale o di recupero, oppure conferma con una passkey esistente.
+l’autenticazione a due fattori ora è attiva. salva questi codici di recupero; vengono mostrati solo questa volta.
+al massimo 10 passkey. aggiungere ed eliminare una passkey richiede di nuovo la password se l’hai inserita più di 15 minuti fa.
+non è stato possibile verificare la passkey. riprova.
+l’ultimo secondo fattore di un account dello staff non si può eliminare.
+conferma che la passkey va eliminata.
+passkey eliminata.
+i nomi vanno da 1 a caratteri su una riga.
+passkey aggiunta.
+passkey rinominata.
+gli account dello staff conservano almeno un secondo fattore. aggiungine prima un altro.
+troppe passkey aggiunte. riprova tra un’ora.
+sezioni di amministrazione
+cruscotto
+segnalazioni
+avvisi
+utenti
+blocchi
+filtra
+motivo
+una riga, al massimo 500 caratteri. resta nel registro di audit.
+facoltativa, una riga, al massimo 500 caratteri. resta insieme alla decisione.
+confermo questa azione
+anonimo
+il paste non esiste più.
+le azioni di amministrazione segnate con * chiedono di nuovo la password se l’hai inserita più di 15 minuti fa.
+ogni barra è in scala rispetto al valore più alto del suo gruppo.
+contenuti
+moderazione
+servizi
+paste attivi
+paste pubblici, ultime 24 h
+paste nascosti
+paste rimossi
+segnalazioni aperte
+avvisi dello scanner aperti
+ban attivi
+hash bloccati
+bannati
+registrati, ultime 24 h
+scanner
+attivo
+i nuovi paste vengono controllati per fughe di segreti, link, spam e dati personali.
+i nuovi paste non vengono controllati finché lo scanner non torna; non si perde niente.
+ricorsi aperti
+raccolte nascoste
+segnalazione
+torna alle segnalazioni aperte
+torna alle segnalazioni risolte
+torna alle segnalazioni archiviate
+aperta
+risolta
+archiviata
+malware
+phishing
+dati personali
+copyright
+molestie
+contenuto illegale
+priorità alta
+priorità media
+priorità bassa
+priorità per motivo: contenuto illegale, dati personali, malware e phishing; molestie e copyright; spam e altro.
+commento
+oggetto
+dettagli
+segnalante
+chiusa
+raccolta
+il paste
+un commento
+anonimo (hash ip)
+risolvi quando è stata presa una misura, archivia quando non serviva. modera prima il paste se deve cambiare.
+risolvi
+archivia
+segnalazione risolta.
+segnalazione archiviata.
+nessuna segnalazione.
+la raccolta
+chiave allegata
+chi ha segnalato ha allegato una chiave che apre esattamente la revisione o il commento segnalato. viene cancellata quando la segnalazione viene chiusa.
+contenuto cifrato
+il contenuto segnalato è cifrato end-to-end. viene decifrato nel tuo browser con la chiave allegata solo quando lo chiedi; la visione viene registrata nel registro di audit.
+decifra per l’esame
+per decifrare serve javascript.
+avvisi dello scanner
+avviso
+torna agli avvisi aperti
+torna agli avvisi confermati
+torna agli avvisi archiviati
+aperto
+confermato
+archiviato
+fuga di segreti
+link malevolo
+contenuto bloccato
+critica
+l’indicatore va da bassa a critica.
+gravità
+rilevatore
+riepilogo
+rilevato
+hash del contenuto
+revisioni
+prove (oscurate dallo scanner)
+di volte
+nessuna prova registrata.
+conferma quando l’avviso era giusto, archivia quando non lo era. un avviso non modifica mai il paste da solo.
+avviso confermato.
+avviso archiviato.
+nessun avviso.
+gli avvisi sono indizi per l’esame umano. lo scanner non modifica mai un paste.
+il contenuto segnalato si trova in queste revisioni; rimuovi quelle precedenti nella pagina del paste per cancellarlo dalla cronologia.
+eliminato
+scaduto
+distrutto dopo la lettura
+eliminato dal suo autore
+eliminato con il suo token di eliminazione
+eliminato definitivamente da un admin
+ha raggiunto il limite di visite
+dimensione
+metadati
+visite
+commenti
+stato cambiato
+in evidenza
+proprietà
+hash ip del creatore
+revisione
+modificato
+fork di
+limite di visite
+di righe
+cifrato end-to-end
+lettura unica
+commenti chiusi
+nessuna
+lettura
+no comm.
+conservato (è possibile bannare il creatore)
+non più conservato
+anteprima
+testo semplice con escape, prime 200 righe. vedere qui un paste a lettura unica non lo distrugge e viene registrato.
+anteprima troncata.
+cifrato end-to-end: il server non può mostrare il contenuto.
+nessun contenuto: il paste è eliminato.
+segnalazioni su questo paste
+avvisi dello scanner su questo paste
+nessun commento.
+modera
+nascondi lascia il paste al suo autore; rimuovi lo toglie a tutti e lo elimina definitivamente dopo 30 giorni; ripristina annulla l’una o l’altra azione.
+il paste è eliminato; non resta niente da moderare.
+nascondi
+ripristina
+metti in evidenza
+togli dall’evidenza
+azioni admin
+elimina definitivamente distrugge subito il contenuto. blocca aggiunge i suoi hash esatto e normalizzato alla lista di blocco. banna il creatore banna l’hash ip che l’ha creato.
+elimina definitivamente *
+blocca gli hash *
+banna il creatore *
+ban per
+usato solo da banna il creatore.
+giorno
+settimana
+giorni
+senza scadenza
+nascondere il paste a tutti tranne il suo autore?
+rimuovere il paste per tutti? verrà eliminato definitivamente dopo 30 giorni.
+ripristinare il paste
+eliminare definitivamente il paste adesso? non si può annullare.
+aggiungere gli hash del contenuto del paste alla lista di blocco?
+bannare l’hash ip che ha creato il paste
+motivo della moderazione del commento di
+nascondere questo commento di
+ripristinare questo commento di
+eliminare questo commento di non si può annullare.
+nessun paste.
+restano visite su
+ricorso
+inizio del nome utente
+a-z, 0-9 e confrontati dall’inizio del nome.
+cerca con 1-24 caratteri tra a-z, 0-9 e
+che iniziano con «:query»
+vengono mostrati al massimo 50 risultati.
+tutti gli utenti
+nessun nome utente inizia così.
+bannato
+password cambiata
+sessioni attive
+bannato il
+bannato da
+motivo del ban
+tentativi di accesso, ultimi 30 giorni
+nessun tentativo di accesso registrato.
+accesso riuscito
+password errata
+rifiutato (bannato)
+rallentato
+codice richiesto
+codice errato
+codice accettato
+accesso con passkey
+passkey rifiutata
+passkey sospesa
+passkey accettata come secondo fattore
+paste recenti
+banna *
+revoca il ban *
+un ban disconnette l’utente ovunque, revoca le sue chiavi api e gli impedisce di scrivere qualsiasi cosa.
+revocare il ban permette all’utente di accedere e scrivere di nuovo; le chiavi api revocate restano revocate.
+bannare e disconnetterlo ovunque?
+revocare il ban di
+cambia ruolo *
+un cambio di ruolo disconnette l’utente ovunque. i ruoli dello staff richiedono l’autenticazione a due fattori prima di usare il pannello di amministrazione.
+cambiare il ruolo di e disconnetterlo ovunque?
+questo è il tuo account; ruolo e ban non si possono cambiare.
+non puoi cambiare il tuo ruolo né bannarti.
+quell’utente è già bannato.
+utente bannato e disconnesso ovunque.
+ban revocato.
+l’utente ha già quel ruolo.
+ruolo cambiato. l’utente è stato disconnesso ovunque.
+nessun utente.
+lista di blocco
+i nuovi paste il cui hash esatto del contenuto è in elenco vengono rifiutati. le corrispondenze normalizzate vengono segnalate per l’esame.
+paste di origine
+esatto
+normalizzato
+aggiungi voce
+esatto rifiuta gli stessi byte; normalizzato segnala le copie che differiscono solo per maiuscole o spazi.
+caratteri esadecimali
+aggiungi alla lista di blocco *
+aggiungere questo hash alla lista di blocco?
+rimuovi *
+motivo della rimozione di
+rimuovere dalla lista di blocco?
+scegli un tipo, inserisci un hash esadecimale di 64 caratteri, indica un motivo e conferma.
+voce aggiunta.
+quell’hash è già nella lista di blocco.
+voce rimossa.
+quella voce non esiste più.
+la lista di blocco è vuota.
+i ban utente bloccano un account; i ban per hash ip bloccano la rete da cui è arrivato un paste. i ban scaduti terminano da soli.
+soggetto
+fino al
+hash ip
+revoca *
+motivo della revoca del ban di
+quel ban non è attivo.
+nessun ban attivo.
+falliti
+in coda
+in esecuzione
+job falliti a ogni tentativo. riprovane uno dopo aver risolto la causa; riparte con nuovi tentativi.
+job in attesa del loro orario di esecuzione, compresi i nuovi tentativi con back-off.
+job su cui un processo core detiene ora un lease.
+tentativi
+ultimo errore
+esecuzione
+fallito
+il processo che lo eseguiva si è fermato prima di finire.
+valkey non era raggiungibile; il job ripartirà quando tornerà disponibile.
+il database non era raggiungibile o ha rifiutato il lavoro.
+un passaggio di conservazione non è riuscito; dopo quel passaggio non è stato eliminato nulla.
+l’eliminazione dei contenuti non referenziati non è riuscita; i file restano fino al prossimo giro.
+questa versione del core non conosce il tipo di job; è stato accodato da un’altra versione.
+il calcolo dell’istantanea delle tendenze non è riuscito; resta quella precedente.
+l’aggregazione delle statistiche giornaliere non è riuscita; i dati possono essere indietro di un giorno.
+riprova *
+riprovare il job (:kind)?
+job rimesso in coda.
+si possono riprovare solo i job falliti.
+quel job non esiste più.
+nessun job fallito.
+nessun job in coda.
+nessun job in esecuzione.
+registro di audit
+pannello admin
+moderazione core
+ogni azione di amministrazione svolta in questo pannello. di sola aggiunta; ogni voce contiene l’hash della precedente.
+ogni modifica di moderazione registrata da core, nella stessa transazione della modifica.
+attore
+azione
+obiettivo
+stato della catena
+questa pagina
+catena del pannello admin
+catena core
+verifica completa
+nessun collegamento da verificare in questa pagina.
+collegamento alla voce precedente corrisponde.
+tutti i di collegamenti alle voci precedenti corrispondono.
+tutti i collegamenti alle voci precedenti corrispondono.
+il collegamento alla voce precedente non corrisponde al n.
+non eseguita in questa sessione. ricalcola ogni hash di entrambe le catene.
+verifica entrambe le catene
+ricalcola ogni hash; la verifica stessa viene registrata.
+esegui la verifica completa di entrambe le catene dal registro del pannello admin.
+entrambe le catene di audit sono verificate.
+una catena di audit non ha superato la verifica.
+intatta
+prima voce errata al n.
+non è stato possibile leggere una voce
+voce verificata
+di voci verificate
+voci verificate
+questa voce non è collegata a quella sotto
+più recenti
+meno recenti
+nessuna voce.
+paste nascosto.
+paste rimosso.
+paste ripristinato.
+paste eliminato definitivamente.
+paste messo in evidenza.
+paste tolto dall’evidenza.
+hash del contenuto aggiunti alla lista di blocco.
+revisione rimossa dalla cronologia.
+creatore bannato.
+commento nascosto.
+commento ripristinato.
+commento eliminato.
+indica un motivo (da 1 a 500 caratteri, una riga) e spunta la casella di conferma.
+scegli un ruolo e spunta la casella di conferma.
+le note hanno al massimo 500 caratteri su una sola riga.
+quell’elemento era già chiuso.
+quel commento non esiste più o non può cambiare in quel modo.
+il paste non può cambiare in quel modo dal suo stato attuale.
+si possono mettere in evidenza solo paste pubblici attivi.
+si possono mettere in evidenza al massimo 10 paste.
+l’hash ip del creatore non è più conservato per questo paste.
+è già presente.
+l’azione è in conflitto con lo stato attuale.
+salvata
+modifiche
+attuale
+rimossa dall’autore
+rimossa dallo staff
+rimuovi revisione
+motivo della rimozione della revisione
+rimuovere definitivamente la revisione del paste contenuto, titolo e messaggio vengono cancellati.
+rimuovere una revisione ne cancella contenuto, titolo e messaggio; numero e orari restano nella cronologia. la revisione attuale non si può rimuovere.
+nessuna revisione.
+gli autori chiedono di riesaminare una decisione di moderazione. accogliere ripristina il paste; respingere richiede una nota, che l’autore vede.
+torna ai ricorsi aperti
+torna ai ricorsi accolti
+torna ai ricorsi respinti
+torna ai ricorsi chiusi
+deciso
+apri il paste per l’anteprima
+accogliere ripristina il paste per tutti; respingere mantiene la decisione. l’autore vede l’esito e la nota, mai il tuo nome.
+obbligatoria per respingere, facoltativa per accogliere, al massimo 1000 caratteri. l’autore la vede.
+accogli
+respingi
+accogliere il ricorso e ripristinare il paste
+respingere il ricorso per il paste
+ricorso accolto; il paste è stato ripristinato.
+ricorso respinto.
+scegli accogli o respingi, scrivi una nota se respingi e spunta la casella di conferma.
+nessun ricorso aperto.
+nessun ricorso accolto.
+nessun ricorso respinto.
+nessun ricorso chiuso.
+note di moderazione
+le note le vede solo lo staff. restano con il paste, l’account o la raccolta.
+nessuna nota.
+nuova nota
+fino a 2000 caratteri; registrata nel registro di audit senza il testo.
+aggiungi nota
+motivo dell’eliminazione della nota di
+eliminare questa nota di
+nota aggiunta.
+nota eliminata.
+le note vanno da 1 a caratteri di testo semplice.
+quella nota non esiste più.
+non c’è niente con quell’id a cui allegare una nota.
+le raccolte si possono segnalare come i paste. nascondine una per toglierla alla vista di tutti tranne il proprietario, oppure rimuovila definitivamente.
+nascosta
+proprietario
+aggiornata
+paste nella raccolta
+segnalazioni su questa raccolta
+nascondere mantiene la raccolta per il proprietario; rimuovere la elimina definitivamente con il suo elenco; ripristinare annulla un nascondimento. i paste non vengono mai toccati.
+la rimozione richiede di nuovo la password se l’hai inserita più di 15 minuti fa.
+nascondere la raccolta a tutti tranne il proprietario?
+ripristinare la raccolta
+rimuovere definitivamente la raccolta
+raccolta nascosta.
+raccolta ripristinata.
+raccolta rimossa.
+la raccolta non esiste più.
+nessuna raccolta.
+azione di massa
+scegli un’azione
+seleziona
+spunta le righe, scegli un’azione e guarda l’anteprima. non cambia nulla finché non confermi nella pagina successiva. al massimo 100 alla volta.
+nascondi paste
+rimuovi paste
+ripristina paste
+elimina definitivamente i paste *
+nascondi commenti
+risolvi segnalazioni
+archivia segnalazioni
+conferma avvisi
+archivia avvisi
+destinazioni
+id dell’azione di massa
+cambierebbero, verrebbero saltati
+cambiati, saltati
+risultati
+questa è un’anteprima: non è ancora cambiato nulla.
+fatto: cambiati. ogni modifica è nel registro di audit con questo id di azione di massa.
+cambiato
+cambierebbe
+saltato
+non può cambiare così dal suo stato attuale.
+non esiste.
+non c’è più.
+il tuo ruolo non può farlo.
+il tempo era finito; rifai l’anteprima per il resto.
+applica
+applica l’azione una volta alle destinazioni segnate «cambierebbe».
+applicare a destinazioni?
+non cambierebbe nulla.
+questa anteprima si può applicare fino al
+azione di massa completata: cambiati, saltati.
+scegli un’azione.
+spunta da 1 a righe.
+indica un motivo (da 1 a 500 caratteri, una riga).
+spunta la casella di conferma.
+solo gli admin possono eliminare definitivamente, dopo aver confermato la password.
+troppe azioni di moderazione. riprova tra un minuto.
+troppe anteprime. riprova tra min.
+questa anteprima è già stata applicata o è scaduta.
+proof of work: calcolo in corso...
+proof of work: calcolo in corso... il modulo verrà inviato al termine
+proof of work: recupero una nuova sfida...
+proof of work: completato
+proof of work: interrotto, il modulo viene inviato senza (si applicano limiti più severi)
+proof of work: non disponibile, il modulo viene inviato senza (si applicano limiti più severi)
+ferma ]
+riavvia ]
+di byte
+· · oltre il limite di byte
+cifratura nel tuo browser...
+cifrato nel tuo browser; invio...
+i paste cifrati sono limitati a byte di testo
+questo paste non si può decifrare: la chiave o la passphrase è sbagliata, oppure i dati sono stati modificati
+cifratura non riuscita, non è stato inviato nulla
+questo paste è cifrato end-to-end e il link non contiene la chiave; chiedi all’autore il link completo
+questo link è incompleto: un paste protetto solo da passphrase richiede il link completo con e la passphrase
+la parte del link con la chiave non è valida
+questo paste è protetto da una passphrase; inseriscila per decifrarlo
+questo dispositivo non ha potuto fornire la memoria richiesta dalla protezione con passphrase
+la scadenza impostata dall’autore per questo paste è passata, quindi non viene mostrato
+questo browser non può cifrare end-to-end in modo sicuro qui (servono webcrypto, web worker e webassembly su una connessione sicura)
+non è stato possibile preparare la cifratura con questo input
+il testo non si può cifrare: deve essere testo valido senza caratteri NUL e al massimo di byte
+il titolo non si può cifrare: al massimo 120 caratteri, senza caratteri di controllo o di direzione
+questa sintassi non si può cifrare con il paste
+questa scadenza non si può cifrare con il paste
+il commento deve avere da 1 a 2000 caratteri, senza caratteri di controllo o di direzione
+la passphrase deve essere lunga da 1 a byte
+un paste protetto solo da passphrase richiede una passphrase di almeno caratteri
+questa robustezza della passphrase non è disponibile
+rafforzamento della passphrase (:memory MiB, passaggi); può richiedere un po’...
+verifica della chiave...
+decifratura... di
+cifratura... di
+verifica del risultato cifrato...
+decifratura dei commenti... di
+verifica della catena di revisioni... di
+annulla ]
+riprova ]
+decifra ]
+interrotto; non è stato decifrato nulla
+interrotto; non è stato inviato nulla
+senza titolo
+sintassi:
+scadenza dell’autore: UTC
+sigillato come lettura unica
+revisione cifrata
+l’autore ha sigillato questo paste come lettura unica, ma il server lo mostra come un paste normale
+questo link fissa la revisione quindi viene mostrata quella revisione
+link a questa revisione ]
+la chiave è stata rimossa dalla barra degli indirizzi; copia ancora il link completo, ma per ricaricare servirà di nuovo il link
+la passphrase non fa mai parte del link: condividila a parte
+inserisci una passphrase per questa protezione
+le passphrase non coincidono
+standard: MiB, passaggi
+robusta: MiB, passaggi
+massima: MiB, passaggi (può non riuscire sui telefoni)
+passphrase
+il modulo è tornato con il tuo testo cifrato; decifratura nell’editor...
+il modulo è tornato indietro; il tuo testo è stato di nuovo decifrato nell’editor
+il modulo è tornato con testo cifrato, ma la barra degli indirizzi non contiene più la sua chiave
+questo commento non si può decifrare
+questo commento appartiene a una revisione che non è stato possibile verificare
+cifratura del tuo commento nel browser...
+il paste deve essere decifrato prima che tu possa commentare
+preparazione della chiave di esame nel tuo browser...
+la chiave di esame è allegata: i moderatori potranno leggere esattamente questa revisione
+la chiave di esame è allegata: i moderatori potranno leggere esattamente questo commento
+inserisci la passphrase per allegare la chiave di esame
+la chiave di esame non è ancora pronta; togli la spunta per segnalare senza
+nessuna chiave di esame allegata
+decifratura della revisione attuale nel tuo browser...
+cifratura della nuova revisione con la stessa chiave...
+decifrato; al salvataggio le tue modifiche vengono cifrate con la stessa chiave
+il paste deve essere decifrato prima di poterlo modificare
+decifratura dell’originale nel tuo browser...
+l’originale è stato decifrato nell’editor; il fork riceve una nuova chiave e un suo link
+decifratura nel tuo browser...
+decifrato nel tuo browser; la chiave non ne è mai uscita
+mostrate le prime righe su copia o la cli ti danno il testo completo
+decifratura di entrambe le revisioni e confronto nel tuo browser...
+non è stato possibile fare il confronto
+riga aggiunta
+di righe aggiunte
+righe aggiunte
+riga rimossa
+di righe rimosse
+righe rimosse
+riga invariata
+di righe invariate
+righe invariate
+le due revisioni hanno lo stesso testo
+la modifica è troppo grande per un confronto riga per riga, quindi tutto il testo è mostrato come sostituito
+il confronto si interrompe dopo 5000 righe
+- indica le righe rimosse e + quelle aggiunte; le parole cambiate sono sottolineate
+il codice di un paste cifrato richiede la chiave del link, quindi viene generato qui, nel tuo browser
+generato nel tuo browser dal link; non è stato inviato nulla
+scarica svg ]
+non è stato possibile generare il codice per questo link
+il tuo browser ti chiederà la passkey
+in attesa della tua passkey...
+passkey confermata; invio...
+passkey confermata; ora puoi inviare il modulo
+la richiesta della passkey è stata annullata o è scaduta; riprova
+questo browser non può usare passkey qui
+questa pagina è troppo vecchia per una passkey; ricaricala e riprova
+non è stato possibile usare la passkey; riprova
+decifratura con la chiave di esame della segnalazione...
+decifrato nel tuo browser con la chiave di esame della segnalazione
+la chiave di esame non apre questo contenuto
+download di ogni file e confronto dei suoi hash...
+non corrisponde ]
+irraggiungibile ]
+(nessuna integrità)
+ogni file corrisponde agli hash pubblicati, e ogni script e foglio di stile di questa pagina è fissato da essi
+verifica non riuscita; non fidarti di questo client
+di verifiche non riuscite; non fidarti di questo client
+verifiche non riuscite; non fidarti di questo client
+il digest non corrisponde ai file elencati; non fidarti di questo client
+l’elenco dei file di questa pagina non è valido
+questo browser non può calcolare hash qui (serve webcrypto su una connessione sicura)
+copia ]
+copiato ]
+premi ctrl+c per copiare
+ripristinata la tua bozza non inviata
+scarta ]
+resta carattere
+restano di caratteri
+restano caratteri
+carattere oltre il limite
+di caratteri oltre il limite
+caratteri oltre il limite
+le password non coincidono
+la password deve avere almeno caratteri
+la password supera i caratteri
+la password contiene caratteri di controllo
+la password non deve essere il tuo nome utente
+vai al contenuto
+testo semplice. niente fronzoli.
+principale
+archivio
+tendenze
+di paste
+termini
+privacy
+contatti
+statistiche
+pagine
+prima pagina
+pagina successiva
+pagina precedente
+lettori
+qui non c’è ancora niente.
+scegli la lingua dell’interfaccia. paste, titoli e commenti non vengono mai tradotti.
+lingua attuale:
+proof of work: richiede javascript, il modulo viene inviato senza (si applicano limiti più severi)
+torna alla home
+richiesta non valida
+non è stato possibile capire la richiesta.
+vietato
+non hai il permesso di farlo.
+non trovato
+a questo indirizzo non c’è niente. forse non è mai esistito, o non è visibile per te.
+metodo non consentito
+questo indirizzo non accetta quel tipo di richiesta.
+conflitto
+quell’azione non è possibile nello stato attuale.
+sparito
+questo paste non c’è più.
+troppo grande
+la richiesta supera la dimensione consentita.
+pagina scaduta
+il modulo è scaduto o non proviene da questo sito. torna indietro, ricarica la pagina e riprova.
+non valido
+la richiesta non era valida.
+rallenta
+troppe richieste. riprova tra s.
+bloccato
+questo contenuto è stato bloccato dai moderatori.
+errore del server
+qualcosa si è rotto da parte nostra. l’errore è stato registrato.
+non disponibile
+il servizio non è disponibile in questo momento. riprova tra un minuto.
+errore nella richiesta
+non è stato possibile completare la richiesta.
+questo paste è scaduto.
+questo paste è stato distrutto dopo la lettura.
+questo paste è stato eliminato dal suo autore.
+questo paste è stato rimosso dai moderatori.
+questo paste è stato aperto tante volte quante ne ha permesse il suo autore.
+questa revisione è stata rimossa dalla cronologia.
+il tuo accesso a doxland è stato sospeso.
+non puoi eliminare questo paste.
+non puoi segnalare il tuo stesso paste.
+i paste cifrati non si possono scaricare dal server; decifrali nel browser o con la cli.
+i paste a lettura unica non si possono scaricare; si possono leggere una sola volta.
+prima sblocca questo paste con la sua password.
+i commenti sono chiusi su questo paste.
+questo paste non si può più modificare: non è attivo, scade o si autodistrugge, oppure ha già 100 revisioni.
+di questo paste non si può fare un fork: i paste a lettura unica, con limite di visite e protetti restano al loro autore.
+dei paste a lettura unica e con limite di visite non si può fare un fork.
+queste revisioni non si possono confrontare sul server.
+questo paste non si può aggiungere a una raccolta.
+per questo paste non c’è nessuna decisione di moderazione contro cui fare ricorso.
+contro questa decisione è già stato presentato un ricorso.
+nel frattempo il paste è cambiato. ricaricalo e modifica la revisione attuale.
+non è cambiato nulla, quindi non è stata salvata nessuna revisione.
+è stato raggiunto un limite. rimuovi prima qualcosa.
+questo paste si può aprire solo un numero limitato di volte. aprilo dalla sua pagina.
+questo paste viene distrutto quando lo si legge. aprilo dalla sua pagina.
+il server è occupato con altri confronti. riprova tra un momento.
+la richiesta ha impiegato troppo ed è stata interrotta. riprova.
+se questo paste era tuo, puoi fare ricorso contro la decisione dal tuo elenco di paste.
+i miei paste e ricorsi
+doxland: paste recenti
+i paste pubblici più recenti
+doxland: paste di
+i paste pubblici più recenti di
+doxland:
+una raccolta di
+nessun feed a questo indirizzo.
+il feed non è disponibile al momento. riprova tra un minuto.
+vedi su doxland
+qui è mostrata solo la prima riga.
+qui sono mostrate solo le prime di righe.
+qui sono mostrate solo le prime righe.
+questo paste non esiste o non si può incorporare.
+troppe richieste. riprova tra un minuto.
+doxland non è disponibile al momento.
+testo semplice
+pubblico
+non elencato
+privato
+minuti
+visita
+di visite
+non scade mai
+fork di rev.
+fork di un paste non disponibile
+resta visita
+restano di visite
+restano visite
+ancora nessun paste pubblico. sii il primo.
+altri nell’archivio
+di tendenza ora
+l’archivio è vuoto.
+testo da cercare
+cerca nei titoli e nel testo dei paste pubblici. i paste non elencati, privati, con password, a lettura unica e cifrati non compaiono mai nella ricerca. da 2 a 100 caratteri.
+nessun paste pubblico corrisponde.
+nessuna corrispondenza esatta delle parole. vengono mostrati titoli simili.
+iscritto dal
+paste pubblici di
+nessun paste pubblico.
+incolla qui il tuo testo
+(facoltativo)
+crea paste
+i paste anonimi ricevono un token di eliminazione monouso. accedi per gestire i tuoi paste e pubblicarne di privati.
+testo, titolo e impostazioni vengono cifrati nel tuo browser prima dell’invio. il server conserva solo la busta cifrata e non può mai leggerla. chi ha il link completo può leggere il paste, a meno che non serva anche una passphrase.
+cifra nel browser (richiede javascript)
+(facoltativa, solo con cifratura)
+contenuto
+scadenza
+consenti commenti
+cifratura
+cifra nel browser
+rilevamento automatico
+il paste non è stato creato. correggi i campi segnati qui sotto.
+il proof of work non è stato accettato. è stato rinnovato; invia di nuovo.
+troppi paste dal tuo indirizzo. riprova tra s. il tuo testo è conservato qui sotto.
+questo contenuto è nella lista di blocco e non può essere pubblicato.
+il motore dei paste non è disponibile. il tuo testo è conservato qui sotto; riprova tra un minuto.
+il paste non è stato accettato.
+del paste da cui sei partito non si può più fare un fork.
+da 1 a 1000 visite, poi il paste sparisce.
+protezione
+chiave nel link
+chiave nel link e passphrase
+solo passphrase
+chiunque abbia il link completo può leggere il paste.
+il link da solo non basta: condividi la passphrase in un altro modo.
+il link non contiene la chiave. usa almeno 12 caratteri; chiunque abbia il link può provare a indovinare una passphrase debole.
+mai inviata né conservata. una passphrase dimenticata non si può recuperare.
+robustezza
+standard
+robusta (più lenta)
+massima (molto più lenta, richiede più memoria)
+quanto è difficile indovinare la passphrase per forza bruta. impostazioni più robuste richiedono più tempo per l’apertura su ogni dispositivo.
+togli la chiave dalla barra degli indirizzi dopo la creazione
+questo paste è stato distrutto. questa è l’unica volta che viene mostrato; ricaricare non lo farà tornare.
+questo paste è stato nascosto dai moderatori. solo tu e lo staff potete vederlo.
+questo paste è stato rimosso dai moderatori (vista dello staff).
+questo paste è cifrato end-to-end. si può leggere solo con javascript e il link completo, inclusa la parte dopo
+decifra
+è mostrata la prima riga su usa o per il paste intero.
+sono mostrate le prime righe su usa o per il paste intero.
+scarica
+segnala
+cronologia
+condividi
+segnalibro
+rimuovi segnalibro
+aggiungi a una raccolta
+modifica
+commenti (:count)
+eliminare questo commento?
+ancora nessun commento.
+aggiungi un commento
+pubblica il commento
+(accedi per commentare)
+commento aggiunto.
+commenti su
+torna al paste
+commento cifrato]
+il tuo commento viene cifrato nel tuo browser con la chiave di questo paste. solo chi ha il link può leggerlo.
+per commentare un paste cifrato serve javascript.
+password richiesta
+questo paste è protetto da una password.
+sblocca
+questo paste verrà distrutto dopo che l’avrai letto.
+si può leggere esattamente una volta. dopo che prosegui, nessuno, nemmeno tu, potrà riaprirlo. copia quello che ti serve prima di lasciare la pagina.
+leggi e distruggi
+non ora
+questo paste è distrutto. questa pagina si può ricaricare ancora per secondi; poi nessuno potrà più aprirlo.
+token di eliminazione
+paste creato.
+salva subito questo token di eliminazione. viene mostrato una sola volta e non si può recuperare.
+copia il token
+per eliminare il paste in seguito, apri questo indirizzo e inserisci il token:
+il token di eliminazione di questo paste è già stato mostrato. non può essere mostrato di nuovo.
+indirizzo del paste:
+vedi il paste
+elimina paste
+inserisci il token di eliminazione che hai ricevuto quando hai creato il paste.
+questo paste è tuo. l’eliminazione non si può annullare.
+eliminare questo paste? non si può annullare.
+paste eliminato.
+segnala paste
+segnala commento
+scegli un motivo
+dati personali di altri
+le segnalazioni vanno a moderatori umani. di’ cosa non va e dove; non ripetere i dati personali presenti nel paste.
+invia segnalazione
+segnalazione inviata. grazie; un moderatore la esaminerà.
+l’hai già segnalato. un moderatore lo esaminerà.
+consenti ai moderatori di leggere questa revisione
+consenti ai moderatori di leggere questo commento
+i moderatori non possono leggere i paste cifrati. con questa spunta alleghi chiavi che aprono esattamente questa revisione, solo per i moderatori. non contengono mai il tuo link né una passphrase e vengono eliminate quando la segnalazione viene chiusa.
+i moderatori non possono leggere i commenti cifrati. con questa spunta alleghi una chiave che apre i commenti di questo paste, solo per i moderatori. viene eliminata quando la segnalazione viene chiusa.
+questo paste è cifrato. i moderatori possono leggerlo solo se alleghi la chiave, il che richiede javascript e il link completo.
+segnala raccolta
+raccolta:
+le segnalazioni arrivano a moderatori umani. le raccolte non devono riunire informazioni su persone. di’ cosa non va; non ripetere dati personali.
+troppi tentativi. riprova tra s.
+quel token di eliminazione non è valido per questo paste.
+scrivi prima qualcosa.
+i commenti possono avere al massimo caratteri.
+il commento non è stato accettato.
+il commento cifrato non è stato accettato; ricarica la pagina e riprova.
+questo paste ha raggiunto il limite di commenti.
+i commenti a questo paste devono essere cifrati nel tuo browser; attiva javascript e ricarica la pagina.
+il paste è cambiato mentre scrivevi; ricarica la pagina e invia di nuovo il commento.
+scegli un motivo.
+i dettagli devono essere testo semplice.
+i dettagli possono avere al massimo caratteri.
+la segnalazione non è stata accettata.
+cerca da 2 a 100 caratteri.
+la chiave allegata non corrisponde a questo paste. ricarica la pagina e riprova, oppure invia la segnalazione senza.
+doxland ha una piccola api json per script e cli. tutto ciò che il sito fa con i paste lo può fare anche l’api, tranne la moderazione.
+url di base:
+documento openapi
+endpoint
+metodo
+percorso
+cosa fa
+regola
+codici
+chiave facoltativa
+chiave del proprietario o token di eliminazione
+chiave del proprietario
+controllo di vitalità
+id e nomi delle sintassi
+una sfida proof-of-work per paste anonimi, segnalazioni e registrazioni
+crea un paste
+metadati e contenuto del paste; conta una visita (i paste con limite di visite richiedono
+legge un paste protetto da password
+leggi un paste a lettura unica o con limite di visite; usa una visita e restituisce un permesso di 60 s per rileggerlo
+elimina un paste (header X-Delete-Token per i paste anonimi)
+l’archivio pubblico, dal più recente
+tutti i paste del proprietario della chiave
+questa api come documento openapi
+i byte salvati come
+la cronologia delle revisioni, dalla più recente
+una revisione con il suo contenuto
+salva una nuova revisione obbligatorio)
+cancella definitivamente una revisione precedente
+confronta due revisioni riga per riga
+i fork pubblici di un paste
+la revisione cifrata con questo id di busta (link fissati)
+una raccolta pubblica o non elencata, 50 elementi per pagina
+l’istantanea delle tendenze
+statistiche pubbliche giornaliere
+una revisione come
+creare un paste
+ogni membro è obbligatorio; i membri sconosciuti vengono rifiutati. pow può essere null.
+stringa, fino a 120 caratteri dopo la rimozione dei caratteri di controllo e bidi; se vuota appare come senza titolo
+stringa, da 1 byte a 2 MiB di senza nul; salvata byte per byte
+un id da oppure auto per rilevarlo; text se cifrato
+never, (30 giorni) o
+public, unlisted o private (richiede una chiave)
+booleano; il paste viene distrutto alla prima lettura tramite
+null o da 6 a 128 caratteri; serve ai lettori per sbloccarlo
+booleano; content deve allora essere una busta end-to-end di formato
+booleano; sempre false per la lettura unica
+null, oppure per pubblicare in forma anonima
+null o da 1 a 1000; il paste sparisce dopo altrettante letture tramite non con
+null o il fork non è mai più visibile dell’originale
+null; tutto ciò che serve alla cifratura è dentro la busta
+proof of work
+limiti di frequenza
+ogni risposta dell’api indica quale limite si è applicato e quanto ne resta. una risposta 429 aggiunge retry-after in secondi.
+errori
+gli errori sono json con un code stabile. message è una breve frase in inglese; fields elenca i codici dei campi negli errori di validazione.
+cifratura end-to-end
+i paste cifrati sono cifrati dal client; il server conserva e restituisce solo la busta (formato in blocchi da 64 kib, un impegno di chiave, passphrase facoltativa). la chiave viaggia solo nella parte del link, una passphrase mai. anche le revisioni e i commenti di un paste cifrato sono cifrati.
+limiti di visite
+doxland è anche un client a riga di comando. pubblica, modifica e legge paste, risolve il proof of work per te e cifra nello stesso formato del browser.
+compilazione
+il client è un singolo binario go nella cartella cli dei sorgenti.
+comandi
+comando
+opzione
+variabile
+significato
+crea un paste dallo standard input o da ogni file ("-" è lo standard input)
+stampa un paste o, con --rev, una revisione; decifra se l’url contiene la chiave
+elimina un paste con la tua chiave api o con il suo token di eliminazione anonimo
+elenca i tuoi paste (con una chiave api) o l’archivio pubblico
+elenca gli id delle sintassi
+mostra o modifica la configurazione; la chiave api non viene mai stampata né presa dagli argomenti
+stampa la versione o la guida completa
+salva una nuova revisione da un file o dallo standard input; i paste cifrati vengono ricifrati con la chiave dell’url
+elenca le revisioni di un paste
+confronta due revisioni; colori solo in un terminale e mai con
+crea la tua copia di un paste o di una revisione
+mostra i paste di tendenza
+mostra le statistiche pubbliche
+disegna nel terminale il codice qr di un link; il link non lascia mai la tua macchina
+confronta gli script serviti da un’istanza con la tua build riproducibile
+opzioni di paste
+titolo (predefinito: il nome del file)
+id di sintassi da doxland langs, oppure auto (predefinito: dall’estensione del file, altrimenti text)
+never, o (predefinito never)
+public, unlisted o private (private richiede una chiave api)
+distrugge il paste dopo una sola lettura
+disattiva i commenti
+protegge con una password lato server, chiesta nel terminale
+legge quella password dalla prima riga dello standard input
+cifra end-to-end; la chiave è solo nell’url stampato
+richiede anche una passphrase, chiesta nel terminale (implica --encrypt)
+legge quella passphrase dalla prima riga dello standard input (implica --encrypt)
+salta il proof of work per i paste anonimi (si applicano limiti più severi)
+consenti N visite (da 1 a 1000), poi il paste sparisce
+ambiente
+l’istanza doxland (predefinita
+chiave api; i paste appartengono allora al tuo account e diventano possibili i paste privati
+token di eliminazione per doxland delete
+esempi
+codici di uscita
+errore
+errore d’uso
+non trovato o sparito
+non autorizzato o vietato
+limite di frequenza raggiunto
+rifiutato dal server
+server o rete non disponibili
+decifratura non riuscita o chiave mancante
+opzioni di modifica e fork
+nuovo titolo
+nuovo id di sintassi, oppure auto
+nuova visibilità; un fork non è mai più visibile dell’originale
+nuova scadenza calcolata da adesso, oppure keep
+messaggio di una riga per la cronologia (non per i paste cifrati)
+la revisione da leggere o da cui fare il fork
+termini di servizio
+doxland è un posto per il testo: codice, log, appunti, configurazioni. pubblicando accetti questi termini. sono brevi di proposito.
+contenuti vietati
+raccolte, fork e incorporamenti
+i tuoi contenuti
+nessuna garanzia
+doxland conserva il meno possibile. niente statistiche, niente script di terzi, niente font o immagini da altri siti e niente pubblicità.
+cosa viene conservato
+indirizzi ip
+cookie
+paste cifrati
+per segnalazioni di abusi, richieste di rimozione e comunicazioni legali, scrivi a:
+abusi e rimozioni:
+su questa istanza non è configurato un indirizzo di contatto. usa invece sul paste.
+cosa includere
+cosa aspettarsi
+il modo più rapido per segnalare un singolo paste, commento o raccolta è il suo link
+paste cifrato
+questo paste è cifrato end-to-end. si apre nel tuo browser con la chiave del link.
+questo paste è cifrato end-to-end e richiede la chiave del link e una passphrase.
+questo paste è cifrato end-to-end con una passphrase.
+per leggere un paste cifrato serve javascript. il server non può decifrarlo per te.
+la passphrase viene verificata solo nel tuo browser.
+copia link
+nascondi chiave
+il link contiene la chiave: chiunque lo riceva da te può leggere questo paste. la toglie dalla barra degli indirizzi e dalla cronologia di questa scheda.
+verifica questo client
+controlla che il codice che cifra nel tuo browser sia la build pubblicata.
+paste con limite di visite
+questo paste si può aprire ancora volta. aprirlo ne usa una.
+questo paste si può aprire ancora di volte. aprirlo ne usa una.
+questo paste si può aprire ancora volte. aprirlo ne usa una.
+ogni apertura conta, chiunque apra. dopo l’ultima il paste sparisce per sempre. copia ciò che ti serve prima di lasciare la pagina.
+apri (usa una visita)
+sei l’autore: aprirlo come autore non usa visite.
+sei l’autore: la tua lettura non usa visite.
+resta visita. ricaricare questa pagina entro s non ne usa un’altra.
+restano di visite. ricaricare questa pagina entro s non ne usa un’altra.
+restano visite. ricaricare questa pagina entro s non ne usa un’altra.
+era l’ultima visita. questa pagina si può ricaricare ancora per secondi; poi il paste sparisce.
+di revisioni
+ogni modifica conserva la revisione precedente. le revisioni rimosse sono cancellate per sempre.
+ogni modifica conserva la revisione precedente. rimuovi una revisione per cancellarne per sempre contenuto, titolo e messaggio, per esempio dopo aver incollato per errore un segreto.
+messaggio
+creazione
+rimuovere definitivamente la revisione contenuto, titolo e messaggio vengono cancellati.
+conferma che la revisione va rimossa.
+quella revisione non si può rimuovere: è quella attuale o è già stata rimossa.
+revisione rimossa.
+rimossa dai moderatori
+revisione di
+confronta con l’attuale
+fai un fork di questa revisione
+messaggio:
+modifiche dalla rev. alla rev.
+diff rev.
++:count riga
++:count di righe
++:count righe
+-:count riga
+-:count di righe
+-:count righe
+invariata
+invariate
+le due revisioni hanno lo stesso contenuto. sono cambiati solo il titolo o le impostazioni.
+queste revisioni sono troppo diverse per un confronto riga per riga. ogni riga cambiata è mostrata come rimossa e aggiunta.
+il confronto supera le 5000 righe ed è stato tagliato. i conteggi sopra coprono tutto.
+le righe rimosse sono rosse, quelle aggiunte verdi, le parole cambiate sottolineate. indica caratteri invisibili e di direzione.
+questo paste è cifrato end-to-end, quindi entrambe le revisioni vengono confrontate nel tuo browser.
+per confrontare revisioni cifrate serve javascript.
+modifica paste
+ancora revisione possibile
+ancora di revisioni possibili
+ancora revisioni possibili
+mantieni attuale
+facoltativo, una riga, al massimo 200 caratteri. mostrato nella cronologia.
+salvare crea una nuova revisione; quella precedente resta nella cronologia. password, commenti, lettura unica e limite di visite non possono cambiare.
+salva revisione
+revisione salvata.
+questo paste è cambiato mentre lo modificavi; ora è alla revisione il tuo testo resta qui sotto. mostra cosa è cambiato. salvare di nuovo sostituisce la revisione attuale.
+vedi le modifiche
+la revisione attuale viene decifrata nel tuo browser prima che tu possa modificarla.
+per modificare un paste cifrato serve javascript.
+i paste cifrati non hanno messaggi di modifica: un messaggio direbbe al server cosa è cambiato.
+la revisione non è stata salvata. correggi i campi segnati qui sotto.
+nel frattempo il paste è cambiato.
+questo paste non si può più modificare.
+questo paste ha 100 revisioni, il massimo possibile. fanne un fork per continuare.
+troppe modifiche. riprova tra s. il tuo testo resta qui sotto.
+la revisione non è stata accettata.
+fork di rev. il nuovo paste è tuo e parte come copia.
+annulla fork
+l’originale viene decifrato nel tuo browser e il fork viene ricifrato con una nuova chiave.
+sono mostrati solo i fork elencati pubblicamente, più i tuoi.
+nessun fork.
+l’indirizzo qui sopra non contiene la chiave. condividi il link completo dalla pagina del paste, oppure il codice qui sotto, generato nel tuo browser dalla chiave.
+incorpora
+incolla questo in una pagina web per mostrare il paste in un riquadro. il riquadro mostra le prime 1000 righe e non esegue script.
+copia codice di incorporamento
+codice qr
+scansiona con la fotocamera del telefono. entrambi i codici contengono lo stesso link.
+caratteri a blocchi
+ascii semplice
+scarica svg
+il codice di un paste cifrato viene generato nel tuo browser dalla chiave del tuo link.
+senza javascript il codice non si può disegnare, perché la chiave non raggiunge mai il server.
+il codice contiene la chiave: chiunque lo scansioni può leggere il paste.
+le tue raccolte
+già presente
+altre raccolte
+nuova raccolta con questo paste
+crea e aggiungi
+hai 100 raccolte, il massimo possibile.
+nota (facoltativa)
+nota per questo paste in
+aggiunto alla raccolta.
+questo paste è già in quella raccolta.
+puoi aggiungere solo alle tue raccolte.
+scegli una raccolta.
+hai segnalibri, il massimo possibile. rimuovine prima uno.
+aggiunto ai segnalibri.
+segnalibro rimosso.
+elementi
+feed atom di
+questa raccolta è stata nascosta dai moderatori. solo tu e lo staff potete vederla.
+non più disponibile
+questa raccolta è vuota.
+raccolte di
+le raccolte pubbliche mostrano agli altri solo paste pubblici; quelle non elencate mostrano anche i tuoi paste non elencati a chi ha il link; quelle private le vedi solo tu.
+sposta
+sposta su l’elemento
+sposta giù l’elemento
+nuova posizione per l’elemento
+togliere questo paste dalla raccolta? il paste in sé non viene toccato.
+aggiornato ogni 5 minuti; ultimo aggiornamento
+non ancora calcolato.
+al momento non c’è niente di tendenza.
+i paste pubblici con più lettori distinti negli ultimi giorni, con le visite più recenti che contano di più. autori, staff e creatore non contano, e i paste con segnalazioni o avvisi dello scanner aperti sono esclusi.
+quanto viene usato doxland, contato una volta al giorno. niente qui riguarda una persona: non ci sono dati per utente, per indirizzo o per paste.
+calcolato
+nuovi paste al giorno, ultimi 30 giorni
+ogni paste creato quel giorno, pubblico o no.
+ancora nessun dato giornaliero.
+sintassi più usate, ultimi 30 giorni
+solo paste pubblici non cifrati; il testo semplice è escluso.
+ancora nessun dato sulle sintassi.
+totali
+paste pubblici
+paste, ultime 24 h
+paste, ultimi 30 giorni
+raccolte pubbliche
+i dati sono totali giornalieri e vengono conservati per 400 giorni.
+fai ricorso
+puoi chiedere ai moderatori di riesaminare questa decisione.
+i moderatori hanno nascosto questo paste. tu puoi ancora vederlo.
+i moderatori hanno rimosso questo paste. viene eliminato definitivamente 30 giorni dopo la decisione, a meno che un ricorso non venga accolto.
+spiega ai moderatori perché la decisione dovrebbe cambiare. vedranno il tuo ricorso accanto alle segnalazioni e agli avvisi che l’hanno causata.
+puoi fare ricorso contro ogni decisione una volta.
+solo tu e lo staff vedete il ricorso e il suo esito.
+da a caratteri.
+presenta ricorso
+contro questa decisione non si può più fare ricorso.
+i miei ricorsi
+nota dei moderatori:
+il tuo ricorso del è in attesa di un moderatore.
+il tuo ricorso è stato accolto il
+il tuo ricorso è stato respinto il
+il tuo ricorso è stato chiuso il perché il paste è cambiato.
+ricorso presentato. un moderatore lo esaminerà.
+hai già fatto ricorso contro questa decisione.
+scrivi da a caratteri.
+scrivi da a caratteri di testo semplice.
+il codice che cifra i paste gira nel tuo browser, e lo fornisce il server. questa pagina elenca ogni script e foglio di stile di questa build con il suo hash, così puoi verificare che ciò che hai ricevuto sia ciò che è stato pubblicato.
+questa istanza non ha un manifesto di build, quindi non si può verificare nulla.
+versione
+commit
+compilata
+digest
+corrisponde all’elenco
+non corrisponde all’elenco
+verifica di ogni file nel tuo browser...
+la verifica avviene nel tuo browser e richiede javascript. gli hash si possono comunque confrontare a mano.
+risultato
+non verificato
+i valori di integrità con cui è stata caricata questa stessa pagina:
+riproduci la build
+fai il checkout del commit, compila il client e confronta gli hash:
+oppure lascia che il client a riga di comando confronti un’istanza con la tua build:
+un server compromesso potrebbe modificare anche questa pagina. confronta il digest con quello pubblicato con la release, fuori da questo sito.
+il campo è obbligatorio.
+il campo è troppo lungo.
+il campo è troppo corto.
+il campo non è valido.
+il campo deve essere testo valido.
+il campo non deve contenere caratteri nul.
+scegli una sintassi dall’elenco.
+scegli una scadenza dall’elenco.
+i paste privati richiedono un account. accedi, oppure scegli non elencato.
+il contenuto cifrato è danneggiato. ricarica la pagina e riprova.
+i paste cifrati usano sempre il testo semplice.
+questo modulo è scaduto o è già stato inviato. controlla il testo e invialo di nuovo.
+il primo invio di questo modulo è ancora in fase di salvataggio. attendi un momento, poi apri i tuoi paste prima di riprovare.
+prima spunta la casella di conferma.
+un limite di visite non si può combinare con la lettura unica.
+un fork non può essere più visibile del paste da cui proviene.
+anche il fork di un paste cifrato deve essere cifrato.
+ha raggiunto il suo limite.
+non è cambiato nulla.
+questo paste non si può modificare.
+di questo paste non si può fare un fork.
+contro questa decisione è già stato fatto ricorso.
+non c’è nessuna decisione contro cui fare ricorso.
+hai già 10 passkey. eliminane prima una.
+questa passkey non può accedere senza password. aggiungila senza quell’opzione, oppure usane un’altra.
+questa passkey è sospesa perché il suo contatore è tornato indietro. eliminala e aggiungila di nuovo.
+questo formato di cifratura non è più accettato. ricarica la pagina; il tuo browser cifra con quello attuale.
+la revisione cifrata non segue quella attuale. ricarica la pagina e modifica di nuovo.
+il paste è cambiato mentre scrivevi. ricarica la pagina e pubblica di nuovo il commento.
+i commenti a questo paste devono essere cifrati nel browser, il che richiede javascript.
+il titolo di un paste cifrato viene cifrato insieme al paste.
+i paste cifrati non accettano messaggi di modifica.
+il tuo commento è già stato pubblicato.
+questa revisione è già stata salvata.
+questa raccolta è già stata creata.
+questo ricorso è già stato presentato.

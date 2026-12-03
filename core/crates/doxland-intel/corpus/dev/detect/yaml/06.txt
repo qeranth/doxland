@@ -1,0 +1,9 @@
+description: |
+  A paste site
+  with revisions.
+summary: >
+  folded text
+  on two lines
+tags:
+  - paste
+  - diff

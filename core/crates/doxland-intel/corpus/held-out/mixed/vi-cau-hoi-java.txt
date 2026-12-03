@@ -1,0 +1,14 @@
+Chào mọi người, mình đang viết một chương trình nhỏ đọc danh sách cây trồng
+từ tệp, nhưng khi tệp có dòng trống ở cuối thì chương trình báo lỗi. Đây là
+đoạn mã mình đang dùng:
+
+```java
+List<String> crops = Files.readAllLines(Path.of("crops.txt"));
+for (String c : crops) {
+    String[] parts = c.split(";");
+    System.out.println(parts[0] + " " + parts[1]);
+}
+```
+
+Mình nên kiểm tra dòng trống như thế nào cho gọn? Cảm ơn mọi người đã đọc và
+giúp đỡ.

@@ -1,0 +1,18 @@
+# Design: waitlist offers
+
+## Problem
+
+Popular plots are booked within minutes. When someone cancels, the plot often stays empty because nobody notices.
+
+## Proposal
+
+1. Members can join a waitlist per plot.
+2. On cancellation, the first member gets an offer.
+3. The offer expires after 24 hours and moves on.
+
+## Open questions
+
+- Should members on several waitlists get several offers at once?
+- Do we notify by email, by push or both?
+
+> Keep it simple for the first version; we can add priorities later.

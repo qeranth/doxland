@@ -1,0 +1,24 @@
+/// Ein Ringpuffer mit fester Kapazität
+pub struct Ring<T> {
+    daten: Vec<Option<T>>,
+    kopf: usize,
+    laenge: usize,
+}
+
+impl<T> Ring<T> {
+    // Legt einen leeren Puffer an
+    pub fn neu(kapazitaet: usize) -> Self {
+        Self { daten: (0..kapazitaet).map(|_| None).collect(), kopf: 0, laenge: 0 }
+    }
+
+    // Fügt ein Element hinzu und überschreibt das älteste, wenn der Puffer voll ist
+    pub fn schieben(&mut self, wert: T) {
+        let index = (self.kopf + self.laenge) % self.daten.len();
+        self.daten[index] = Some(wert);
+        if self.laenge < self.daten.len() {
+            self.laenge += 1;
+        } else {
+            self.kopf = (self.kopf + 1) % self.daten.len();
+        }
+    }
+}

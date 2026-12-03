@@ -1,0 +1,14 @@
+\documentclass{article}
+\usepackage{amsmath}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\norm}[1]{\left\lVert #1 \right\rVert}
+
+\begin{document}
+\begin{equation}
+  \norm{x + y} \le \norm{x} + \norm{y}, \qquad x, y \in \R^n
+\end{equation}
+\begin{align}
+  f(x) &= \sum_{k=0}^{\infty} \frac{x^k}{k!} \\
+  f'(x) &= f(x)
+\end{align}
+\end{document}

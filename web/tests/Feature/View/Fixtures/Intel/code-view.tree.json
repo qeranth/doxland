@@ -1,0 +1,429 @@
+[
+    "div",
+    {
+        "class": "doc doc-code",
+        "data-kind": "code",
+        "data-numbers": "1",
+        "data-user-content": "",
+        "data-view": "code",
+        "data-wrap": "0",
+        "dir": "ltr",
+        "id": "doc"
+    },
+    [
+        "p",
+        {
+            "class": "outline"
+        },
+        [
+            "span",
+            {
+                "class": "meta"
+            },
+            "outline:"
+        ],
+        " ",
+        [
+            "a",
+            {
+                "href": "#L3"
+            },
+            "load"
+        ],
+        " · ",
+        [
+            "a",
+            {
+                "href": "#L6"
+            },
+            "Store"
+        ],
+        " · ",
+        [
+            "a",
+            {
+                "href": "#L9"
+            },
+            "main"
+        ]
+    ],
+    [
+        "div",
+        {
+            "aria-label": "scrolls sideways",
+            "class": "code-box",
+            "data-cue": "<- scroll ->",
+            "data-scroll-box": "",
+            "dir": "ltr",
+            "role": "region",
+            "tabindex": "0"
+        },
+        [
+            "table",
+            {
+                "class": "paste-code",
+                "id": "paste-code"
+            },
+            [
+                "tbody",
+                {},
+                [
+                    "tr",
+                    {
+                        "id": "L1"
+                    },
+                    [
+                        "td",
+                        {
+                            "class": "ln"
+                        },
+                        [
+                            "a",
+                            {
+                                "href": "#L1"
+                            },
+                            "1"
+                        ]
+                    ],
+                    [
+                        "td",
+                        {
+                            "class": "lc"
+                        },
+                        [
+                            "span",
+                            {
+                                "class": "t-kw"
+                            },
+                            "import"
+                        ],
+                        " os"
+                    ]
+                ],
+                [
+                    "tr",
+                    {
+                        "id": "L2"
+                    },
+                    [
+                        "td",
+                        {
+                            "class": "ln"
+                        },
+                        [
+                            "a",
+                            {
+                                "href": "#L2"
+                            },
+                            "2"
+                        ]
+                    ],
+                    [
+                        "td",
+                        {
+                            "class": "lc"
+                        }
+                    ]
+                ],
+                [
+                    "tr",
+                    {
+                        "id": "L3"
+                    },
+                    [
+                        "td",
+                        {
+                            "class": "ln"
+                        },
+                        [
+                            "a",
+                            {
+                                "href": "#L3"
+                            },
+                            "3"
+                        ]
+                    ],
+                    [
+                        "td",
+                        {
+                            "class": "lc"
+                        },
+                        [
+                            "span",
+                            {
+                                "class": "t-kw"
+                            },
+                            "def"
+                        ],
+                        " ",
+                        [
+                            "span",
+                            {
+                                "class": "t-fn"
+                            },
+                            "load"
+                        ],
+                        [
+                            "span",
+                            {
+                                "class": "t-pu"
+                            },
+                            "(path):"
+                        ]
+                    ]
+                ],
+                [
+                    "tr",
+                    {
+                        "id": "L4"
+                    },
+                    [
+                        "td",
+                        {
+                            "class": "ln"
+                        },
+                        [
+                            "a",
+                            {
+                                "href": "#L4"
+                            },
+                            "4"
+                        ]
+                    ],
+                    [
+                        "td",
+                        {
+                            "class": "lc"
+                        },
+                        "    ",
+                        [
+                            "span",
+                            {
+                                "class": "t-kw"
+                            },
+                            "return"
+                        ],
+                        " ",
+                        [
+                            "span",
+                            {
+                                "class": "t-fn"
+                            },
+                            "open"
+                        ],
+                        [
+                            "span",
+                            {
+                                "class": "t-pu"
+                            },
+                            "(path)"
+                        ]
+                    ]
+                ],
+                [
+                    "tr",
+                    {
+                        "id": "L5"
+                    },
+                    [
+                        "td",
+                        {
+                            "class": "ln"
+                        },
+                        [
+                            "a",
+                            {
+                                "href": "#L5"
+                            },
+                            "5"
+                        ]
+                    ],
+                    [
+                        "td",
+                        {
+                            "class": "lc"
+                        }
+                    ]
+                ],
+                [
+                    "tr",
+                    {
+                        "id": "L6"
+                    },
+                    [
+                        "td",
+                        {
+                            "class": "ln"
+                        },
+                        [
+                            "a",
+                            {
+                                "href": "#L6"
+                            },
+                            "6"
+                        ]
+                    ],
+                    [
+                        "td",
+                        {
+                            "class": "lc"
+                        },
+                        [
+                            "span",
+                            {
+                                "class": "t-kw"
+                            },
+                            "class"
+                        ],
+                        " ",
+                        [
+                            "span",
+                            {
+                                "class": "t-ty"
+                            },
+                            "Store"
+                        ],
+                        [
+                            "span",
+                            {
+                                "class": "t-pu"
+                            },
+                            ":"
+                        ]
+                    ]
+                ],
+                [
+                    "tr",
+                    {
+                        "id": "L7"
+                    },
+                    [
+                        "td",
+                        {
+                            "class": "ln"
+                        },
+                        [
+                            "a",
+                            {
+                                "href": "#L7"
+                            },
+                            "7"
+                        ]
+                    ],
+                    [
+                        "td",
+                        {
+                            "class": "lc"
+                        },
+                        "    ",
+                        [
+                            "span",
+                            {
+                                "class": "t-kw"
+                            },
+                            "pass"
+                        ]
+                    ]
+                ],
+                [
+                    "tr",
+                    {
+                        "id": "L8"
+                    },
+                    [
+                        "td",
+                        {
+                            "class": "ln"
+                        },
+                        [
+                            "a",
+                            {
+                                "href": "#L8"
+                            },
+                            "8"
+                        ]
+                    ],
+                    [
+                        "td",
+                        {
+                            "class": "lc"
+                        }
+                    ]
+                ],
+                [
+                    "tr",
+                    {
+                        "id": "L9"
+                    },
+                    [
+                        "td",
+                        {
+                            "class": "ln"
+                        },
+                        [
+                            "a",
+                            {
+                                "href": "#L9"
+                            },
+                            "9"
+                        ]
+                    ],
+                    [
+                        "td",
+                        {
+                            "class": "lc"
+                        },
+                        [
+                            "span",
+                            {
+                                "class": "t-kw"
+                            },
+                            "def"
+                        ],
+                        " ",
+                        [
+                            "span",
+                            {
+                                "class": "t-fn"
+                            },
+                            "main"
+                        ],
+                        [
+                            "span",
+                            {
+                                "class": "t-pu"
+                            },
+                            "():"
+                        ]
+                    ]
+                ],
+                [
+                    "tr",
+                    {
+                        "id": "L10"
+                    },
+                    [
+                        "td",
+                        {
+                            "class": "ln"
+                        },
+                        [
+                            "a",
+                            {
+                                "href": "#L10"
+                            },
+                            "10"
+                        ]
+                    ],
+                    [
+                        "td",
+                        {
+                            "class": "lc"
+                        },
+                        "    load(os.sep)"
+                    ]
+                ]
+            ]
+        ]
+    ]
+]

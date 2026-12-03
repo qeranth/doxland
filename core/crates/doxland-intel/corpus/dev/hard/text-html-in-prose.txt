@@ -1,0 +1,1 @@
+My aunt asked why her website shows <b> and </b> around every title. I think the old editor saves the tags as text instead of formatting them. I will look at it on Sunday when I visit, she has the password written on a card next to the computer.

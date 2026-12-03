@@ -1,0 +1,296 @@
+{
+  "components": {
+    "schemas": {
+      "WebOrderStatus": {
+        "additionalProperties": false,
+        "properties": {
+          "due_cents": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "final": {
+            "type": "boolean"
+          },
+          "funded_cents": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "invoice": {
+            "oneOf": [
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "confirmations": {
+                    "minimum": 0,
+                    "type": "integer"
+                  },
+                  "needed": {
+                    "minimum": 0,
+                    "type": "integer"
+                  },
+                  "seen": {
+                    "minimum": 0,
+                    "type": "integer"
+                  },
+                  "state": {
+                    "pattern": "^[a-z_]{2,24}$",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "confirmations",
+                  "needed",
+                  "seen",
+                  "state"
+                ],
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "ref": {
+            "pattern": "^[0-9a-hjkmnp-tv-z]{16}$",
+            "type": "string"
+          },
+          "seconds_left": {
+            "minimum": 0,
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "state": {
+            "pattern": "^[a-z_]{2,24}$",
+            "type": "string"
+          }
+        },
+        "required": [
+          "due_cents",
+          "final",
+          "funded_cents",
+          "invoice",
+          "ref",
+          "seconds_left",
+          "state"
+        ],
+        "type": "object"
+      }
+    }
+  },
+  "paths": {
+    "/api/v1/ranks/orders/{ref}": {
+      "get": {
+        "operationId": "getOrder",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "ref",
+            "required": true,
+            "schema": {
+              "pattern": "^[0-9a-hjkmnp-tv-z]{16}$",
+              "type": "string"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/IfNoneMatch"
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "order": {
+                      "$ref": "#/components/schemas/WebOrderStatus"
+                    }
+                  },
+                  "required": [
+                    "order"
+                  ],
+                  "type": "object"
+                }
+              }
+            },
+            "description": "The order state.",
+            "headers": {
+              "Cache-Control": {
+                "$ref": "#/components/headers/WebCachePrivate"
+              },
+              "ETag": {
+                "$ref": "#/components/headers/ETag"
+              },
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "304": {
+            "description": "The order did not change.",
+            "headers": {
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            },
+            "description": "The request is malformed or carries an Authorization header.",
+            "headers": {
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            },
+            "x-doxland-codes": [
+              "bad_request",
+              "credentials_conflict"
+            ]
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            },
+            "description": "No signed-in session.",
+            "headers": {
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            },
+            "x-doxland-codes": [
+              "unauthorized"
+            ]
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            },
+            "description": "The session API is switched off, or the resource does not exist.",
+            "headers": {
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            },
+            "x-doxland-codes": [
+              "not_found"
+            ]
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            },
+            "description": "Too many requests in this rate class.",
+            "headers": {
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            },
+            "x-doxland-codes": [
+              "rate_limited"
+            ]
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            },
+            "description": "A dependency is unavailable; retry after Retry-After.",
+            "headers": {
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            },
+            "x-doxland-codes": [
+              "service_unavailable"
+            ]
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ],
+        "summary": "The live state of one of the caller's rank orders, for polling with If-None-Match.",
+        "tags": [
+          "ranks"
+        ],
+        "x-doxland-auth": [
+          "session"
+        ],
+        "x-doxland-cache": "etag",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": false,
+        "x-doxland-owner": "web",
+        "x-doxland-rate-class": "web_read",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.1.0",
+        "x-doxland-step-up": "none"
+      }
+    }
+  }
+}

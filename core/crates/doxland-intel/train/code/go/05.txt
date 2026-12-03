@@ -1,0 +1,15 @@
+func TestParse(t *testing.T) {
+	cases := []struct {
+		in   string
+		want int
+	}{
+		{"1", 1},
+		{"42", 42},
+	}
+	for _, c := range cases {
+		got, err := strconv.Atoi(c.in)
+		if err != nil || got != c.want {
+			t.Errorf("parse(%q) = %d, %v", c.in, got, err)
+		}
+	}
+}

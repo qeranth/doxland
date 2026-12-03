@@ -1,0 +1,27 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+
+namespace Bibliotheque
+{
+    // Représente un livre emprunté par un adhérent.
+    public record Emprunt(string Titre, DateTime DateRetour);
+
+    public class GestionEmprunts
+    {
+        private readonly List<Emprunt> _emprunts = new();
+
+        public void Emprunter(string titre, int jours = 21)
+        {
+            _emprunts.Add(new Emprunt(titre, DateTime.Today.AddDays(jours)));
+        }
+
+        // Renvoie les emprunts en retard, triés du plus ancien au plus récent.
+        public IEnumerable<Emprunt> EnRetard() =>
+            _emprunts
+                .Where(e => e.DateRetour < DateTime.Today)
+                .OrderBy(e => e.DateRetour);
+
+        public int NombreTotal => _emprunts.Count;
+    }
+}

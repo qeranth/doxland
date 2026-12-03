@@ -1,0 +1,8 @@
+void main()
+{
+    import std.stdio;
+    int[string] ages = ["ada": 36, "linus": 28];
+    ages["grace"] = 45;
+    foreach (name, age; ages)
+        writefln("%s is %d", name, age);
+}

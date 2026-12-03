@@ -1,0 +1,6 @@
+@echo off
+for %%f in (*.txt) do (
+  echo Processing %%f
+  type "%%f" >> all.txt
+)
+echo Finished.

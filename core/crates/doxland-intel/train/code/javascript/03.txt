@@ -1,0 +1,18 @@
+class Timer {
+  constructor(seconds) {
+    this.remaining = seconds;
+    this.handle = null;
+  }
+
+  start(onTick) {
+    this.handle = setInterval(() => {
+      this.remaining -= 1;
+      onTick(this.remaining);
+      if (this.remaining <= 0) {
+        clearInterval(this.handle);
+      }
+    }, 1000);
+  }
+}
+
+module.exports = { Timer };

@@ -1,0 +1,5 @@
+term	en	es	fr
+level	level	planta	niveau
+slot	slot	plaza	place
+exit	exit	salida	sortie
+ticket	ticket	tique	ticket

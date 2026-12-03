@@ -1,0 +1,7 @@
+(defstruct point x y)
+
+(defun distance (a b)
+  (sqrt (+ (expt (- (point-x a) (point-x b)) 2)
+           (expt (- (point-y a) (point-y b)) 2))))
+
+(distance (make-point :x 0 :y 0) (make-point :x 3 :y 4))

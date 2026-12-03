@@ -1,0 +1,12 @@
+Ciao a tutti, devo trovare le auto rimaste nel parcheggio per
+più di ventiquattro ore, ma la mia query restituisce anche
+quelle che sono già uscite. Ecco cosa ho scritto finora:
+
+```sql
+SELECT plate, entered_at
+FROM stays
+WHERE entered_at < now() - interval '24 hours';
+```
+
+Credo di dover controllare anche la colonna dell'uscita, ma non
+so se basta aggiungere una condizione sul valore nullo.

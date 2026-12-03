@@ -1,0 +1,13 @@
+{
+  "title": "belanja ulang tahun",
+  "items": [
+    "keripik, kacang, dan kerupuk",
+    "roti, keju, dan sosis untuk roti lapis",
+    "kue tart cokelat yang besar",
+    "lilin berbentuk angka",
+    "sirup, air mineral, dan banyak es batu",
+    "tisu, gelas plastik, dan piring kertas",
+    "balon warna-warni"
+  ],
+  "done": []
+}

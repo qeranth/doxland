@@ -1,0 +1,13 @@
+# Frequently asked questions
+
+### Can I share a plot?
+
+Yes. Add the second gardener on the booking page under **Shared with**.
+
+### What happens in winter?
+
+Plots stay booked, but the water is switched off from November to March. See [winter rules](https://example.org/winter).
+
+### Can I bring my dog?
+
+Only on a lead and *never* into the plots.

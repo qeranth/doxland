@@ -1,0 +1,1 @@
+Kurze Anleitung für die neue Kollegin: Erst mit ssh auf den Server, dann mit cd /srv/www in den Ordner wechseln und mit git status schauen, ob jemand etwas liegen gelassen hat. Danach bitte nur über das Skript deployen (./deploy.sh staging), nie direkt mit rsync. Bei Fragen einfach melden!

@@ -1,0 +1,10 @@
+@echo off
+set HOST=example.org
+ping -n 1 %HOST% >nul
+if errorlevel 1 (
+    echo %HOST% is not reachable
+    echo %DATE% %TIME% down >> "%~dp0ping.log"
+) else (
+    echo %HOST% is up
+)
+pause

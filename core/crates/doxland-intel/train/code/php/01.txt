@@ -1,0 +1,18 @@
+<?php
+
+declare(strict_types=1);
+
+namespace App\Service;
+
+final class PriceCalculator
+{
+    public function __construct(private float $taxRate)
+    {
+    }
+
+    public function total(array $prices): float
+    {
+        $sum = array_sum($prices);
+        return round($sum * (1 + $this->taxRate), 2);
+    }
+}

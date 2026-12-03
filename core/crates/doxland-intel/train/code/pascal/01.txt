@@ -1,0 +1,18 @@
+program Average;
+
+var
+  i, n: Integer;
+  total, value: Real;
+
+begin
+  total := 0;
+  Write('How many numbers? ');
+  ReadLn(n);
+  for i := 1 to n do
+  begin
+    ReadLn(value);
+    total := total + value;
+  end;
+  if n > 0 then
+    WriteLn('Average: ', total / n:0:2);
+end.

@@ -1,0 +1,6 @@
+Links from today's workshop (thanks everyone!):
+- slides: https://example.org/talks/2026/typography.pdf.
+- the font tester (try it with your own text): https://fonts.example.net/tester?sample=Hello%20world&size=48;
+- recording (unlisted, please don't share outside the group): https://video.example.com/w/8f3k2l...
+- "further reading" collection: https://example.org/reading/(typography)/ and https://example.org/reading/grids/!
+Questions -> leave them in the shared doc, I'll answer by Friday.

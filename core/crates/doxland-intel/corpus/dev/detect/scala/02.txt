@@ -1,0 +1,6 @@
+case class User(name: String, age: Int)
+
+object Users {
+  def adults(users: List[User]): List[User] =
+    users.filter(_.age >= 18)
+}

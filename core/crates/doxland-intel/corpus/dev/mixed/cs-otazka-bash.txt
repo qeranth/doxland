@@ -1,0 +1,12 @@
+Ahoj, mám skript, který každou noc archivuje logy z parkovacích
+automatů. Funguje, ale když název souboru obsahuje mezeru,
+skript skončí chybou.
+
+```bash
+for f in $(ls /var/log/automaty/*.log); do
+    gzip $f
+done
+```
+
+Zkoušel jsem přidat uvozovky, ale asi to dělám špatně. Poradíte,
+jak to napsat správně?

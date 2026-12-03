@@ -1,0 +1,8 @@
+--- a/pager.py
++++ b/pager.py
+@@ -10,7 +10,7 @@ def page(items, size):
+     pages = []
+-    for start in range(0, len(items) - 1, size):
++    for start in range(0, len(items), size):
+         pages.append(items[start:start + size])
+     return pages

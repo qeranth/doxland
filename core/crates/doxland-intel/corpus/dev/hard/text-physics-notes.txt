@@ -1,0 +1,6 @@
+Revision: motion
+
+v = u + at, s = ut + 1/2 at^2, v^2 = u^2 + 2as.
+A ball dropped from 20 m: u = 0, a = 9.8 m/s^2, so t = sqrt(2s/a) ≈ 2.0 s.
+Momentum p = mv is conserved in collisions; kinetic energy only in elastic ones.
+Units! Always convert km/h to m/s first (divide by 3.6).

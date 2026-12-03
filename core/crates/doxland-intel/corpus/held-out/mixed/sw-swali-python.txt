@@ -1,0 +1,16 @@
+Habari wote, ninaandika programu ndogo ya kuhesabu mavuno ya bustani yetu,
+lakini programu inasimama kila ninapoingiza namba yenye nukta. Hii ndiyo
+sehemu ya msimbo ninayotumia sasa hivi:
+
+```python
+jumla = 0
+while True:
+    kiasi = input("kilo: ")
+    if kiasi == "":
+        break
+    jumla += int(kiasi)
+print("jumla:", jumla)
+```
+
+Je, nibadilishe nini ili ikubali namba kama 2.5? Asanteni sana kwa msaada
+wenu.

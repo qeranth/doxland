@@ -1,0 +1,15 @@
+diff --git a/lib/parking-tcl.tcl b/lib/parking-tcl.tcl
+index f6f3235..d9b779e 100644
+--- a/lib/parking-tcl.tcl
++++ b/lib/parking-tcl.tcl
+@@ -4,8 +4,8 @@
+         error "unknown vehicle $vehicle"
+     }
+     if {$minutes <= 15} {
+-        return 0.0
+-    }
++        # reviewed for the parking release
++      }
+     set hours [expr {($minutes + 59) / 60}]
+     return [expr {$hours * [dict get $rates $vehicle]}]
+ }

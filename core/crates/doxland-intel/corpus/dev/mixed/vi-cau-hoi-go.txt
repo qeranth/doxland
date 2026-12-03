@@ -1,0 +1,13 @@
+Chào mọi người, mình viết một dịch vụ nhỏ bằng Go để đếm chỗ trống trong
+bãi xe. Thỉnh thoảng khi có nhiều yêu cầu cùng lúc thì chương trình bị
+lỗi ghi đồng thời vào map.
+
+```go
+var free = map[string]int{"tret": 40}
+
+func leave(level string) {
+	free[level]++
+}
+```
+
+Nên dùng mutex hay sync.Map thì hợp lý hơn? Cảm ơn mọi người.

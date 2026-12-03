@@ -1,0 +1,10 @@
+CREATE TABLE plants (
+    id SERIAL PRIMARY KEY,
+    name TEXT NOT NULL,
+    days INTEGER CHECK (days > 0),
+    created_at TIMESTAMPTZ NOT NULL DEFAULT now()
+);
+
+CREATE INDEX plants_name ON plants (name);
+
+INSERT INTO plants (name, days) VALUES ('tomato', 70), ('basil', 30);

@@ -1,0 +1,10 @@
+<catalog>
+  <book id="b1">
+    <title>Clouds and how to read them</title>
+    <year>2019</year>
+  </book>
+  <book id="b2">
+    <title>The quiet harbour</title>
+    <year>2022</year>
+  </book>
+</catalog>

@@ -1,0 +1,16 @@
+module type QUEUE = sig
+  type 'a t
+  val empty : 'a t
+  val push : 'a -> 'a t -> 'a t
+  val pop : 'a t -> ('a * 'a t) option
+end
+
+module ListQueue : QUEUE = struct
+  type 'a t = 'a list * 'a list
+  let empty = ([], [])
+  let push x (front, back) = (front, x :: back)
+  let rec pop = function
+    | ([], []) -> None
+    | ([], back) -> pop (List.rev back, [])
+    | (x :: front, back) -> Some (x, (front, back))
+end

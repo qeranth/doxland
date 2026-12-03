@@ -1,0 +1,15 @@
+fs = 1000;
+t = 0:1/fs:1-1/fs;
+x = sin(2*pi*50*t) + 0.5*sin(2*pi*120*t) + 0.2*randn(size(t));
+
+N = length(x);
+X = fft(x);
+P2 = abs(X/N);
+P1 = P2(1:N/2+1);
+P1(2:end-1) = 2*P1(2:end-1);
+f = fs*(0:(N/2))/N;
+
+plot(f, P1);
+title('Single-sided amplitude spectrum');
+xlabel('f (Hz)');
+ylabel('|P1(f)|');

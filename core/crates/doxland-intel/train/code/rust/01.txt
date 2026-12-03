@@ -1,0 +1,17 @@
+use std::collections::HashMap;
+use std::io::{self, BufRead};
+
+fn main() -> io::Result<()> {
+    let mut counts: HashMap<String, usize> = HashMap::new();
+    for line in io::stdin().lock().lines() {
+        for word in line?.split_whitespace() {
+            *counts.entry(word.to_lowercase()).or_default() += 1;
+        }
+    }
+    let mut sorted: Vec<_> = counts.into_iter().collect();
+    sorted.sort_by(|a, b| b.1.cmp(&a.1));
+    for (word, n) in sorted.iter().take(10) {
+        println!("{word:<12} {n}");
+    }
+    Ok(())
+}

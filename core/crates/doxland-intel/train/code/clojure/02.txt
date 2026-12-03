@@ -1,0 +1,7 @@
+(defn fib-seq []
+  (map first (iterate (fn [[a b]] [b (+ a b)]) [0 1])))
+
+(defn sum-even [n]
+  (reduce + (filter even? (take n (fib-seq)))))
+
+(println (sum-even 20))

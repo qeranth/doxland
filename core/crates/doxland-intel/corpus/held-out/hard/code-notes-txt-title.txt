@@ -1,0 +1,13 @@
+package main
+
+import (
+	"fmt"
+	"strings"
+)
+
+func main() {
+	words := strings.Fields("plain text first, code when it really is code")
+	for i, w := range words {
+		fmt.Printf("%2d %s\n", i+1, w)
+	}
+}

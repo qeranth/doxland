@@ -1,0 +1,8 @@
+<configuration>
+  <appender name="file" class="FileAppender">
+    <file>app.log</file>
+  </appender>
+  <root level="info">
+    <appender-ref ref="file"/>
+  </root>
+</configuration>

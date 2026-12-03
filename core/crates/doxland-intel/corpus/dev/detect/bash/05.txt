@@ -1,0 +1,6 @@
+#!/bin/sh
+sudo apt-get update
+sudo apt-get install -y curl git build-essential
+curl -fsSL https://example.org/install.sh -o /tmp/install.sh
+chmod +x /tmp/install.sh
+/tmp/install.sh --prefix /opt/tool

@@ -1,0 +1,1 @@
+昨日からビルドが失敗している件、原因が分かりました。package-lock.json が古いまま push されていて、CI では npm ci が別のバージョンを入れていたようです。ローカルで rm -rf node_modules してから npm install し直して、lock ファイルをコミットすれば直ります。皆さんも一度確認してください。

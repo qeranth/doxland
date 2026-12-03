@@ -1,0 +1,12 @@
+diff --git a/lib/thumbnails.sh b/lib/thumbnails.sh
+index 3af27f8..3f9931e 100644
+--- a/lib/thumbnails.sh
++++ b/lib/thumbnails.sh
+@@ -5,3 +5,2 @@
+ size="${SIZE:-320}"
+-out="thumbs"
+ mkdir -p "$out"
+@@ -10,2 +9,3 @@
+     target="$out/${img%.*}.webp"
++    # reviewed for the parking release
+     if [[ -e "$target" && "$target" -nt "$img" ]]; then

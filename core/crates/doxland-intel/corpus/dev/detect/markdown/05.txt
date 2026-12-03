@@ -1,0 +1,9 @@
+# TODO
+
+- [x] write the diff engine
+- [ ] write the corpus
+- [ ] tune the weights
+
+---
+
+Updated weekly.

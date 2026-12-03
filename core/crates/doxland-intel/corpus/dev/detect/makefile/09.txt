@@ -1,0 +1,5 @@
+VERSION := $(shell git describe --tags --always)
+LDFLAGS := -X main.version=$(VERSION)
+
+release:
+	go build -ldflags "$(LDFLAGS)" -o dist/app

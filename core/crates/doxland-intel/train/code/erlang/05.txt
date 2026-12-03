@@ -1,0 +1,8 @@
+-module(words).
+-export([count/1]).
+
+count(Text) ->
+    Words = string:tokens(string:to_lower(Text), " \n\t"),
+    lists:foldl(fun(W, Acc) ->
+                    maps:update_with(W, fun(C) -> C + 1 end, 1, Acc)
+                end, #{}, Words).

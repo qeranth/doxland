@@ -1,0 +1,14 @@
+Pracuji na projektu parkoviště a tahle část se chová divně. Běží
+bez chyby, ale čísla nesedí s tabulkou.
+
+```clojure
+(ns music.playlist)
+
+(defn total-seconds [tracks]
+  (reduce + (map :seconds tracks)))
+
+(defn format-duration [secs]
+  (format "%d:%02d" (quot secs 60) (rem secs 60)))
+```
+
+Napadá vás, co přehlížím? Můžu poslat víc kódu, když bude potřeba.

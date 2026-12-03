@@ -1,0 +1,12 @@
+VERSION := $(shell git describe --tags 2>/dev/null || echo dev)
+
+build:
+	go build -ldflags "-X main.version=$(VERSION)" ./...
+
+test:
+	go test ./...
+
+lint:
+	golangci-lint run
+
+.PHONY: build test lint

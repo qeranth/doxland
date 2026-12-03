@@ -1,0 +1,13 @@
+# Bewässerung einrichten
+
+Die automatische Bewässerung läuft auf dem kleinen Rechner im Geräteschuppen. Sie öffnet die Ventile nach einem **festen Zeitplan** und misst vorher die Bodenfeuchte.
+
+## Zeitplan ändern
+
+1. Im Schuppen den Rechner einschalten.
+2. Die Datei `zeitplan.yaml` öffnen.
+3. Die Uhrzeit anpassen und speichern.
+
+> Bitte nicht mehr als zwei Ventile gleichzeitig öffnen, sonst fällt der Druck ab.
+
+Fragen an die Gartengruppe, nicht an den Vorstand.

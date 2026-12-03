@@ -1,0 +1,22 @@
+interface Shape
+{
+    double area() const;
+}
+
+class Square : Shape
+{
+    private double side;
+    this(double side) { this.side = side; }
+    override double area() const { return side * side; }
+}
+
+class Circle : Shape
+{
+    private double r;
+    this(double r) { this.r = r; }
+    override double area() const
+    {
+        import std.math : PI;
+        return PI * r * r;
+    }
+}

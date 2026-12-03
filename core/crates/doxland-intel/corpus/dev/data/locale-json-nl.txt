@@ -1,0 +1,13 @@
+{
+  "title": "boodschappen verjaardag",
+  "items": [
+    "chips, nootjes en kaasblokjes",
+    "stokbrood met kruidenboter",
+    "een grote taart van de bakker",
+    "kaarsjes in de vorm van cijfers",
+    "frisdrank, spa rood en veel ijs",
+    "servetten, bekers en bordjes",
+    "slingers en ballonnen"
+  ],
+  "done": []
+}

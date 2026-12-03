@@ -1,0 +1,8 @@
+begin
+  data = File.read('missing.txt')
+rescue Errno::ENOENT => e
+  warn "could not read: #{e.message}"
+  data = ''
+ensure
+  puts 'finished'
+end

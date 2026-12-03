@@ -1,0 +1,3 @@
+Finally got the old laptop working again. The problem was the full disk, not the battery. I ran sudo apt autoremove and then cleared the thumbnail cache, which freed almost four gigabytes. After a reboot everything felt quicker, and the fan stopped screaming every time I opened the browser.
+
+Next weekend I want to replace the keyboard, because the letter e only works if you press it really hard.

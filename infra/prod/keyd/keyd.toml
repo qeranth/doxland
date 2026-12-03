@@ -1,0 +1,9 @@
+env = "production"
+memory_lock = "required"
+
+[principals]
+core = [@UID_doxland-core@]
+web = [@UID_doxland-web@]
+tgbot = [@UID_doxland-tgbot@]
+pay = [@UID_doxland-pay@]
+operator = [0]

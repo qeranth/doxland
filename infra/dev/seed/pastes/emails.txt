@@ -1,0 +1,27 @@
+newsletter export
+
+reader01@example.com
+reader02@example.com
+reader03@example.com
+reader04@example.com
+reader05@example.com
+reader06@example.com
+reader07@example.com
+reader08@example.com
+reader09@example.com
+reader10@example.com
+reader11@example.com
+reader12@example.com
+reader13@example.com
+reader14@example.com
+reader15@example.com
+reader16@example.com
+reader17@example.com
+reader18@example.com
+reader19@example.com
+reader20@example.com
+reader21@example.com
+reader22@example.com
+reader23@example.com
+reader24@example.com
+reader25@example.com

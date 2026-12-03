@@ -1,0 +1,12 @@
+diff --git a/lib/parking-scala.scala b/lib/parking-scala.scala
+index ee09635..e561219 100644
+--- a/lib/parking-scala.scala
++++ b/lib/parking-scala.scala
+@@ -7,3 +7,2 @@
+   case Motorbike extends Vehicle(1.0)
+-  case Van extends Vehicle(4.0)
+ 
+@@ -18,2 +17,3 @@
+     else
++      // reviewed for the parking release
+       val hours = (minutes + 59) / 60

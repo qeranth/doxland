@@ -1,0 +1,13 @@
+{
+  "title": "piknik için",
+  "items": [
+    "iki ekmek ve biraz simit",
+    "beyaz peynir, zeytin, domates, salatalık",
+    "haşlanmış yumurta, akşamdan hazırlanacak",
+    "karpuz, eğer çok ağır değilse",
+    "çay için semaver ve bardaklar",
+    "ıslak mendil ve çöp poşeti",
+    "çocuklar için top ve uçurtma"
+  ],
+  "done": []
+}

@@ -1,0 +1,6 @@
+my $log = '2026-10-01 ERROR disk full';
+if ($log =~ /^(\d{4})-(\d\d)-(\d\d)\s+(\w+)/) {
+    print "year $1 level $4\n";
+}
+(my $clean = $log) =~ s/ERROR/error/;
+print "$clean\n";

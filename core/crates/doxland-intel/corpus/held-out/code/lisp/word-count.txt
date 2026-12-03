@@ -1,0 +1,12 @@
+(defun count-words-in-string (text)
+  (let ((count 0)
+        (in-word nil))
+    (loop for ch across text
+          do (if (alpha-char-p ch)
+                 (unless in-word
+                   (setf in-word t)
+                   (incf count))
+                 (setf in-word nil)))
+    count))
+
+(format t "~a words~%" (count-words-in-string "one two  three"))

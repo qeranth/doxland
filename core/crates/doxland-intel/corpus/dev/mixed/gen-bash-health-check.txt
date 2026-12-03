@@ -1,0 +1,18 @@
+Otopark projesinde bu kısım tuhaf davranıyor. Hata vermeden
+çalışıyor ama ekrana yazdığı sayılar tablodaki değerlerle
+tutmuyor.
+
+```bash
+check() {
+    local name=$1 url=$2
+    local code
+    code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 5 "$url") || code=000
+    if [[ $code == 200 ]]; then
+        printf '%-10s ok\n' "$name"
+    else
+        printf '%-10s FAILED (%s)\n' "$name" "$code"
+        return 1
+```
+
+Neyi gözden kaçırıyorum sizce? Gerekirse kodun geri kalanını da
+paylaşabilirim.

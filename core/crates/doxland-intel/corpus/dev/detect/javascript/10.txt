@@ -1,0 +1,6 @@
+const user = { name: 'ada', roles: ['admin'] };
+const copy = { ...user, name: 'grace' };
+Object.keys(copy).forEach((key) => {
+  console.log(`${key}: ${JSON.stringify(copy[key])}`);
+});
+if (typeof copy.age === 'undefined') console.log('no age');

@@ -1,0 +1,11 @@
+The export crashed on empty levels because the average divided by zero.
+I changed the function to this, which keeps the column but writes an
+empty value:
+
+    def average(values):
+        if not values:
+            return None
+        return sum(values) / len(values)
+
+Deployed to staging, will move it to production tomorrow morning if the
+night run is clean.

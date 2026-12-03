@@ -1,0 +1,13 @@
+def water_needed(area_m2, rain_mm, soil="loam"):
+    """Return the litres of water a plot needs for one week.
+
+    The estimate assumes about 25 mm of water per week in summer and
+    subtracts the rain that already fell. Sandy soil needs a little more,
+    clay soil a little less.
+    """
+    factor = {"sand": 1.2, "loam": 1.0, "clay": 0.85}.get(soil, 1.0)
+    missing_mm = max(0.0, 25.0 - rain_mm)
+    return round(area_m2 * missing_mm * factor, 1)
+
+
+print(water_needed(25, 6.5))

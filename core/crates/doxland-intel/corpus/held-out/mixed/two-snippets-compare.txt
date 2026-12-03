@@ -1,0 +1,18 @@
+Two ways to read the readings file. The first one is what we have now,
+the second is what a colleague suggested in the review. Is there any
+real difference for files of a few megabytes?
+
+```python
+lines = open(path).read().split("\n")
+values = [float(x) for x in lines if x]
+```
+
+And the suggested version:
+
+```python
+with open(path) as fh:
+    values = [float(line) for line in fh if line.strip()]
+```
+
+I like that the second one closes the file, but I wonder if it is
+slower.

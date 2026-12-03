@@ -1,0 +1,9 @@
+2026-10-25T16:00:34.1307359Z ##[group]Run actions/checkout@v4
+2026-10-25T16:00:34.4813220Z Syncing repository: example/garden-site
+2026-10-25T16:00:34.6961311Z ##[endgroup]
+2026-10-25T16:00:34.2618877Z ##[group]Run npm ci
+2026-10-25T16:00:35.1543047Z added 412 packages in 9s
+2026-10-25T16:00:37.6008606Z ##[endgroup]
+2026-10-25T16:00:37.7708901Z ##[group]Run npm test
+2026-10-25T16:00:38.3936839Z > garden-site@1.2.0 test
+2026-10-25T16:00:39.8958658Z > vitest run

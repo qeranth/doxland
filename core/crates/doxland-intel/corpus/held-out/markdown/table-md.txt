@@ -1,0 +1,11 @@
+## Plot sizes and prices
+
+Prices are per season and include water.
+
+| size | area | price |
+|------|------|-------|
+| small | 12 m² | 20 |
+| medium | 25 m² | 35 |
+| large | 40 m² | 50 |
+
+Members who volunteer more than **ten hours** get the next season at half price.

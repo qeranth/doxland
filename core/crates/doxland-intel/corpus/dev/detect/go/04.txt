@@ -1,0 +1,14 @@
+func run(jobs <-chan int, results chan<- int) {
+	var wg sync.WaitGroup
+	for i := 0; i < 4; i++ {
+		wg.Add(1)
+		go func() {
+			defer wg.Done()
+			for j := range jobs {
+				results <- j * j
+			}
+		}()
+	}
+	wg.Wait()
+	close(results)
+}

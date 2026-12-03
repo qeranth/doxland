@@ -1,0 +1,10 @@
+<table>
+  <thead>
+    <tr><th>day</th><th>task</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>mon</td><td>sweep</td></tr>
+    <tr><td>tue</td><td>water</td></tr>
+  </tbody>
+</table>
+<p class="note">Updated <time datetime="2026-10-01">October 1</time>.</p>

@@ -1,0 +1,7 @@
+[self.button addTarget:self
+                action:@selector(tapped:)
+      forControlEvents:UIControlEventTouchUpInside];
+
+- (void)tapped:(id)sender {
+    NSLog(@"tapped %@", sender);
+}

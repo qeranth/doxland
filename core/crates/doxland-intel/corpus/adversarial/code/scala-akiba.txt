@@ -1,0 +1,27 @@
+// Hesabu ya akiba ya kila mwezi kwa kikundi cha kuweka akiba
+object Akiba {
+
+  final case class Mwanachama(nambari: String, michango: List[BigDecimal])
+
+  def jumla(m: Mwanachama): BigDecimal =
+    m.michango.foldLeft(BigDecimal(0))(_ + _)
+
+  def wastani(wanachama: Seq[Mwanachama]): BigDecimal =
+    if (wanachama.isEmpty) BigDecimal(0)
+    else wanachama.map(jumla).sum / wanachama.size
+
+  // wanachama ambao hawajachangia mwezi huu
+  def hawajachangia(wanachama: Seq[Mwanachama], mwezi: Int): Seq[String] =
+    wanachama.collect {
+      case Mwanachama(nambari, michango) if michango.lift(mwezi).forall(_ == 0) => nambari
+    }
+
+  def main(args: Array[String]): Unit = {
+    val kikundi = Seq(
+      Mwanachama("m-01", List(5000, 5000, 0)),
+      Mwanachama("m-02", List(5000, 7000, 6000))
+    )
+    println(s"Wastani: ${wastani(kikundi)}")
+    println(s"Hawajachangia: ${hawajachangia(kikundi, 2).mkString(", ")}")
+  }
+}

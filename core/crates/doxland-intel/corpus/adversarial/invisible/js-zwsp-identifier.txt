@@ -1,0 +1,11 @@
+const userName = 'guest';
+
+function greet() {
+  return 'Hello, ' + user​Name;
+}
+
+try {
+  console.log(greet());
+} catch (err) {
+  console.error('failed:', err.message);
+}

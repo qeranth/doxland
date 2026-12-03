@@ -1,0 +1,12 @@
+local function map(t, f)
+  local out = {}
+  for i, v in ipairs(t) do
+    out[i] = f(v)
+  end
+  return out
+end
+
+local doubled = map({ 1, 2, 3 }, function(x) return x * 2 end)
+print(table.concat(doubled, ", "))
+-- nil and false are the only falsy values
+local ok = not nil and #doubled == 3

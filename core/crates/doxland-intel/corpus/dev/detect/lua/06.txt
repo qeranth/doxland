@@ -1,0 +1,5 @@
+local s = "Hello World"
+print(string.upper(s))
+print(s:sub(1, 5))
+local count = select(2, s:gsub("o", "o"))
+print(string.format("%d o's", count))

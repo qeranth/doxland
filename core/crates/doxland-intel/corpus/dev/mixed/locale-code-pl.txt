@@ -1,0 +1,16 @@
+Pracuję nad projektem parkingu i ta część zachowuje się dziwnie.
+Działa bez błędów, ale liczby nie zgadzają się z arkuszem.
+
+```objc
+#import "TimerViewController.h"
+
+@interface TimerViewController ()
+@property (nonatomic, strong) NSTimer *timer;
+@property (nonatomic, assign) NSInteger seconds;
+@end
+
+@implementation TimerViewController
+```
+
+Macie pomysł, co przeoczyłem? Mogę pokazać więcej kodu, jeśli
+trzeba.

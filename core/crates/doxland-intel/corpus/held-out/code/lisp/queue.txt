@@ -1,0 +1,18 @@
+(defstruct queue
+  (head nil)
+  (tail nil))
+
+(defun enqueue (q item)
+  (let ((cell (list item)))
+    (if (queue-head q)
+        (setf (cdr (queue-tail q)) cell)
+        (setf (queue-head q) cell))
+    (setf (queue-tail q) cell)
+    q))
+
+(defun dequeue (q)
+  (let ((item (car (queue-head q))))
+    (setf (queue-head q) (cdr (queue-head q)))
+    (unless (queue-head q)
+      (setf (queue-tail q) nil))
+    item))

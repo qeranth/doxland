@@ -1,0 +1,12 @@
+@echo off
+set /a n=1
+for %%f in (*.jpg) do (
+    call :rename "%%f"
+)
+goto :eof
+
+:rename
+set "name=holiday_%n%.jpg"
+ren %1 "%name%"
+set /a n+=1
+goto :eof

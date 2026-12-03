@@ -1,0 +1,16 @@
+class Animal
+{
+    abstract string sound();
+}
+
+class Dog : Animal
+{
+    override string sound() { return "woof"; }
+}
+
+void main()
+{
+    import std.stdio;
+    Animal a = new Dog;
+    writeln(a.sound());
+}

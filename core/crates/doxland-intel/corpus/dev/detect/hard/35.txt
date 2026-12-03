@@ -1,0 +1,7 @@
+import sqlite3
+
+def count(db):
+    cur = db.execute("SELECT COUNT(*) FROM users")
+    return cur.fetchone()[0]
+
+print(count(sqlite3.connect("app.db")))

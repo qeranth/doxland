@@ -1,0 +1,18 @@
+function y = smooth_signal(x, window)
+%SMOOTH_SIGNAL Moving average filter with edge handling.
+%   y = smooth_signal(x, window) returns the smoothed vector.
+    if nargin < 2
+        window = 5;
+    end
+    if mod(window, 2) == 0
+        error('window must be odd');
+    end
+    half = (window - 1) / 2;
+    n = numel(x);
+    y = zeros(size(x));
+    for k = 1:n
+        lo = max(1, k - half);
+        hi = min(n, k + half);
+        y(k) = mean(x(lo:hi));
+    end
+end

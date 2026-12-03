@@ -1,0 +1,44 @@
+#include <iostream>
+#include <map>
+#include <string>
+#include <vector>
+
+// 在庫管理の簡単なサンプル
+class Inventory {
+public:
+    // 商品を追加する（既にあれば数量を足す）
+    void add(const std::string& name, int qty) {
+        items_[name] += qty;
+    }
+
+    // 指定した数量を出庫する。足りなければ false を返す
+    bool take(const std::string& name, int qty) {
+        auto it = items_.find(name);
+        if (it == items_.end() || it->second < qty) {
+            return false;
+        }
+        it->second -= qty;
+        return true;
+    }
+
+    std::vector<std::string> lowStock(int limit) const {
+        std::vector<std::string> out;
+        for (const auto& [name, qty] : items_) {
+            if (qty < limit) out.push_back(name);
+        }
+        return out;
+    }
+
+private:
+    std::map<std::string, int> items_;
+};
+
+int main() {
+    Inventory inv;
+    inv.add("ノート", 30);
+    inv.add("ペン", 5);
+    inv.take("ペン", 3);
+    for (const auto& n : inv.lowStock(10)) {
+        std::cout << "在庫少: " << n << '\n';
+    }
+}

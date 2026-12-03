@@ -1,0 +1,15 @@
+var words = File.ReadAllText("book.txt")
+    .Split(new[] { ' ', '\n', '\r', '\t' }, StringSplitOptions.RemoveEmptyEntries)
+    .Select(w => w.Trim('.', ',', ';', '!', '?').ToLowerInvariant())
+    .Where(w => w.Length > 3);
+
+var top = words
+    .GroupBy(w => w)
+    .OrderByDescending(g => g.Count())
+    .Take(10)
+    .Select(g => $"{g.Key}: {g.Count()}");
+
+foreach (var line in top)
+{
+    Console.WriteLine(line);
+}

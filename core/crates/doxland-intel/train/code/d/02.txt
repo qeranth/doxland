@@ -1,0 +1,20 @@
+struct Vector
+{
+    double x, y;
+
+    Vector opBinary(string op)(Vector other) const if (op == "+")
+    {
+        return Vector(x + other.x, y + other.y);
+    }
+
+    double length() const
+    {
+        import std.math : sqrt;
+        return sqrt(x * x + y * y);
+    }
+}
+
+unittest
+{
+    assert((Vector(1, 2) + Vector(2, 2)).length > 0);
+}

@@ -1,0 +1,9 @@
+@@ -3,6 +3,7 @@
+ [general]
+ name = garden-club
+-members = 41
++members = 44
++waiting_list = 6
+
+ [meetings]
+ day = tuesday

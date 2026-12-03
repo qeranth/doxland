@@ -1,0 +1,11 @@
+(defclass shape () ())
+
+(defclass circle (shape)
+  ((radius :initarg :radius :accessor radius)))
+
+(defgeneric area (s))
+
+(defmethod area ((c circle))
+  (* pi (radius c) (radius c)))
+
+(area (make-instance 'circle :radius 2))

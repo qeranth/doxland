@@ -1,0 +1,7 @@
+public record Point(double X, double Y)
+{
+    public double Length => Math.Sqrt(X * X + Y * Y);
+}
+
+var p = new Point(3, 4);
+Console.WriteLine($"Length of {p} is {p.Length}");

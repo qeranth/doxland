@@ -1,0 +1,11 @@
+safeDiv :: Int -> Int -> Maybe Int
+safeDiv _ 0 = Nothing
+safeDiv a b = Just (a `div` b)
+
+compute :: Int -> Int -> Int -> Maybe Int
+compute a b c = do
+  x <- safeDiv a b
+  y <- safeDiv x c
+  return (x + y)
+
+newtype Wrapper a = Wrapper { unwrap :: a }

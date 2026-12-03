@@ -1,0 +1,23 @@
+import java.util.ArrayList;
+import java.util.List;
+
+public class Library {
+    private final List<String> titles = new ArrayList<>();
+
+    public void add(String title) {
+        if (title == null || title.isBlank()) {
+            throw new IllegalArgumentException("title required");
+        }
+        titles.add(title);
+    }
+
+    public int size() {
+        return titles.size();
+    }
+
+    public static void main(String[] args) {
+        Library lib = new Library();
+        lib.add("Stone and river");
+        System.out.println(lib.size());
+    }
+}

@@ -1,0 +1,7 @@
+proc double {varName} {
+    upvar 1 $varName v
+    set v [expr {$v * 2}]
+}
+set x 21
+double x
+puts $x

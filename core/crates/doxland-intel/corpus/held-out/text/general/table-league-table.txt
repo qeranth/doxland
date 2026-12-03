@@ -1,0 +1,11 @@
+Five-a-side league after week six
+
+team            played  won  drawn  lost  points
+--------------  ------  ---  -----  ----  ------
+Red Kites       6       5    1      0     16
+Night Owls      6       4    0      2     12
+Old Boots       6       3    1      2     10
+Canal Street    6       1    2      3     5
+The Latecomers  6       0    0      6     0
+
+Next round on Thursday at seven. Bring both shirts, the pitch is shared with the hockey club after eight.

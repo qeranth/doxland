@@ -1,0 +1,6 @@
+Python surprised me today. Try this in the interpreter:
+
+>>> 0.1 + 0.2 == 0.3
+False
+
+It's not a bug - floats are stored in binary, and 0.1 can't be represented exactly. Use math.isclose() when comparing them.

@@ -1,0 +1,18 @@
+import asyncio
+
+
+async def worker(name, queue):
+    while True:
+        item = await queue.get()
+        print(name, item)
+        queue.task_done()
+
+
+async def main():
+    queue = asyncio.Queue()
+    for i in range(5):
+        queue.put_nowait(i)
+    tasks = [asyncio.create_task(worker(f"w{i}", queue)) for i in range(2)]
+    await queue.join()
+    for t in tasks:
+        t.cancel()

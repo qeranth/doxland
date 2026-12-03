@@ -1,0 +1,10 @@
+[INFO] Scanning for projects...
+[INFO] Building garden-core 1.4.0
+[INFO] --- compiler:3.13.0:compile (default-compile) ---
+[INFO] Compiling 48 source files to target/classes
+[WARNING] /src/main/java/org/example/Plot.java: deprecated API used
+[INFO] --- surefire:3.2.5:test (default-test) ---
+[INFO] Tests run: 112, Failures: 0, Errors: 0, Skipped: 2
+[ERROR] Failed to execute goal on project garden-web: could not resolve dependencies
+[INFO] BUILD FAILURE
+[INFO] Total time:  41.302 s

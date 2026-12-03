@@ -1,0 +1,7 @@
+let counter = ref 0
+
+let incr () =
+  counter := !counter + 1;
+  !counter
+
+let () = ignore (incr ()); print_int (incr ())

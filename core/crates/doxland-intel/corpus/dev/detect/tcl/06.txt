@@ -1,0 +1,9 @@
+namespace eval counter {
+    variable value 0
+    proc incr {} {
+        variable value
+        incr value
+    }
+}
+counter::incr
+puts $::counter::value

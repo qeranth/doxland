@@ -1,0 +1,10 @@
+loop(State) ->
+    receive
+        {add, X} ->
+            loop(State + X);
+        {get, Pid} ->
+            Pid ! {value, State},
+            loop(State);
+        stop ->
+            ok
+    end.

@@ -1,0 +1,20 @@
+proc read_config {path} {
+    set result [dict create]
+    set fh [open $path r]
+    while {[gets $fh line] >= 0} {
+        set line [string trim $line]
+        if {$line eq "" || [string index $line 0] eq "#"} {
+            continue
+        }
+        if {[regexp {^(\w+)\s*=\s*(.*)$} $line -> key value]} {
+            dict set result $key $value
+        }
+    }
+    close $fh
+    return $result
+}
+
+set cfg [read_config "app.conf"]
+dict for {k v} $cfg {
+    puts "$k -> $v"
+}

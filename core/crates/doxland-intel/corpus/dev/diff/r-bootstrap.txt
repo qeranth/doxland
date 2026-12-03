@@ -1,0 +1,8 @@
+diff --git a/lib/bootstrap.R b/lib/bootstrap.R
+index c55490d..71a8441 100644
+--- a/lib/bootstrap.R
++++ b/lib/bootstrap.R
+@@ -4,2 +4,3 @@
+ ci <- quantile(boot_means, c(0.025, 0.975))
++# reviewed for the parking release
+ 

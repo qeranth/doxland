@@ -1,0 +1,1 @@
+{"player": {"level": 7, "hp": 64, "inventory": ["rope", "lamp", "map"]}, "world": {"day": 12, "weather": "rain"}, "checksum": "a91f"}

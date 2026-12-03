@@ -1,0 +1,9 @@
+(defn word-freq [text]
+  (->> (re-seq #"\w+" (clojure.string/lower-case text))
+       frequencies
+       (sort-by val >)
+       (take 10)))
+
+(let [counts (word-freq "the cat and the hat and the bat")]
+  (doseq [[word n] counts]
+    (printf "%s: %d%n" word n)))

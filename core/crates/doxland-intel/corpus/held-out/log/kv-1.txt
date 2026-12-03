@@ -1,0 +1,20 @@
+time=2026-10-23T11:40:54.084Z level=warn msg="rate limited" client=203.0.113.61 path=/api/bookings
+time=2026-10-23T11:40:54.663Z level=info msg="request served" method=GET path=/api/plots status=200
+time=2026-10-23T11:40:55.393Z level=debug msg="slow query" table=bookings duration_ms=3988
+time=2026-10-23T11:40:55.070Z level=error msg="db pool exhausted" waiting=1659
+time=2026-10-23T11:40:59.845Z level=info msg="request served" method=GET path=/api/plots status=200
+time=2026-10-23T11:41:02.517Z level=info msg="request served" method=GET path=/api/plots status=200
+time=2026-10-23T11:41:05.977Z level=info msg="request served" method=POST path=/api/bookings status=201
+time=2026-10-23T11:41:06.018Z level=warn msg="rate limited" client=203.0.113.61 path=/api/bookings
+time=2026-10-23T11:41:10.355Z level=warn msg="rate limited" client=203.0.113.61 path=/api/bookings
+time=2026-10-23T11:41:11.650Z level=debug msg="slow query" table=bookings duration_ms=3186
+time=2026-10-23T11:41:14.245Z level=debug msg="slow query" table=bookings duration_ms=2179
+time=2026-10-23T11:41:17.752Z level=info msg="request served" method=POST path=/api/bookings status=201
+time=2026-10-23T11:41:19.306Z level=error msg="db pool exhausted" waiting=1221
+time=2026-10-23T11:41:20.117Z level=warn msg="rate limited" client=203.0.113.61 path=/api/bookings
+time=2026-10-23T11:41:20.947Z level=error msg="db pool exhausted" waiting=2809
+time=2026-10-23T11:41:23.742Z level=error msg="db pool exhausted" waiting=2436
+time=2026-10-23T11:41:26.364Z level=error msg="db pool exhausted" waiting=1176
+time=2026-10-23T11:41:29.140Z level=info msg="request served" method=POST path=/api/bookings status=201
+time=2026-10-23T11:41:29.843Z level=debug msg="slow query" table=bookings duration_ms=182
+time=2026-10-23T11:41:29.197Z level=info msg="request served" method=GET path=/api/plots status=200

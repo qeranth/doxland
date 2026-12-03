@@ -1,0 +1,45 @@
+2026-10-21 14:02:11,331 INFO    worker.queue: picked up job resize-image id=5455
+2026-10-21 14:02:11,305 INFO    worker.queue: picked up job resize-image id=895
+2026-10-21 14:02:15,342 WARNING worker.storage: slow write to bucket, took 6857 ms
+2026-10-21 14:02:17,661 INFO    worker.queue: picked up job resize-image id=8918
+2026-10-21 14:02:22,795 DEBUG   worker.storage: cache hit for thumbnail 3043
+2026-10-21 14:02:27,009 DEBUG   worker.storage: cache hit for thumbnail 3855
+2026-10-21 14:02:31,450 INFO    worker.health: heartbeat ok, 4171 jobs in queue
+2026-10-21 14:02:37,696 INFO    worker.queue: job 4605 finished in 6272 ms
+2026-10-21 14:02:43,934 WARNING worker.storage: slow write to bucket, took 6368 ms
+2026-10-21 14:02:47,379 INFO    worker.queue: job 6684 finished in 2319 ms
+2026-10-21 14:02:53,443 INFO    worker.health: heartbeat ok, 5748 jobs in queue
+2026-10-21 14:02:53,047 INFO    worker.health: heartbeat ok, 2224 jobs in queue
+2026-10-21 14:02:58,679 INFO    worker.queue: picked up job resize-image id=3216
+2026-10-21 14:03:01,596 WARNING worker.storage: slow write to bucket, took 5443 ms
+2026-10-21 14:03:02,588 INFO    worker.queue: job 6560 finished in 8434 ms
+2026-10-21 14:03:07,448 INFO    worker.health: heartbeat ok, 5727 jobs in queue
+2026-10-21 14:03:09,275 INFO    worker.health: heartbeat ok, 6502 jobs in queue
+2026-10-21 14:03:14,730 WARNING worker.storage: slow write to bucket, took 2114 ms
+2026-10-21 14:03:19,456 WARNING worker.storage: slow write to bucket, took 7443 ms
+2026-10-21 14:03:20,173 INFO    worker.queue: job 3696 finished in 4683 ms
+2026-10-21 14:03:24,418 INFO    worker.queue: picked up job resize-image id=4719
+2026-10-21 14:03:26,225 INFO    worker.queue: picked up job resize-image id=1562
+2026-10-21 14:03:30,924 INFO    worker.health: heartbeat ok, 5962 jobs in queue
+2026-10-21 14:03:34,042 DEBUG   worker.storage: cache hit for thumbnail 4742
+2026-10-21 14:03:35,530 INFO    worker.health: heartbeat ok, 7583 jobs in queue
+2026-10-21 14:03:36,024 ERROR   worker.queue: job 3589 failed: timeout after 947 s
+2026-10-21 14:03:41,656 INFO    worker.health: heartbeat ok, 6977 jobs in queue
+2026-10-21 14:03:46,862 DEBUG   worker.storage: cache hit for thumbnail 4333
+2026-10-21 14:03:48,124 ERROR   worker.queue: job 2162 failed: timeout after 4040 s
+2026-10-21 14:03:50,079 INFO    worker.health: heartbeat ok, 7677 jobs in queue
+2026-10-21 14:03:50,984 INFO    worker.queue: picked up job resize-image id=7146
+2026-10-21 14:03:53,999 INFO    worker.queue: job 2077 finished in 1524 ms
+2026-10-21 14:03:56,139 WARNING worker.storage: slow write to bucket, took 4409 ms
+2026-10-21 14:04:01,554 INFO    worker.queue: job 5440 finished in 4056 ms
+2026-10-21 14:04:07,181 INFO    worker.queue: picked up job resize-image id=3500
+2026-10-21 14:04:07,804 INFO    worker.queue: job 991 finished in 40 ms
+2026-10-21 14:04:07,598 DEBUG   worker.storage: cache hit for thumbnail 7108
+2026-10-21 14:04:07,901 INFO    worker.health: heartbeat ok, 7811 jobs in queue
+2026-10-21 14:04:09,977 INFO    worker.queue: picked up job resize-image id=7846
+2026-10-21 14:04:10,673 INFO    worker.queue: job 6823 finished in 45 ms
+2026-10-21 14:04:16,949 INFO    worker.health: heartbeat ok, 260 jobs in queue
+2026-10-21 14:04:20,865 INFO    worker.queue: picked up job resize-image id=8484
+2026-10-21 14:04:20,768 DEBUG   worker.storage: cache hit for thumbnail 1629
+2026-10-21 14:04:25,165 WARNING worker.storage: slow write to bucket, took 5605 ms
+2026-10-21 14:04:29,671 WARNING worker.storage: slow write to bucket, took 1400 ms

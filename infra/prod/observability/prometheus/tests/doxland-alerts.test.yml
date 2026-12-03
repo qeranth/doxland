@@ -1,0 +1,1269 @@
+rule_files:
+  - ../rules/doxland-recording.yml
+  - ../rules/doxland-alerts.yml
+
+evaluation_interval: 30s
+
+tests:
+  - name: availability fast burn pages only when both windows burn
+    interval: 1m
+    input_series:
+      - series: 'doxland_edge_requests_total{upstream="web",method="GET",status_class="2xx"}'
+        values: '0+900x90'
+      - series: 'doxland_edge_requests_total{upstream="web",method="GET",status_class="5xx"}'
+        values: '0+100x90'
+    promql_expr_test:
+      - expr: round(doxland:edge_errors:ratio_rate1h, 0.001)
+        eval_time: 80m
+        exp_samples:
+          - value: 0.1
+      - expr: ALERTS{alertname="DoxlandAvailabilityBudgetFastBurn", alertstate="firing"}
+        eval_time: 80m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandAvailabilityBudgetFastBurn", alertstate="firing", severity="page", slo="availability"}'
+            value: 1
+
+  - name: a short error spike does not page
+    interval: 1m
+    input_series:
+      - series: 'doxland_edge_requests_total{upstream="web",method="GET",status_class="2xx"}'
+        values: '0+1000x90'
+      - series: 'doxland_edge_requests_total{upstream="web",method="GET",status_class="5xx"}'
+        values: '0x84 0+500x5'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandAvailabilityBudgetFastBurn", alertstate="firing"}
+        eval_time: 89m
+        exp_samples: []
+
+  - name: healthy traffic raises nothing
+    interval: 1m
+    input_series:
+      - series: 'doxland_edge_requests_total{upstream="core",method="GET",status_class="2xx"}'
+        values: '0+1000x200'
+      - series: 'doxland_edge_requests_total{upstream="core",method="GET",status_class="5xx"}'
+        values: '0+1x200'
+      - series: 'doxland_edge_request_duration_seconds_bucket{upstream="core",le="2.5"}'
+        values: '0+1000x200'
+      - series: 'doxland_edge_request_duration_seconds_count{upstream="core"}'
+        values: '0+1001x200'
+      - series: 'up{job="doxland-edge",instance="127.0.0.1:21083"}'
+        values: '1x200'
+    promql_expr_test:
+      - expr: ALERTS{alertstate="firing", slo!=""}
+        eval_time: 190m
+        exp_samples: []
+      - expr: ALERTS{alertname="DoxlandEdgeDown"}
+        eval_time: 190m
+        exp_samples: []
+
+  - name: latency fast burn
+    interval: 1m
+    input_series:
+      - series: 'doxland_edge_request_duration_seconds_bucket{upstream="web",le="2.5"}'
+        values: '0+700x90'
+      - series: 'doxland_edge_request_duration_seconds_count{upstream="web"}'
+        values: '0+1000x90'
+      - series: 'doxland_edge_request_duration_seconds_bucket{upstream="edge",le="2.5"}'
+        values: '0+100000x90'
+      - series: 'doxland_edge_request_duration_seconds_count{upstream="edge"}'
+        values: '0+100000x90'
+    promql_expr_test:
+      - expr: round(doxland:edge_slow:ratio_rate1h, 0.001)
+        eval_time: 80m
+        exp_samples:
+          - value: 0.3
+      - expr: ALERTS{alertname="DoxlandLatencyBudgetFastBurn", alertstate="firing"}
+        eval_time: 80m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandLatencyBudgetFastBurn", alertstate="firing", severity="page", slo="latency"}'
+            value: 1
+
+  - name: core is down only when no colour answers
+    interval: 1m
+    input_series:
+      - series: 'up{job="doxland-core",instance="127.0.0.1:21092",colour="blue"}'
+        values: '1x10 0x10'
+      - series: 'up{job="doxland-core",instance="127.0.0.1:21192",colour="green"}'
+        values: '0x10 0x10'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandCoreDown", alertstate="firing"}
+        eval_time: 9m
+        exp_samples: []
+      - expr: ALERTS{alertname="DoxlandCoreDown", alertstate="firing"}
+        eval_time: 19m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandCoreDown", alertstate="firing", severity="page"}'
+            value: 1
+
+  - name: valkey memory alerts
+    interval: 1m
+    input_series:
+      - series: 'redis_memory_max_bytes{instance="127.0.0.1:9121"}'
+        values: '1000x30'
+      - series: 'redis_memory_used_bytes{instance="127.0.0.1:9121"}'
+        values: '500x5 900x10 970x15'
+      - series: 'redis_up{instance="127.0.0.1:9121"}'
+        values: '1x30'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandValkeyMemoryHigh", alertstate="firing"}
+        eval_time: 16m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandValkeyMemoryHigh", alertstate="firing", severity="ticket"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandValkeyMemoryCritical", alertstate="firing"}
+        eval_time: 19m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandValkeyMemoryCritical", alertstate="firing", severity="page"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandValkeyDown"}
+        eval_time: 29m
+        exp_samples: []
+
+  - name: valkey unlimited memory never alerts
+    interval: 1m
+    input_series:
+      - series: 'redis_memory_max_bytes{instance="127.0.0.1:9121"}'
+        values: '0x30'
+      - series: 'redis_memory_used_bytes{instance="127.0.0.1:9121"}'
+        values: '900x30'
+    promql_expr_test:
+      - expr: ALERTS{alertname=~"DoxlandValkeyMemory.*"}
+        eval_time: 29m
+        exp_samples: []
+
+  - name: backups must be verified within 36 hours
+    interval: 1h
+    input_series:
+      - series: 'doxland_backup_last_verified_timestamp_seconds'
+        values: '0x48'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandBackupStale", alertstate="firing"}
+        eval_time: 30h
+        exp_samples: []
+      - expr: ALERTS{alertname="DoxlandBackupStale", alertstate="firing"}
+        eval_time: 38h
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandBackupStale", alertstate="firing", severity="page"}'
+            value: 1
+
+  - name: dead letters and backlog
+    interval: 1m
+    input_series:
+      - series: 'doxland_scanner_dead_letters_total{instance="127.0.0.1:21095"}'
+        values: '0x20 1x40'
+      - series: 'doxland_scanner_pending{instance="127.0.0.1:21095"}'
+        values: '10x10 600x30'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandScannerDeadLetters", alertstate="firing"}
+        eval_time: 25m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandScannerDeadLetters", alertstate="firing", severity="ticket"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandScannerBacklog", alertstate="firing"}
+        eval_time: 20m
+        exp_samples: []
+      - expr: ALERTS{alertname="DoxlandScannerBacklog", alertstate="firing"}
+        eval_time: 30m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandScannerBacklog", alertstate="firing", severity="ticket"}'
+            value: 1
+
+  - name: core database marked down pages after a minute
+    interval: 30s
+    input_series:
+      - series: 'doxland_core_db_up{instance="127.0.0.1:21092"}'
+        values: '1x10 0x10'
+      - series: 'doxland_scanner_valkey_up{instance="127.0.0.1:21095"}'
+        values: '1x20'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandCoreDatabaseDown", alertstate="firing"}
+        eval_time: 5m
+        exp_samples: []
+      - expr: ALERTS{alertname="DoxlandCoreDatabaseDown", alertstate="firing"}
+        eval_time: 7m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandCoreDatabaseDown", alertstate="firing", severity="page"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandScannerValkeyDown"}
+        eval_time: 9m
+        exp_samples: []
+
+  - name: a stopped trending job raises a ticket while core is up
+    interval: 1m
+    input_series:
+      - series: 'doxland_core_jobs_total{kind="trending.compute",result="done"}'
+        values: '0+1x10 10x40'
+      - series: 'doxland_core_jobs_total{kind="stats.rollup",result="done"}'
+        values: '0+1x50'
+      - series: 'up{job="doxland-core",instance="127.0.0.1:21092"}'
+        values: '1x50'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandTrendingStale", alertstate="firing"}
+        eval_time: 20m
+        exp_samples: []
+      - expr: ALERTS{alertname="DoxlandTrendingStale", alertstate="firing"}
+        eval_time: 40m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandTrendingStale", alertstate="firing", severity="ticket"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandStatsRollupStale"}
+        eval_time: 50m
+        exp_samples: []
+
+  - name: a job that never ran still counts as stale, a down core does not
+    interval: 1m
+    input_series:
+      - series: 'up{job="doxland-core",instance="127.0.0.1:21092"}'
+        values: '1x60'
+      - series: 'up{job="doxland-core",instance="127.0.0.1:21192"}'
+        values: '0x60'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandViewsFlushStale", alertstate="firing"}
+        eval_time: 15m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandViewsFlushStale", alertstate="firing", severity="ticket"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandRetentionStale", alertstate="firing"}
+        eval_time: 25m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandRetentionStale", alertstate="firing", severity="ticket"}'
+            value: 1
+
+  - name: stale-job alerts stay quiet while core restarts
+    interval: 1m
+    input_series:
+      - series: 'up{job="doxland-core",instance="127.0.0.1:21092"}'
+        values: '1x10 0x5 1x30'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandViewsFlushStale", alertstate="firing"}
+        eval_time: 18m
+        exp_samples: []
+
+  - name: trending drops and the daily cap
+    interval: 1m
+    input_series:
+      - series: 'doxland_core_trending_tracked_total{result="dropped"}'
+        values: '0+20x40'
+      - series: 'doxland_core_trending_tracked_total{result="global_capped"}'
+        values: '0x20 1+1x20'
+      - series: 'doxland_core_trending_tracked_total{result="added"}'
+        values: '0+500x40'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandTrendingCountsDropped", alertstate="firing"}
+        eval_time: 35m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandTrendingCountsDropped", alertstate="firing", severity="info"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandTrendingGlobalCap", alertstate="firing"}
+        eval_time: 30m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandTrendingGlobalCap", alertstate="firing", severity="info"}'
+            value: 1
+
+  - name: embed policy, shared cache and scanner contract tickets
+    interval: 1m
+    input_series:
+      - series: 'doxland_edge_embed_framing_total{result="denied"}'
+        values: '0+1x40'
+      - series: 'doxland_edge_embed_framing_total{result="allowed"}'
+        values: '0+50x40'
+      - series: 'doxland_edge_shared_cache_fixes_total{upstream="web"}'
+        values: '0x10 1x30'
+      - series: 'doxland_scanner_errors_total{stage="encrypted_content"}'
+        values: '0x10 1x30'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandEmbedFramingDenied", alertstate="firing"}
+        eval_time: 35m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandEmbedFramingDenied", alertstate="firing", severity="ticket"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandSharedCacheFix", alertstate="firing"}
+        eval_time: 20m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandSharedCacheFix", alertstate="firing", severity="ticket"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandScannerOfferedEncryptedContent", alertstate="firing"}
+        eval_time: 20m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandScannerOfferedEncryptedContent", alertstate="firing", severity="ticket"}'
+            value: 1
+
+  - name: a stopped intel backfill raises a ticket while core is up
+    interval: 1m
+    input_series:
+      - series: 'doxland_core_jobs_total{kind="intel.backfill",result="done"}'
+        values: '0+6x10 60x40'
+      - series: 'up{job="doxland-core",instance="127.0.0.1:21092"}'
+        values: '1x50'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandIntelBackfillStale", alertstate="firing"}
+        eval_time: 20m
+        exp_samples: []
+      - expr: ALERTS{alertname="DoxlandIntelBackfillStale", alertstate="firing"}
+        eval_time: 32m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandIntelBackfillStale", alertstate="firing", severity="ticket"}'
+            value: 1
+
+  - name: an intel backfill that never ran is stale, a restarting core is not
+    interval: 1m
+    input_series:
+      - series: 'up{job="doxland-core",instance="127.0.0.1:21092"}'
+        values: '1x30 0x3 1x30'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandIntelBackfillStale", alertstate="firing"}
+        eval_time: 25m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandIntelBackfillStale", alertstate="firing", severity="ticket"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandIntelBackfillStale", alertstate="firing"}
+        eval_time: 40m
+        exp_samples: []
+
+  - name: an intel backlog that stays flat or grows back while the job runs raises a ticket
+    interval: 1m
+    input_series:
+      - series: 'doxland_core_intel_backlog{instance="127.0.0.1:21092"}'
+        values: '500x70'
+      - series: 'doxland_core_jobs_total{kind="intel.backfill",result="done"}'
+        values: '0+6x70'
+    promql_expr_test:
+      - expr: doxland:core_intel_backlog:max
+        eval_time: 10m
+        exp_samples:
+          - labels: 'doxland:core_intel_backlog:max'
+            value: 500
+      - expr: ALERTS{alertname="DoxlandIntelBacklogStuck", alertstate="firing"}
+        eval_time: 25m
+        exp_samples: []
+      - expr: ALERTS{alertname="DoxlandIntelBacklogStuck", alertstate="firing"}
+        eval_time: 45m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandIntelBacklogStuck", alertstate="firing", severity="ticket"}'
+            value: 1
+
+  - name: a backlog that grew back counts as stuck
+    interval: 1m
+    input_series:
+      - series: 'doxland_core_intel_backlog{instance="127.0.0.1:21092"}'
+        values: '1000x10 200x10 1000x50'
+      - series: 'doxland_core_jobs_total{kind="intel.backfill",result="done"}'
+        values: '0+6x70'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandIntelBacklogStuck", alertstate="firing"}
+        eval_time: 30m
+        exp_samples: []
+      - expr: ALERTS{alertname="DoxlandIntelBacklogStuck", alertstate="firing"}
+        eval_time: 55m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandIntelBacklogStuck", alertstate="firing", severity="ticket"}'
+            value: 1
+
+  - name: a draining backlog does not raise the stuck ticket
+    interval: 1m
+    input_series:
+      - series: 'doxland_core_intel_backlog{instance="127.0.0.1:21092"}'
+        values: '5000-50x70'
+      - series: 'doxland_core_jobs_total{kind="intel.backfill",result="done"}'
+        values: '0+6x70'
+      - series: 'doxland_core_intel_backlog{instance="127.0.0.1:21192"}'
+        values: '0x70'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandIntelBacklogStuck", alertstate="firing"}
+        eval_time: 60m
+        exp_samples: []
+
+  - name: a backlog without completed runs is left to the stale ticket
+    interval: 1m
+    input_series:
+      - series: 'doxland_core_intel_backlog{instance="127.0.0.1:21092"}'
+        values: '300x70'
+      - series: 'doxland_core_jobs_total{kind="intel.backfill",result="done"}'
+        values: '7x70'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandIntelBacklogStuck", alertstate="firing"}
+        eval_time: 60m
+        exp_samples: []
+
+  - name: an empty backlog stays quiet
+    interval: 1m
+    input_series:
+      - series: 'doxland_core_intel_backlog{instance="127.0.0.1:21092"}'
+        values: '0x70'
+      - series: 'doxland_core_jobs_total{kind="intel.backfill",result="done"}'
+        values: '0+6x70'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandIntelBacklogStuck", alertstate="firing"}
+        eval_time: 60m
+        exp_samples: []
+
+  - name: degraded views raise a ticket with enough traffic, other sources do not count
+    interval: 1m
+    input_series:
+      - series: 'doxland_core_intel_total{source="view",result="ok"}'
+        values: '0+60x40'
+      - series: 'doxland_core_intel_total{source="view",result="cached"}'
+        values: '0+30x40'
+      - series: 'doxland_core_intel_total{source="embed",result="degraded"}'
+        values: '0+10x40'
+      - series: 'doxland_core_intel_total{source="create",result="degraded"}'
+        values: '0+1000x40'
+    promql_expr_test:
+      - expr: round(doxland:core_intel_degraded_views:ratio_rate5m, 0.001)
+        eval_time: 30m
+        exp_samples:
+          - value: 0.1
+      - expr: ALERTS{alertname="DoxlandIntelDegradedViews", alertstate="firing"}
+        eval_time: 12m
+        exp_samples: []
+      - expr: ALERTS{alertname="DoxlandIntelDegradedViews", alertstate="firing"}
+        eval_time: 30m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandIntelDegradedViews", alertstate="firing", severity="ticket"}'
+            value: 1
+
+  - name: quiet sites and healthy views do not raise the degraded ticket
+    interval: 1m
+    input_series:
+      - series: 'doxland_core_intel_total{source="view",result="ok",instance="quiet"}'
+        values: '0+0.3x40'
+      - series: 'doxland_core_intel_total{source="view",result="degraded",instance="quiet"}'
+        values: '0+0.3x40'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandIntelDegradedViews", alertstate="firing"}
+        eval_time: 35m
+        exp_samples: []
+
+  - name: one degraded view in a hundred is healthy
+    interval: 1m
+    input_series:
+      - series: 'doxland_core_intel_total{source="view",result="ok"}'
+        values: '0+990x40'
+      - series: 'doxland_core_intel_total{source="view",result="degraded"}'
+        values: '0+10x40'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandIntelDegradedViews", alertstate="firing"}
+        eval_time: 35m
+        exp_samples: []
+
+  - name: pay down pages after 5 minutes
+    interval: 1m
+    input_series:
+      - series: 'up{job="doxland-pay",instance="127.0.0.1:21101"}'
+        values: '1x5 0x10'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandPayDown", alertstate="firing"}
+        eval_time: 9m
+        exp_samples: []
+      - expr: ALERTS{alertname="DoxlandPayDown", alertstate="firing"}
+        eval_time: 12m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandPayDown", alertstate="firing", instance="127.0.0.1:21101", job="doxland-pay", severity="page"}'
+            value: 1
+
+  - name: an address integrity failure pages at once, per network
+    interval: 1m
+    input_series:
+      - series: 'doxland_pay_address_integrity{network="tron"}'
+        values: '1 1 0 0'
+      - series: 'doxland_pay_address_integrity{network="ton"}'
+        values: '1 1 1 1'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandPayAddressIntegrity", alertstate="firing"}
+        eval_time: 1m
+        exp_samples: []
+      - expr: ALERTS{alertname="DoxlandPayAddressIntegrity", alertstate="firing"}
+        eval_time: 3m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandPayAddressIntegrity", alertstate="firing", network="tron", severity="page"}'
+            value: 1
+
+  - name: invariant violations page at once
+    interval: 1m
+    input_series:
+      - series: 'doxland_pay_invariant_violations'
+        values: '0 0 2 2'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandPayInvariant", alertstate="firing"}
+        eval_time: 1m
+        exp_samples: []
+      - expr: ALERTS{alertname="DoxlandPayInvariant", alertstate="firing"}
+        eval_time: 2m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandPayInvariant", alertstate="firing", severity="page"}'
+            value: 1
+
+  - name: a post-final reorganisation pages and clears after an hour
+    interval: 5m
+    input_series:
+      - series: 'doxland_pay_post_final_reorgs_total{network="bsc"}'
+        values: '0 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandPayPostFinalReorg", alertstate="firing"}
+        eval_time: 15m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandPayPostFinalReorg", alertstate="firing", network="bsc", severity="page"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandPayPostFinalReorg", alertstate="firing"}
+        eval_time: 85m
+        exp_samples: []
+
+  - name: watchers down and stale, disabled networks stay quiet
+    interval: 1m
+    input_series:
+      - series: 'doxland_pay_watcher_state{network="solana",state="down"}'
+        values: '0x5 1x20'
+      - series: 'doxland_pay_watcher_state{network="solana",state="disabled"}'
+        values: '0x25'
+      - series: 'doxland_pay_watcher_state{network="litecoin",state="disabled"}'
+        values: '1x25'
+      - series: 'doxland_pay_watcher_last_ok_timestamp_seconds{network="solana"}'
+        values: '0+0x25'
+      - series: 'doxland_pay_watcher_last_ok_timestamp_seconds{network="litecoin"}'
+        values: '0+0x25'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandPayWatcherDown", alertstate="firing"}
+        eval_time: 14m
+        exp_samples: []
+      - expr: ALERTS{alertname="DoxlandPayWatcherDown", alertstate="firing"}
+        eval_time: 16m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandPayWatcherDown", alertstate="firing", network="solana", severity="ticket", state="down"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandPayWatcherStale", alertstate="firing"}
+        eval_time: 22m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandPayWatcherStale", alertstate="firing", network="solana", severity="ticket"}'
+            value: 1
+
+  - name: a stale oracle only matters while crypto is on
+    interval: 1m
+    input_series:
+      - series: 'doxland_pay_oracle_state{asset="TON",state="live"}'
+        values: '0x40'
+      - series: 'doxland_pay_watcher_state{network="ton",state="ok"}'
+        values: '0x20 1x20'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandPayOracleStale", alertstate="firing"}
+        eval_time: 18m
+        exp_samples: []
+      - expr: ALERTS{alertname="DoxlandPayOracleStale", alertstate="firing"}
+        eval_time: 38m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandPayOracleStale", alertstate="firing", asset="TON", severity="ticket", state="live"}'
+            value: 1
+
+  - name: review, disputes, dead outbox rows and the gap limit raise tickets
+    interval: 5m
+    input_series:
+      - series: 'doxland_pay_review_oldest_seconds'
+        values: '600 3700x100'
+      - series: 'doxland_pay_disputed{network="ethereum"}'
+        values: '1x100'
+      - series: 'doxland_pay_outbox_dead{target="core"}'
+        values: '0 1x100'
+      - series: 'doxland_pay_gap_used_ratio{network="bitcoin"}'
+        values: '0.5 0.95x100'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandPayReviewWaiting", alertstate="firing"}
+        eval_time: 0m
+        exp_samples: []
+      - expr: ALERTS{alertname="DoxlandPayReviewWaiting", alertstate="firing"}
+        eval_time: 5m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandPayReviewWaiting", alertstate="firing", severity="ticket"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandPayDisputed", alertstate="firing"}
+        eval_time: 5h
+        exp_samples: []
+      - expr: ALERTS{alertname="DoxlandPayDisputed", alertstate="firing"}
+        eval_time: 6h30m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandPayDisputed", alertstate="firing", network="ethereum", severity="ticket"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandPayOutboxDead", alertstate="firing"}
+        eval_time: 5m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandPayOutboxDead", alertstate="firing", severity="ticket", target="core"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandPayGapLimit", alertstate="firing"}
+        eval_time: 5m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandPayGapLimit", alertstate="firing", network="bitcoin", severity="ticket"}'
+            value: 1
+
+  - name: tgbot down and a revoked token page
+    interval: 1m
+    input_series:
+      - series: 'up{job="doxland-tgbot",instance="127.0.0.1:21112"}'
+        values: '1x3 0x10'
+      - series: 'doxland_tg_api_calls_total{method="getUpdates",kind="unauthorized"}'
+        values: '0 0 0 1 1 1 1 1 1 1 1'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandTgDown", alertstate="firing"}
+        eval_time: 10m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandTgDown", alertstate="firing", instance="127.0.0.1:21112", job="doxland-tgbot", severity="page"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandTgUnauthorized", alertstate="firing"}
+        eval_time: 4m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandTgUnauthorized", alertstate="firing", kind="unauthorized", method="getUpdates", severity="page"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandTgUnauthorized", alertstate="firing"}
+        eval_time: 10m
+        exp_samples: []
+
+  - name: polling staleness ignores webhook mode
+    interval: 1m
+    input_series:
+      - series: 'doxland_tg_last_poll_ok_timestamp_seconds{instance="polling"}'
+        values: '60 120 180 180x15'
+      - series: 'doxland_tg_last_poll_ok_timestamp_seconds{instance="webhook"}'
+        values: '0x18'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandTgPollStale", alertstate="firing"}
+        eval_time: 6m
+        exp_samples: []
+      - expr: ALERTS{alertname="DoxlandTgPollStale", alertstate="firing"}
+        eval_time: 9m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandTgPollStale", alertstate="firing", instance="polling", severity="ticket"}'
+            value: 1
+
+  - name: conflicts, rights, feed lag and orphans raise tickets
+    interval: 1m
+    input_series:
+      - series: 'doxland_tg_api_calls_total{method="getUpdates",kind="conflict"}'
+        values: '0 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1'
+      - series: 'doxland_tg_channel_rights_ok'
+        values: '1 1 0x20'
+      - series: 'doxland_tg_feed_lag_seconds'
+        values: '10 400x20'
+      - series: 'doxland_tg_ambiguous_total{result="orphaned"}'
+        values: '0 0 0 1x20'
+      - series: 'doxland_tg_stars_total{event="orphan",result="detected"}'
+        values: '0 1x20'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandTgPollConflict", alertstate="firing"}
+        eval_time: 3m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandTgPollConflict", alertstate="firing", kind="conflict", method="getUpdates", severity="ticket"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandTgPollConflict", alertstate="firing"}
+        eval_time: 15m
+        exp_samples: []
+      - expr: ALERTS{alertname="DoxlandTgChannelRights", alertstate="firing"}
+        eval_time: 4m
+        exp_samples: []
+      - expr: ALERTS{alertname="DoxlandTgChannelRights", alertstate="firing"}
+        eval_time: 8m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandTgChannelRights", alertstate="firing", severity="ticket"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandTgFeedLag", alertstate="firing"}
+        eval_time: 12m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandTgFeedLag", alertstate="firing", severity="ticket"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandTgOrphan", alertstate="firing"}
+        eval_time: 5m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandTgOrphan", alertstate="firing", result="orphaned", severity="ticket"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandTgStarsOrphan", alertstate="firing"}
+        eval_time: 5m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandTgStarsOrphan", alertstate="firing", event="orphan", result="detected", severity="ticket"}'
+            value: 1
+
+  - name: stuck channel operations need both a backlog and no posts
+    interval: 1m
+    input_series:
+      - series: 'doxland_tg_ops_pending{scope="channel"}'
+        values: '80x60'
+      - series: 'doxland_tg_posts_total{kind="single",result="sent"}'
+        values: '0+1x20 20x40'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandTgOpsStuck", alertstate="firing"}
+        eval_time: 20m
+        exp_samples: []
+      - expr: ALERTS{alertname="DoxlandTgOpsStuck", alertstate="firing"}
+        eval_time: 55m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandTgOpsStuck", alertstate="firing", scope="channel", severity="ticket"}'
+            value: 1
+
+  - name: slow pre-checkout answers
+    interval: 1m
+    input_series:
+      - series: 'doxland_tg_precheck_seconds_bucket{le="1"}'
+        values: '0+1x40'
+      - series: 'doxland_tg_precheck_seconds_bucket{le="3"}'
+        values: '0+1x40'
+      - series: 'doxland_tg_precheck_seconds_bucket{le="5"}'
+        values: '0+10x40'
+      - series: 'doxland_tg_precheck_seconds_bucket{le="+Inf"}'
+        values: '0+10x40'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandTgPrecheckSlow", alertstate="firing"}
+        eval_time: 10m
+        exp_samples: []
+      - expr: ALERTS{alertname="DoxlandTgPrecheckSlow", alertstate="firing"}
+        eval_time: 35m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandTgPrecheckSlow", alertstate="firing", severity="ticket"}'
+            value: 1
+
+  - name: a sealed key service pages after a minute
+    interval: 1m
+    input_series:
+      - series: 'doxland_keyd_state{service="core"}'
+        values: '2x5 1x10'
+      - series: 'doxland_keyd_state{service="tgbot"}'
+        values: '2x15'
+      - series: 'doxland_keyd_up{job="node"}'
+        values: '1x15'
+      - series: 'doxland_keyd_unsealed{job="node"}'
+        values: '1x15'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandKeydSealed", alertstate="firing"}
+        eval_time: 5m
+        exp_samples: []
+      - expr: ALERTS{alertname="DoxlandKeydSealed", alertstate="firing"}
+        eval_time: 10m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandKeydSealed", alertstate="firing", service="core", severity="page"}'
+            value: 1
+
+  - name: the status timer reporting a sealed keyd pages too
+    interval: 1m
+    input_series:
+      - series: 'doxland_keyd_up{job="node"}'
+        values: '1x15'
+      - series: 'doxland_keyd_unsealed{job="node"}'
+        values: '1x4 0x10'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandKeydSealed", alertstate="firing"}
+        eval_time: 10m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandKeydSealed", alertstate="firing", severity="page"}'
+            value: 1
+
+  - name: a keyring revision going backwards pages, a process start does not
+    interval: 1m
+    input_series:
+      - series: 'doxland_keyd_keyring_revision{service="tgbot"}'
+        values: '0 3x10 0 3x5 2x10'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandKeyringRolledBack", alertstate="firing"}
+        eval_time: 12m
+        exp_samples: []
+      - expr: ALERTS{alertname="DoxlandKeyringRolledBack", alertstate="firing"}
+        eval_time: 20m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandKeyringRolledBack", alertstate="firing", service="tgbot", severity="page"}'
+            value: 1
+
+  - name: re-wrapping that stands still for two hours while a generation retires
+    interval: 1m
+    input_series:
+      - series: 'doxland_keys_rewrap_remaining{service="core"}'
+        values: '500x200'
+      - series: 'doxland_keys_rewrap_remaining{service="tgbot"}'
+        values: '500-1x200'
+      - series: 'doxland_keyd_generations{state="retiring"}'
+        values: '1x200'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandRewrapStalled", alertstate="firing"}
+        eval_time: 100m
+        exp_samples: []
+      - expr: ALERTS{alertname="DoxlandRewrapStalled", alertstate="firing"}
+        eval_time: 140m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandRewrapStalled", alertstate="firing", service="core", severity="ticket"}'
+            value: 1
+
+  - name: a sealing job that stops completing raises a ticket, a running one does not
+    interval: 1m
+    input_series:
+      - series: 'up{job="doxland-core",instance="127.0.0.1:21092"}'
+        values: '1x60'
+      - series: 'doxland_core_jobs_total{kind="seal.migrate",result="done"}'
+        values: '0+1x20 20x40'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandSealMigrateStalled", alertstate="firing"}
+        eval_time: 20m
+        exp_samples: []
+      - expr: ALERTS{alertname="DoxlandSealMigrateStalled", alertstate="firing"}
+        eval_time: 45m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandSealMigrateStalled", alertstate="firing", severity="ticket"}'
+            value: 1
+
+  - name: an old key-encryption key and an ordinary-memory arena raise tickets
+    interval: 1m
+    input_series:
+      - series: 'doxland_keyd_kek_age_seconds{job="node"}'
+        values: '3023000+60x30'
+      - series: 'doxland_keyd_arena{job="node",kind="anonymous"}'
+        values: '1x30'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandKekDue", alertstate="firing"}
+        eval_time: 10m
+        exp_samples: []
+      - expr: ALERTS{alertname="DoxlandKekDue", alertstate="firing"}
+        eval_time: 25m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandKekDue", alertstate="firing", job="node", severity="ticket"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandKeydArenaAnonymous", alertstate="firing"}
+        eval_time: 10m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandKeydArenaAnonymous", alertstate="firing", job="node", kind="anonymous", severity="ticket"}'
+            value: 1
+
+  - name: a healthy key service raises nothing
+    interval: 1m
+    input_series:
+      - series: 'doxland_keyd_state{service="core"}'
+        values: '2x200'
+      - series: 'doxland_keyd_up{job="node"}'
+        values: '1x200'
+      - series: 'doxland_keyd_unsealed{job="node"}'
+        values: '1x200'
+      - series: 'doxland_keyd_keyring_revision{service="core"}'
+        values: '4x100 5x100'
+      - series: 'doxland_keyd_arena{job="node",kind="secretmem"}'
+        values: '1x200'
+      - series: 'doxland_keyd_kek_age_seconds{job="node"}'
+        values: '86400+60x200'
+      - series: 'doxland_keys_rewrap_remaining{service="core"}'
+        values: '0x200'
+    promql_expr_test:
+      - expr: ALERTS{alertname=~"DoxlandKeyd.*|DoxlandKeyring.*|DoxlandKek.*|DoxlandRewrap.*"}
+        eval_time: 190m
+        exp_samples: []
+
+  - name: cards down and failing renders
+    interval: 1m
+    input_series:
+      - series: 'up{job="doxland-cards",instance="127.0.0.1:21121"}'
+        values: '0x60'
+      - series: 'doxland_cards_renders_total{kind="paste",result="ok"}'
+        values: '0+10x60'
+      - series: 'doxland_cards_renders_total{kind="paste",result="core_error"}'
+        values: '0+10x60'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandCardsDown", alertstate="firing"}
+        eval_time: 6m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandCardsDown", alertstate="firing", instance="127.0.0.1:21121", job="doxland-cards", severity="ticket"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandCardsFailing", alertstate="firing"}
+        eval_time: 40m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandCardsFailing", alertstate="firing", severity="ticket"}'
+            value: 1
+
+  - name: notification digests that stop running
+    interval: 1m
+    input_series:
+      - series: 'doxland_tg_notify_last_run_timestamp_seconds'
+        values: '60x30'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandTgNotifyStalled", alertstate="firing"}
+        eval_time: 10m
+        exp_samples: []
+      - expr: ALERTS{alertname="DoxlandTgNotifyStalled", alertstate="firing"}
+        eval_time: 20m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandTgNotifyStalled", alertstate="firing", severity="ticket"}'
+            value: 1
+
+  - name: the media worker alert needs a failure share above 5 % and at least three failures
+    interval: 1m
+    input_series:
+      - series: 'doxland_core_jobs_total{kind="media.process",result="done"}'
+        values: '0+10x40'
+      - series: 'doxland_media_worker_failures_total{reason="timeout"}'
+        values: '0+1x40'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandMediaWorkerFailing", alertstate="firing"}
+        eval_time: 30m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandMediaWorkerFailing", alertstate="firing", severity="ticket"}'
+            value: 1
+
+  - name: one media worker failure among many jobs stays quiet
+    interval: 1m
+    input_series:
+      - series: 'doxland_core_jobs_total{kind="media.process",result="done"}'
+        values: '0+10x40'
+      - series: 'doxland_media_worker_failures_total{reason="seccomp"}'
+        values: '0x20 1x20'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandMediaWorkerFailing"}
+        eval_time: 30m
+        exp_samples: []
+
+  - name: photos re-sent for checking raise the pending alert
+    interval: 1m
+    input_series:
+      - series: 'doxland_core_photo_events_reemitted_total'
+        values: '0x10 0+1x30'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandPhotosPendingTooLong", alertstate="firing"}
+        eval_time: 30m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandPhotosPendingTooLong", alertstate="firing", severity="ticket"}'
+            value: 1
+
+  - name: the provider alert fires after five minutes down and clears when it answers
+    interval: 1m
+    input_series:
+      - series: 'doxland_scanner_child_safety_up{instance="127.0.0.1:21095",job="doxland-scanner"}'
+        values: '1x5 0x10 1x10'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandChildSafetyProviderDown", alertstate="firing"}
+        eval_time: 12m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandChildSafetyProviderDown", alertstate="firing", severity="ticket"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandChildSafetyProviderDown"}
+        eval_time: 22m
+        exp_samples: []
+
+  - name: a photo in review for more than a day raises the review alert
+    interval: 5m
+    input_series:
+      - series: 'doxland_core_photos_oldest_seconds{state="review",instance="127.0.0.1:21092",job="doxland-core"}'
+        values: '80000+300x40'
+      - series: 'doxland_core_photos_oldest_seconds{state="pending",instance="127.0.0.1:21092",job="doxland-core"}'
+        values: '200000x40'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandPhotoReviewStale", alertstate="firing"}
+        eval_time: 3h
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandPhotoReviewStale", alertstate="firing", severity="ticket"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandPhotoReviewStale"}
+        eval_time: 30m
+        exp_samples: []
+
+  - name: a staff decision empties the review and the alert resolves
+    interval: 5m
+    input_series:
+      - series: 'doxland_core_photos_oldest_seconds{state="review",instance="127.0.0.1:21092",job="doxland-core"}'
+        values: '90000x10 0x20'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandPhotoReviewStale", alertstate="firing"}
+        eval_time: 40m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandPhotoReviewStale", alertstate="firing", severity="ticket"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandPhotoReviewStale"}
+        eval_time: 90m
+        exp_samples: []
+
+  - name: a group key copy backlog raises a ticket after 30 minutes
+    interval: 5m
+    input_series:
+      - series: 'doxland_core_group_copies_pending{instance="127.0.0.1:21092",job="doxland-core"}'
+        values: '5000x3 150000x10 2000x5'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandGroupCopiesBacklog", alertstate="firing"}
+        eval_time: 30m
+        exp_samples: []
+      - expr: ALERTS{alertname="DoxlandGroupCopiesBacklog", alertstate="firing"}
+        eval_time: 50m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandGroupCopiesBacklog", alertstate="firing", severity="ticket"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandGroupCopiesBacklog"}
+        eval_time: 85m
+        exp_samples: []
+
+  - name: fragment requests answered with full pages raise the navigation alert
+    interval: 1m
+    input_series:
+      - series: 'doxland_web_nav_total{purpose="navigate",outcome="envelope"}'
+        values: '0+90x40'
+      - series: 'doxland_web_nav_total{purpose="navigate",outcome="full"}'
+        values: '0+10x40'
+      - series: 'doxland_web_nav_total{purpose="prefetch",outcome="refused"}'
+        values: '0+500x40'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandNavFallbacks", alertstate="firing"}
+        eval_time: 25m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandNavFallbacks", alertstate="firing", severity="ticket"}'
+            value: 1
+
+  - name: refused prefetches and a few fallbacks keep the navigation alert quiet
+    interval: 1m
+    input_series:
+      - series: 'doxland_web_nav_total{purpose="navigate",outcome="envelope"}'
+        values: '0+99x40'
+      - series: 'doxland_web_nav_total{purpose="navigate",outcome="fallback"}'
+        values: '0+1x40'
+      - series: 'doxland_web_nav_total{purpose="prefetch",outcome="refused"}'
+        values: '0+900x40'
+      - series: 'doxland_web_nav_total{purpose="navigate",outcome="ignored"}'
+        values: '0+900x40'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandNavFallbacks"}
+        eval_time: 30m
+        exp_samples: []
+
+  - name: a deep message queue raises a ticket
+    interval: 1m
+    input_series:
+      - series: 'doxland_core_dm_queue_depth{instance="127.0.0.1:21092",job="doxland-core"}'
+        values: '5000x5 150000x20'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandMessageQueueDeep", alertstate="firing"}
+        eval_time: 20m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandMessageQueueDeep", alertstate="firing", severity="ticket"}'
+            value: 1
+
+  - name: a missing paste of the day is noticed at 00:30 and a done pick is not
+    interval: 1m
+    input_series:
+      - series: 'up{job="doxland-core",instance="127.0.0.1:21092"}'
+        values: '1x60'
+      - series: 'doxland_core_jobs_total{kind="today.pick",result="done"}'
+        values: '0x60'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandTodayPickMissing", alertstate="firing"}
+        eval_time: 31m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandTodayPickMissing", alertstate="firing", severity="ticket"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandTodayPickMissing"}
+        eval_time: 29m
+        exp_samples: []
+
+  - name: a pick at 00:10 keeps the day alert quiet
+    interval: 1m
+    input_series:
+      - series: 'up{job="doxland-core",instance="127.0.0.1:21092"}'
+        values: '1x60'
+      - series: 'doxland_core_jobs_total{kind="today.pick",result="done"}'
+        values: '0x9 1x50'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandTodayPickMissing"}
+        eval_time: 55m
+        exp_samples: []
+
+  - name: slow pages, slow queries and a 5xx rate raise their tickets
+    interval: 1m
+    input_series:
+      - series: 'doxland_web_page_seconds_bucket{route="paste.show",le="0.25"}'
+        values: '0+10x40'
+      - series: 'doxland_web_page_seconds_bucket{route="paste.show",le="0.5"}'
+        values: '0+20x40'
+      - series: 'doxland_web_page_seconds_bucket{route="paste.show",le="+Inf"}'
+        values: '0+20x40'
+      - series: 'doxland_web_page_seconds_count{route="paste.show"}'
+        values: '0+20x40'
+      - series: 'doxland_store_query_seconds_bucket{query="paste.view",le="0.25"}'
+        values: '0+90x40'
+      - series: 'doxland_store_query_seconds_bucket{query="paste.view",le="1"}'
+        values: '0+100x40'
+      - series: 'doxland_store_query_seconds_bucket{query="paste.view",le="+Inf"}'
+        values: '0+100x40'
+      - series: 'doxland_store_query_seconds_count{query="paste.view"}'
+        values: '0+100x40'
+      - series: 'doxland_edge_requests_total{upstream="web",method="GET",status_class="2xx"}'
+        values: '0+970x40'
+      - series: 'doxland_edge_requests_total{upstream="web",method="GET",status_class="5xx"}'
+        values: '0+30x40'
+    promql_expr_test:
+      - expr: count(ALERTS{alertname=~"DoxlandPagesSlow|DoxlandStoreQueriesSlow|DoxlandEdgeErrorRate", alertstate="firing"})
+        eval_time: 35m
+        exp_samples:
+          - value: 3
+
+  - name: fast pages and queries raise nothing
+    interval: 1m
+    input_series:
+      - series: 'doxland_web_page_seconds_bucket{route="paste.show",le="0.1"}'
+        values: '0+20x40'
+      - series: 'doxland_web_page_seconds_bucket{route="paste.show",le="+Inf"}'
+        values: '0+20x40'
+      - series: 'doxland_web_page_seconds_count{route="paste.show"}'
+        values: '0+20x40'
+      - series: 'doxland_store_query_seconds_bucket{query="paste.view",le="0.05"}'
+        values: '0+100x40'
+      - series: 'doxland_store_query_seconds_bucket{query="paste.view",le="+Inf"}'
+        values: '0+100x40'
+      - series: 'doxland_store_query_seconds_count{query="paste.view"}'
+        values: '0+100x40'
+    promql_expr_test:
+      - expr: ALERTS{alertname=~"DoxlandPagesSlow|DoxlandStoreQueriesSlow"}
+        eval_time: 35m
+        exp_samples: []
+
+  - name: core health alerts fire on unreachable keys, pool waits, unknown codes, overruns and degraded accounting
+    interval: 1m
+    input_series:
+      - series: 'doxland_keyd_unreachable_total{service="core",op="unwrap",cause="refused"}'
+        values: '0+5x40'
+      - series: 'doxland_store_acquire_failures_total{kind="pool"}'
+        values: '0+1x40'
+      - series: 'doxland_core_uncatalogued_errors_total'
+        values: '0+1x40'
+      - series: 'doxland_core_shutdown_overruns_total'
+        values: '0x20 1+0x19'
+      - series: 'doxland_core_page_views_total{class="anonymous",source="local"}'
+        values: '0+100x40'
+      - series: 'doxland_core_page_memo_fallback_total'
+        values: '0+20x40'
+      - series: 'doxland_core_page_views_unkeyed_total'
+        values: '0+0x40'
+    promql_expr_test:
+      - expr: count(ALERTS{alertname=~"DoxlandKeydUnreachable|DoxlandStorePoolExhausted|DoxlandUncataloguedErrors|DoxlandShutdownOverrun|DoxlandPageAccountingDegraded", alertstate="firing"})
+        eval_time: 35m
+        exp_samples:
+          - value: 5
+
+  - name: a healthy core raises no core health alert
+    interval: 1m
+    input_series:
+      - series: 'doxland_keyd_unreachable_total{service="core",op="unwrap",cause="timeout"}'
+        values: '0+1x40'
+      - series: 'doxland_store_acquire_failures_total{kind="deadline"}'
+        values: '0+1x40'
+      - series: 'doxland_core_uncatalogued_errors_total'
+        values: '0+0x40'
+      - series: 'doxland_core_shutdown_overruns_total'
+        values: '0+0x40'
+      - series: 'doxland_core_page_views_total{class="user",source="valkey"}'
+        values: '0+100x40'
+      - series: 'doxland_core_page_memo_fallback_total'
+        values: '0+1x40'
+      - series: 'doxland_core_page_views_unkeyed_total'
+        values: '0+0x40'
+    promql_expr_test:
+      - expr: ALERTS{alertname=~"DoxlandKeydUnreachable|DoxlandStorePoolExhausted|DoxlandUncataloguedErrors|DoxlandShutdownOverrun|DoxlandPageAccountingDegraded"}
+        eval_time: 35m
+        exp_samples: []
+
+
+  - name: round 10 alerts fire on their signals
+    interval: 1m
+    input_series:
+      - series: 'doxland_core_valkey_seconds_bucket{le="0.01"}'
+        values: '0+90x40'
+      - series: 'doxland_core_valkey_seconds_bucket{le="0.1"}'
+        values: '0+90x40'
+      - series: 'doxland_core_valkey_seconds_bucket{le="0.5"}'
+        values: '0+100x40'
+      - series: 'doxland_core_valkey_seconds_bucket{le="+Inf"}'
+        values: '0+100x40'
+      - series: 'doxland_core_valkey_seconds_count'
+        values: '0+100x40'
+      - series: 'doxland_core_valkey_errors_total{op="nonce"}'
+        values: '0x20 1x20'
+      - series: 'redis_latency_spike_last{event_name="aof-write"}'
+        values: '1700000000x20 1700001200x20'
+      - series: 'redis_memory_used_bytes{instance="127.0.0.1:9121"}'
+        values: '400x40'
+      - series: 'redis_memory_max_bytes{instance="127.0.0.1:9121"}'
+        values: '512x40'
+      - series: 'doxland_core_event_streams{state="open",colour="blue"}'
+        values: '3500x40'
+      - series: 'pg_stat_database_xact_commit{datname="doxland"}'
+        values: '0+1200x80'
+      - series: 'doxland_edge_requests_total{upstream="web",method="GET",status_class="2xx"}'
+        values: '0+10x80'
+      - series: 'doxland_core_job_claim_latency_seconds_bucket{le="0.1"}'
+        values: '0+1x40'
+      - series: 'doxland_core_job_claim_latency_seconds_bucket{le="1"}'
+        values: '0+2x40'
+      - series: 'doxland_core_job_claim_latency_seconds_bucket{le="5"}'
+        values: '0+3x40'
+      - series: 'doxland_core_job_claim_latency_seconds_bucket{le="+Inf"}'
+        values: '0+10x40'
+      - series: 'doxland_core_job_claim_latency_seconds_count'
+        values: '0+10x40'
+      - series: 'doxland_api_requests_total{owner="core",operation="getPaste",principal="anonymous",status_class="2xx"}'
+        values: '0+90x40'
+      - series: 'doxland_api_requests_total{owner="core",operation="getPaste",principal="anonymous",status_class="5xx"}'
+        values: '0+10x40'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandValkeySlow", alertstate="firing"}
+        eval_time: 20m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandValkeySlow", alertstate="firing", severity="ticket"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandValkeyNonceFailures", alertstate="firing"}
+        eval_time: 25m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandValkeyNonceFailures", alertstate="firing", severity="ticket"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandValkeyLatencySpike", alertstate="firing"}
+        eval_time: 25m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandValkeyLatencySpike", alertstate="firing", severity="info"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandValkeyMemoryWarning", alertstate="firing"}
+        eval_time: 35m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandValkeyMemoryWarning", alertstate="firing", severity="ticket"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandEventStreamsNearCap", alertstate="firing"}
+        eval_time: 10m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandEventStreamsNearCap", alertstate="firing", severity="ticket"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandJobClaimSlow", alertstate="firing"}
+        eval_time: 25m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandJobClaimSlow", alertstate="firing", severity="ticket"}'
+            value: 1
+      - expr: ALERTS{alertname="DoxlandApiErrorRate", alertstate="firing"}
+        eval_time: 25m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandApiErrorRate", alertstate="firing", severity="ticket"}'
+            value: 1
+
+  - name: idle commits alert only on a quiet site
+    interval: 1m
+    input_series:
+      - series: 'pg_stat_database_xact_commit{datname="doxland"}'
+        values: '0+1200x80'
+      - series: 'doxland_edge_requests_total{upstream="web",method="GET",status_class="2xx"}'
+        values: '0+10x80'
+    promql_expr_test:
+      - expr: ALERTS{alertname="DoxlandIdleCommitsHigh", alertstate="firing"}
+        eval_time: 75m
+        exp_samples:
+          - labels: 'ALERTS{alertname="DoxlandIdleCommitsHigh", alertstate="firing", severity="ticket"}'
+            value: 1
+
+  - name: round 10 alerts stay quiet on a healthy site
+    interval: 1m
+    input_series:
+      - series: 'doxland_core_valkey_seconds_bucket{le="0.01"}'
+        values: '0+100x40'
+      - series: 'doxland_core_valkey_seconds_bucket{le="+Inf"}'
+        values: '0+100x40'
+      - series: 'doxland_core_valkey_seconds_count'
+        values: '0+100x40'
+      - series: 'doxland_core_valkey_errors_total{op="nonce"}'
+        values: '0x40'
+      - series: 'redis_memory_used_bytes{instance="127.0.0.1:9121"}'
+        values: '100x40'
+      - series: 'redis_memory_max_bytes{instance="127.0.0.1:9121"}'
+        values: '512x40'
+      - series: 'pg_stat_database_xact_commit{datname="doxland"}'
+        values: '0+60x40'
+      - series: 'doxland_edge_requests_total{upstream="web",method="GET",status_class="2xx"}'
+        values: '0+600x40'
+    promql_expr_test:
+      - expr: ALERTS{alertname=~"DoxlandValkeySlow|DoxlandValkeyNonceFailures|DoxlandValkeyMemoryWarning|DoxlandIdleCommitsHigh"}
+        eval_time: 39m
+        exp_samples: []

@@ -1,0 +1,27 @@
+func fetchAll(ctx context.Context, urls []string) map[string]int {
+	ctx, cancel := context.WithTimeout(ctx, 3*time.Second)
+	defer cancel()
+
+	var mu sync.Mutex
+	results := make(map[string]int)
+	var g errgroup.Group
+	for _, u := range urls {
+		g.Go(func() error {
+			req, err := http.NewRequestWithContext(ctx, http.MethodGet, u, nil)
+			if err != nil {
+				return err
+			}
+			resp, err := http.DefaultClient.Do(req)
+			if err != nil {
+				return err
+			}
+			resp.Body.Close()
+			mu.Lock()
+			results[u] = resp.StatusCode
+			mu.Unlock()
+			return nil
+		})
+	}
+	_ = g.Wait()
+	return results
+}

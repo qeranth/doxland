@@ -1,0 +1,11 @@
+(defvar *config* '(:host "example.org" :port 8080 :debug nil))
+
+(defun config-value (key &optional default)
+  (let ((cell (member key *config*)))
+    (if cell (second cell) default)))
+
+(defun set-config (key value)
+  (setf (getf *config* key) value))
+
+(set-config :debug t)
+(list (config-value :host) (config-value :debug) (config-value :timeout 30))

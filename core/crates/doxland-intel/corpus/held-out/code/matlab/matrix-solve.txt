@@ -1,0 +1,9 @@
+A = [4 -2 1; -2 4 -2; 1 -2 4];
+b = [11; -16; 17];
+x = A \ b;
+residual = norm(A*x - b);
+
+fprintf('solution: %s\n', mat2str(x', 4));
+fprintf('residual: %.2e\n', residual);
+[V, D] = eig(A);
+disp(diag(D));

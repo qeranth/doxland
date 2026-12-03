@@ -1,0 +1,25 @@
+const express = require('express');
+const path = require('path');
+
+const app = express();
+const port = process.env.PORT || 3000;
+
+app.use(express.json());
+app.use(express.static(path.join(__dirname, 'public')));
+
+const notes = [];
+
+app.get('/api/notes', (req, res) => {
+  res.json(notes);
+});
+
+app.post('/api/notes', (req, res) => {
+  const { text } = req.body;
+  if (typeof text !== 'string' || text.length === 0) {
+    return res.status(400).json({ error: 'text is required' });
+  }
+  notes.push({ id: notes.length + 1, text });
+  res.status(201).json(notes[notes.length - 1]);
+});
+
+app.listen(port, () => console.log(`listening on ${port}`));

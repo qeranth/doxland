@@ -1,0 +1,5 @@
+@echo off
+for /f "tokens=1,2 delims=," %%a in (users.csv) do (
+  echo User %%a has id %%b
+)
+pause

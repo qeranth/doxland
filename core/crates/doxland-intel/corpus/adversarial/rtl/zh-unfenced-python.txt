@@ -1,0 +1,8 @@
+我想按照分数从高到低给学生排序，分数相同的时候再按学号从小到大排，下面是我写的代码，但是结果不对：
+
+students = [("s03", 88), ("s01", 92), ("s02", 88)]
+result = sorted(students, key=lambda s: s[1], reverse=True)
+for sid, score in result:
+    print(sid, score)
+
+分数相同的两个人顺序总是反的，是不是 reverse=True 也影响了学号的顺序？应该怎么改？

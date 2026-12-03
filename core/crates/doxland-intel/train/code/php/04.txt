@@ -1,0 +1,7 @@
+<?php
+$pdo = new PDO('pgsql:host=localhost;dbname=app');
+$stmt = $pdo->prepare('SELECT id, title FROM notes WHERE owner = :owner');
+$stmt->execute(['owner' => $owner]);
+while ($row = $stmt->fetch(PDO::FETCH_ASSOC)) {
+    printf("%d %s\n", $row['id'], htmlspecialchars($row['title']));
+}

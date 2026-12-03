@@ -1,0 +1,15 @@
+#!/usr/bin/perl
+use strict;
+use warnings;
+
+my %count;
+while (my $line = <STDIN>) {
+    chomp $line;
+    for my $word (split /\s+/, lc $line) {
+        next unless length $word;
+        $count{$word}++;
+    }
+}
+for my $word (sort { $count{$b} <=> $count{$a} } keys %count) {
+    printf "%-15s %d\n", $word, $count{$word};
+}

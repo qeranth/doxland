@@ -1,0 +1,9 @@
+-module(header).
+-export([parse/1]).
+
+parse(<<Version:8, Flags:8, Length:16/big, Payload:Length/binary, Rest/binary>>) ->
+    {ok, #{version => Version,
+           compressed => (Flags band 1) =:= 1,
+           payload => Payload}, Rest};
+parse(<<_/binary>> = Incomplete) ->
+    {more, Incomplete}.

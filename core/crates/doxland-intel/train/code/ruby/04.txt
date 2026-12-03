@@ -1,0 +1,10 @@
+Rails.application.routes.draw do
+  resources :notes, only: %i[index show create]
+  get 'health', to: proc { [200, {}, ['ok']] }
+end
+
+class NotesController < ApplicationController
+  def index
+    @notes = Note.where(archived: false).order(created_at: :desc)
+  end
+end

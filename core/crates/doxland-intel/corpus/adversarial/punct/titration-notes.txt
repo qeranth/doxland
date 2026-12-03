@@ -1,0 +1,7 @@
+Lab notebook, 14 Oct, titration series B
+
+Sample B1: 0.0125 mol/L ± 0.0004 (n = 5), pH 6.82 -> 6.79 after 30 min.
+Sample B2: 1.3e-3 mol/L, cloudy at T > 40 °C; repeated, same result.
+Ratio B2/B1 ≈ 0.104 (expected ~0.1, so OK within error).
+Control: 7.00 ± 0.02 throughout. Room 21.5 °C, humidity 48 %.
+Conclusion (tentative): the drift in B1 is real (p < 0.05, two-sided t-test, t = 2.9, df = 8), not instrument noise.

@@ -1,0 +1,17 @@
+I am working on the parking project and this part behaves strangely. It
+runs without errors, but the numbers it prints are not what I expect
+when I compare them with the spreadsheet.
+
+```python
+from dataclasses import dataclass
+from datetime import datetime, timedelta
+from math import ceil
+
+FREE_MINUTES = 15
+HOURLY = {"car": 2.5, "motorbike": 1.0, "van": 4.0}
+
+
+@dataclass(frozen=True)
+```
+
+Any idea what I am missing? I can share more of the code if needed.

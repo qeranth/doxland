@@ -1,0 +1,12 @@
+(defn parse-line [line]
+  (let [[k v] (clojure.string/split line #"=" 2)]
+    (when (and k v)
+      [(keyword (clojure.string/trim k)) (clojure.string/trim v)])))
+
+(defn parse-config [text]
+  (->> (clojure.string/split-lines text)
+       (remove #(clojure.string/starts-with? % "#"))
+       (keep parse-line)
+       (into {})))
+
+(parse-config "host = example.org\nport = 8080\n# comment")

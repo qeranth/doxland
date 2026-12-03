@@ -1,0 +1,8 @@
+PREFIX ?= /usr/local
+
+install: app
+	install -d $(DESTDIR)$(PREFIX)/bin
+	install -m 755 app $(DESTDIR)$(PREFIX)/bin/app
+
+uninstall:
+	$(RM) $(DESTDIR)$(PREFIX)/bin/app

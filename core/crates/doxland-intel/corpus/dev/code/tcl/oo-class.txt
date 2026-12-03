@@ -1,0 +1,20 @@
+oo::class create Counter {
+    variable count
+
+    constructor {{start 0}} {
+        set count $start
+    }
+
+    method incr {{by 1}} {
+        incr count $by
+    }
+
+    method value {} {
+        return $count
+    }
+}
+
+set c [Counter new 5]
+$c incr
+$c incr 3
+puts [$c value]

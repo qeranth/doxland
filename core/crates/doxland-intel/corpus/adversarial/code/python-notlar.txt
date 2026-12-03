@@ -1,0 +1,28 @@
+# Öğrenci notlarını okuyup ortalama hesaplayan küçük betik.
+# Dosya biçimi: her satırda "öğrenci;not" (örnek veri).
+
+import csv
+from statistics import mean
+
+
+def notları_oku(dosya_yolu):
+    """Dosyadaki notları sözlük olarak döndürür."""
+    sonuç = {}
+    with open(dosya_yolu, encoding="utf-8") as dosya:
+        for satır in csv.reader(dosya, delimiter=";"):
+            if len(satır) != 2:
+                continue  # bozuk satırları atla
+            öğrenci, puan = satır
+            sonuç.setdefault(öğrenci, []).append(float(puan))
+    return sonuç
+
+
+def rapor_yaz(notlar):
+    for öğrenci, puanlar in sorted(notlar.items()):
+        ortalama = mean(puanlar)
+        durum = "geçti" if ortalama >= 50 else "kaldı"
+        print(f"{öğrenci:<12} {ortalama:6.2f}  {durum}")
+
+
+if __name__ == "__main__":
+    rapor_yaz(notları_oku("notlar.csv"))

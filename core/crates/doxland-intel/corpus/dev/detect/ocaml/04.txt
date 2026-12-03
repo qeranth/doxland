@@ -1,0 +1,7 @@
+let safe_div a b =
+  if b = 0 then None else Some (a / b)
+
+let () =
+  match safe_div 10 2 with
+  | Some v -> Printf.printf "%d\n" v
+  | None -> print_endline "division by zero"

@@ -1,0 +1,7 @@
+2026-10-28T08:01:12.004Z INFO  booking-api starting version=2.3.1
+2026-10-28T08:01:12.350Z INFO  connected to database pool_size=10
+2026-10-28T08:01:12.351Z DEBUG loaded 14 plots from cache
+2026-10-28T08:03:44.918Z WARN  request took 1840 ms path=/api/bookings
+2026-10-28T08:05:02.112Z ERROR booking conflict plot=14 day=2026-10-30
+2026-10-28T08:05:02.113Z INFO  conflict returned to client status=409
+2026-10-28T08:30:00.000Z INFO  nightly summary scheduled

@@ -1,0 +1,18 @@
+import System.IO
+import Text.Read (readMaybe)
+
+main :: IO ()
+main = do
+  hSetBuffering stdout NoBuffering
+  loop 42 1
+
+loop :: Int -> Int -> IO ()
+loop secret tries = do
+  putStr "guess: "
+  line <- getLine
+  case readMaybe line of
+    Nothing -> putStrLn "not a number" >> loop secret tries
+    Just n
+      | n < secret -> putStrLn "higher" >> loop secret (tries + 1)
+      | n > secret -> putStrLn "lower" >> loop secret (tries + 1)
+      | otherwise  -> putStrLn ("found it in " ++ show tries ++ " tries")

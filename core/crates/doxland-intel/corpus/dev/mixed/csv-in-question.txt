@@ -1,0 +1,11 @@
+I am trying to import last month's numbers into the reporting tool,
+but it complains about the second line. This is the start of the
+file as exported:
+
+date;level;cars
+01.10.2026;ground;412
+01.10.2026;upper;388
+02.10.2026;ground;401
+
+I think the tool expects commas and a different date format. Is
+there a setting for that, or should I convert the file first?

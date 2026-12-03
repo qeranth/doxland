@@ -1,0 +1,14 @@
+IMAGE ?= example/parking-api
+TAG   ?= $(shell git rev-parse --short HEAD)
+
+.PHONY: image push run
+
+image:
+	docker build -t $(IMAGE):$(TAG) -t $(IMAGE):latest .
+
+push: image
+	docker push $(IMAGE):$(TAG)
+	docker push $(IMAGE):latest
+
+run:
+	docker run --rm -p 8080:8080 --env-file .env $(IMAGE):latest

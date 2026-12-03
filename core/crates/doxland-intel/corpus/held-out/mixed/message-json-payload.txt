@@ -1,0 +1,15 @@
+The booking webhook started sending payloads without the plot number since
+yesterday evening. Here is one I captured from the request log:
+
+{
+  "event": "booking.created",
+  "booking": {
+    "id": 8812,
+    "day": "2026-10-30",
+    "plot": null
+  },
+  "sent_at": "2026-10-29T18:02:11Z"
+}
+
+Older payloads had the plot as a number. Could this be related to the
+migration that renamed the column? I can send more examples if that helps.

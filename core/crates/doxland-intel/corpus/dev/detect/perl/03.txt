@@ -1,0 +1,9 @@
+sub max_of {
+    my @values = @_;
+    my $max = shift @values;
+    for my $v (@values) {
+        $max = $v if $v > $max;
+    }
+    return $max;
+}
+print max_of(3, 9, 2), "\n";

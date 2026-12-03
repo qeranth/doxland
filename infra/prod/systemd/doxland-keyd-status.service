@@ -1,0 +1,34 @@
+[Unit]
+Description=doxland key service status for the node exporter
+After=doxland-keyd-admin.socket
+
+[Service]
+Type=oneshot
+ExecStart=/opt/doxland/keyd/bin/doxland-keyd ctl --socket /run/doxland-keyd/admin.sock status --textfile /var/lib/prometheus/node-exporter/doxland_keyd.prom
+ExecStopPost=/bin/sh -c 'test "$SERVICE_RESULT" = success || printf "doxland_keyd_up 0\\n" > /var/lib/prometheus/node-exporter/doxland_keyd.prom'
+UMask=0022
+NoNewPrivileges=yes
+PrivateNetwork=yes
+IPAddressDeny=any
+RestrictAddressFamilies=AF_UNIX
+ProtectSystem=strict
+ReadWritePaths=/var/lib/prometheus/node-exporter
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+CapabilityBoundingSet=
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+SystemCallFilter=~@privileged
+SystemCallErrorNumber=EPERM

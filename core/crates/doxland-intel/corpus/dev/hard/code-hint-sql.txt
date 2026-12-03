@@ -1,0 +1,17 @@
+CREATE TABLE levels (
+    id          SMALLINT PRIMARY KEY,
+    name        TEXT NOT NULL UNIQUE,
+    slots       SMALLINT NOT NULL CHECK (slots > 0)
+);
+
+CREATE TABLE stays (
+    id          BIGSERIAL PRIMARY KEY,
+    level_id    SMALLINT NOT NULL REFERENCES levels (id),
+    plate       TEXT NOT NULL,
+    entered_at  TIMESTAMPTZ NOT NULL DEFAULT now(),
+    left_at     TIMESTAMPTZ,
+    fee_cents   INTEGER CHECK (fee_cents >= 0),
+    CHECK (left_at IS NULL OR left_at > entered_at)
+);
+
+CREATE UNIQUE INDEX stays_open_plate ON stays (plate) WHERE left_at IS NULL;

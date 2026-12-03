@@ -1,0 +1,16 @@
+module Greeting
+  def greet
+    "hello, #{name}"
+  end
+end
+
+Person = Struct.new(:name, :age) do
+  include Greeting
+
+  def adult?
+    age >= 18
+  end
+end
+
+people = [Person.new('Ana', 30), Person.new('Ben', 12)]
+puts people.select(&:adult?).map(&:greet)

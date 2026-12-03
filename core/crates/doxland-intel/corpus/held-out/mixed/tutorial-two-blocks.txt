@@ -1,0 +1,20 @@
+A tiny example of keeping the harvest log in SQLite instead of a
+text file. First create the table once, when the program starts for
+the first time:
+
+import sqlite3
+
+db = sqlite3.connect("harvest.db")
+db.execute("CREATE TABLE IF NOT EXISTS harvest (day TEXT, crop TEXT, kg REAL)")
+db.commit()
+
+Then every time someone weighs a basket, insert one row. Always use
+the question marks instead of building the query with string
+formatting, so a strange crop name cannot break the query:
+
+def record(day, crop, kg):
+    db.execute("INSERT INTO harvest VALUES (?, ?, ?)", (day, crop, kg))
+    db.commit()
+
+That is all there is to it. The file can be copied or backed up like
+any other file.

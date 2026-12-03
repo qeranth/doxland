@@ -1,0 +1,9 @@
+use std::fs;
+use std::io;
+
+fn read_number(path: &str) -> Result<i64, io::Error> {
+    let text = fs::read_to_string(path)?;
+    text.trim()
+        .parse()
+        .map_err(|e| io::Error::new(io::ErrorKind::InvalidData, e))
+}

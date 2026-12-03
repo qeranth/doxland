@@ -1,0 +1,13 @@
+count_lines() {
+    local file="$1"
+    local total=0
+    while IFS= read -r line; do
+        [[ -z "$line" ]] && continue
+        total=$((total + 1))
+    done < "$file"
+    printf '%s %d\n' "$file" "$total"
+}
+
+for f in "$@"; do
+    count_lines "$f"
+done | sort -k2 -n

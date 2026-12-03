@@ -1,0 +1,5 @@
+2026-11-02T08:00:01.512+01:00  INFO 4812 --- [parking] [           main] o.e.parking.ParkingApplication           : Starting ParkingApplication v1.3.0 using Java 21.0.4
+2026-11-02T08:00:01.517+01:00  INFO 4812 --- [parking] [           main] o.e.parking.ParkingApplication           : No active profile set, falling back to 1 default profile: "default"
+2026-11-02T08:00:03.004+01:00  INFO 4812 --- [parking] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-11-02T08:00:04.230+01:00  WARN 4812 --- [parking] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default
+2026-11-02T08:00:05.118+01:00  INFO 4812 --- [parking] [           main] o.e.parking.ParkingApplication           : Started ParkingApplication in 4.1 seconds

@@ -1,0 +1,9 @@
+(defn c->f [c] (+ 32 (* 9/5 c)))
+(defn f->c [f] (* 5/9 (- f 32)))
+
+(def readings [12.5 14.0 9.8 21.3])
+
+(let [converted (mapv c->f readings)
+      warmest (apply max readings)]
+  (println "fahrenheit:" converted)
+  (println "warmest:" warmest))

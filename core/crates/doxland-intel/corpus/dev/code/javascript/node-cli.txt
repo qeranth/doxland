@@ -1,0 +1,18 @@
+#!/usr/bin/env node
+import { readFile } from 'node:fs/promises';
+import { argv, exit } from 'node:process';
+
+const files = argv.slice(2);
+if (files.length === 0) {
+  console.error('usage: count-lines FILE...');
+  exit(2);
+}
+
+let total = 0;
+for (const file of files) {
+  const text = await readFile(file, 'utf8');
+  const lines = text.split('\n').length - (text.endsWith('\n') ? 1 : 0);
+  total += lines;
+  console.log(`${String(lines).padStart(7)} ${file}`);
+}
+console.log(`${String(total).padStart(7)} total`);

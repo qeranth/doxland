@@ -1,0 +1,20 @@
+diff --git a/lib/invoice.cs b/lib/invoice.cs
+index 8ed5f03..01f35ef 100644
+--- a/lib/invoice.cs
++++ b/lib/invoice.cs
+@@ -1,6 +1,7 @@
+ using System;
+ using System.Collections.Generic;
+ using System.Linq;
++// reviewed for the parking release
+ 
+ namespace Billing
+ {
+@@ -8,7 +9,6 @@
+     {
+         public decimal Total => Quantity * UnitPrice;
+     }
+-
+     public class Invoice
+     {
+         private readonly List<InvoiceLine> _lines = new();

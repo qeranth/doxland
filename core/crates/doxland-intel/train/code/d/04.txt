@@ -1,0 +1,18 @@
+class Counter
+{
+    private int value;
+
+    this(int start) { value = start; }
+
+    void increment() { ++value; }
+
+    @property int current() const { return value; }
+}
+
+void main()
+{
+    auto c = new Counter(10);
+    foreach (_; 0 .. 5)
+        c.increment();
+    assert(c.current == 15);
+}

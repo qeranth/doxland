@@ -1,0 +1,14 @@
+---
+plants:
+  - name: tomato
+    days: 70
+    sun: full
+  - name: basil
+    days: 30
+    sun: partial
+watering:
+  morning: true
+  evening: false
+notes: |
+  keep the beds moist
+  but not wet

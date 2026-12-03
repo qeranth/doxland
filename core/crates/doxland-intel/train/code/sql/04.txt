@@ -1,0 +1,8 @@
+WITH ranked AS (
+    SELECT id, author, score,
+           ROW_NUMBER() OVER (PARTITION BY author ORDER BY score DESC) AS rn
+    FROM posts
+)
+SELECT author, id, score
+FROM ranked
+WHERE rn <= 3;

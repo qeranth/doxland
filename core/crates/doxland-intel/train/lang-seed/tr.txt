@@ -1,0 +1,1409 @@
+işlemler
+hesap bölümleri
+profil
+paste'lerim
+api anahtarları
+oturumlar
+iki adımlı doğrulama
+parola
+hesabı sil
+koleksiyonlar
+yer imleri
+itirazlar
+geçiş anahtarları
+kullanıcı adı
+giriş yap
+hesabınız yok mu?
+kayıt ol
+giriş bilgileri geçersiz
+çok fazla deneme. dk sonra tekrar deneyin.
+bu hesap yasaklandı.
+giriş çok uzun sürdü. baştan başlayın.
+çok fazla yanlış kod girildi. baştan başlayın.
+geçersiz kod
+iki adımlı doğrulama kodu
+doğrulama uygulamanızdaki 6 haneli kodu ya da kurtarma kodlarınızdan birini girin.
+bu adım, parolanız kabul edildikten sonra 5 dakika açık kalır.
+kurtarma kodları xxxx-xxxx-xxxx biçimindedir ve bir kez çalışır.
+doğrula
+baştan başla
+kurtarma kodlarınızdan birini girin ya da aşağıdan bir geçiş anahtarı kullanın.
+ya da parolasız:
+geçiş anahtarıyla giriş yap
+burada yalnızca parolasız girişe izin verdiğiniz geçiş anahtarları çalışır. cihazınız kendi kilidini (parmak izi, yüz ya da pin) sorar.
+ile 24 karakter: a-z, 0-9 ve sonradan değiştirilemez.
+ile 128 karakter. yaygın parolalar kabul edilmez.
+tekrar
+e-posta adresi gerekmez ve saklanmaz. parola sıfırlama yoktur; parolanızı iyi saklayın.
+hesap oluştur
+zaten kayıtlı mısınız?
+iş kanıtı kabul edilmedi. formu yeniden gönderin.
+ağınızdan çok fazla kayıt yapıldı. dk sonra tekrar deneyin.
+hesap oluşturuldu. giriş yaptınız.
+kullanıcı adları a-z, 0-9 ve karakterlerinden oluşan 3 ile 24 karakterdir.
+bu kullanıcı adı ayrılmış.
+bu kullanıcı adı alınmış.
+parola en az 10 karakter olmalı.
+parola en fazla 128 karakter olabilir.
+parola izin verilmeyen karakterler içeriyor.
+parola kullanıcı adınızla aynı olamaz.
+bu parola çok yaygın.
+parolalar eşleşmiyor.
+yeni parola mevcut paroladan farklı olmalı.
+listeden bir dil seçin.
+oturumunuz sona erdi. yeniden giriş yapın.
+yetkili hesapların yönetim panelini kullanabilmesi için iki adımlı doğrulamayı açması gerekir.
+yönetim panelini kullanmak için doğrulama koduyla yeniden giriş yapın.
+oluşturulma
+son giriş
+hiçbir zaman
+giriş yaptığınız sürece her cihazda tüm sayfaların dili.
+herkese açık sayfa
+kaydet
+tercihler kaydedildi.
+kullanıcı
+moderatör
+yönetici
+parolanızı doğrulayın
+bu işlem için parolanız yeniden gerekiyor. doğrulama 15 dakika geçerli kalır.
+vazgeç
+yanlış parola.
+ya da bir geçiş anahtarıyla onaylayın:
+geçiş anahtarıyla onayla
+parolayı değiştir
+değişiklikten sonra diğer tüm oturumlar kapatılır.
+yeni parola
+parola değiştirildi. diğer oturumlar kapatıldı.
+çok fazla parola değişikliği. dk sonra tekrar deneyin.
+kapalı
+kurulum başladı, onaylanmadı
+iki adımlı doğrulama, parolanızdan sonra bir doğrulama uygulamasından (totp, rfc 6238) kod ister.
+rolünüz iki adımlı doğrulama gerektiriyor.
+kurulum
+parolanızı 15 dakikadan uzun süre önce girdiyseniz yeniden doğrulayın.
+qr kodunu bir doğrulama uygulamasıyla tarayın ya da anahtarı elle yazın.
+iki adımlı doğrulamayı açmak için uygulamanın gösterdiği 6 haneli kodu girin.
+iki adımlı doğrulamayı kur
+bu kodu doğrulama uygulamanızla tarayın.
+doğrulama uygulaması için qr kodu
+ya da bu anahtarı elle yazın:
+zamana dayalı, 6 hane, 30 saniye.
+kurulum anahtarını yeniden görmek için parolanızı doğrulayın.
+parolayı doğrula
+uygulamanızın şu an gösterdiği 6 hane.
+onayla
+kurulumu iptal et
+onaylanmamış anahtar silinir.
+kurulum iptal edilip onaylanmamış anahtar silinsin mi?
+iki adımlı doğrulama açıldı. diğer oturumlar kapatıldı.
+iki adımlı doğrulama kapatıldı.
+iki adımlı doğrulamayı kapat
+ikinci adım olmadan hesabı yalnızca parolanız korur.
+kapatmak için güncel bir kod ya da bir kurtarma kodu girin.
+iki adımlı doğrulama kapatılsın mı?
+yetkili hesaplar iki adımlı doğrulamayı kapatamaz.
+iki adımlı doğrulama zaten açık.
+iki adımlı doğrulama açık değil.
+geçersiz kod.
+çok fazla kod denendi. dk sonra yeniden deneyin.
+kurtarma kodları
+yeni kurtarma kodlarınız
+kullanılmamış kurtarma kodu kaldı.
+kod; her biri bir kez çalışır.
+uygulamayı kullanamadığınızda her kod bir kez giriş yapmanızı sağlar.
+bu kodları şimdi kaydedin. yalnızca bu kez gösterilirler.
+yeni kurtarma kodları
+tüm kurtarma kodları değiştirilsin mi? eskileri artık çalışmaz.
+yeni kurtarma kodları oluşturmak için güncel bir kod ya da bir kurtarma kodu girin.
+yeni kurtarma kodları oluşturuldu. eskileri artık çalışmıyor.
+kopyala
+geçiş anahtarları da doğrulama uygulamasının yanında ya da onun yerine ikinci adım olarak çalışır.
+doğrulama uygulaması bu yetkili hesabının tek ikinci adımıdır, bu yüzden kapatılamaz. önce bir geçiş anahtarı ekleyin.
+hesabınıza giriş yapmış cihazlar. oturumlar 12 saat sonra ya da 2 saat kullanılmayınca sona erer.
+başlangıç
+son görülme
+tarayıcı
+bilinmiyor
+bu oturum
+oturumu kapat
+oturumu kapatılsın mı?
+diğer tüm oturumları kapat
+diğer tüm oturumlar kapatılsın mı?
+her yerden çıkış yap
+bu oturum dahil tüm oturumlar kapatılsın mı?
+bir cihaz kaybolduysa ya da parolanızı başka biri biliyor olabilirse bunu kullanın.
+oturum kapatıldı.
+kapatılan diğer oturumlar:
+tüm oturumlar kapatıldı.
+bu oturum yok ya da zaten sona erdi.
+oturum yok.
+anahtarlar, api ve cli üzerinden sizin adınıza işlem yapar. hiçbir zaman moderatör yetkisi taşımaz. en fazla 10 anahtar etkin olabilir.
+kendiniz için bir etiket, örneğin onu kullanan makine.
+yeni anahtar
+anahtar
+son kullanım
+anahtar oluştur
+anahtarı şimdi kopyalayın. yalnızca bu kez gösterilir.
+iptal et
+":name" anahtarı iptal edilsin mi? onu kullanan programlar çalışmaz.
+anahtar iptal edildi.
+etkin anahtar yok.
+adlar tek satırda 1 ile 64 karakterdir.
+zaten 10 etkin anahtarınız var. önce birini iptal edin.
+çok fazla anahtar oluşturuldu. dk sonra tekrar deneyin.
+bu anahtar yok ya da zaten iptal edildi.
+bu başlıkla gönderin:
+iki adımlı doğrulama açık: anahtar oluşturmak için güncel bir kod ya da bir kurtarma kodu girin.
+oluşturduğunuz tüm paste'ler; liste dışı, özel ve gizlenmiş olanlar dahil.
+henüz paste'iniz yok.
+yeni paste
+kalıcı olarak sil
+hesabınızı silmek, oluşturduğunuz her paste'i, yorumlarınızı, koleksiyonlarınızı ve yer imlerinizi siler, api anahtarlarınızı iptal eder ve oturumunuzu kapatır. kullanıcı adınız bir daha kullanılamaz. bu geri alınamaz.
+kullanıcı adınızı yazın
+onaylamak için tam olarak yazın.
+bunun geri alınamayacağını anlıyorum
+hesabımı sil
+hesabınız ve tüm paste'leriniz silinsin mi?
+onaylamak için kullanıcı adınızı yazın ve kutuyu işaretleyin.
+şimdiye kadar silinen paste: devam etmek için dk sonra yeniden gönderin.
+bazı paste'ler silinemedi. hesabı silmeden önce siteyle iletişime geçin.
+hesabınız ve paste'leriniz silindi.
+yetkili hesaplar silinemez. önce bir yöneticiden rolünüzü değiştirmesini isteyin.
+bu hesabın moderasyon geçmişi var ve silinemez. siteyle iletişime geçin.
+başka paste'lere yazdığınız yorumlar da silinir.
+koleksiyonlarınız, yer imleriniz, geçiş anahtarlarınız ve açık itirazlarınız hesapla birlikte gider.
+moderatörlerin kaldırdığı paste'ler kanıt olarak tamamen silinene kadar kalır.
+çok sayıda paste varsa silme parti parti yapılır; erken durursa devam etmek için formu yeniden gönderin.
+ya da bir geçiş anahtarı kullanın:
+geçiş anahtarı kullan
+bu hesabın her geçiş anahtarı ikinci adım olarak çalışır.
+yerine geçiş anahtarı kullan
+paste'leri konuya göre gruplayın ve grubu bağlantısıyla paylaşın. en çok 100 koleksiyon, her birinde 500 paste.
+yeni koleksiyon
+henüz koleksiyonunuz yok.
+koleksiyonlar bir kişi hakkında paste ya da bilgi toplamamalıdır. herkes bir koleksiyonu bildirebilir.
+başlık
+açıklama
+görünürlük
+isteğe bağlı, en çok 1000 karakter.
+koleksiyon oluştur
+yönetimi
+tüm koleksiyonlar
+paste'ler
+paste ekle
+bir paste kimliği ya da tam adresi. kendi paste'leriniz ve başkalarının herkese açık paste'leri eklenebilir.
+isteğe bağlı, tek satır, en çok 200 karakter.
+ayarlar
+koleksiyonu sil
+koleksiyon ve listesi silinir; paste'lere dokunulmaz.
+bu koleksiyonu silmek istiyorum
+":title" koleksiyonu silinsin mi?
+parolanızı 15 dakikadan uzun süre önce girdiyseniz silme işlemi parolanızı yeniden sorar.
+koleksiyon oluşturuldu.
+koleksiyon kaydedildi.
+koleksiyon silindi.
+paste eklendi.
+paste taşındı.
+paste koleksiyondan çıkarıldı.
+onaylamak için kutuyu işaretleyin.
+yalnızca kendi koleksiyonlarınızı değiştirebilirsiniz.
+böyle bir koleksiyon yok.
+bu kimlikle okunabilir bir paste yok.
+karakterlik bir paste kimliği ya da bir paste adresi girin.
+en çok koleksiyon olabilir, her birinde en çok paste.
+başlıklar tek satırda 1 ile karakter arasıdır.
+açıklamalar en çok karakterlik düz metindir.
+notlar tek satırda en çok karakterdir.
+sıra, 1 ile arasında bir tam sayı olmalıdır.
+listeden bir görünürlük seçin.
+yer imine eklediğiniz paste'ler. bu listeyi yalnızca siz görürsünüz. en çok 1000.
+eklenme
+artık size açık değil
+kaldır
+henüz yer imi yok. bir paste'te kullanın.
+moderasyon kararlarına yaptığınız itirazlar ve sonuçları.
+gönderilme
+gizlendi
+kaldırıldı
+bekliyor
+kabul edildi
+reddedildi
+kapatıldı
+bir moderatörü bekliyor
+itiraz yok.
+gizlenen ya da kaldırılan bir paste'iniz, paste listenizde gösterir. her karara bir kez itiraz edilebilir.
+geçiş anahtarı, cihazınızın ya da parola yöneticinizin sakladığı bir anahtar çiftidir. doxland yalnızca genel yarısını saklar. geçiş anahtarları ikinci adım olarak, parolanızı onaylamak için ve izin verirseniz parolasız giriş için çalışır.
+bu sunucuda geçiş anahtarları kullanılamaz: adresi çıplak bir ip adresi ve geçiş anahtarları bunu kabul etmez.
+geçiş anahtarı eklemek için javascript gerekir.
+henüz geçiş anahtarı yok.
+geçiş anahtarınız var, bu en yüksek sınır. önce birini silin.
+eşitlenmiş
+cihaza bağlı
+parolasız
+yalnızca ikinci adım
+parolasız girişe izin ver
+bu geçiş anahtarı parolasız giriş yapamaz.
+askıda
+sayacı geriye gittiği için askıya alındı; bu, bir anahtar kopyalandığında olur. yalnızca silinebilir.
+yeniden adlandır
+için yeni ad
+":name" geçiş anahtarı silinsin mi?
+için silme kodu
+silmek için güncel bir doğrulama ya da kurtarma kodu veya başka bir geçiş anahtarı gerekir. yetkili hesaplar en az bir ikinci adımı korur.
+geçiş anahtarı ekle
+sizin için bir ad, örneğin cihaz ya da parola yöneticisi.
+bu geçiş anahtarıyla parolasız girişe izin ver
+cihazınızın kendi bulabildiği bir geçiş anahtarı gerekir.
+iki adımlı doğrulama açık: güncel bir kod ya da kurtarma kodu girin veya mevcut bir geçiş anahtarıyla onaylayın.
+iki adımlı doğrulama artık açık. bu kurtarma kodlarını kaydedin; yalnızca bu seferlik gösterilir.
+en çok 10 geçiş anahtarı. parolanızı 15 dakikadan uzun süre önce girdiyseniz geçiş anahtarı eklemek ve silmek parolanızı yeniden sorar.
+geçiş anahtarı doğrulanamadı. tekrar deneyin.
+bir yetkili hesabının son ikinci adımı silinemez.
+geçiş anahtarının silineceğini onaylayın.
+geçiş anahtarı silindi.
+adlar tek satırda 1 ile karakter arasıdır.
+geçiş anahtarı eklendi.
+geçiş anahtarı yeniden adlandırıldı.
+yetkili hesaplar en az bir ikinci adımı korur. önce başka birini ekleyin.
+çok fazla geçiş anahtarı eklendi. bir saat sonra tekrar deneyin.
+yönetim
+yönetim bölümleri
+şikâyetler
+işaretler
+kullanıcılar
+engel listesi
+yasaklar
+denetim
+filtrele
+gerekçe
+tek satır, en fazla 500 karakter. denetim kaydında saklanır.
+isteğe bağlı, tek satır, en fazla 500 karakter. kararla birlikte saklanır.
+bu işlemi onaylıyorum
+anonim
+paste artık yok.
+ile işaretli yönetici işlemleri, parolanızı 15 dakikadan uzun süre önce girdiyseniz parolanızı yeniden ister.
+her çubuk kendi grubundaki en büyük değere göre ölçeklenir.
+içerik
+kuyruklar
+moderasyon
+hesaplar
+hizmetler
+veri yok
+etkin paste'ler
+herkese açık paste'ler, son 24 sa
+gizlenmiş paste'ler
+kaldırılmış paste'ler
+açık şikâyetler
+açık tarama işaretleri
+etkin yasaklar
+engellenmiş özetler
+yetkililer
+yasaklılar
+kayıt olanlar, son 24 sa
+tarama motoru
+çalışıyor
+çalışmıyor
+yeni paste'ler sızıntı, bağlantı, spam ve kişisel veri açısından denetleniyor.
+tarama motoru geri gelene kadar yeni paste'ler denetlenmez; hiçbir şey kaybolmaz.
+açık itirazlar
+gizli koleksiyonlar
+şikâyet
+açık şikâyetlere dön
+çözülen şikâyetlere dön
+reddedilen şikâyetlere dön
+çözüldü
+zararlı yazılım
+oltalama
+kişisel veri
+telif hakkı
+yasa dışı içerik
+yüksek öncelik
+orta öncelik
+düşük öncelik
+nedene göre öncelik: yasa dışı içerik, kişisel veri, zararlı yazılım ve oltalama; taciz ve telif hakkı; spam ve diğer.
+ayrıntılar
+bildiren
+kapanış
+koleksiyon
+paste'in kendisi
+tek bir yorum
+anonim (ip özeti)
+bir işlem yapıldıysa çözün, gerek yoksa reddedin. paste'in değişmesi gerekiyorsa önce onu modere edin.
+reddet
+şikâyet çözüldü.
+şikâyet reddedildi.
+şikâyet yok.
+anahtar eklendi
+bildiren kişi, yalnızca bildirilen sürümü ya da yorumu açan bir anahtar ekledi. şikâyet kapanınca silinir.
+şifreli içerik
+bildirilen içerik uçtan uca şifreli. yalnızca siz istediğinizde, eklenen anahtarla tarayıcınızda çözülür; görüntüleme denetim kaydına yazılır.
+inceleme için çöz
+çözmek için javascript gerekir.
+tarama işaretleri
+işaret
+açık işaretlere dön
+onaylanan işaretlere dön
+reddedilen işaretlere dön
+doğrulandı
+gizli bilgi sızıntısı
+zararlı bağlantı
+engellenmiş içerik
+yüksek
+kritik
+gösterge düşükten kritiğe uzanır.
+algılayıcı
+bulunma
+içerik özeti
+sürümler
+kanıt (tarama motoru maskeledi)
+kanıt kaydedilmedi.
+ipucu doğruysa doğrulayın, değilse reddedin. bir işaret paste'i kendi başına hiçbir zaman değiştirmez.
+işaret doğrulandı.
+işaret reddedildi.
+işaret yok.
+işaretler insan incelemesi için ipuçlarıdır. tarama motoru hiçbir paste'i değiştirmez.
+işaretlenen içerik bu sürümlerde; geçmişten silmek için önceki sürümleri paste sayfasında kaldırın.
+silindi
+süresi doldu
+okununca yakıldı
+yazarı sildi
+silme anahtarıyla silindi
+bir yönetici temizledi
+okuma sınırına ulaştı
+kimlik
+üst veri
+gösterim
+sözdizimi
+yorumlar
+durum değişikliği
+özellikler
+oluşturanın ip özeti
+düzenlendi
+çatal kaynağı
+okuma sınırı
+sabitlenmiş
+uçtan uca şifreli
+okununca yak
+parolalı
+yorumlar kapalı
+tek okuma
+yorumsuz
+saklanıyor (oluşturan yasaklanabilir)
+artık saklanmıyor
+önizleme
+kaçışlı düz metin, ilk 200 satır. okununca yakılan bir paste'i burada görmek onu yakmaz ve denetim kaydına geçer.
+önizleme kısaltıldı.
+uçtan uca şifreli: sunucu içeriği gösteremez.
+içerik yok: paste silinmiş.
+bu paste'e gelen şikâyetler
+bu paste'teki tarama işaretleri
+yorum yok.
+gizle, paste'i yalnızca yazarına açık bırakır; kaldır, herkes için kaldırır ve 30 gün sonra temizler; geri yükle ikisini de geri alır.
+paste silinmiş; modere edilecek bir şey kalmadı.
+geri yükle
+sabitle
+sabitlemeyi kaldır
+yönetici işlemleri
+temizle, içeriği hemen yok eder. özetleri engelle, tam ve normalleştirilmiş özetleri engel listesine ekler. oluşturanı yasakla, paste'i oluşturan ip özetini yasaklar.
+temizle *
+özetleri engelle *
+oluşturanı yasakla *
+yasak süresi
+yalnızca oluşturanı yasakla için kullanılır.
+süresiz
+paste yazarı dışında herkesten gizlensin mi?
+paste herkes için kaldırılsın mı? 30 gün sonra temizlenir.
+paste geri yüklensin mi?
+paste şimdi temizlensin mi? bu işlem geri alınamaz.
+bu paste'in (:id) içerik özetleri engel listesine eklensin mi?
+bu paste'i (:id) oluşturan ip özeti yasaklansın mı?
+kullanıcısının yorumunu modere etme gerekçesi
+kullanıcısının bu yorumu gizlensin mi?
+kullanıcısının bu yorumu geri yüklensin mi?
+kullanıcısının bu yorumu silinsin mi? bu işlem geri alınamaz.
+paste yok.
+okumadan kaldı
+itiraz
+kullanıcı adı başlangıcı
+a-z, 0-9 ve adın başından eşleşir.
+a-z, 0-9 ve karakterlerinden 1 ile 24 karakterle arayın.
+":query" ile başlayanlar
+en fazla 50 sonuç gösterilir.
+tüm kullanıcılar
+bununla başlayan kullanıcı adı yok.
+yasaklı
+parola değişikliği
+etkin oturumlar
+yasaklanma
+yasaklayan
+yasak gerekçesi
+giriş denemeleri, son 30 gün
+kayıtlı giriş denemesi yok.
+giriş yaptı
+yanlış parola
+reddedildi (yasaklı)
+sınırlandı
+kod istendi
+yanlış kod
+kod kabul edildi
+geçiş anahtarıyla giriş
+geçiş anahtarı reddedildi
+geçiş anahtarı askıya alındı
+ikinci adım olarak geçiş anahtarı
+son paste'ler
+yasakla *
+yasağı kaldır *
+yasak, kullanıcının her yerdeki oturumunu kapatır, api anahtarlarını iptal eder ve bir şey yazmasını engeller.
+yasağı kaldırmak, kullanıcının yeniden giriş yapıp yazmasına izin verir; iptal edilen api anahtarları iptal kalır.
+yasaklanıp her yerden çıkarılsın mı?
+kullanıcısının yasağı kaldırılsın mı?
+rolü değiştir *
+rol değişikliği kullanıcının her yerdeki oturumunu kapatır. yetkili rolleri, yönetim panelini kullanmadan önce iki adımlı doğrulama ister.
+kullanıcısının rolü değiştirilip her yerden çıkarılsın mı?
+bu sizin hesabınız; rol ve yasak değişikliği yapılamaz.
+kendi rolünüzü değiştiremez, kendinizi yasaklayamazsınız.
+bu kullanıcı zaten yasaklı.
+kullanıcı yasaklandı ve her yerden çıkarıldı.
+yasak kaldırıldı.
+kullanıcı zaten bu role sahip.
+rol değiştirildi. kullanıcı her yerden çıkarıldı.
+kullanıcı yok.
+tam içerik özeti listede olan yeni paste'ler reddedilir. normalleştirilmiş eşleşmeler incelemeye işaretlenir.
+kaynak paste
+normalleştirilmiş
+kayıt ekle
+tam, aynı baytları reddeder; normalleştirilmiş, yalnızca büyük-küçük harf ya da boşlukla ayrılan kopyaları işaretler.
+onaltılık karakter
+engel listesine ekle *
+bu özet engel listesine eklensin mi?
+kaldır *
+kaydını kaldırma gerekçesi
+engel listesinden kaldırılsın mı?
+bir tür seçin, 64 karakterlik onaltılık özeti girin, gerekçe yazın ve onaylayın.
+kayıt eklendi.
+bu özet zaten engel listesinde.
+kayıt kaldırıldı.
+bu kayıt artık yok.
+engel listesi boş.
+kullanıcı yasakları bir hesabı engeller; ip özeti yasakları bir paste'in geldiği ağı engeller. süresi dolan yasaklar kendiliğinden biter.
+ip özeti
+yasağını kaldırma gerekçesi
+yasağı kaldırılsın mı?
+bu yasak etkin değil.
+etkin yasak yok.
+sırada
+tüm denemeleri başarısız olan işler. nedenini düzelttikten sonra birini yeniden deneyin; yeni denemelerle baştan başlar.
+çalışma zamanını bekleyen işler, giderek uzayan beklemeli yeniden denemeler dahil.
+şu anda bir core sürecinin üzerine aldığı işler.
+deneme
+son hata
+çalışma zamanı
+hata zamanı
+işi çalıştıran süreç, iş bitmeden durdu.
+valkey'e ulaşılamadı; geri geldiğinde iş yeniden çalışır.
+veritabanına ulaşılamadı ya da iş reddedildi.
+bir saklama adımı başarısız oldu; o adımdan sonrası silinmedi.
+kullanılmayan içeriğin silinmesi başarısız oldu; dosyalar bir sonraki çalışmaya kadar kalır.
+bu core sürümü bu iş türünü tanımıyor; başka bir sürüm tarafından sıraya konmuş.
+gündem anlık görüntüsü hesaplanamadı; önceki görüntü kalır.
+günlük istatistikler toplanamadı; rakamlar bir gün geride kalabilir.
+paste'ler içerik motoruyla incelenemedi; bir sonraki çalışmada yeniden denenir, o zamana kadar düz metin olarak gösterilir.
+yeniden dene *
+işi (:kind) yeniden denensin mi?
+iş yeniden sıraya alındı.
+yalnızca ölü işler yeniden denenebilir.
+bu iş artık yok.
+ölü iş yok.
+sırada iş yok.
+çalışan iş yok.
+denetim kaydı
+yönetim paneli
+core moderasyonu
+bu panelde yapılan tüm yönetici işlemleri. yalnızca ekleme yapılabilir; her kayıt bir öncekinin özetini içerir.
+core'un kaydettiği tüm moderasyon değişiklikleri, değişiklikle aynı işlemde.
+zincir durumu
+bu sayfa
+yönetim paneli zinciri
+core zinciri
+tam denetim
+bu sayfada denetlenecek bağ yok.
+önceki kayda giden bağ eşleşiyor.
+önceki kayıtlara giden bağın tümü eşleşiyor.
+sıra kaydında önceki kayda giden bağ eşleşmiyor.
+bu oturumda çalıştırılmadı. iki zincirin tüm özetlerini yeniden hesaplar.
+iki zinciri de doğrula
+tüm özetleri yeniden hesaplar; denetimin kendisi de kaydedilir.
+iki zincirin tam denetimini yönetim paneli kaydından çalıştırın.
+iki denetim zinciri de doğrulandı.
+bir denetim zinciri doğrulanamadı.
+sağlam
+ilk bozuk kayıt: sıra
+bir kayıt okunamadı
+kayıt denetlendi
+bu kayıt altındakine bağlanmıyor
+en yeni
+daha eski
+kayıt yok.
+paste gizlendi.
+paste kaldırıldı.
+paste geri yüklendi.
+paste temizlendi.
+paste sabitlendi.
+paste'in sabitlemesi kaldırıldı.
+içerik özetleri engel listesine eklendi.
+sürüm geçmişten kaldırıldı.
+oluşturan yasaklandı.
+yorum gizlendi.
+yorum geri yüklendi.
+yorum silindi.
+bir gerekçe yazın (tek satırda 1 ile 500 karakter) ve onay kutusunu işaretleyin.
+bir rol seçin ve onay kutusunu işaretleyin.
+notlar tek satırda en fazla 500 karakterdir.
+bu kayıt zaten kapatılmış.
+bu yorum artık yok ya da bu şekilde değiştirilemez.
+paste mevcut durumundan bu şekilde değiştirilemez.
+yalnızca etkin ve herkese açık paste'ler sabitlenebilir.
+en fazla 10 paste sabitlenebilir.
+bu paste için oluşturanın ip özeti artık saklanmıyor.
+bu zaten uygulanmış.
+işlem mevcut durumla çakışıyor.
+kaydedilme
+değişiklikler
+güncel
+yazar tarafından kaldırıldı
+yetkili tarafından kaldırıldı
+sürümü kaldır
+sürümü kaldırma gerekçesi
+paste'inin sürümü kalıcı olarak kaldırılsın mı? içeriği, başlığı ve iletisi silinir.
+bir sürümü kaldırmak içeriğini, başlığını ve iletisini siler; numarası ve zamanları geçmişte kalır. güncel sürüm kaldırılamaz.
+sürüm yok.
+yazarlar bir moderasyon kararının yeniden incelenmesini ister. kabul etmek paste'i geri yükler; reddetmek, yazarın göreceği bir not gerektirir.
+kabul edilen
+reddedilen
+kapatılan
+açık itirazlara dön
+kabul edilen itirazlara dön
+reddedilen itirazlara dön
+kapatılan itirazlara dön
+karar tarihi
+önizleme için paste'i aç
+kabul, paste'i herkes için geri yükler; ret kararı korur. yazar sonucu ve notu görür, adınızı hiçbir zaman görmez.
+reddederken zorunlu, kabul ederken isteğe bağlı, en çok 1000 karakter. yazar görür.
+kabul et
+itiraz kabul edilip paste'i geri yüklensin mi?
+paste'i için itiraz reddedilsin mi?
+itiraz kabul edildi; paste geri yüklendi.
+itiraz reddedildi.
+kabul ya da ret seçin, reddederken not yazın ve onay kutusunu işaretleyin.
+açık itiraz yok.
+kabul edilen itiraz yok.
+reddedilen itiraz yok.
+kapatılan itiraz yok.
+moderatör notları
+notları yalnızca yetkililer görür. paste, hesap ya da koleksiyonla birlikte saklanırlar.
+not yok.
+yeni not
+en çok 2000 karakter; metni olmadan denetim kaydına yazılır.
+not ekle
+notunu silme gerekçesi
+tarafından yazılan bu not silinsin mi?
+not eklendi.
+not silindi.
+notlar 1 ile karakterlik düz metindir.
+bu not artık yok.
+bu kimlikle not eklenecek bir şey yok.
+koleksiyonlar paste'ler gibi bildirilebilir. sahibi dışında herkesten gizlemek için gizleyin ya da kalıcı olarak kaldırın.
+oluşturma
+güncelleme
+koleksiyondaki paste'ler
+bu koleksiyon hakkındaki şikâyetler
+gizlemek koleksiyonu sahibi için korur; kaldırmak onu ve listesini kalıcı olarak siler; geri yüklemek gizlemeyi geri alır. paste'lere hiçbir zaman dokunulmaz.
+parolanızı 15 dakikadan uzun süre önce girdiyseniz kaldırma işlemi parolanızı yeniden sorar.
+koleksiyonu sahibi dışında herkesten gizlensin mi?
+koleksiyonu geri yüklensin mi?
+koleksiyonu kalıcı olarak kaldırılsın mı?
+koleksiyon gizlendi.
+koleksiyon geri yüklendi.
+koleksiyon kaldırıldı.
+koleksiyon artık yok.
+koleksiyon yok.
+toplu işlem
+bir işlem seçin
+önizle
+satırları işaretleyin, bir işlem seçin ve önizleyin. siz sonraki sayfada onaylamadan hiçbir şey değişmez. tek seferde en çok 100.
+paste'leri gizle
+paste'leri kaldır
+paste'leri geri yükle
+paste'leri tamamen sil *
+yorumları gizle
+şikâyetleri çöz
+şikâyetleri reddet
+işaretleri onayla
+işaretleri reddet
+hedefler
+toplu işlem kimliği
+değişecek, atlanacak
+değişti, atlandı
+sonuçlar
+bu bir önizleme: henüz hiçbir şey değişmedi.
+tamam: değişti. her değişiklik bu toplu işlem kimliğiyle denetim kaydında.
+değişti
+değişecek
+atlandı
+şu anki durumundan bu şekilde değişemez.
+zaten silinmiş.
+rolünüz bunu yapamaz.
+zaman kalmadı; geri kalanlar için yeniden önizleyin.
+uygula
+işlemi "değişecek" olarak işaretlenen hedefe bir kez uygular.
+hedefe uygulansın mı?
+hiçbir şey değişmeyecek.
+bu önizleme tarihine kadar uygulanabilir.
+toplu işlem tamam: değişti, atlandı.
+bir işlem seçin.
+ile arasında satır işaretleyin.
+bir gerekçe yazın (tek satırda 1 ile 500 karakter).
+onay kutusunu işaretleyin.
+yalnızca yöneticiler, parolalarını onayladıktan sonra tamamen silebilir.
+çok fazla moderasyon işlemi. bir dakika sonra tekrar deneyin.
+çok fazla önizleme. dakika sonra tekrar deneyin.
+bu önizleme zaten uygulandı ya da süresi doldu.
+iş kanıtı: çözülüyor... %:percent
+iş kanıtı: çözülüyor... %:percent, bitince form gönderilecek
+iş kanıtı: yeni bir görev alınıyor...
+iş kanıtı: tamam
+iş kanıtı: durduruldu, form onsuz gönderilecek (daha sıkı sınırlar uygulanır)
+iş kanıtı: kullanılamıyor, form onsuz gönderilecek (daha sıkı sınırlar uygulanır)
+durdur ]
+yeniden başlat ]
+· · bayt sınırının üzerinde
+tarayıcınızda şifreleniyor...
+tarayıcınızda şifrelendi; gönderiliyor...
+şifreli paste en fazla bayt metin içerebilir
+bu paste'in şifresi çözülemiyor: anahtar ya da parola cümlesi yanlış veya veri değiştirilmiş
+şifreleme başarısız oldu, hiçbir şey gönderilmedi
+bu paste uçtan uca şifreli ve bağlantıda anahtar yok; yazardan tam bağlantıyı isteyin
+bu bağlantı eksik: yalnızca parola cümlesiyle korunan bir paste için içeren tam bağlantı ve parola cümlesi gerekir
+bağlantının anahtar kısmı bozuk
+bu paste bir parola cümlesiyle korunuyor; şifresini çözmek için parola cümlesini girin
+bu cihaz parola cümlesi korumasının gerektirdiği belleği sağlayamadı
+yazarın bu paste için belirlediği süre doldu, bu yüzden gösterilmiyor
+bu tarayıcı burada uçtan uca şifrelemeyi güvenle yapamıyor (güvenli bağlantıda webcrypto, web worker ve webassembly gerekir)
+bu girdiyle şifreleme hazırlanamadı
+metin şifrelenemiyor: NUL karakteri içermeyen geçerli bir metin olmalı ve en fazla bayt olabilir
+başlık şifrelenemiyor: en fazla 120 karakter olabilir, kontrol ya da yön karakteri içeremez
+bu sözdizimi paste ile birlikte şifrelenemiyor
+bu süre paste ile birlikte şifrelenemiyor
+yorum 1 ile 2000 karakter arasında olmalı ve kontrol ya da yön karakteri içermemeli
+parola cümlesi 1 ile bayt arasında olmalı
+yalnızca parola cümlesiyle korunan bir paste için en az karakterlik bir parola cümlesi gerekir
+bu parola cümlesi gücü kullanılamıyor
+parola cümlesi güçlendiriliyor (:memory MiB, tur); bu biraz sürebilir...
+anahtar denetleniyor...
+şifre çözülüyor...
+şifreleniyor...
+şifreli sonuç denetleniyor...
+yorumların şifresi çözülüyor...
+sürüm zinciri denetleniyor...
+iptal ]
+yeniden dene ]
+şifreyi çöz ]
+durduruldu; hiçbir şeyin şifresi çözülmedi
+durduruldu; hiçbir şey gönderilmedi
+başlıksız
+sözdizimi:
+yazarın belirlediği bitiş: UTC
+okununca yok edilecek olarak şifrelendi
+şifreli sürüm
+yazar bu paste'i okununca yok edilecek olarak şifreledi, ama sunucu onu sıradan bir paste olarak gösteriyor
+bu bağlantı sürüme sabitlenmiş, bu yüzden o sürüm gösteriliyor
+bu sürümün bağlantısı ]
+anahtar adres çubuğundan kaldırıldı; yine tam bağlantıyı kopyalar, sayfa yenilenirse bağlantı yeniden gerekir
+parola cümlesi hiçbir zaman bağlantının parçası değildir: onu ayrıca paylaşın
+bu koruma için bir parola cümlesi girin
+parola cümleleri eşleşmiyor
+standart: MiB, tur
+güçlü: MiB, tur
+en yüksek: MiB, tur (telefonlarda başarısız olabilir)
+parola cümlesi
+form şifreli metninizle geri döndü; şifresi çözülüp düzenleyiciye yerleştiriliyor...
+form geri döndü; metninizin şifresi yeniden çözülüp düzenleyiciye yerleştirildi
+form şifreli metinle geri döndü, ama adres çubuğunda artık anahtarı yok
+bu yorumun şifresi çözülemiyor
+bu yorum doğrulanamayan bir sürüme ait
+yorumunuz tarayıcınızda şifreleniyor...
+yorum yazabilmeniz için önce paste'in şifresinin çözülmesi gerekir
+inceleme anahtarı tarayıcınızda hazırlanıyor...
+inceleme anahtarı eklendi: moderatörler tam olarak bu sürümü okuyabilecek
+inceleme anahtarı eklendi: moderatörler tam olarak bu yorumu okuyabilecek
+inceleme anahtarını eklemek için parola cümlesini girin
+inceleme anahtarı henüz hazır değil; anahtarsız bildirmek için kutunun işaretini kaldırın
+inceleme anahtarı eklenmedi
+geçerli sürümün şifresi tarayıcınızda çözülüyor...
+yeni sürüm aynı anahtarla şifreleniyor...
+şifre çözüldü; kaydettiğinizde değişiklikleriniz aynı anahtarla şifrelenir
+düzenlenebilmesi için önce paste'in şifresinin çözülmesi gerekir
+kaynağın şifresi tarayıcınızda çözülüyor...
+kaynağın şifresi çözülüp düzenleyiciye yerleştirildi; çatal yeni bir anahtar ve kendi bağlantısını alır
+tarayıcınızda şifre çözülüyor...
+şifre tarayıcınızda çözüldü; anahtar tarayıcınızdan hiç çıkmadı
+toplam satırın ilk satırı gösteriliyor; metnin tamamı için kopyalayın ya da cli kullanın
+iki sürümün şifresi tarayıcınızda çözülüp karşılaştırılıyor...
+karşılaştırma yapılamadı
+satır eklendi
+satır silindi
+satır aynı
+iki sürümün metni aynı
+değişiklik satır satır karşılaştırma için çok büyük, bu yüzden metnin tamamı değiştirilmiş olarak gösteriliyor
+karşılaştırma 5000 satırdan sonra kesildi
+- silinen satırları, + eklenen satırları gösterir; değişen sözcüklerin altı çizilidir
+şifreli bir paste'in kodu bağlantıdaki anahtarı gerektirir, bu yüzden burada tarayıcınızda oluşturulur
+bağlantıdan tarayıcınızda oluşturuldu; hiçbir şey gönderilmedi
+svg indir ]
+bu bağlantı için kod oluşturulamadı
+tarayıcınız geçiş anahtarınızı isteyecek
+geçiş anahtarınız bekleniyor...
+geçiş anahtarı onaylandı; gönderiliyor...
+geçiş anahtarı onaylandı; formu şimdi gönderebilirsiniz
+geçiş anahtarı isteği iptal edildi ya da süresi doldu; yeniden deneyin
+bu tarayıcı burada geçiş anahtarı kullanamıyor
+bu sayfa geçiş anahtarı için çok eski; sayfayı yenileyip yeniden deneyin
+geçiş anahtarı kullanılamadı; yeniden deneyin
+bildirenin inceleme anahtarıyla şifre çözülüyor...
+şifre, bildirenin inceleme anahtarıyla tarayıcınızda çözüldü
+inceleme anahtarı bu içeriği açmıyor
+her dosya indirilip özetleri karşılaştırılıyor...
+tamam ]
+uyuşmuyor ]
+ulaşılamıyor ]
+(bütünlük yok)
+her dosya yayımlanan özetlerle eşleşiyor ve bu sayfanın her betiği ve stil dosyası onlarla sabitlenmiş
+denetim başarısız; bu istemciye güvenmeyin
+özet, listelenen dosyalarla eşleşmiyor; bu istemciye güvenmeyin
+bu sayfadaki dosya listesi bozuk
+bu tarayıcı burada özet hesaplayamıyor (güvenli bağlantıda webcrypto gerekir)
+kopyala ]
+kopyalandı ]
+kopyalamak için ctrl+c tuşlarına basın
+gönderilmemiş taslağınız geri yüklendi
+karakter kaldı
+sınır karakter aşıldı
+parolalar eşleşmiyor
+parola en az karakter olmalı
+parola karakterden uzun
+parola kontrol karakterleri içeriyor
+parola kullanıcı adınızla aynı olamaz
+metnin biçimi tarayıcınızda tanınıyor...
+içerik motoru bu metni okuyamadı, bu yüzden düz satırlar olarak gösteriliyor
+bu paste'in bazı bölümleri sadeleştirilerek gösteriliyor. kod görünümü ve kopyalama her satırı olduğu gibi verir.
+ile arasındaki satırlar kopyalandı
+kod görünümü ayarı kaydedilemedi; eski hâline döndü
+otomatik
+düz metin
+günlük
+markdown
+ascii sanatı
+kelime
+dk okuma
+(otomatik)
+geçerli
+satır sütun
+beklenmeyen karakter
+beklenmeyen son
+geçersiz kaçış dizisi
+geçersiz sayı
+metin içinde denetim karakteri
+iç içe geçme çok derin
+sondan sonra içerik var
+kapatılmamış etiket
+eşleşmeyen kapanış etiketi
+bozuk öznitelik
+yinelenen öznitelik
+bilinmeyen karakter başvurusu
+girintide sekme
+tutarsız girinti
+kapatılmamış tırnak
+kapatılmamış parantez
+yinelenen anahtar
+bozuk eşleme
+yersiz tırnak
+alan sayısı yanlış
+ayırıcı:
+virgül
+noktalı virgül
+dikey çizgi
+satırdan tanesi gösteriliyor
+ana hat:
+satır kaydırma: açık
+satır kaydırma: kapalı
+satır numaraları: açık
+satır numaraları: kapalı
+bayt sırası işaretiyle başlıyor
+windows satır sonları
+karışık satır sonları
+görünmez karakter
+yön denetim karakteri
+bunlar metnin okunuş sırasını değiştirebilir
+denetim karakteri
+içeriğe geç
+düz metin. süssüz.
+ana menü
+ana sayfa
+gündem
+şartlar
+gizlilik
+iletişim
+istatistik
+sayfalar
+ilk sayfa
+sonraki sayfa
+önceki sayfa
+okuyan
+burada henüz bir şey yok.
+arayüzün dilini seçin. paste'ler, başlıklar ve yorumlar hiçbir zaman çevrilmez.
+geçerli dil:
+şifreli
+iş kanıtı: javascript gerekiyor, form onsuz gönderilecek (daha sıkı sınırlar uygulanır)
+ana sayfaya dön
+hatalı istek
+istek anlaşılamadı.
+bunu yapma izniniz yok.
+bulunamadı
+bu adreste hiçbir şey yok. hiç var olmamış olabilir ya da sizin için görünür değil.
+yönteme izin verilmiyor
+bu adres bu tür bir isteği kabul etmiyor.
+çakışma
+bu işlem şu anki durumda yapılamaz.
+artık yok
+bu paste artık yok.
+çok büyük
+istek izin verilenden büyük.
+sayfanın süresi doldu
+formun süresi doldu ya da form bu siteden gelmedi. geri dönün, sayfayı yenileyin ve tekrar deneyin.
+geçersiz
+istek geçersiz.
+yavaşlayın
+çok fazla istek. saniye sonra tekrar deneyin.
+engellendi
+bu içerik moderatörler tarafından engellendi.
+sunucu hatası
+bizim tarafımızda bir şey bozuldu. hata kaydedildi.
+hizmet dışı
+hizmet şu anda kullanılamıyor. bir dakika sonra tekrar deneyin.
+istek hatası
+istek tamamlanamadı.
+bu paste'in süresi doldu.
+bu paste okunduktan sonra yakıldı.
+bu paste yazarı tarafından silindi.
+bu paste moderatörler tarafından kaldırıldı.
+bu paste, yazarının izin verdiği sayıda açıldı.
+bu sürüm geçmişten kaldırıldı.
+doxland erişiminiz askıya alındı.
+bu paste'i silemezsiniz.
+kendi paste'inizi bildiremezsiniz.
+şifreli paste'ler sunucudan indirilemez; şifrelerini tarayıcıda ya da cli ile çözün.
+okununca yakılan paste'ler indirilemez; yalnızca bir kez okunabilirler.
+önce bu paste'in kilidini parolasıyla açın.
+bu paste yorumlara kapalı.
+bu paste artık düzenlenemez: etkin değil, süresi doluyor ya da okununca yanıyor veya zaten 100 sürümü var.
+bu paste çatallanamaz: okununca yanan, okuma sınırlı ve kilitli paste'ler yazarında kalır.
+okununca yanan ve okuma sınırlı paste'ler çatallanamaz.
+bu sürümler sunucuda karşılaştırılamaz.
+bu paste bir koleksiyona eklenemez.
+bu paste'te itiraz edilecek bir moderasyon kararı yok.
+bu karara zaten itiraz edildi.
+paste bu arada değişti. sayfayı yenileyip güncel sürümü düzenleyin.
+hiçbir şey değişmedi, bu yüzden yeni sürüm kaydedilmedi.
+bir sınıra ulaşıldı. önce bir şeyi kaldırın.
+bu paste yalnızca sınırlı sayıda açılabilir. kendi sayfasından açın.
+bu paste okunduğunda yok edilir. kendi sayfasından açın.
+sunucu başka karşılaştırmalarla meşgul. birazdan tekrar deneyin.
+istek çok uzun sürdü ve durduruldu. tekrar deneyin.
+bu paste sizinse, karara paste listenizden itiraz edebilirsiniz.
+paste'lerim ve itirazlarım
+doxland: son paste'ler
+en yeni herkese açık paste'ler
+doxland: paste'leri
+kullanıcısının en yeni herkese açık paste'leri
+doxland:
+kullanıcısının bir koleksiyonu
+şifreli]
+parola]
+bu adreste besleme yok.
+besleme şu anda kullanılamıyor. bir dakika sonra tekrar deneyin.
+doxland'de aç
+burada yalnızca ilk satır gösteriliyor.
+bu paste yok ya da gömülemez.
+çok fazla istek. bir dakika sonra tekrar deneyin.
+doxland şu anda kullanılamıyor.
+henüz inceleniyor
+görünüm
+kod görünümü ayarları
+herkese açık
+liste dışı
+dakika
+sabitlendi
+çatal kaynağı: sürüm
+erişilemeyen bir paste'ten çatallandı
+okuma kaldı
+metnin dili
+sabitlenenler
+henüz herkese açık paste yok. ilk siz olun.
+arşivde daha fazlası
+şu an gündemde
+arşiv boş.
+herkese açık paste'lerin başlıklarında ve metninde arar. liste dışı, özel, parolalı, okununca yakılan ve şifreli paste'ler hiçbir zaman aranamaz. 2 ile 100 karakter arası.
+eşleşen herkese açık paste yok.
+tam kelime eşleşmesi yok. benzer görünen başlıklar gösteriliyor.
+katılım:
+kullanıcısının herkese açık paste'leri
+herkese açık paste yok.
+metninizi buraya yapıştırın
+(isteğe bağlı)
+paste oluştur
+anonim paste'ler tek seferlik bir silme anahtarı alır. paste'lerinizi yönetmek ve özel paste paylaşmak için giriş yapın.
+metin, başlık ve ayarlar gönderilmeden önce tarayıcınızda şifrelenir. sunucu yalnızca şifreli zarfı saklar ve onu hiçbir zaman okuyamaz. parola cümlesi de gerekmiyorsa, tam bağlantıya sahip olan herkes paste'i okuyabilir.
+tarayıcıda şifrele (javascript gerekir)
+(isteğe bağlı, yalnızca şifreleme)
+yorumlara izin ver
+şifreleme
+tarayıcıda şifrele
+otomatik algıla
+otomatik, metninizi okunaklı metin olarak gösterir ve içindeki kodu, veriyi, günlükleri ve farkları tanır. sözdizimi yalnızca kod gösteriminde kullanılır.
+paste oluşturulmadı. aşağıda işaretli alanları düzeltin.
+iş kanıtı kabul edilmedi. yenilendi; tekrar gönderin.
+adresinizden çok fazla paste geldi. saniye sonra tekrar deneyin. metniniz aşağıda duruyor.
+bu içerik engel listesinde ve paylaşılamaz.
+paste motoru şu anda kullanılamıyor. metniniz aşağıda duruyor; bir dakika sonra tekrar deneyin.
+paste kabul edilmedi.
+başladığınız paste artık çatallanamaz.
+ile 1000 okuma, sonra paste yok olur.
+koruma
+anahtar bağlantıda
+anahtar bağlantıda ve parola cümlesi
+yalnızca parola cümlesi
+tam bağlantıya sahip olan herkes paste'i okuyabilir.
+bağlantı tek başına yetmez: parola cümlesini başka bir yoldan paylaşın.
+bağlantıda anahtar yoktur. en az 12 karakter kullanın; bağlantıya sahip olan herkes zayıf bir parola cümlesini tahmin etmeyi deneyebilir.
+hiçbir zaman gönderilmez ve saklanmaz. unutulan parola cümlesi kurtarılamaz.
+standart
+güçlü (daha yavaş)
+en güçlü (çok daha yavaş, daha çok bellek ister)
+parola cümlesinin kaba kuvvetle tahmin edilmesinin ne kadar zor olacağı. güçlü ayarlar her cihazda açılışı uzatır.
+oluşturduktan sonra anahtarı adres çubuğundan kaldır
+bu paste yok edildi. bu, gösterildiği tek seferdir; sayfayı yenilemek onu geri getirmez.
+bu paste moderatörler tarafından gizlendi. yalnızca siz ve yetkililer görebilir.
+bu paste moderatörler tarafından kaldırıldı (yetkili görünümü).
+bu paste uçtan uca şifreli. yalnızca javascript ile ve kısmı dahil tam bağlantıyla okunabilir.
+şifreyi çöz
+satırın ilk satırı gösteriliyor. tamamı için ya da kullanın.
+bu paste'in bazı bölümleri sadeleştirilerek gösteriliyor. kod görünümü ve ham metin her satırı olduğu gibi gösterir.
+bildir
+çatalla
+geçmiş
+paylaş
+yer imi
+yer imini kaldır
+koleksiyona ekle
+düzenle
+yorumlar (:count)
+bu yorum silinsin mi?
+henüz yorum yok.
+yorum ekle
+(yorum yapmak için giriş yapın)
+yorum eklendi.
+için yorumlar
+paste'e dön
+şifreli yorum]
+yorumunuz tarayıcınızda bu paste'in anahtarıyla şifrelenir. yalnızca bağlantıya sahip olanlar okuyabilir.
+şifreli bir paste'e yorum yazmak için javascript gerekir.
+parola gerekli
+bu paste parolayla korunuyor.
+parola yanlış.
+kilidi aç
+bu paste, siz okuduktan sonra yok edilecek.
+yalnızca bir kez okunabilir. devam ettikten sonra siz dahil hiç kimse onu tekrar açamaz. sayfadan ayrılmadan önce ihtiyacınız olanı kopyalayın.
+oku ve yok et
+şimdi değil
+bu paste yok edildi. bu sayfa saniye daha yenilenebilir; sonra kimse onu yeniden açamaz.
+silme anahtarı
+paste oluşturuldu.
+bu silme anahtarını şimdi kaydedin. yalnızca bir kez gösterilir ve geri getirilemez.
+anahtarı kopyala
+paste'i daha sonra silmek için bu adresi açıp anahtarı girin:
+bu paste'in silme anahtarı zaten gösterildi. tekrar gösterilemez.
+paste adresi:
+paste'i görüntüle
+paste'i sil
+paste oluşturulurken aldığınız silme anahtarını girin.
+bu paste sizin. silme işlemi geri alınamaz.
+bu paste silinsin mi? bu işlem geri alınamaz.
+paste silindi.
+paste'i bildir
+yorumu bildir
+bir neden seçin
+başkalarının kişisel verileri
+şikâyetleri moderatörler, yani insanlar okur. neyin nerede yanlış olduğunu yazın; paste'teki kişisel verileri tekrarlamayın.
+şikâyeti gönder
+şikâyetiniz alındı. teşekkürler; bir moderatör inceleyecek.
+bunu zaten bildirdiniz. bir moderatör inceleyecek.
+moderatörler bu sürümü okuyabilsin
+moderatörler bu yorumu okuyabilsin
+moderatörler şifreli paste'leri okuyamaz. bunu işaretlemek, yalnızca bu sürümü açan ve yalnızca moderatörlerin göreceği anahtarları ekler. bağlantınızı ya da parola cümlenizi asla içermez ve şikâyet kapanınca silinir.
+moderatörler şifreli yorumları okuyamaz. bunu işaretlemek, bu paste'in yorumlarını açan ve yalnızca moderatörlerin göreceği bir anahtar ekler. şikâyet kapanınca silinir.
+bu paste şifreli. moderatörler onu ancak anahtarı eklerseniz okuyabilir; bunun için javascript ve tam bağlantı gerekir.
+koleksiyonu bildir
+koleksiyon:
+şikâyetler insan moderatörlere gider. koleksiyonlar kişiler hakkında bilgi toplamamalıdır. neyin yanlış olduğunu yazın; kişisel verileri tekrarlamayın.
+çok fazla deneme. saniye sonra tekrar deneyin.
+bu silme anahtarı bu paste için geçerli değil.
+önce bir şey yazın.
+yorumlar en fazla karakter olabilir.
+yorum kabul edilmedi.
+şifreli yorum kabul edilmedi; sayfayı yenileyip yeniden deneyin.
+bu paste yorum sınırına ulaştı.
+bu paste'e yapılan yorumlar tarayıcınızda şifrelenmelidir; javascript'i açıp sayfayı yenileyin.
+siz yazarken paste değişti; sayfayı yenileyip yorumu yeniden gönderin.
+bir neden seçin.
+ayrıntılar düz metin olmalı.
+ayrıntılar en fazla karakter olabilir.
+şikâyet kabul edilmedi.
+ile 100 karakter arasında bir şey arayın.
+eklenen anahtar bu paste'e uymuyor. sayfayı yenileyip tekrar deneyin ya da şikâyeti anahtarsız gönderin.
+doxland, betikler ve cli için küçük bir json api sunar. sitenin paste'lerle yaptığı her şeyi, moderasyon dışında, api de yapabilir.
+temel adres:
+openapi belgesi:
+uç noktalar
+yöntem
+ne yapar
+kodlar
+isteğe bağlı anahtar
+sahibin anahtarı ya da silme anahtarı
+sahip anahtarı
+canlılık denetimi
+sözdizimi kimlikleri ve adları
+anonim paste, şikâyet ve kayıt için bir iş kanıtı sorusu
+paste oluşturur
+paste bilgileri ve içeriği; bir gösterim sayar (okuma sınırlı paste'ler ister)
+parolalı bir paste'i okur
+okununca yanan ya da okuma sınırlı bir paste'i oku; bir okuma harcar ve yeniden okumak için 60 saniyelik bir izin döndürür
+paste siler (anonim paste'ler için X-Delete-Token başlığı)
+herkese açık arşiv, en yeniler önce
+anahtar sahibinin tüm paste'leri
+bu api, openapi belgesi olarak
+saklanan baytlar, olarak
+sürüm geçmişi, en yenisi önce
+içeriğiyle birlikte tek bir sürüm
+yeni bir sürüm kaydet gerekir)
+önceki bir sürümü kalıcı olarak sil
+iki sürümü satır satır karşılaştır
+bir paste'in herkese açık çatalları
+bu zarf kimliğine sahip şifreli sürüm (sabitlenmiş bağlantılar)
+herkese açık ya da liste dışı bir koleksiyon, sayfa başına 50 öğe
+gündem anlık görüntüsü
+günlük herkese açık istatistikler
+tek bir sürüm, olarak
+paste oluşturma
+tüm alanlar zorunludur; bilinmeyen alanlar reddedilir. pow null olabilir.
+alanlar
+metin; kontrol ve yön karakterleri çıkarıldıktan sonra en fazla 120 karakter; boşsa başlıksız görünür
+metin; nul içermeyen 1 bayt ile 2 MiB arası bayt bayt saklanır
+içinden bir kimlik ya da algılamak için auto; şifreliyse text
+never, (30 gün) ya da
+public, unlisted ya da private (anahtar gerekir)
+mantıksal; paste, ile ilk okunuşta yok edilir
+null ya da 6 ile 128 karakter; okuyanlar kilidi açmak için girer
+boolean; içerik o zaman biçiminde bir uçtan uca zarf olmalıdır
+mantıksal; okununca yakılan paste'lerde her zaman false
+null ya da anonim paylaşım için
+null ya da 1 ile 1000; paste ile o kadar okunduktan sonra yok olur. ile kullanılamaz
+null ya da çatal hiçbir zaman kaynağından daha görünür olamaz
+null; şifrelemenin gerektirdiği her şey zarfın içindedir
+iş kanıtı
+hız sınırları
+her api yanıtı hangi sınırın uygulandığını ve ne kadar hak kaldığını söyler. 429 yanıtı saniye cinsinden retry-after ekler.
+hatalar
+hatalar, sabit bir kod içeren json'dur. message kısa bir ingilizce cümledir; fields, doğrulama hatalarında alan kodlarını listeler.
+uçtan uca şifreleme
+şifreli paste'ler istemci tarafından şifrelenir; sunucu yalnızca zarfı saklar ve döndürür biçimi: 64 kib parçalarda anahtar bağlılığı, isteğe bağlı parola cümlesi). anahtar yalnızca bağlantının kısmında taşınır, parola cümlesi hiçbir zaman. şifreli bir paste'in sürümleri ve yorumları da şifrelenir.
+düzenleme
+okuma sınırları
+doxland aynı zamanda bir komut satırı istemcisidir. paste paylaşır, düzenler ve okur, iş kanıtını sizin yerinize çözer ve tarayıcıyla aynı biçimde şifreler.
+derleme
+istemci, kaynak kodundaki cli dizininde tek bir go ikili dosyasıdır.
+kullanım
+komutlar
+seçenek
+değişken
+anlamı
+standart girdiden ya da her dosyadan paste oluşturur ("-" standart girdidir)
+bir paste'i ya da --rev ile tek bir sürümü yazdır; bağlantı anahtarı içeriyorsa şifreyi çözer
+bir paste'i api anahtarınızla ya da anonim silme anahtarıyla siler
+paste'lerinizi (api anahtarıyla) ya da herkese açık arşivi listeler
+sözdizimi kimliklerini listeler
+yapılandırmayı gösterir ya da değiştirir; api anahtarı hiçbir zaman yazdırılmaz ve argüman olarak alınmaz
+sürümü ya da tam yardımı yazdırır
+bir dosyadan ya da standart girdiden yeni bir sürüm kaydet; şifreli paste'ler bağlantıdaki anahtarla yeniden şifrelenir
+bir paste'in sürümlerini listele
+iki sürümü karşılaştır; renk yalnızca terminalde ve yokken
+bir paste'in ya da tek bir sürümünün kendi kopyanızı oluştur
+gündemdeki paste'leri göster
+herkese açık istatistikleri göster
+bir bağlantının qr kodunu terminalde çiz; bağlantı makinenizden çıkmaz
+bir sunucunun gönderdiği betikleri kendi yeniden üretilebilir derlemenizle karşılaştır
+paste seçenekleri
+başlık (varsayılan: dosya adı)
+doxland langs içinden sözdizimi kimliği ya da auto (varsayılan: dosya uzantısından, yoksa text)
+never, ya da (varsayılan never)
+public, unlisted ya da private (private için api anahtarı gerekir)
+paste'i bir kez okunduktan sonra yok eder
+yorumları kapatır
+terminalde sorulan, sunucu tarafında bir parolayla korur
+bu parolayı standart girdinin ilk satırından okur
+uçtan uca şifreler; anahtar yalnızca yazdırılan adrestedir
+ayrıca terminalde sorulan bir parola cümlesi ister (--encrypt içerir)
+bu parola cümlesini standart girdinin ilk satırından okur (--encrypt içerir)
+anonim paste'lerde iş kanıtını atlar (daha sıkı sınırlar uygulanır)
+N okumaya izin ver (1 ile 1000), sonra paste yok olur
+ortam değişkenleri
+doxland sunucusu (varsayılan
+api anahtarı; paste'ler hesabınıza ait olur ve özel paste mümkün olur
+doxland delete için silme anahtarı
+örnekler
+çıkış kodları
+başarısız
+kullanım hatası
+bulunamadı ya da artık yok
+yetkisiz ya da yasak
+hız sınırına takıldı
+sunucu reddetti
+sunucu ya da ağ kullanılamıyor
+şifre çözülemedi ya da anahtar eksik
+notlar
+düzenleme ve çatallama seçenekleri
+yeni başlık
+yeni sözdizimi kimliği ya da auto
+yeni görünürlük; çatal hiçbir zaman kaynağından daha görünür olamaz
+şu andan itibaren sayılan yeni süre ya da keep
+geçmiş için tek satırlık ileti (şifreli paste'ler için değil)
+okunacak ya da çatallanacak sürüm
+kullanım şartları
+doxland metin içindir: kod, kayıtlar, notlar, yapılandırmalar. paylaşım yaparak bu şartları kabul edersiniz. şartlar bilerek kısa tutuldu.
+yasak içerik
+koleksiyonlar, çatallar ve gömmeler
+içeriğiniz
+garanti yoktur
+doxland olabildiğince az şey saklar. analiz aracı, üçüncü taraf betiği, başka sitelerden yazı tipi ya da görsel ve reklam yoktur.
+neler saklanır
+ip adresleri
+çerezler
+şifreli paste'ler
+kötüye kullanım şikâyetleri, kaldırma talepleri ve hukuki bildirimler için şu adrese yazın:
+kötüye kullanım ve kaldırma:
+bu sunucuda iletişim adresi ayarlanmamış. bunun yerine paste'teki bağlantısını kullanın.
+neler eklenmeli
+ne beklemeli
+tek bir paste'i, yorumu ya da koleksiyonu işaretlemenin en hızlı yolu bağlantısıdır; doğrudan moderasyon kuyruğuna gider.
+şifreli paste
+bu paste uçtan uca şifreli. bağlantıdaki anahtarla tarayıcınızda açılır.
+bu paste uçtan uca şifreli; bağlantıdaki anahtar ve bir parola cümlesi gerekir.
+bu paste bir parola cümlesiyle uçtan uca şifreli.
+şifreli bir paste'i okumak için javascript gerekir. sunucu onu sizin için çözemez.
+parola cümlesi yalnızca tarayıcınızda denetlenir.
+bağlantıyı kopyala
+anahtarı gizle
+bağlantı anahtarı içerir: onu verdiğiniz herkes bu paste'i okuyabilir. anahtarı adres çubuğundan ve bu sekmenin geçmişinden kaldırır.
+bu istemciyi doğrula
+tarayıcınızda şifreleyen kodun yayımlanan sürüm olduğunu denetleyin.
+okuma sınırlı paste
+bu paste kez daha açılabilir. açmak bir okuma harcar.
+kim açarsa açsın her açılış sayılır. sonuncusundan sonra paste kalıcı olarak yok olur. sayfadan ayrılmadan önce ihtiyacınız olanı kopyalayın.
+aç (bir okuma harcar)
+yazarı sizsiniz: yazar olarak açmak okuma harcamaz.
+yazarı sizsiniz: okumanız okuma harcamaz.
+okuma kaldı. bu sayfayı saniye içinde yenilemek yeni bir okuma harcamaz.
+bu son okumaydı. bu sayfa saniye daha yenilenebilir; sonra paste yok olur.
+her düzenleme önceki sürümü saklar. kaldırılan sürümler kalıcı olarak silinir.
+her düzenleme önceki sürümü saklar. bir sürümü kaldırmak içeriğini, başlığını ve iletisini kalıcı olarak siler; örneğin yanlışlıkla bir sır yapıştırdıysanız.
+görüntüle
+sürüm kalıcı olarak kaldırılsın mı? içeriği, başlığı ve iletisi silinir.
+sürümün kaldırılacağını onaylayın.
+bu sürüm kaldırılamaz: güncel sürümdür ya da zaten kaldırılmış.
+sürüm kaldırıldı.
+moderatörler tarafından kaldırıldı
+sürümden sürüm.
+güncel sürümle karşılaştır
+bu sürümü çatalla
+sürüm ile sürüm arasındaki değişiklikler
+fark: sürüm -
++:count satır
+-:count satır
+değişmeyen
+iki sürümün içeriği aynı. yalnızca başlık ya da ayarlar değişti.
+bu sürümler satır satır karşılaştırılamayacak kadar farklı. değişen her satır kaldırılmış ve eklenmiş olarak gösteriliyor.
+karşılaştırma 5000 satırdan uzun olduğu için kesildi. yukarıdaki sayılar tamamını kapsar.
+kaldırılan satırlar kırmızı, eklenenler yeşil; değişen kelimelerin altı çizili. görünmeyen ve yön karakterlerini işaretler.
+bu paste uçtan uca şifreli; iki sürüm tarayıcınızda karşılaştırılır.
+şifreli sürümleri karşılaştırmak için javascript gerekir.
+paste'i düzenle
+sürüm daha eklenebilir
+şimdiki kalsın
+isteğe bağlı, tek satır, en çok 200 karakter. geçmişte görünür.
+kaydetmek yeni bir sürüm oluşturur; önceki sürüm geçmişte kalır. parola, yorumlar, okununca yak ve okuma sınırı değiştirilemez.
+sürümü kaydet
+sürüm kaydedildi.
+siz düzenlerken bu paste değişti; şu an sürümde. metniniz aşağıda duruyor. neyin değiştiğini gösterir. yeniden kaydetmek güncel sürümün yerine geçer.
+değişikliklere bak
+düzenleyebilmeniz için güncel sürüm önce tarayıcınızda çözülür.
+şifreli bir paste'i düzenlemek için javascript gerekir.
+şifreli paste'lerde düzenleme iletisi yoktur: ileti sunucuya neyin değiştiğini söylerdi.
+sürüm kaydedilmedi. aşağıda işaretli alanları düzeltin.
+paste bu arada değişti.
+bu paste artık düzenlenemez.
+bu paste'in 100 sürümü var, bu en yüksek sınır. devam etmek için çatallayın.
+çok fazla düzenleme. saniye sonra tekrar deneyin. metniniz aşağıda duruyor.
+sürüm kabul edilmedi.
+paste'inin sürümü çatallanıyor. yeni paste sizin olur ve bir kopya olarak başlar.
+çatallamayı iptal et
+kaynak tarayıcınızda çözülür ve çatal yeni bir anahtarla yeniden şifrelenir.
+çatallar
+yalnızca herkese açık listelenen çatallar ve kendi çatallarınız gösterilir.
+çatal yok.
+bağlantı
+yukarıdaki adreste anahtar yok. tam bağlantıyı paste sayfasından ya da tarayıcınızda anahtardan oluşturulan aşağıdaki kodla paylaşın.
+paste'i bir çerçeve içinde göstermek için bunu bir web sayfasına yapıştırın. çerçeve ilk 1000 satırı gösterir ve hiçbir betik çalıştırmaz.
+gömme kodunu kopyala
+qr kodu
+telefon kamerasıyla tarayın. iki kod da aynı bağlantıyı taşır.
+blok karakterler
+düz ascii
+svg indir
+şifreli bir paste'in kodu, bağlantınızdaki anahtardan tarayıcınızda oluşturulur.
+anahtar sunucuya hiç ulaşmadığından, javascript olmadan kod çizilemez.
+kod anahtarı içerir: onu tarayan herkes paste'i okuyabilir.
+koleksiyonlarınız
+zaten içinde
+daha çok koleksiyon
+bu paste ile yeni koleksiyon
+oluştur ve ekle
+koleksiyonunuz var, bu en yüksek sınır.
+not (isteğe bağlı)
+içinde bu paste için not
+koleksiyona eklendi.
+bu paste zaten o koleksiyonda.
+yalnızca kendi koleksiyonlarınıza ekleyebilirsiniz.
+bir koleksiyon seçin.
+o koleksiyon yok.
+yer iminiz var, bu en yüksek sınır. önce birini kaldırın.
+yer imlerine eklendi.
+yer imi kaldırıldı.
+öğeler
+sahibi
+güncellendi
+atom beslemesi
+bu koleksiyon moderatörler tarafından gizlendi. yalnızca siz ve yetkililer görebilir.
+artık erişilemiyor
+bu koleksiyon boş.
+kullanıcısının koleksiyonları
+herkese açık koleksiyonlar başkalarına yalnızca herkese açık paste'leri gösterir; liste dışı olanlar bağlantıya sahip olanlara kendi liste dışı paste'lerinizi de gösterir; özel olanları yalnızca siz görürsünüz.
+yukarı
+öğeyi yukarı taşı
+öğeyi aşağı taşı
+öğenin yeni yeri
+bu paste koleksiyondan çıkarılsın mı? paste'in kendisine dokunulmaz.
+dakikada bir güncellenir; son güncelleme
+henüz hesaplanmadı.
+şu an gündemde bir şey yok.
+son günlerde en çok farklı kişinin baktığı herkese açık paste'ler; yeni bakışlar daha çok sayılır. yazarlar, yetkililer ve oluşturan sayılmaz; açık şikâyeti ya da tarama işareti olan paste'ler dışarıda bırakılır.
+doxland'in ne kadar kullanıldığı, günde bir kez sayılır. burada hiçbir şey bir kişiyle ilgili değildir: kullanıcı, adres ya da paste başına rakam yoktur.
+hesaplandı
+günlük yeni paste, son 30 gün
+o gün oluşturulan her paste, herkese açık olsun olmasın.
+henüz günlük rakam yok.
+en çok kullanılan sözdizimleri, son 30 gün
+yalnızca herkese açık, şifresiz paste'ler; düz metin dışarıda bırakılır.
+henüz sözdizimi rakamı yok.
+türlere göre paste'ler, son 30 gün
+yalnızca herkese açık, şifresiz paste'ler; içeriklerinin biçimine göre.
+paste daha inceleniyor.
+henüz tür rakamı yok.
+toplamlar
+etkin paste
+herkese açık paste
+paste, son 24 saat
+paste, son 30 gün
+herkese açık koleksiyon
+rakamlar günlük toplamlardır ve 400 gün saklanır.
+itiraz et
+moderatörlerden bu kararı yeniden incelemelerini isteyebilirsiniz.
+moderatörler bu paste'i gizledi. siz hâlâ görebilirsiniz.
+moderatörler bu paste'i kaldırdı. bir itiraz kabul edilmezse karardan 30 gün sonra tamamen silinir.
+kararın neden değişmesi gerektiğini moderatörlere anlatın. itirazınızı, karara yol açan şikâyet ve işaretlerin yanında görürler.
+her karara bir kez itiraz edebilirsiniz.
+itirazı ve sonucunu yalnızca siz ve yetkililer görür.
+ile karakter arası.
+itirazı gönder
+bu karara artık itiraz edilemez.
+itirazlarım
+moderatörlerin notu:
+tarihli itirazınız bir moderatörü bekliyor.
+itirazınız tarihinde kabul edildi.
+itirazınız tarihinde reddedildi.
+paste değiştiği için itirazınız tarihinde kapatıldı.
+itiraz gönderildi. bir moderatör inceleyecek.
+bu karara zaten itiraz ettiniz.
+ile karakter arası yazın.
+ile karakter arasında düz metin yazın.
+paste'leri şifreleyen kod tarayıcınızda çalışır ve onu sunucu gönderir. bu sayfa bu derlemenin her betiğini ve stil dosyasını özetiyle listeler; böylece aldığınızın yayımlanan olduğunu denetleyebilirsiniz.
+bu sunucuda derleme listesi yok, bu yüzden hiçbir şey denetlenemez.
+commit
+derlendi
+listeyle eşleşiyor
+listeyle eşleşmiyor
+her dosya tarayıcınızda denetleniyor...
+denetim tarayıcınızda çalışır ve javascript gerektirir. özetler yine de elle karşılaştırılabilir.
+dosyalar
+denetlenmedi
+bu sayfanın kendisinin yüklendiği bütünlük değerleri:
+derlemeyi yeniden üret
+commit'e geçin, istemciyi derleyin ve özetleri karşılaştırın:
+ya da komut satırı istemcisine bir sunucuyu kendi derlemenizle karşılaştırtın:
+ele geçirilmiş bir sunucu bu sayfayı da değiştirebilir. özeti, sürümle birlikte bu sitenin dışında yayımlanan özetle karşılaştırın.
+gerekli.
+çok uzun.
+çok kısa.
+geçersiz.
+geçerli metin olmalı.
+nul karakteri içermemeli.
+listeden bir sözdizimi seçin.
+listeden bir süre seçin.
+özel paste için hesap gerekir. giriş yapın ya da liste dışı seçeneğini seçin.
+şifreli içerik bozuk. sayfayı yenileyip tekrar deneyin.
+şifreli paste'ler her zaman düz metin kullanır.
+otomatik, düz metin ya da kod seçin.
+düz metin dışındaki bir sözdizimi kod gösterimini gerektirir.
+şifreli paste'ler her zaman otomatik gösterimi kullanır; tarayıcı içeriği şifresini çözdükten sonra tanır.
+bu formun süresi doldu ya da form zaten gönderildi. metni kontrol edip yeniden gönderin.
+bu formun ilk gönderimi hâlâ kaydediliyor. biraz bekleyin ve yeniden denemeden önce paste'lerinize bakın.
+önce onay kutusunu işaretleyin.
+okuma sınırı, okununca yak ile birlikte kullanılamaz.
+bir çatal geldiği paste'ten daha görünür olamaz.
+şifreli bir paste'in çatalı da şifreli olmalıdır.
+sınırına ulaştı.
+hiçbir şey değişmedi.
+bu paste düzenlenemez.
+bu paste çatallanamaz.
+itiraz edilecek bir karar yok.
+zaten 10 geçiş anahtarınız var. önce birini silin.
+bu geçiş anahtarı parolasız giriş yapamaz. onu bu seçenek olmadan ekleyin ya da başka birini kullanın.
+bu geçiş anahtarı, sayacı geriye gittiği için askıya alındı. silip yeniden ekleyin.
+bu şifreleme biçimi artık kabul edilmiyor. sayfayı yenileyin; tarayıcınız güncel biçimle şifreler.
+şifreli sürüm güncel sürümün ardından gelmiyor. sayfayı yenileyip yeniden düzenleyin.
+siz yazarken paste değişti. sayfayı yenileyip yorumu yeniden gönderin.
+bu paste'e yapılan yorumlar tarayıcıda şifrelenmelidir; bunun için javascript gerekir.
+şifreli bir paste'in başlığı onunla birlikte şifrelenir.
+şifreli paste'ler düzenleme iletisi almaz.
+yorumunuz zaten gönderildi.
+bu sürüm zaten kaydedildi.
+bu koleksiyon zaten oluşturuldu.
+bu itiraz zaten gönderildi.

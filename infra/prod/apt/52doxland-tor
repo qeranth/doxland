@@ -1,0 +1,3 @@
+Unattended-Upgrade::Origins-Pattern {
+    "origin=TorProject,codename=${distro_codename},site=deb.torproject.org";
+};

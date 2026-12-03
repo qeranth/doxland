@@ -1,0 +1,10 @@
+--- a/src/main.rs
++++ b/src/main.rs
+@@ -10,7 +10,8 @@ fn main() {
+     let args: Vec<String> = env::args().collect();
+-    let path = &args[1];
++    let path = args.get(1).expect("missing path");
++    let verbose = args.iter().any(|a| a == "-v");
+     let text = fs::read_to_string(path).unwrap();
+     println!("{}", text.len());
+ }

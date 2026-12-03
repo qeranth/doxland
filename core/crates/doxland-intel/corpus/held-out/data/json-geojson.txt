@@ -1,0 +1,34 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "plot": 14
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.1,
+              50.2
+            ],
+            [
+              10.11,
+              50.2
+            ],
+            [
+              10.11,
+              50.21
+            ],
+            [
+              10.1,
+              50.2
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

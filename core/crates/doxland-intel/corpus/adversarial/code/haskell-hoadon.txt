@@ -1,0 +1,25 @@
+-- Tính tổng tiền hóa đơn, có áp dụng giảm giá theo bậc
+module HoaDon where
+
+import Data.List (foldl')
+
+data MatHang = MatHang
+  { ten     :: String
+  , donGia  :: Double
+  , soLuong :: Int
+  } deriving (Show)
+
+-- tổng tiền trước giảm giá
+tongTruocGiam :: [MatHang] -> Double
+tongTruocGiam = foldl' (\acc m -> acc + donGia m * fromIntegral (soLuong m)) 0
+
+-- giảm 5% từ 500 nghìn, 10% từ 1 triệu
+tyLeGiam :: Double -> Double
+tyLeGiam tong
+  | tong >= 1000000 = 0.10
+  | tong >= 500000  = 0.05
+  | otherwise       = 0
+
+thanhTien :: [MatHang] -> Double
+thanhTien ds = tong * (1 - tyLeGiam tong)
+  where tong = tongTruocGiam ds

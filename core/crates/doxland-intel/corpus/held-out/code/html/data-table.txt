@@ -1,0 +1,10 @@
+<table class="prices">
+  <thead>
+    <tr><th>Plan</th><th>Storage</th><th>Price</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Basic</td><td>10 GB</td><td>free</td></tr>
+    <tr><td>Plus</td><td>100 GB</td><td>2 per month</td></tr>
+    <tr><td>Team</td><td>1 TB</td><td>9 per month</td></tr>
+  </tbody>
+</table>

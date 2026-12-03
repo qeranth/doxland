@@ -1,0 +1,6 @@
+PASS  tests/diff.test.ts (12 tests)
+PASS  tests/qr.test.ts (16 tests)
+FAIL  tests/passkey.test.ts
+  expected status 200, got 403
+Tests: 1 failed, 28 passed, 29 total
+Time: 3.2 s

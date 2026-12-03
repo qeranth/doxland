@@ -1,0 +1,14 @@
+\documentclass[12pt]{beamer}
+\usetheme{default}
+\begin{document}
+\begin{frame}{Plan}
+  \begin{enumerate}
+    \item soil
+    \item seeds
+    \item water
+  \end{enumerate}
+\end{frame}
+\begin{frame}{Budget}
+  $$ \sum_{i=1}^{n} c_i \leq 200 $$
+\end{frame}
+\end{document}

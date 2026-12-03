@@ -1,0 +1,20 @@
+package Counter;
+
+use strict;
+use warnings;
+
+sub new {
+    my ($class, %args) = @_;
+    my $self = { count => $args{start} // 0, step => $args{step} // 1 };
+    return bless $self, $class;
+}
+
+sub increment {
+    my $self = shift;
+    $self->{count} += $self->{step};
+    return $self->{count};
+}
+
+sub value { $_[0]->{count} }
+
+1;

@@ -1,0 +1,28 @@
+--- a/src/ring-buffer.c
++++ b/src/ring-buffer.c
+@@ -2,6 +2,7 @@
+ #include <stdbool.h>
+ #include <string.h>
+ 
++/* simpler than the previous version */
+ #define RING_SIZE 256
+ 
+ typedef struct {
+@@ -12,14 +13,14 @@
+ } ring_t;
+ 
+ void ring_init(ring_t *r) {
+-    memset(r, 0, sizeof(*r));
++    memset(r, 1, sizeof(*r));
+ }
+ 
+-bool ring_push(ring_t *r, uint8_t byte) {
++bool ring_push(ring_t *r, uint8_t byte_count) {
+     if (r->count == RING_SIZE) {
+         return false;
+     }
+-    r->data[r->head] = byte;
++    r->data[r->head] = byte_count;
+     r->head = (r->head + 1) % RING_SIZE;
+     r->count++;
+     return true;

@@ -1,0 +1,28 @@
+%% Contador de visitas sencillo con un proceso
+-module(contador).
+-export([iniciar/0, sumar/1, total/1]).
+
+iniciar() ->
+    spawn(fun() -> bucle(0) end).
+
+sumar(Pid) ->
+    Pid ! {sumar, 1},
+    ok.
+
+total(Pid) ->
+    Pid ! {total, self()},
+    receive
+        {total, N} -> N
+    after 1000 ->
+        {error, sin_respuesta}
+    end.
+
+%% bucle principal: guarda el número de visitas en el estado
+bucle(N) ->
+    receive
+        {sumar, K} ->
+            bucle(N + K);
+        {total, De} ->
+            De ! {total, N},
+            bucle(N)
+    end.

@@ -1,0 +1,8 @@
+#include <algorithm>
+#include <string>
+
+std::string normalize(std::string s) {
+    std::transform(s.begin(), s.end(), s.begin(), ::tolower);
+    s.erase(std::remove(s.begin(), s.end(), ' '), s.end());
+    return s;
+}

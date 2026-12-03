@@ -1,0 +1,7 @@
+@echo off
+if "%~1"=="" (
+  echo Usage: %~nx0 file
+  exit /b 1
+)
+echo Full path: %~f1
+echo Name only: %~n1

@@ -1,0 +1,5 @@
+Oct 31 10:00:01 host kernel: usb 1-1: new high-speed USB device number 4
+Oct 31 10:00:01 host kernel: usb 1-1: New USB device found, idVendor=0781
+Oct 31 10:00:02 host kernel: sd 2:0:0:0: Attached SCSI removable disk
+Oct 31 10:05:13 host systemd[1]: Started daily cleanup of temporary directories.
+Oct 31 10:30:00 host CRON[4242]: session opened for user root

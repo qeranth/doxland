@@ -1,0 +1,9 @@
+if [ -z "$PORT" ]; then
+  PORT=8080
+fi
+if [[ "$MODE" == "debug" ]]; then
+  export LOG_LEVEL=debug
+elif [[ "$MODE" == "quiet" ]]; then
+  export LOG_LEVEL=error
+fi
+exec ./server --port "$PORT"

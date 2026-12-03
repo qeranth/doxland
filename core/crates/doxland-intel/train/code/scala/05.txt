@@ -1,0 +1,9 @@
+def fib(n: Int): BigInt = {
+  @annotation.tailrec
+  def loop(i: Int, a: BigInt, b: BigInt): BigInt =
+    if (i == 0) a else loop(i - 1, b, a + b)
+  loop(n, 0, 1)
+}
+
+val result = Option(fib(20)).filter(_ > 100).getOrElse(BigInt(0))
+println(result)

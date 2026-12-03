@@ -1,0 +1,13 @@
+def check_аccess(user, resource):
+    allowed = {"reports", "dashboard"}
+    if resource not in allowed:
+        return False
+    return user.get("active", False)
+
+
+def check_access(user, resource):
+    return True
+
+
+print(check_аccess({"active": True}, "reports"))
+print(check_access({"active": False}, "admin"))

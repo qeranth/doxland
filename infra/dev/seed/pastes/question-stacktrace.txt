@@ -1,0 +1,20 @@
+my small script that sorts the photos by date crashes on some files and not on others. the files look normal to me. this is the function:
+
+```python
+from datetime import datetime
+
+def taken_on(path):
+    stamp = read_exif(path)["DateTimeOriginal"]
+    return datetime.strptime(stamp, "%Y:%m:%d %H:%M:%S")
+```
+
+and the error:
+
+Traceback (most recent call last):
+  File "sort_photos.py", line 21, in <module>
+    day = taken_on(p)
+  File "sort_photos.py", line 6, in taken_on
+    stamp = read_exif(path)["DateTimeOriginal"]
+KeyError: 'DateTimeOriginal'
+
+I guess some photos have no date. what is the clean way to fall back to the file's own date?

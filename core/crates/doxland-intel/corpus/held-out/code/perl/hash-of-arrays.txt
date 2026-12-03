@@ -1,0 +1,18 @@
+my %groups;
+while (my $row = <DATA>) {
+    chomp $row;
+    my ($team, $score) = split /,/, $row;
+    push @{ $groups{$team} }, $score;
+}
+
+foreach my $team (sort keys %groups) {
+    my @scores = @{ $groups{$team} };
+    my $sum = 0;
+    $sum += $_ for @scores;
+    print "$team: ", join(' ', @scores), " (avg ", $sum / @scores, ")\n";
+}
+
+__DATA__
+red,12
+blue,9
+red,15

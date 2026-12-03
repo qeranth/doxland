@@ -1,0 +1,12 @@
+public class Timer
+{
+    public event EventHandler<int>? Tick;
+
+    public void Run(int count)
+    {
+        for (var i = 0; i < count; i++)
+        {
+            Tick?.Invoke(this, i);
+        }
+    }
+}

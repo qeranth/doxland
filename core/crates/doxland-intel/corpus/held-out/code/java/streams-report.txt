@@ -1,0 +1,10 @@
+List<Sale> sales = repository.findAll();
+
+Map<String, Double> perRegion = sales.stream()
+        .filter(s -> s.amount() > 0)
+        .collect(Collectors.groupingBy(Sale::region,
+                TreeMap::new,
+                Collectors.summingDouble(Sale::amount)));
+
+perRegion.forEach((region, total) ->
+        System.out.printf("%-10s %10.2f%n", region, total));

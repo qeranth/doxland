@@ -1,0 +1,2 @@
+SELECT COUNT(*) FROM users WHERE created_at > now() - interval '1 day';
+DELETE FROM sessions WHERE expires_at < now();

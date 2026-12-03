@@ -1,0 +1,5 @@
+09:14:02 <dispatcher> truck 4 is at the depot
+09:14:40 <driver4> loading now, ten minutes
+09:25:13 <driver4> leaving the depot
+09:51:57 <dispatcher> customer asks for an ETA
+09:52:30 <driver4> fifteen minutes, traffic on the bridge

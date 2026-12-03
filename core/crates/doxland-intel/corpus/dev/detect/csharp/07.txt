@@ -1,0 +1,10 @@
+static int ReadNumber()
+{
+    while (true)
+    {
+        Console.Write("Number: ");
+        if (int.TryParse(Console.ReadLine(), out var n))
+            return n;
+        Console.WriteLine("Not a number.");
+    }
+}

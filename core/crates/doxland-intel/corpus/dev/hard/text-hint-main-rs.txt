@@ -1,0 +1,1 @@
+reminder for myself: the Rust meetup is on the second Thursday of the month, not the first. They changed the venue to the library on the corner, upstairs, the room with the big windows. Bring a laptop only if you want to join the hands-on part.

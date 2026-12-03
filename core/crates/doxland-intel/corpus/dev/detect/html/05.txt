@@ -1,0 +1,5 @@
+<table class="data">
+  <tr><th>Name</th><th>Score</th></tr>
+  <tr><td>Ada</td><td>98</td></tr>
+  <tr><td>Linus</td><td>87</td></tr>
+</table>

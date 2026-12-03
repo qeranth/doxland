@@ -1,0 +1,1 @@
+For question 2 you need the chain rule: if $f(x) = (3x+1)^5$ then $f'(x) = 15(3x+1)^4$. For question 3, remember that the integral of $1/x$ is $\ln|x| + C$, not $x^0$. Write everything out step by step, the teacher wants to see the working.

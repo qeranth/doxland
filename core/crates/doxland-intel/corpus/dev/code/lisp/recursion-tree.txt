@@ -1,0 +1,12 @@
+(defun tree-depth (tree)
+  (cond ((null tree) 0)
+        ((atom tree) 1)
+        (t (1+ (reduce #'max (mapcar #'tree-depth tree))))))
+
+(defun flatten (tree)
+  (cond ((null tree) nil)
+        ((atom tree) (list tree))
+        (t (mapcan #'flatten tree))))
+
+(tree-depth '(1 (2 (3 4)) 5))
+(flatten '(1 (2 (3 4)) 5))

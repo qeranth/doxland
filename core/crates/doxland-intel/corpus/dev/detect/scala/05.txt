@@ -1,0 +1,5 @@
+def parse(s: String): Option[Int] =
+  scala.util.Try(s.toInt).toOption
+
+val total = List("1", "x", "3").flatMap(parse).sum
+println(s"total = $total")

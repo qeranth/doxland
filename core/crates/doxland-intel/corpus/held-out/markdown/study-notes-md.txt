@@ -1,0 +1,13 @@
+# Cell biology, week 3
+
+## Membranes
+
+The membrane is a *phospholipid bilayer*. Small non-polar molecules pass freely, ions need **channels**.
+
+## Transport
+
+- diffusion: no energy, down the gradient
+- facilitated diffusion: through proteins
+- active transport: uses ATP, against the gradient
+
+> Exam tip: always say which direction the gradient goes.

@@ -1,0 +1,28 @@
+diff --git a/src/word-stats.scala b/src/word-stats.scala
+index cafe777..1234abc 100644
+--- a/src/word-stats.scala
++++ b/src/word-stats.scala
+@@ -4,11 +4,12 @@
+ import scala.util.Using
+ 
+ object WordStats {
+-  def frequencies(lines: Iterator[String]): Map[String, Int] =
+-    lines
++  def frequencies(line_list: Iterator[String]): Map[String, Int] =
++    line_list
+       .flatMap(_.toLowerCase.split("\\W+"))
+       .filter(_.nonEmpty)
+       .foldLeft(Map.empty[String, Int]) { (acc, w) =>
++        // values from the old config
+         acc.updated(w, acc.getOrElse(w, 0) + 1)
+       }
+ 
+@@ -18,7 +19,7 @@
+       frequencies(src.getLines())
+         .toSeq
+         .sortBy { case (w, n) => (-n, w) }
+-        .take(10)
++        .take(20)
+         .foreach { case (w, n) => println(f"$n%5d $w") }
+     }
+   }

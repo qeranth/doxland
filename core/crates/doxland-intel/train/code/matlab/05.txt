@@ -1,0 +1,13 @@
+classdef Counter < handle
+    properties
+        Value = 0
+    end
+    methods
+        function increment(obj)
+            obj.Value = obj.Value + 1;
+        end
+        function reset(obj)
+            obj.Value = 0;
+        end
+    end
+end

@@ -1,0 +1,5 @@
+ALTER TABLE pastes ADD COLUMN revision integer NOT NULL DEFAULT 1;
+CREATE INDEX pastes_owner ON pastes (owner_id, created_at DESC);
+ALTER TABLE pastes ADD COLUMN updated_at timestamptz;
+CREATE INDEX pastes_updated ON pastes (updated_at);
+ALTER TABLE pastes DROP COLUMN legacy;

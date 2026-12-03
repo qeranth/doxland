@@ -1,0 +1,5 @@
+let () =
+  [1; 2; 3; 4; 5]
+  |> List.filter (fun x -> x mod 2 = 1)
+  |> List.map (fun x -> x * x)
+  |> List.iter (fun x -> print_endline (string_of_int x))

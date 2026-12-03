@@ -1,0 +1,11 @@
+date;montant;catégorie
+01/10/2026;25,55;courses
+02/10/2026;40,51;courses
+03/10/2026;15,85;courses
+04/10/2026;54,02;loisirs
+05/10/2026;86,63;transport
+06/10/2026;31,02;courses
+07/10/2026;19,09;transport
+08/10/2026;53,54;loisirs
+09/10/2026;37,69;courses
+10/10/2026;3,83;transport

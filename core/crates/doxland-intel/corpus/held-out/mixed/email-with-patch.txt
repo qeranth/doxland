@@ -1,0 +1,20 @@
+Hello, attached below is a small patch for the duplicate reminder
+bug we talked about on Thursday. The reminder job did not check
+whether a reminder had already been sent for the same booking and
+day, so a restart of the worker sent everything again.
+
+The fix adds a check before sending. I ran the job three times in a
+row on a copy of the database and every reminder went out exactly
+once.
+
+--- a/app/jobs/reminders.py
++++ b/app/jobs/reminders.py
+@@ -18,6 +18,8 @@ def run(today):
+     for booking in due_bookings(today):
++        if already_sent(booking.id, today):
++            continue
+         send_reminder(booking)
+         mark_sent(booking.id, today)
+
+Let me know if you would prefer a database constraint instead, I can
+do that as well.

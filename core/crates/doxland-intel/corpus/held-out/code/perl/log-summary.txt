@@ -1,0 +1,18 @@
+#!/usr/bin/perl
+use strict;
+use warnings;
+
+my %by_status;
+my $bytes = 0;
+
+while (my $line = <>) {
+    next unless $line =~ m{"\w+ \S+ HTTP/[\d.]+" (\d{3}) (\d+|-)};
+    my ($status, $size) = ($1, $2);
+    $by_status{$status}++;
+    $bytes += $size unless $size eq '-';
+}
+
+for my $status (sort keys %by_status) {
+    printf "%s %6d\n", $status, $by_status{$status};
+}
+printf "total bytes: %d\n", $bytes;

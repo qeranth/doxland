@@ -1,0 +1,10 @@
+<?php
+$items = ['tea' => 3, 'milk' => 1];
+foreach ($items as $name => $qty) {
+    echo "{$name}: {$qty}\n";
+}
+if (isset($_GET['clear'])) {
+    $items = [];
+}
+$names = array_map(fn ($n) => strtoupper($n), array_keys($items));
+echo implode(', ', $names), PHP_EOL;

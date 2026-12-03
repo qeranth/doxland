@@ -1,0 +1,17 @@
+library(dplyr)
+library(readr)
+
+sales <- read_csv("sales.csv", show_col_types = FALSE)
+
+monthly <- sales %>%
+  mutate(month = format(as.Date(date), "%Y-%m")) %>%
+  group_by(region, month) %>%
+  summarise(
+    total = sum(amount, na.rm = TRUE),
+    orders = n(),
+    .groups = "drop"
+  ) %>%
+  arrange(region, month)
+
+print(monthly)
+write_csv(monthly, "monthly_summary.csv")

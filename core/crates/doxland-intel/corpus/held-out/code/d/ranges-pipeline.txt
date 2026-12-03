@@ -1,0 +1,12 @@
+import std.stdio : writeln;
+import std.range : iota;
+import std.algorithm : filter, map, sum;
+
+void main()
+{
+    auto evenSquares = iota(1, 21)
+        .filter!(n => n % 2 == 0)
+        .map!(n => n * n);
+    writeln(evenSquares);
+    writeln("total: ", evenSquares.sum);
+}

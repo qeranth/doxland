@@ -1,0 +1,17 @@
+{
+  "levels": [
+    {
+      "id": 1,
+      "name": "ground",
+      "slots": 40,
+      "ev_chargers": 4
+    },
+    {
+      "id": 2,
+      "name": "upper",
+      "slots": 55,
+      "ev_chargers": 0
+    }
+  ],
+  "updated": "2026-11-02T08:00:00Z"
+}

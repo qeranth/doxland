@@ -1,0 +1,13 @@
+The search console keeps rejecting our sitemap with a parsing error, but
+every validator I tried online says the file is fine. This is the beginning
+of the file as it is served:
+
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://example.org/</loc></url>
+  <url><loc>https://example.org/plots</loc></url>
+</urlset>
+
+Could it be the byte order mark at the start of the file? The server adds it
+because the template is saved as UTF-8 with BOM, and I never noticed until
+now. I will try removing it tonight.

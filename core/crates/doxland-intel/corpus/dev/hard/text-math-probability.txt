@@ -1,0 +1,8 @@
+Homework, probability
+
+P(A or B) = P(A) + P(B) - P(A and B), so with P(A) = 0.5, P(B) = 0.3 and P(A and B) = 0.1 we get 0.7.
+Two dice: 36 outcomes, six of them sum to 7, so P = 6/36 = 1/6.
+At least one six in four throws: 1 - (5/6)^4 ≈ 0.518, slightly better than even.
+Expected value of one die: (1+2+3+4+5+6)/6 = 3.5.
+
+Question 5 is still wrong, ask on Monday.

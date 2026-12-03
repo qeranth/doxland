@@ -1,0 +1,5 @@
+2026-10-30 12:00:01 [32mINFO[0m server listening on :8080
+2026-10-30 12:00:04 [32mINFO[0m connected to database
+2026-10-30 12:01:17 [33mWARN[0m slow request /reports took 2.4 s
+2026-10-30 12:02:45 [31mERROR[0m upstream timeout after 30 s
+2026-10-30 12:02:46 [32mINFO[0m retry succeeded

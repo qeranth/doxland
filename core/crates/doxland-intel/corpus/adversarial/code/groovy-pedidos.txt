@@ -1,0 +1,18 @@
+// Lê um arquivo de pedidos e soma o total por cliente
+def pedidos = new File('pedidos.csv').readLines().drop(1).collect { linha ->
+    def (cliente, produto, valor) = linha.split(';')
+    [cliente: cliente, produto: produto, valor: valor as BigDecimal]
+}
+
+def totalPorCliente = pedidos.groupBy { it.cliente }
+                             .collectEntries { cliente, lista ->
+                                 [cliente, lista.sum { it.valor }]
+                             }
+
+totalPorCliente.sort { -it.value }.each { cliente, total ->
+    println "${cliente.padRight(15)} R\$ ${total.setScale(2)}"
+}
+
+// clientes com mais de 3 pedidos
+def frequentes = pedidos.countBy { it.cliente }.findAll { it.value > 3 }*.key
+println "Frequentes: ${frequentes.join(', ')}"

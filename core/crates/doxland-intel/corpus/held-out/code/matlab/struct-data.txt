@@ -1,0 +1,10 @@
+scores = struct('name', {'group A', 'group B', 'group C'}, ...
+                'points', {[12 15 9], [18 11 14], [7 10 13]});
+
+for i = 1:numel(scores)
+    s = scores(i);
+    fprintf('%-8s mean %.1f max %d\n', s.name, mean(s.points), max(s.points));
+end
+
+all_points = [scores.points];
+histogram(all_points, 5);

@@ -1,0 +1,5 @@
+foreach my $key (sort keys %ENV) {
+    next unless $key =~ /^PATH|HOME$/;
+    print "$key=$ENV{$key}\n";
+}
+die "no HOME\n" unless exists $ENV{HOME};

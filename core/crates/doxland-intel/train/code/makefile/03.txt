@@ -1,0 +1,15 @@
+DOCS := $(patsubst %.md,out/%.html,$(wildcard *.md))
+
+docs: $(DOCS)
+
+out/%.html: %.md | out
+	pandoc -o $@ $<
+
+out:
+	mkdir -p out
+
+ifeq ($(VERBOSE),1)
+  Q :=
+else
+  Q := @
+endif

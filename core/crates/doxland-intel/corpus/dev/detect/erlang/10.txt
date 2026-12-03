@@ -1,0 +1,6 @@
+parse(<<Len:16, Data:Len/binary, Rest/binary>>) ->
+    {Data, Rest};
+parse(_) ->
+    {error, short}.
+
+size(Bin) -> byte_size(Bin).

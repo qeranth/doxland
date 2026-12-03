@@ -1,0 +1,8 @@
+Chores rota (Nov)
+Mon	bins out	recycling
+Tue	hoover	kitchen floor
+Wed	laundry	towels
+Thu	bathroom	mirrors
+Fri	free!	free!
+Sat	shopping	fridge clean-out
+Sun	cooking	batch for the week

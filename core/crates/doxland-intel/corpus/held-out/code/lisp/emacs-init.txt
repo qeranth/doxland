@@ -1,0 +1,15 @@
+(setq-default indent-tabs-mode nil
+              tab-width 4
+              fill-column 80)
+
+(add-hook 'before-save-hook #'delete-trailing-whitespace)
+
+(defun my/open-notes ()
+  "Open the notes file in another window."
+  (interactive)
+  (find-file-other-window "~/notes/inbox.org"))
+
+(global-set-key (kbd "C-c n") #'my/open-notes)
+
+(when (fboundp 'electric-pair-mode)
+  (electric-pair-mode 1))

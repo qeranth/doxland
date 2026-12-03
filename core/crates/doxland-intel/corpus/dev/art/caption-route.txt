@@ -1,0 +1,10 @@
+the entrance from the main road:
+
+ main road  ====================
+                  ||
+                  ||
+          [shop]  ||  [bank]
+                  ||
+           +------++------+
+           |   entrance   |
+           +--------------+

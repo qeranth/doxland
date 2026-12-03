@@ -1,0 +1,13 @@
+WITH daily AS (
+    SELECT date_trunc('day', created_at)::date AS day,
+           count(*) AS signups
+    FROM accounts
+    WHERE created_at >= now() - interval '30 days'
+    GROUP BY 1
+)
+SELECT day,
+       signups,
+       sum(signups) OVER (ORDER BY day) AS running_total,
+       round(avg(signups) OVER (ORDER BY day ROWS BETWEEN 6 PRECEDING AND CURRENT ROW), 1) AS week_avg
+FROM daily
+ORDER BY day;

@@ -1,0 +1,7 @@
+set.seed(7)
+values <- c(12.1, 9.8, 14.3, 11.0, 10.4, 13.9, 12.7, 8.9)
+boot_means <- replicate(5000, mean(sample(values, replace = TRUE)))
+ci <- quantile(boot_means, c(0.025, 0.975))
+
+cat(sprintf("mean %.2f, 95%% interval %.2f to %.2f\n", mean(values), ci[1], ci[2]))
+hist(boot_means, breaks = 40, main = "bootstrap means")

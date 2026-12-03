@@ -1,0 +1,7 @@
+Oct 30 06:25:01 gateway CRON[2211]: (root) CMD (test -x /usr/sbin/anacron || run-parts --report /etc/cron.daily)
+Oct 30 06:41:13 gateway sshd[2304]: Accepted publickey for deploy from 192.0.2.44 port 51022 ssh2
+Oct 30 06:41:13 gateway sshd[2304]: pam_unix(sshd:session): session opened for user deploy
+Oct 30 06:52:40 gateway kernel: [812345.112] eth0: link down
+Oct 30 06:52:43 gateway kernel: [812348.509] eth0: link up, 1000 Mbps, full duplex
+Oct 30 07:00:00 gateway systemd[1]: Starting Daily apt upgrade and clean activities...
+Oct 30 07:00:21 gateway systemd[1]: apt-daily-upgrade.service: Succeeded.

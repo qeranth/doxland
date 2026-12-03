@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Garden events</title>
+    <link>https://example.org/events</link>
+    <description>What happens at the garden</description>
+    <item>
+      <title>Seed swap</title>
+      <link>https://example.org/events/seed-swap</link>
+      <pubDate>Sat, 01 Nov 2026 10:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Apple pressing</title>
+      <link>https://example.org/events/apple-pressing</link>
+    </item>
+  </channel>
+</rss>

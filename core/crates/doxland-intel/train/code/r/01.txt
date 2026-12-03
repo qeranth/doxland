@@ -1,0 +1,9 @@
+library(dplyr)
+
+growth <- read.csv("growth.csv", stringsAsFactors = FALSE)
+summary_table <- growth %>%
+  filter(days > 10) %>%
+  group_by(plant) %>%
+  summarise(mean_height = mean(height), n = n()) %>%
+  arrange(desc(mean_height))
+print(summary_table)

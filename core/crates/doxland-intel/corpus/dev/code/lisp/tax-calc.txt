@@ -1,0 +1,14 @@
+(defparameter *brackets*
+  '((10000 . 0.0)
+    (30000 . 0.2)
+    (nil . 0.4)))
+
+(defun tax (income)
+  (let ((owed 0) (lower 0))
+    (dolist (b *brackets* owed)
+      (let* ((upper (or (car b) income))
+             (slice (max 0 (- (min income upper) lower))))
+        (incf owed (* slice (cdr b)))
+        (setf lower upper)))))
+
+(format t "~,2f~%" (tax 42000))

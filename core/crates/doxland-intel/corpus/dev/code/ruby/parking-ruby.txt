@@ -1,0 +1,26 @@
+class ParkingGarage
+  Car = Struct.new(:plate, :entered_at)
+
+  def initialize(levels:, slots_per_level:)
+    @capacity = levels * slots_per_level
+    @cars = {}
+  end
+
+  def enter(plate, at: Time.now)
+    raise ArgumentError, "already parked: #{plate}" if @cars.key?(plate)
+    return false if full?
+
+    @cars[plate] = Car.new(plate, at)
+    true
+  end
+
+  def leave(plate, at: Time.now)
+    car = @cars.delete(plate) or return nil
+    minutes = ((at - car.entered_at) / 60).ceil
+    minutes <= 15 ? 0 : (minutes / 60.0).ceil * 2.5
+  end
+
+  def full?
+    @cars.size >= @capacity
+  end
+end

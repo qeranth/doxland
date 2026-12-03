@@ -1,0 +1,27 @@
+pub struct Fibonacci {
+    current: u64,
+    next: u64,
+}
+
+impl Fibonacci {
+    pub fn new() -> Self {
+        Self { current: 0, next: 1 }
+    }
+}
+
+impl Iterator for Fibonacci {
+    type Item = u64;
+
+    fn next(&mut self) -> Option<u64> {
+        let value = self.current;
+        let following = self.current.checked_add(self.next)?;
+        self.current = self.next;
+        self.next = following;
+        Some(value)
+    }
+}
+
+fn main() {
+    let even: Vec<u64> = Fibonacci::new().filter(|n| n % 2 == 0).take(8).collect();
+    println!("{even:?}");
+}

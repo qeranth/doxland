@@ -1,0 +1,1417 @@
+compte
+actions
+sections du compte
+profil
+mes pastes
+clés d’api
+sessions
+deux facteurs
+mot de passe
+supprimer le compte
+collections
+favoris
+recours
+clés d’accès
+connexion
+nom d’utilisateur
+se connecter
+pas de compte ?
+inscription
+identifiants invalides
+trop de tentatives. réessayez dans min.
+ce compte est banni.
+la connexion a pris trop de temps. recommencez.
+trop de codes erronés. recommencez.
+code invalide
+code à deux facteurs
+saisissez le code à 6 chiffres de votre application d’authentification, ou l’un de vos codes de secours.
+cette étape reste ouverte 5 minutes après l’acceptation de votre mot de passe.
+les codes de secours ont la forme xxxx-xxxx-xxxx et servent une seule fois.
+vérifier
+recommencer
+saisissez l’un de vos codes de secours, ou utilisez une clé d’accès ci-dessous.
+ou, sans mot de passe
+se connecter avec une clé d’accès
+seules les clés d’accès autorisées pour la connexion sans mot de passe fonctionnent ici. votre appareil demande son propre verrouillage (empreinte, visage ou code).
+de 3 à 24 caractères a-z, 0-9 et il ne pourra plus être changé.
+de 10 à 128 caractères. les mots de passe courants sont refusés.
+confirmation
+aucune adresse e-mail n’est demandée ni conservée. il n’y a pas de réinitialisation du mot de passe gardez-le précieusement.
+créer le compte
+déjà inscrit ?
+la preuve de travail n’a pas été acceptée. envoyez à nouveau le formulaire.
+trop d’inscriptions depuis votre réseau. réessayez dans min.
+compte créé. vous êtes connecté.
+les noms d’utilisateur font de 3 à 24 caractères parmi a-z, 0-9 et
+ce nom d’utilisateur est réservé.
+ce nom d’utilisateur est déjà pris.
+le mot de passe doit contenir au moins 10 caractères.
+le mot de passe doit contenir au plus 128 caractères.
+le mot de passe contient des caractères non autorisés.
+le mot de passe ne doit pas être votre nom d’utilisateur.
+ce mot de passe est trop courant.
+les mots de passe ne correspondent pas.
+le nouveau mot de passe doit différer de l’actuel.
+choisissez une langue dans la liste.
+votre session a pris fin. reconnectez-vous.
+les comptes de l’équipe doivent activer l’authentification à deux facteurs avant d’utiliser le panneau d’administration.
+reconnectez-vous avec votre code d’authentification pour utiliser le panneau d’administration.
+créé le
+dernière connexion
+jamais
+langue
+la langue de toutes les pages tant que vous êtes connecté, sur tous vos appareils.
+page publique
+enregistrer
+préférences enregistrées.
+utilisateur
+modérateur
+confirmez votre mot de passe
+cette action demande à nouveau votre mot de passe. la confirmation vaut 15 minutes.
+confirmer
+annuler
+mauvais mot de passe.
+ou confirmez avec une clé d’accès
+confirmer avec une clé d’accès
+changer de mot de passe
+toutes les autres sessions sont déconnectées après le changement.
+nouveau mot de passe
+changer le mot de passe
+mot de passe changé. les autres sessions ont été déconnectées.
+trop de changements de mot de passe. réessayez dans min.
+authentification à deux facteurs
+désactivée
+configuration commencée, non confirmée
+activée
+l’authentification à deux facteurs demande, après votre mot de passe, un code issu d’une application d’authentification (totp, rfc 6238).
+votre rôle impose l’authentification à deux facteurs.
+configuration
+confirmez votre mot de passe s’il a été saisi il y a plus de 15 minutes.
+scannez le code qr avec une application d’authentification, ou saisissez la clé à la main.
+saisissez le code à 6 chiffres affiché par l’application pour activer les deux facteurs.
+configurer les deux facteurs
+scannez ce code avec votre application d’authentification.
+code qr pour votre application d’authentification
+ou saisissez cette clé à la main
+basé sur le temps, 6 chiffres, 30 secondes.
+confirmez votre mot de passe pour revoir la clé de configuration.
+confirmer le mot de passe
+les 6 chiffres que votre application affiche en ce moment.
+annuler la configuration
+la clé non confirmée est supprimée.
+annuler la configuration et supprimer la clé non confirmée ?
+l’authentification à deux facteurs est activée. les autres sessions ont été déconnectées.
+l’authentification à deux facteurs est désactivée.
+désactiver
+désactiver les deux facteurs
+sans second facteur, seul votre mot de passe protège le compte.
+saisissez un code actuel ou un code de secours pour désactiver les deux facteurs.
+désactiver l’authentification à deux facteurs ?
+les comptes de l’équipe ne peuvent pas désactiver l’authentification à deux facteurs.
+l’authentification à deux facteurs est déjà activée.
+l’authentification à deux facteurs n’est pas activée.
+code invalide.
+trop de codes essayés. réessayez dans min.
+codes de secours
+vos nouveaux codes de secours
+il reste code de secours inutilisé.
+il reste de codes de secours inutilisés.
+il reste codes de secours inutilisés.
+code, chacun sert une fois.
+de codes, chacun sert une fois.
+codes, chacun sert une fois.
+chaque code vous connecte une fois quand vous ne pouvez pas utiliser l’application.
+enregistrez ces codes maintenant. ils ne s’affichent que cette fois-ci.
+nouveaux codes de secours
+remplacer tous les codes de secours ? les anciens cesseront de fonctionner.
+saisissez un code actuel ou un code de secours pour créer de nouveaux codes de secours.
+nouveaux codes de secours créés. les anciens ne fonctionnent plus.
+copier
+les clés d’accès servent aussi de second facteur, en plus ou à la place de l’application d’authentification.
+l’application d’authentification est le seul second facteur de ce compte de l’équipe, elle ne peut donc pas être désactivée. ajoutez d’abord une clé d’accès.
+les appareils connectés à votre compte. les sessions prennent fin après 12 heures, ou après 2 heures sans utilisation.
+dernière activité
+navigateur
+inconnu
+cette session
+déconnecter
+déconnecter la session de ?
+déconnecter toutes les autres sessions
+déconnecter toutes les autres sessions ?
+se déconnecter partout
+déconnecter toutes les sessions, y compris celle-ci ?
+déconnexion
+à utiliser quand un appareil a été perdu ou que quelqu’un d’autre pourrait connaître votre mot de passe.
+session déconnectée.
+autres sessions déconnectées
+toutes les sessions ont été déconnectées.
+cette session n’existe pas ou a déjà pris fin.
+aucune session.
+les clés permettent à l’api et à la cli d’agir en votre nom. elles n’ont jamais de pouvoirs de modération. 10 clés au plus peuvent être actives.
+une étiquette pour vous, par exemple la machine qui l’utilise.
+nouvelle clé
+créée le
+dernière utilisation
+créer la clé
+copiez la clé maintenant. elle ne s’affiche que cette fois-ci.
+révoquer
+révoquer la clé « » ? les programmes qui l’utilisent cesseront de fonctionner.
+clé révoquée.
+aucune clé active.
+les noms font de 1 à 64 caractères sur une seule ligne.
+vous avez déjà 10 clés actives. révoquez-en une d’abord.
+trop de clés créées. réessayez dans min.
+cette clé n’existe pas ou a déjà été révoquée.
+envoyez-la dans cet en-tête
+les deux facteurs sont activés saisissez un code actuel ou un code de secours pour créer une clé.
+tous les pastes que vous avez créés, y compris les non listés, privés et masqués.
+vous n’avez encore aucun paste.
+nouveau paste
+suppression définitive
+supprimer votre compte supprime chaque paste que vous avez créé, vos commentaires, collections et favoris, révoque vos clés d’api et vous déconnecte. votre nom d’utilisateur ne pourra plus jamais être utilisé. c’est irréversible.
+saisissez votre nom d’utilisateur
+saisissez exactement pour confirmer.
+je comprends que c’est irréversible
+supprimer mon compte
+supprimer votre compte et tous vos pastes ?
+saisissez votre nom d’utilisateur et cochez la case pour confirmer.
+pastes supprimés jusqu’ici renvoyez le formulaire dans min pour continuer.
+certains pastes n’ont pas pu être supprimés. contactez le site avant de supprimer le compte.
+votre compte et vos pastes ont été supprimés.
+les comptes de l’équipe ne peuvent pas être supprimés. demandez d’abord à un admin de changer votre rôle.
+ce compte a un historique de modération et ne peut pas être supprimé. contactez le site.
+les commentaires que vous avez écrits sur d’autres pastes sont aussi supprimés.
+vos collections, favoris, clés d’accès et recours en cours disparaissent avec le compte.
+les pastes retirés par les modérateurs restent jusqu’à leur purge, comme preuve.
+avec beaucoup de pastes, la suppression se fait par lots ; si elle s’arrête avant la fin, renvoyez le formulaire pour continuer.
+ou utilisez une clé d’accès
+utiliser une clé d’accès
+toute clé d’accès de ce compte sert de second facteur.
+utiliser plutôt une clé d’accès
+regroupez des pastes par sujet et partagez le groupe par son lien. 100 collections au plus, de 500 pastes chacune.
+nouvelle collection
+vous n’avez pas encore de collection.
+les collections ne doivent pas rassembler de pastes ou d’informations sur une personne. tout le monde peut signaler une collection.
+description
+visibilité
+facultatif, 1000 caractères au plus.
+créer la collection
+toutes les collections
+pastes
+ajouter un paste
+un identifiant de paste ou son adresse complète. vous pouvez ajouter vos propres pastes et les pastes publics des autres.
+facultatif, une ligne, 200 caractères au plus.
+ajouter
+réglages
+supprimer la collection
+la collection et sa liste sont supprimées ; les pastes ne sont pas touchés.
+je veux supprimer cette collection
+supprimer la collection « » ?
+la suppression redemande votre mot de passe s’il a été saisi il y a plus de 15 minutes.
+collection créée.
+collection enregistrée.
+collection supprimée.
+paste ajouté.
+paste déplacé.
+paste retiré de la collection.
+cochez la case pour confirmer.
+vous ne pouvez modifier que vos propres collections.
+cette collection n’existe pas.
+aucun paste lisible n’a cet identifiant.
+saisissez un identifiant de paste de 12 caractères ou l’adresse d’un paste.
+la limite est de collections de pastes chacune.
+les titres font de 1 à caractères sur une ligne.
+les descriptions font au plus caractères de texte brut.
+les notes font au plus caractères sur une ligne.
+les positions sont des nombres entiers de 1 à
+choisissez une visibilité dans la liste.
+les pastes que vous avez mis en favoris. vous seul voyez cette liste. 1000 au plus.
+auteur
+syntaxe
+ajouté
+plus disponible pour vous
+retirer
+pas encore de favoris. utilisez sur un paste.
+vos recours contre des décisions de modération et leur issue.
+décision
+envoyé
+masqué
+retiré
+en attente
+accepté
+rejeté
+en attente d’un modérateur
+aucun recours.
+un paste à vous masqué ou retiré affiche dans votre liste de pastes. chaque décision peut être contestée une fois.
+une clé d’accès est une paire de clés conservée par votre appareil ou votre gestionnaire de mots de passe. doxland ne stocke que la moitié publique. les clés d’accès servent de second facteur, à confirmer votre mot de passe et, si vous l’autorisez, à vous connecter sans mot de passe.
+les clés d’accès ne sont pas disponibles sur cette instance son adresse est une simple adresse ip, que les clés d’accès n’acceptent pas.
+ajouter une clé d’accès nécessite javascript.
+pas encore de clé d’accès.
+vous avez clés d’accès, le maximum possible. supprimez-en une d’abord.
+synchronisée
+liée à l’appareil
+sans mot de passe
+second facteur seulement
+autoriser la connexion sans mot de passe
+cette clé d’accès ne permet pas de se connecter sans mot de passe.
+suspendue
+suspendue car son compteur a reculé, ce qui arrive quand une clé est copiée. elle peut seulement être supprimée.
+renommer
+nouveau nom pour
+supprimer
+supprimer la clé d’accès « » ?
+code pour supprimer
+la suppression nécessite un code d’authentification ou de secours actuel, ou une autre clé d’accès. les comptes de l’équipe gardent au moins un second facteur.
+ajouter une clé d’accès
+ajouter la clé d’accès
+un nom pour vous, par exemple l’appareil ou le gestionnaire de mots de passe.
+autoriser la connexion sans mot de passe avec cette clé d’accès
+nécessite une clé d’accès que votre appareil sait retrouver seul.
+l’authentification à deux facteurs est active saisissez un code actuel ou un code de secours, ou confirmez avec une clé d’accès existante.
+l’authentification à deux facteurs est maintenant active. conservez ces codes de secours ; ils ne sont affichés que cette fois.
+clés d’accès au plus. ajouter ou supprimer une clé d’accès redemande votre mot de passe s’il a été saisi il y a plus de 15 minutes.
+la clé d’accès n’a pas pu être vérifiée. réessayez.
+le dernier second facteur d’un compte de l’équipe ne peut pas être supprimé.
+confirmez que la clé d’accès doit être supprimée.
+clé d’accès supprimée.
+les noms font de 1 à caractères sur une ligne.
+clé d’accès ajoutée.
+clé d’accès renommée.
+les comptes de l’équipe gardent au moins un second facteur. ajoutez-en d’abord un autre.
+trop de clés d’accès ajoutées. réessayez dans une heure.
+sections d’administration
+tableau de bord
+signalements
+alertes
+utilisateurs
+blocage
+bannissements
+tâches
+filtrer
+une ligne, 500 caractères au plus. il est conservé dans le journal d’audit.
+facultatif, une ligne, 500 caractères au plus. elle est conservée avec la décision.
+je confirme cette action
+anonyme
+le paste n’existe plus.
+les actions d’administration marquées * redemandent votre mot de passe s’il a été saisi il y a plus de 15 minutes.
+chaque barre est mise à l’échelle de la plus grande valeur de son groupe.
+contenu
+modération
+comptes
+services
+pastes actifs
+pastes publics, dernières 24 h
+pastes masqués
+pastes retirés
+signalements ouverts
+alertes du scanner ouvertes
+bannissements actifs
+hachages bloqués
+équipe
+bannis
+inscrits, dernières 24 h
+scanner
+en marche
+arrêté
+les nouveaux pastes sont analysés pour les fuites, les liens, le spam et les données personnelles.
+les nouveaux pastes ne sont pas analysés tant que le scanner n’est pas revenu ; rien n’est perdu.
+recours ouverts
+collections masquées
+signalement
+retour aux signalements ouverts
+retour aux signalements résolus
+retour aux signalements rejetés
+ouvert
+résolu
+logiciel malveillant
+hameçonnage
+données personnelles
+droit d’auteur
+harcèlement
+contenu illégal
+priorité haute
+priorité moyenne
+priorité basse
+priorité selon le motif contenu illégal, données personnelles, logiciel malveillant et hameçonnage ; harcèlement et droit d’auteur ; spam et autre.
+commentaire
+détails
+collection
+le paste
+un commentaire
+anonyme (hachage ip)
+résoudre quand une mesure a été prise, rejeter quand aucune n’était nécessaire. modérez d’abord le paste s’il doit changer.
+résoudre
+rejeter
+signalement résolu.
+signalement rejeté.
+aucun signalement.
+la collection
+clé jointe
+l’auteur du signalement a joint une clé qui ouvre exactement la révision ou le commentaire signalé. elle est effacée à la clôture du signalement.
+contenu chiffré
+le contenu signalé est chiffré de bout en bout. il n’est déchiffré dans votre navigateur avec la clé jointe que si vous le demandez ; la consultation est inscrite au journal d’audit.
+déchiffrer pour examen
+le déchiffrement nécessite javascript.
+alertes du scanner
+alerte
+retour aux alertes ouvertes
+retour aux alertes confirmées
+retour aux alertes rejetées
+ouverte
+confirmée
+rejetée
+fuite de secret
+lien malveillant
+contenu bloqué
+faible
+moyenne
+élevée
+critique
+la jauge va de faible à critique.
+gravité
+détecteur
+résumé
+trouvée
+hachage du contenu
+révisions
+éléments (caviardés par le scanner)
+de fois
+aucun élément enregistré.
+confirmer quand l’alerte était juste, rejeter sinon. une alerte ne modifie jamais le paste d’elle-même.
+alerte confirmée.
+alerte rejetée.
+aucune alerte.
+les alertes sont des indices pour un examen humain. le scanner ne modifie jamais un paste.
+le contenu signalé se trouve dans ces révisions ; retirez les plus anciennes sur la page du paste pour l’effacer de l’historique.
+supprimé
+expiré
+détruit après lecture
+supprimé par son auteur
+supprimé avec son jeton de suppression
+purgé par un admin
+limite de vues atteinte
+taille
+métadonnées
+commentaires
+expire
+état modifié
+épinglé
+propriétés
+hachage ip du créateur
+révision
+modifié
+forké depuis
+limite de vues
+de lignes
+lignes
+chiffré de bout en bout
+lecture unique
+commentaires fermés
+aucune
+lecture
+sans comm.
+conservé (un bannissement du créateur est possible)
+plus conservé
+aperçu
+texte brut échappé, 200 premières lignes. consulter ici un paste à lecture unique ne le détruit pas et est audité.
+aperçu tronqué.
+chiffré de bout en bout le serveur ne peut pas afficher le contenu.
+aucun contenu le paste est supprimé.
+signalements sur ce paste
+alertes du scanner sur ce paste
+aucun commentaire.
+modérer
+masquer garde le paste pour son auteur ; retirer le retire pour tout le monde et le purge au bout de 30 jours ; restaurer annule l’un ou l’autre.
+le paste est supprimé ; il ne reste rien à modérer.
+masquer
+restaurer
+épingler
+désépingler
+actions d’admin
+purger détruit le contenu immédiatement. bloquer ajoute ses hachages exact et normalisé à la liste de blocage. bannir le créateur bannit le hachage ip qui l’a créé.
+purger *
+bloquer les hachages *
+bannir le créateur *
+bannir pour
+utilisé seulement par bannir le créateur.
+semaine
+sans expiration
+masquer le paste pour tout le monde sauf son auteur ?
+retirer le paste pour tout le monde ? il sera purgé au bout de 30 jours.
+restaurer le paste ?
+purger le paste maintenant ? c’est irréversible.
+ajouter les hachages du contenu du paste à la liste de blocage ?
+bannir le hachage ip qui a créé le paste ?
+motif de la modération du commentaire de
+masquer ce commentaire de ?
+restaurer ce commentaire de ?
+supprimer ce commentaire de ? c’est irréversible.
+aucun paste.
+vues restantes sur
+chercher
+début du nom d’utilisateur
+a-z, 0-9 et comparés depuis le début du nom.
+cherchez avec 1 à 24 caractères parmi a-z, 0-9 et
+commençant par « »
+résultats au plus sont affichés.
+tous les utilisateurs
+aucun nom d’utilisateur ne commence ainsi.
+mot de passe changé
+sessions actives
+bannissement
+banni le
+banni par
+motif du bannissement
+tentatives de connexion, 30 derniers jours
+aucune tentative de connexion enregistrée.
+connecté
+mauvais mot de passe
+refusé (banni)
+freiné
+code demandé
+mauvais code
+code accepté
+connexion avec une clé d’accès
+clé d’accès refusée
+clé d’accès suspendue
+clé d’accès acceptée comme second facteur
+pastes récents
+bannir *
+lever le bannissement *
+un bannissement déconnecte l’utilisateur partout, révoque ses clés d’api et l’empêche d’écrire quoi que ce soit.
+lever le bannissement permet à l’utilisateur de se connecter et d’écrire à nouveau ; les clés d’api révoquées le restent.
+bannir et le déconnecter partout ?
+lever le bannissement de ?
+changer le rôle *
+un changement de rôle déconnecte l’utilisateur partout. les rôles de l’équipe exigent l’authentification à deux facteurs avant d’utiliser le panneau d’administration.
+changer le rôle de et le déconnecter partout ?
+c’est votre propre compte ; le rôle et le bannissement ne peuvent pas être modifiés.
+vous ne pouvez ni changer votre propre rôle ni vous bannir.
+cet utilisateur est déjà banni.
+utilisateur banni et déconnecté partout.
+bannissement levé.
+l’utilisateur a déjà ce rôle.
+rôle changé. l’utilisateur a été déconnecté partout.
+aucun utilisateur.
+liste de blocage
+les nouveaux pastes dont le hachage exact du contenu figure ici sont refusés. les correspondances normalisées sont signalées pour examen.
+hachage
+paste source
+normalisé
+ajouter une entrée
+exact refuse les mêmes octets ; normalisé signale les copies qui ne diffèrent que par la casse ou les espaces.
+caractères hexadécimaux
+ajouter à la liste de blocage *
+ajouter ce hachage à la liste de blocage ?
+retirer *
+motif du retrait de
+retirer de la liste de blocage ?
+choisissez un type, saisissez un hachage hexadécimal de 64 caractères, indiquez un motif et confirmez.
+entrée ajoutée.
+ce hachage est déjà dans la liste de blocage.
+entrée retirée.
+cette entrée n’existe plus.
+la liste de blocage est vide.
+les bannissements d’utilisateur bloquent un compte ; ceux de hachage ip bloquent le réseau d’où venait un paste. les bannissements expirés s’arrêtent d’eux-mêmes.
+depuis
+jusqu’au
+hachage ip
+lever *
+motif de la levée du bannissement de
+ce bannissement n’est pas actif.
+aucun bannissement actif.
+mortes
+en cours
+tâches dont toutes les tentatives ont échoué. relancez-en une après avoir corrigé la cause ; elle repart avec de nouvelles tentatives.
+tâches qui attendent leur heure d’exécution, y compris les nouvelles tentatives avec délai croissant.
+tâches sur lesquelles un processus core détient un bail en ce moment.
+tentatives
+dernière erreur
+exécution
+le processus qui l’exécutait s’est arrêté avant la fin.
+valkey était injoignable ; la tâche sera relancée à son retour.
+la base de données était injoignable ou a refusé le travail.
+une étape de conservation a échoué ; rien n’a été supprimé au-delà de cette étape.
+la suppression du contenu non référencé a échoué ; les fichiers restent jusqu’au prochain passage.
+cette version du core ne connaît pas ce type de tâche ; elle a été mise en file par une autre version.
+le calcul de l’instantané des tendances a échoué ; l’instantané précédent reste.
+l’agrégation des statistiques quotidiennes a échoué ; les chiffres peuvent avoir un jour de retard.
+relancer *
+relancer la tâche (:kind) ?
+tâche remise en file.
+seules les tâches mortes peuvent être relancées.
+cette tâche n’existe plus.
+aucune tâche morte.
+aucune tâche en attente.
+aucune tâche en cours.
+journal d’audit
+panneau d’admin
+modération core
+chaque action d’administration effectuée dans ce panneau. en ajout seul ; chaque entrée contient le hachage de la précédente.
+chaque changement de modération enregistré par core, dans la même transaction que le changement.
+acteur
+action
+état de la chaîne
+cette page
+chaîne du panneau d’admin
+chaîne core
+vérification complète
+aucun lien à vérifier sur cette page.
+lien vers l’entrée précédente correspond.
+les de liens vers les entrées précédentes correspondent.
+les liens vers les entrées précédentes correspondent.
+le lien vers l’entrée précédente ne correspond pas au n°
+pas lancée dans cette session. elle recalcule chaque hachage des deux chaînes.
+vérifier les deux chaînes
+recalcule chaque hachage ; la vérification elle-même est enregistrée.
+lancez la vérification complète des deux chaînes depuis le journal du panneau d’admin.
+les deux chaînes d’audit sont vérifiées.
+une chaîne d’audit a échoué à la vérification.
+rompue
+intacte
+première entrée erronée au n°
+une entrée n’a pas pu être lue
+entrée vérifiée
+d’entrées vérifiées
+entrées vérifiées
+cette entrée n’est pas liée à celle du dessous
+plus récentes
+plus anciennes
+aucune entrée.
+paste masqué.
+paste retiré.
+paste restauré.
+paste purgé.
+paste épinglé.
+paste désépinglé.
+hachages du contenu ajoutés à la liste de blocage.
+révision retirée de l’historique.
+créateur banni.
+commentaire masqué.
+commentaire restauré.
+commentaire supprimé.
+indiquez un motif (1 à 500 caractères, une ligne) et cochez la case de confirmation.
+choisissez un rôle et cochez la case de confirmation.
+les notes font au plus 500 caractères sur une seule ligne.
+cet élément était déjà clos.
+ce commentaire n’existe plus ou ne peut pas changer de cette façon.
+le paste ne peut pas changer de cette façon depuis son état actuel.
+seuls les pastes publics actifs peuvent être épinglés.
+pastes au plus peuvent être épinglés.
+le hachage ip du créateur n’est plus conservé pour ce paste.
+c’est déjà en place.
+l’action est en conflit avec l’état actuel.
+enregistrée
+changements
+actuelle
+retirée par l’auteur
+retirée par l’équipe
+retirer la révision
+motif du retrait de la révision
+retirer définitivement la révision du paste ? son contenu, son titre et son message sont effacés.
+retirer une révision efface son contenu, son titre et son message ; son numéro et ses dates restent dans l’historique. la révision actuelle ne peut pas être retirée.
+aucune révision.
+les auteurs demandent le réexamen d’une décision de modération. accepter rétablit le paste ; rejeter nécessite une note, que l’auteur voit.
+retour aux recours ouverts
+retour aux recours acceptés
+retour aux recours rejetés
+retour aux recours clos
+décidé
+ouvrir le paste pour son aperçu
+accepter rétablit le paste pour tout le monde ; rejeter maintient la décision. l’auteur voit l’issue et la note, jamais votre nom.
+obligatoire pour rejeter, facultative pour accepter, 1000 caractères au plus. l’auteur la voit.
+accepter
+accepter le recours et rétablir le paste ?
+rejeter le recours pour le paste ?
+recours accepté ; le paste est rétabli.
+recours rejeté.
+choisissez accepter ou rejeter, écrivez une note pour un rejet et cochez la case de confirmation.
+aucun recours ouvert.
+aucun recours accepté.
+aucun recours rejeté.
+aucun recours clos.
+notes de modération
+seule l’équipe voit les notes. elles sont conservées avec le paste, le compte ou la collection.
+aucune note.
+nouvelle note
+caractères au plus ; inscrite au journal d’audit sans son texte.
+ajouter la note
+motif de suppression de la note de
+supprimer cette note de ?
+note ajoutée.
+note supprimée.
+les notes font de 1 à caractères de texte brut.
+cette note n’existe plus.
+rien ne porte cet identifiant pour y attacher une note.
+les collections peuvent être signalées comme les pastes. masquez-en une pour la cacher à tous sauf à son propriétaire, ou retirez-la définitivement.
+active
+masquée
+propriétaire
+mise à jour
+pastes de la collection
+signalements sur cette collection
+masquer conserve la collection pour son propriétaire ; retirer la supprime définitivement avec sa liste ; rétablir annule un masquage. les pastes ne sont jamais touchés.
+le retrait redemande votre mot de passe s’il a été saisi il y a plus de 15 minutes.
+masquer la collection à tous sauf à son propriétaire ?
+rétablir la collection ?
+retirer définitivement la collection ?
+collection masquée.
+collection rétablie.
+collection retirée.
+la collection n’existe plus.
+aucune collection.
+action groupée
+choisir une action
+sélectionner
+cochez des lignes, choisissez une action et prévisualisez-la. rien ne change avant votre confirmation sur la page suivante. 100 au plus à la fois.
+masquer les pastes
+retirer les pastes
+rétablir les pastes
+purger les pastes *
+masquer les commentaires
+résoudre les signalements
+rejeter les signalements
+confirmer les alertes
+rejeter les alertes
+cibles
+id du lot
+changeraient, seraient ignorés
+changés, ignorés
+résultats
+ceci est un aperçu rien n’a encore changé.
+terminé changés. chaque changement figure au journal d’audit avec cet id de lot.
+raison
+changé
+changerait
+ignoré
+il ne peut pas changer ainsi depuis son état actuel.
+il n’existe pas.
+il a déjà disparu.
+votre rôle ne permet pas cela.
+il ne restait plus de temps ; prévisualisez de nouveau pour le reste.
+appliquer
+applique l’action une fois aux cibles marquées « changerait ».
+appliquer à cibles ?
+rien ne changerait.
+cet aperçu peut être appliqué jusqu’au
+action groupée terminée changés, ignorés.
+choisissez une action.
+cochez de 1 à lignes.
+indiquez un motif (1 à 500 caractères, une ligne).
+cochez la case de confirmation.
+seuls les admins peuvent purger, après avoir confirmé leur mot de passe.
+trop d’actions de modération. réessayez dans une minute.
+trop d’aperçus. réessayez dans min.
+cet aperçu a déjà été appliqué ou a expiré.
+preuve de travail calcul en cours... %
+preuve de travail calcul en cours... %, le formulaire sera envoyé à la fin
+preuve de travail récupération d’un nouveau défi...
+preuve de travail terminée
+preuve de travail arrêtée, le formulaire est envoyé sans (des limites plus strictes s’appliquent)
+preuve de travail indisponible, le formulaire est envoyé sans (des limites plus strictes s’appliquent)
+arrêter ]
+relancer ]
+d’octets
+octets
+· · au-delà de la limite de octets
+chiffrement dans votre navigateur...
+chiffré dans votre navigateur ; envoi...
+les pastes chiffrés sont limités à octets de texte
+ce paste ne peut pas être déchiffré la clé ou la phrase secrète est fausse, ou les données ont été modifiées
+le chiffrement a échoué, rien n’a été envoyé
+ce paste est chiffré de bout en bout et le lien ne contient pas de clé ; demandez le lien complet à l’auteur
+ce lien est incomplet un paste protégé par phrase secrète seule nécessite le lien complet avec et la phrase secrète
+la partie clé du lien est malformée
+ce paste est protégé par une phrase secrète ; saisissez-la pour le déchiffrer
+cet appareil n’a pas pu fournir la mémoire que demande la protection par phrase secrète
+l’expiration fixée par l’auteur de ce paste est passée, il n’est donc pas affiché
+ce navigateur ne peut pas chiffrer de bout en bout en sécurité ici (il faut webcrypto, les web workers et webassembly sur une connexion sécurisée)
+le chiffrement n’a pas pu être préparé à partir de cette saisie
+le texte ne peut pas être chiffré il doit être un texte valide sans caractère NUL et faire au plus octets
+le titre ne peut pas être chiffré 120 caractères au plus, sans caractère de contrôle ni de direction
+cette syntaxe ne peut pas être chiffrée avec le paste
+cette expiration ne peut pas être chiffrée avec le paste
+le commentaire doit faire de 1 à 2000 caractères, sans caractère de contrôle ni de direction
+la phrase secrète doit faire de 1 à octets
+un paste protégé par phrase secrète seule nécessite une phrase secrète d’au moins caractères
+ce niveau de robustesse de phrase secrète n’est pas disponible
+renforcement de la phrase secrète (:memory Mio, passes) ; cela peut prendre un moment...
+vérification de la clé...
+déchiffrement... sur
+chiffrement... sur
+vérification du résultat chiffré...
+déchiffrement des commentaires... sur
+vérification de la chaîne de révisions... sur
+annuler ]
+réessayer ]
+déchiffrer ]
+arrêté ; rien n’a été déchiffré
+arrêté ; rien n’a été envoyé
+sans titre
+expiration fixée par l’auteur UTC
+scellé en lecture unique
+révision chiffrée
+l’auteur a scellé ce paste en lecture unique, mais le serveur l’affiche comme un paste ordinaire
+ce lien épingle la révision c’est donc elle qui est affichée
+lien vers cette révision ]
+la clé a été retirée de la barre d’adresse ; copie toujours le lien complet, et un rechargement nécessitera de nouveau le lien
+la phrase secrète ne fait jamais partie du lien partagez-la séparément
+saisissez une phrase secrète pour cette protection
+les phrases secrètes ne correspondent pas
+standard Mio, passes
+renforcé Mio, passes
+maximum Mio, passes (peut échouer sur téléphone)
+phrase secrète
+le formulaire est revenu avec votre texte chiffré ; déchiffrement dans l’éditeur...
+le formulaire est revenu ; votre texte a été déchiffré à nouveau dans l’éditeur
+le formulaire est revenu avec du texte chiffré, mais la barre d’adresse ne contient plus sa clé
+ce commentaire ne peut pas être déchiffré
+ce commentaire appartient à une révision qui n’a pas pu être vérifiée
+chiffrement de votre commentaire dans votre navigateur...
+le paste doit être déchiffré avant que vous puissiez commenter
+préparation de la clé d’examen dans votre navigateur...
+la clé d’examen est jointe les modérateurs pourront lire exactement cette révision
+la clé d’examen est jointe les modérateurs pourront lire exactement ce commentaire
+saisissez la phrase secrète pour joindre la clé d’examen
+la clé d’examen n’est pas encore prête ; décochez la case pour signaler sans elle
+aucune clé d’examen n’est jointe
+déchiffrement de la révision actuelle dans votre navigateur...
+chiffrement de la nouvelle révision avec la même clé...
+déchiffré ; vos modifications seront chiffrées avec la même clé à l’enregistrement
+le paste doit être déchiffré avant de pouvoir être modifié
+déchiffrement de la source dans votre navigateur...
+la source a été déchiffrée dans l’éditeur ; le fork reçoit une nouvelle clé et son propre lien
+déchiffrement dans votre navigateur...
+déchiffré dans votre navigateur ; la clé ne l’a jamais quitté
+affichage des premières lignes sur ; la copie ou la cli donnent le texte entier
+déchiffrement des deux révisions et comparaison dans votre navigateur...
+la comparaison n’a pas pu être faite
+ligne ajoutée
+de lignes ajoutées
+lignes ajoutées
+ligne retirée
+de lignes retirées
+lignes retirées
+ligne inchangée
+de lignes inchangées
+lignes inchangées
+les deux révisions ont le même texte
+la modification est trop importante pour une comparaison ligne par ligne, le texte entier est donc affiché comme remplacé
+la comparaison s’arrête après 5000 lignes
+- marque les lignes retirées et + les lignes ajoutées ; les mots modifiés sont soulignés
+le code d’un paste chiffré nécessite la clé du lien, il est donc construit ici, dans votre navigateur
+construit dans votre navigateur à partir du lien ; rien n’a été envoyé
+télécharger le svg ]
+le code n’a pas pu être construit pour ce lien
+votre navigateur va vous demander votre clé d’accès
+en attente de votre clé d’accès...
+clé d’accès confirmée ; envoi...
+clé d’accès confirmée ; vous pouvez maintenant envoyer le formulaire
+la demande de clé d’accès a été annulée ou a expiré ; réessayez
+ce navigateur ne peut pas utiliser de clés d’accès ici
+cette page est trop ancienne pour une clé d’accès ; rechargez-la et réessayez
+la clé d’accès n’a pas pu être utilisée ; réessayez
+déchiffrement avec la clé d’examen du signalement...
+déchiffré dans votre navigateur avec la clé d’examen du signalement
+la clé d’examen n’ouvre pas ce contenu
+récupération de chaque fichier et comparaison de ses empreintes...
+différent ]
+injoignable ]
+(pas d’intégrité)
+chaque fichier correspond aux empreintes publiées, et chaque script et feuille de style de cette page est épinglé par elles
+vérification a échoué ; ne faites pas confiance à ce client
+de vérifications ont échoué ; ne faites pas confiance à ce client
+vérifications ont échoué ; ne faites pas confiance à ce client
+le condensé ne correspond pas aux fichiers listés ; ne faites pas confiance à ce client
+la liste des fichiers de cette page est malformée
+ce navigateur ne peut pas calculer d’empreintes ici (il faut webcrypto sur une connexion sécurisée)
+copier ]
+copié ]
+appuyez sur ctrl+c pour copier
+votre brouillon non envoyé a été restauré
+abandonner ]
+caractère restant
+de caractères restants
+caractères restants
+caractère au-delà de la limite
+de caractères au-delà de la limite
+caractères au-delà de la limite
+les mots de passe ne correspondent pas
+le mot de passe doit contenir au moins caractères
+le mot de passe dépasse caractères
+le mot de passe contient des caractères de contrôle
+le mot de passe ne doit pas être votre nom d’utilisateur
+aller au contenu
+du texte brut. rien de plus.
+principal
+accueil
+archives
+recherche
+tendances
+de pastes
+aujourd’hui
+conditions
+confidentialité
+contact
+statistiques
+première page
+page suivante
+page précédente
+lecteurs
+rien ici pour l’instant.
+choisissez la langue de l’interface. les pastes, les titres et les commentaires ne sont jamais traduits.
+langue actuelle
+preuve de travail nécessite javascript, le formulaire est envoyé sans (des limites plus strictes s’appliquent)
+retour à l’accueil
+requête invalide
+la requête n’a pas pu être comprise.
+interdit
+vous n’avez pas le droit de faire cela.
+introuvable
+il n’y a rien à cette adresse. elle n’a peut-être jamais existé, ou elle ne vous est pas visible.
+méthode non autorisée
+cette adresse n’accepte pas ce type de requête.
+conflit
+cette action est impossible dans l’état actuel.
+disparu
+ce paste n’existe plus.
+trop volumineux
+la requête dépasse la taille autorisée.
+page expirée
+le formulaire a expiré ou ne vient pas de ce site. revenez en arrière, rechargez la page et réessayez.
+invalide
+la requête n’était pas valide.
+doucement
+trop de requêtes. réessayez dans s.
+bloqué
+ce contenu est bloqué par les modérateurs.
+erreur serveur
+quelque chose a cassé de notre côté. l’erreur a été journalisée.
+indisponible
+le service est indisponible pour le moment. réessayez dans une minute.
+erreur de requête
+la requête n’a pas pu aboutir.
+ce paste a expiré.
+ce paste a été détruit après sa lecture.
+ce paste a été supprimé par son auteur.
+ce paste a été retiré par les modérateurs.
+ce paste a été ouvert autant de fois que son auteur l’a permis.
+cette révision a été retirée de l’historique.
+votre accès à doxland a été suspendu.
+vous ne pouvez pas supprimer ce paste.
+vous ne pouvez pas signaler votre propre paste.
+les pastes chiffrés ne peuvent pas être téléchargés depuis le serveur ; déchiffrez-les dans le navigateur ou avec la cli.
+les pastes à lecture unique ne peuvent pas être téléchargés ; ils ne se lisent qu’une fois.
+déverrouillez d’abord ce paste avec son mot de passe.
+les commentaires sont fermés sur ce paste.
+ce paste ne peut plus être modifié il n’est pas actif, il expire ou se détruit, ou il a déjà 100 révisions.
+ce paste ne peut pas être forké les pastes à lecture unique, à vues limitées et verrouillés restent à leur auteur.
+les pastes à lecture unique et à vues limitées ne peuvent pas être forkés.
+ces révisions ne peuvent pas être comparées sur le serveur.
+ce paste ne peut pas être ajouté à une collection.
+ce paste ne fait l’objet d’aucune décision de modération contestable.
+un recours contre cette décision a déjà été déposé.
+le paste a été modifié entre-temps. rechargez-le et modifiez la révision actuelle.
+rien n’a changé, aucune révision n’a donc été enregistrée.
+une limite a été atteinte. retirez d’abord quelque chose.
+ce paste ne peut être ouvert qu’un nombre limité de fois. ouvrez-le depuis sa page.
+ce paste est détruit à la lecture. ouvrez-le depuis sa page.
+le serveur est occupé par d’autres comparaisons. réessayez dans un instant.
+la requête a pris trop de temps et a été arrêtée. réessayez.
+si ce paste était le vôtre, vous pouvez contester la décision depuis votre liste de pastes.
+mes pastes et recours
+doxland pastes récents
+les pastes publics les plus récents
+doxland pastes de
+les pastes publics les plus récents de
+doxland
+une collection de
+aucun flux à cette adresse.
+le flux est indisponible pour le moment. réessayez dans une minute.
+voir sur doxland
+seule ligne est affichée ici.
+seules les premières lignes sont affichées ici.
+ce paste n’existe pas ou ne peut pas être intégré.
+trop de requêtes. réessayez dans une minute.
+doxland est indisponible pour le moment.
+texte brut
+public
+non listé
+minutes
+de vues
+expire le
+n’expire jamais
+modifié le
+forké depuis rév.
+forké depuis un paste indisponible
+vue restante
+de vues restantes
+vues restantes
+épinglés
+aucun paste public pour l’instant. soyez le premier.
+plus dans les archives
+tendances du moment
+les archives sont vides.
+requête
+cherche dans les titres et le texte des pastes publics. les pastes non listés, privés, protégés par mot de passe, à lecture unique ou chiffrés n’apparaissent jamais dans la recherche. de 2 à 100 caractères.
+aucun paste public ne correspond.
+aucune correspondance exacte de mots. titres ressemblants affichés.
+inscrit le
+pastes publics de
+aucun paste public.
+collez votre texte ici
+(facultatif)
+créer le paste
+les pastes anonymes reçoivent un jeton de suppression à usage unique. connectez-vous pour gérer vos pastes et en publier des privés.
+le texte, le titre et les réglages sont chiffrés dans votre navigateur avant l’envoi. le serveur ne stocke que l’enveloppe chiffrée et ne peut jamais la lire. quiconque a le lien complet peut lire le paste, sauf si une phrase secrète est aussi nécessaire.
+chiffrer dans le navigateur (nécessite javascript)
+(facultatif, chiffrement uniquement)
+expiration
+autoriser les commentaires
+chiffrement
+chiffrer dans le navigateur
+détection automatique
+le paste n’a pas été créé. corrigez les champs signalés ci-dessous.
+la preuve de travail n’a pas été acceptée. elle a été renouvelée ; envoyez à nouveau.
+trop de pastes depuis votre adresse. réessayez dans s. votre texte est conservé ci-dessous.
+ce contenu figure sur la liste de blocage et ne peut pas être publié.
+le moteur de pastes est indisponible. votre texte est conservé ci-dessous ; réessayez dans une minute.
+le paste n’a pas été accepté.
+le paste dont vous êtes parti ne peut plus être forké.
+de 1 à 1000 vues, puis le paste disparaît.
+protection
+clé dans le lien
+clé dans le lien et phrase secrète
+phrase secrète seule
+quiconque a le lien complet peut lire le paste.
+le lien seul ne suffit pas partagez la phrase secrète par un autre moyen.
+le lien ne contient aucune clé. utilisez au moins 12 caractères ; quiconque a le lien peut tenter de deviner une phrase secrète faible.
+jamais envoyée ni stockée. une phrase secrète perdue ne peut pas être récupérée.
+robustesse
+standard
+renforcée (plus lente)
+maximale (beaucoup plus lente, demande plus de mémoire)
+la difficulté à deviner la phrase secrète par force brute. des réglages plus robustes allongent l’ouverture sur chaque appareil.
+retirer la clé de la barre d’adresse après la création
+ce paste a été détruit. c’est la seule fois qu’il s’affiche ; recharger la page ne le fera pas revenir.
+ce paste est masqué par les modérateurs. seuls vous et l’équipe pouvez le voir.
+ce paste a été retiré par les modérateurs (vue de l’équipe).
+ce paste est chiffré de bout en bout. il ne peut être lu qu’avec javascript et le lien complet, y compris la partie après
+déchiffrer
+affichage des premières lignes sur utilisez ou pour le paste entier.
+télécharger
+signaler
+forker
+historique
+partager
+favori
+retirer des favoris
+ajouter à une collection
+modifier
+commentaires (:count)
+supprimer ce commentaire ?
+aucun commentaire pour l’instant.
+ajouter un commentaire
+publier le commentaire
+(connectez-vous pour commenter)
+commentaire ajouté.
+commentaires sur
+retour au paste
+commentaire chiffré]
+votre commentaire est chiffré dans votre navigateur avec la clé de ce paste. seules les personnes qui ont le lien peuvent le lire.
+commenter un paste chiffré nécessite javascript.
+mot de passe requis
+ce paste est protégé par un mot de passe.
+déverrouiller
+ce paste sera détruit après votre lecture.
+il ne peut être lu qu’une seule fois. une fois que vous continuez, plus personne, vous compris, ne pourra l’ouvrir. copiez ce dont vous avez besoin avant de quitter la page.
+lire et détruire
+pas maintenant
+ce paste est détruit. cette page peut encore être rechargée pendant secondes ; ensuite plus personne ne pourra l’ouvrir.
+jeton de suppression
+paste créé.
+enregistrez ce jeton de suppression maintenant. il ne s’affiche qu’une fois et ne peut pas être récupéré.
+copier le jeton
+pour supprimer le paste plus tard, ouvrez cette adresse et saisissez le jeton
+le jeton de suppression de ce paste a déjà été affiché. il ne peut pas l’être à nouveau.
+adresse du paste
+voir le paste
+supprimer le paste
+saisissez le jeton de suppression reçu à la création du paste.
+ce paste vous appartient. la suppression est irréversible.
+supprimer ce paste ? c’est irréversible.
+paste supprimé.
+signaler le paste
+signaler le commentaire
+choisissez un motif
+données personnelles d’autrui
+les signalements sont lus par des modérateurs humains. dites ce qui ne va pas et où ; ne recopiez pas les données personnelles du paste.
+envoyer le signalement
+signalement envoyé. merci ; un modérateur va l’examiner.
+vous avez déjà signalé ceci. un modérateur va l’examiner.
+permettre aux modérateurs de lire cette révision
+permettre aux modérateurs de lire ce commentaire
+les modérateurs ne peuvent pas lire les pastes chiffrés. cocher cette case joint des clés qui ouvrent exactement cette révision, pour les modérateurs seulement. elles ne contiennent jamais votre lien ni une phrase secrète, et sont supprimées à la clôture du signalement.
+les modérateurs ne peuvent pas lire les commentaires chiffrés. cocher cette case joint une clé qui ouvre les commentaires de ce paste, pour les modérateurs seulement. elle est supprimée à la clôture du signalement.
+ce paste est chiffré. les modérateurs ne peuvent le lire que si vous joignez la clé, ce qui nécessite javascript et le lien complet.
+signaler la collection
+les signalements sont traités par des modérateurs humains. les collections ne doivent pas rassembler d’informations sur des personnes. dites ce qui ne va pas ; ne répétez pas de données personnelles.
+trop de tentatives. réessayez dans s.
+ce jeton de suppression n’est pas valide pour ce paste.
+écrivez d’abord quelque chose.
+les commentaires font au plus caractères.
+le commentaire n’a pas été accepté.
+le commentaire chiffré n’a pas été accepté ; rechargez la page et réessayez.
+ce paste a atteint sa limite de commentaires.
+les commentaires sur ce paste doivent être chiffrés dans votre navigateur ; activez javascript et rechargez la page.
+le paste a changé pendant que vous écriviez ; rechargez la page et renvoyez le commentaire.
+choisissez un motif.
+les détails doivent être du texte brut.
+les détails font au plus caractères.
+le signalement n’a pas été accepté.
+cherchez entre 2 et 100 caractères.
+la clé jointe ne correspond pas à ce paste. rechargez la page et réessayez, ou envoyez le signalement sans elle.
+doxland a une petite api json pour les scripts et la cli. tout ce que le site fait avec les pastes, l’api le fait aussi, sauf la modération.
+url de base
+document openapi
+points d’accès
+méthode
+chemin
+statut
+clé facultative
+clé du propriétaire ou jeton de suppression
+clé du propriétaire
+test de vie
+identifiants et noms de syntaxe
+un défi de preuve de travail pour les pastes anonymes, les signalements et les inscriptions
+créer un paste
+métadonnées et contenu d’un paste ; compte une vue (les pastes à vues limitées passent par
+lire un paste protégé par mot de passe
+lire un paste à lecture unique ou à vues limitées ; consomme une vue et renvoie une autorisation de 60 s pour le relire
+supprimer un paste (en-tête X-Delete-Token pour les pastes anonymes)
+les archives publiques, les plus récents d’abord
+tous les pastes du propriétaire de la clé
+cette api sous forme de document openapi
+les octets stockés en
+l’historique des révisions, la plus récente d’abord
+une révision avec son contenu
+enregistrer une nouvelle révision requis)
+effacer définitivement une révision antérieure
+comparer deux révisions ligne par ligne
+les forks publics d’un paste
+la révision chiffrée portant cet id d’enveloppe (liens épinglés)
+une collection publique ou non listée, 50 éléments par page
+l’instantané des tendances
+statistiques publiques quotidiennes
+une révision en
+tous les membres sont obligatoires ; les membres inconnus sont refusés. pow peut valoir null.
+champs
+chaîne, jusqu’à 120 caractères une fois retirés les caractères de contrôle et bidi ; vide s’affiche comme sans titre
+chaîne, de 1 octet à 2 Mio sans nul ; stockée octet pour octet
+un id de ou auto pour le détecter ; text si chiffré
+never, (30 jours) ou
+public, unlisted ou private (nécessite une clé)
+booléen ; le paste est détruit à sa première lecture via
+null ou de 6 à 128 caractères ; les lecteurs en ont besoin pour déverrouiller
+booléen ; content doit alors être une enveloppe de bout en bout au format
+booléen ; toujours false pour la lecture unique
+null, ou pour publier anonymement
+null ou de 1 à 1000 ; le paste disparaît après autant de lectures par incompatible avec
+null ou ; le fork n’est jamais plus visible que sa source
+null ; tout ce dont le chiffrement a besoin est dans l’enveloppe
+preuve de travail
+limites de débit
+chaque réponse de l’api indique quelle limite s’est appliquée et ce qu’il en reste. une réponse 429 ajoute retry-after en secondes.
+erreurs
+les erreurs sont en json avec un code stable. message est une courte phrase en anglais ; fields liste les codes de champ pour les erreurs de validation.
+chiffrement de bout en bout
+les pastes chiffrés sont chiffrés par le client ; le serveur ne stocke et ne renvoie que l’enveloppe (format par blocs de 64 kio, un engagement de clé, phrase secrète facultative). la clé ne circule que dans la partie du lien, une phrase secrète jamais. les révisions et commentaires d’un paste chiffré sont chiffrés eux aussi.
+modification
+limites de vues
+doxland est aussi un client en ligne de commande. il publie, modifie et lit des pastes, résout la preuve de travail pour vous et chiffre au même format que le navigateur.
+compilation
+le client est un unique binaire go dans le répertoire cli des sources.
+utilisation
+commandes
+commande
+option
+variable
+signification
+créer un paste depuis l’entrée standard ou depuis chaque fichier ("-" désigne l’entrée standard)
+afficher un paste ou, avec --rev, une révision ; déchiffre si l’url contient la clé
+supprimer un paste avec votre clé d’api ou avec son jeton de suppression anonyme
+lister vos pastes (avec une clé d’api) ou les archives publiques
+lister les identifiants de syntaxe
+afficher ou modifier la configuration ; la clé d’api n’est jamais affichée ni lue depuis les arguments
+afficher la version ou l’aide complète
+enregistrer une nouvelle révision depuis un fichier ou l’entrée standard ; les pastes chiffrés sont rechiffrés avec la clé de l’url
+lister les révisions d’un paste
+comparer deux révisions ; couleur seulement dans un terminal et jamais avec
+créer votre propre copie d’un paste ou d’une révision
+afficher les pastes en tendance
+afficher les statistiques publiques
+dessiner le code qr d’un lien dans le terminal ; le lien ne quitte jamais votre machine
+comparer les scripts servis par une instance avec votre propre build reproductible
+options de paste
+titre (par défaut le nom du fichier)
+id de syntaxe de doxland langs, ou auto (par défaut d’après l’extension du fichier, sinon text)
+never, ou (par défaut never)
+public, unlisted ou private (private nécessite une clé d’api)
+détruire le paste après une seule lecture
+désactiver les commentaires
+protéger par un mot de passe côté serveur, demandé dans le terminal
+lire ce mot de passe dans la première ligne de l’entrée standard
+chiffrer de bout en bout ; la clé n’est que dans l’url affichée
+exiger aussi une phrase secrète, demandée dans le terminal (implique --encrypt)
+lire cette phrase secrète dans la première ligne de l’entrée standard (implique --encrypt)
+ignorer la preuve de travail pour les pastes anonymes (des limites plus strictes s’appliquent)
+autoriser N vues (de 1 à 1000), puis le paste disparaît
+environnement
+l’instance doxland (par défaut
+clé d’api ; les pastes appartiennent alors à votre compte et les pastes privés deviennent possibles
+jeton de suppression pour doxland delete
+exemples
+codes de sortie
+erreur d’utilisation
+introuvable ou disparu
+non authentifié ou interdit
+limite de débit atteinte
+refusé par le serveur
+serveur ou réseau indisponible
+échec du déchiffrement ou clé manquante
+remarques
+options de modification et de fork
+nouveau titre
+nouvel id de syntaxe, ou auto
+nouvelle visibilité ; un fork n’est jamais plus visible que sa source
+nouvelle expiration comptée à partir de maintenant, ou keep
+message d’une ligne pour l’historique (pas pour les pastes chiffrés)
+la révision à lire ou à forker
+conditions d’utilisation
+doxland est un lieu pour du texte code, journaux, notes, configurations. en publiant, vous acceptez ces conditions. elles sont courtes exprès.
+contenus interdits
+collections, forks et intégrations
+vos contenus
+aucune garantie
+doxland garde le moins possible. pas de mesure d’audience, pas de scripts tiers, pas de polices ni d’images venant d’autres sites, pas de publicité.
+ce qui est conservé
+adresses ip
+cookies
+pastes chiffrés
+pour les signalements d’abus, les demandes de retrait et les notifications légales, écrivez à
+abus et retraits
+aucune adresse de contact n’est configurée sur cette instance. utilisez plutôt sur le paste.
+à inclure
+à quoi vous attendre
+le moyen le plus rapide de signaler un paste, un commentaire ou une collection est son lien ; il va directement dans la file de modération.
+paste chiffré
+ce paste est chiffré de bout en bout. il s’ouvre dans votre navigateur avec la clé du lien.
+ce paste est chiffré de bout en bout et nécessite la clé du lien et une phrase secrète.
+ce paste est chiffré de bout en bout avec une phrase secrète.
+lire un paste chiffré nécessite javascript. le serveur ne peut pas le déchiffrer pour vous.
+la phrase secrète est vérifiée dans votre navigateur uniquement.
+copier le lien
+masquer la clé
+le lien contient la clé toute personne à qui vous le donnez peut lire ce paste. la retire de la barre d’adresse et de l’historique de cet onglet.
+vérifier ce client
+vérifiez que le code qui chiffre dans votre navigateur est bien le build publié.
+paste à vues limitées
+ce paste peut encore être ouvert fois. l’ouvrir en consomme une.
+ce paste peut encore être ouvert de fois. l’ouvrir en consomme une.
+chaque ouverture compte, qui que ce soit qui l’ouvre. après la dernière, le paste disparaît définitivement. copiez ce dont vous avez besoin avant de quitter la page.
+ouvrir (consomme une vue)
+vous êtes l’auteur l’ouvrir en tant qu’auteur ne consomme aucune vue.
+vous êtes l’auteur votre lecture ne consomme aucune vue.
+il reste vue. recharger cette page dans les s n’en consomme pas d’autre.
+il reste de vues. recharger cette page dans les s n’en consomme pas d’autre.
+il reste vues. recharger cette page dans les s n’en consomme pas d’autre.
+c’était la dernière vue. cette page peut encore être rechargée pendant secondes ; ensuite le paste disparaît.
+de révisions
+chaque modification conserve la révision précédente. les révisions retirées sont effacées définitivement.
+chaque modification conserve la révision précédente. retirez une révision pour effacer définitivement son contenu, son titre et son message, par exemple après avoir collé un secret par erreur.
+message
+création
+retirer définitivement la révision ? son contenu, son titre et son message sont effacés.
+confirmez que la révision doit être retirée.
+cette révision ne peut pas être retirée c’est la révision actuelle ou elle est déjà retirée.
+révision retirée.
+retirée par les modérateurs
+révision de
+révision sur
+comparer avec l’actuelle
+forker cette révision
+changements de la rév. à la rév.
+diff rév. à
++:count ligne
++:count de lignes
++:count lignes
+-:count ligne
+-:count de lignes
+-:count lignes
+inchangée
+inchangées
+les deux révisions ont le même contenu. seuls le titre ou les réglages ont changé.
+ces révisions diffèrent trop pour une comparaison ligne par ligne. chaque ligne modifiée apparaît comme retirée puis ajoutée.
+la comparaison dépasse 5000 lignes et a été coupée. les totaux ci-dessus portent sur l’ensemble.
+les lignes retirées sont en rouge, les lignes ajoutées en vert, les mots modifiés soulignés. signale les caractères invisibles et de direction.
+ce paste est chiffré de bout en bout, les deux révisions sont donc comparées dans votre navigateur.
+comparer des révisions chiffrées nécessite javascript.
+modifier le paste
+encore révision possible
+encore de révisions possibles
+encore révisions possibles
+conserver l’actuel
+facultatif, une ligne, 200 caractères au plus. affiché dans l’historique.
+enregistrer crée une nouvelle révision ; la précédente reste dans l’historique. le mot de passe, les commentaires, la lecture unique et la limite de vues ne peuvent pas changer.
+enregistrer la révision
+révision enregistrée.
+ce paste a changé pendant votre modification ; il en est maintenant à la révision votre texte est conservé ci-dessous. montre ce qui a changé. enregistrer de nouveau remplace la révision actuelle.
+voir les changements
+la révision actuelle est déchiffrée dans votre navigateur avant que vous puissiez la modifier.
+modifier un paste chiffré nécessite javascript.
+les pastes chiffrés n’ont pas de message de modification un message dirait au serveur ce qui a changé.
+la révision n’a pas été enregistrée. corrigez les champs signalés ci-dessous.
+le paste a été modifié entre-temps.
+ce paste ne peut plus être modifié.
+ce paste a 100 révisions, le maximum possible. forkez-le pour continuer.
+trop de modifications. réessayez dans s. votre texte est conservé ci-dessous.
+la révision n’a pas été acceptée.
+fork de rév. le nouveau paste est à vous et commence comme une copie.
+annuler le fork
+la source est déchiffrée dans votre navigateur et le fork est rechiffré avec une nouvelle clé.
+seuls les forks listés publiquement sont affichés, plus les vôtres.
+aucun fork.
+l’adresse ci-dessus ne contient pas de clé. partagez le lien complet depuis la page du paste, ou le code ci-dessous, construit dans votre navigateur à partir de la clé.
+intégrer
+collez ceci dans une page web pour afficher le paste dans un cadre. le cadre montre les 1000 premières lignes et n’exécute aucun script.
+copier le code d’intégration
+code qr
+scannez avec l’appareil photo d’un téléphone. les deux codes contiennent le même lien.
+caractères bloc
+ascii simple
+télécharger le svg
+le code d’un paste chiffré est construit dans votre navigateur à partir de la clé de votre lien.
+sans javascript, le code ne peut pas être dessiné, car la clé n’atteint jamais le serveur.
+le code contient la clé quiconque le scanne peut lire le paste.
+vos collections
+déjà dedans
+pleine
+plus de collections
+nouvelle collection avec ce paste
+créer et ajouter
+vous avez 100 collections, le maximum possible.
+note (facultative)
+note pour ce paste dans
+ajouté à la collection.
+ce paste est déjà dans cette collection.
+vous ne pouvez ajouter qu’à vos propres collections.
+choisissez une collection.
+vous avez favoris, le maximum possible. retirez-en un d’abord.
+ajouté aux favoris.
+retiré des favoris.
+éléments
+flux atom de
+cette collection est masquée par les modérateurs. seuls vous et l’équipe pouvez la voir.
+plus disponible
+cette collection est vide.
+collections de
+les collections publiques ne montrent aux autres que des pastes publics ; les non listées montrent aussi vos propres pastes non listés aux personnes qui ont le lien ; les privées, vous seul les voyez.
+monter
+descendre
+déplacer
+monter l’élément
+descendre l’élément
+nouvelle position de l’élément
+retirer ce paste de la collection ? le paste lui-même n’est pas touché.
+mis à jour toutes les 5 minutes ; dernière mise à jour
+pas encore calculé.
+rien n’est en tendance pour le moment.
+les pastes publics qui ont eu le plus de lecteurs distincts ces derniers jours, les vues récentes comptant davantage. les auteurs, l’équipe et le créateur ne comptent pas, et les pastes ayant des signalements ou des alertes du scanner ouverts sont exclus.
+l’utilisation de doxland, comptée une fois par jour. rien ici ne concerne une personne il n’y a aucun chiffre par utilisateur, par adresse ou par paste.
+calculé le
+nouveaux pastes par jour, 30 derniers jours
+chaque paste créé ce jour-là, public ou non.
+pas encore de chiffres quotidiens.
+syntaxes les plus utilisées, 30 derniers jours
+pastes publics non chiffrés uniquement ; le texte brut est exclu.
+pas encore de chiffres de syntaxe.
+totaux
+pastes publics
+pastes, dernières 24 h
+pastes, 30 derniers jours
+collections publiques
+les chiffres sont des totaux quotidiens et sont conservés 400 jours.
+faire un recours
+vous pouvez demander aux modérateurs de réexaminer cette décision.
+les modérateurs ont masqué ce paste. vous pouvez toujours le voir.
+les modérateurs ont retiré ce paste. il est purgé 30 jours après la décision, sauf si un recours est accepté.
+expliquez aux modérateurs pourquoi la décision devrait changer. ils voient votre recours à côté des signalements et des alertes qui y ont mené.
+vous pouvez contester chaque décision une fois.
+seuls vous et l’équipe voyez le recours et son issue.
+de à caractères.
+déposer le recours
+cette décision ne peut plus être contestée.
+mes recours
+note des modérateurs
+votre recours du attend un modérateur.
+votre recours a été accepté le
+votre recours a été rejeté le
+votre recours a été clos le car le paste a changé.
+recours déposé. un modérateur va l’examiner.
+vous avez déjà contesté cette décision.
+écrivez de à caractères.
+écrivez de à caractères de texte brut.
+le code qui chiffre les pastes s’exécute dans votre navigateur, et c’est le serveur qui le fournit. cette page liste chaque script et feuille de style de ce build avec son empreinte, pour que vous puissiez vérifier que ce que vous avez reçu est bien ce qui a été publié.
+cette instance n’a pas de manifeste de build, rien ne peut donc être vérifié.
+version
+commit
+construit
+condensé
+correspond à la liste
+ne correspond pas à la liste
+vérification de chaque fichier dans votre navigateur...
+la vérification s’exécute dans votre navigateur et nécessite javascript. les empreintes peuvent toujours être comparées à la main.
+fichiers
+résultat
+non vérifié
+les valeurs d’intégrité avec lesquelles cette page a elle-même été chargée
+reproduire le build
+récupérez le commit, construisez le client et comparez les empreintes
+ou laissez le client en ligne de commande comparer une instance avec votre propre build
+un serveur compromis pourrait aussi modifier cette page. comparez le condensé avec celui publié avec la version, en dehors de ce site.
+le champ est obligatoire.
+le champ est trop long.
+le champ est trop court.
+le champ n’est pas valide.
+le champ doit être un texte valide.
+le champ ne doit pas contenir de caractères nul.
+choisissez une syntaxe dans la liste.
+choisissez une expiration dans la liste.
+les pastes privés nécessitent un compte. connectez-vous ou choisissez non listé.
+le contenu chiffré est endommagé. rechargez la page et réessayez.
+les pastes chiffrés utilisent toujours le texte brut.
+ce formulaire a expiré ou a déjà été envoyé. vérifiez le texte et envoyez-le à nouveau.
+le premier envoi de ce formulaire est encore en cours d’enregistrement. patientez un instant, puis ouvrez vos pastes avant de réessayer.
+cochez d’abord la case de confirmation.
+une limite de vues ne peut pas être combinée avec la lecture unique.
+un fork ne peut pas être plus visible que le paste dont il provient.
+le fork d’un paste chiffré doit lui aussi être chiffré.
+a atteint sa limite.
+rien n’a changé.
+ce paste ne peut pas être modifié.
+ce paste ne peut pas être forké.
+cette décision a déjà fait l’objet d’un recours.
+il n’y a aucune décision à contester.
+vous avez déjà 10 clés d’accès. supprimez-en une d’abord.
+cette clé d’accès ne permet pas de se connecter sans mot de passe. ajoutez-la sans cette option, ou utilisez-en une autre.
+cette clé d’accès est suspendue car son compteur a reculé. supprimez-la et ajoutez-la de nouveau.
+ce format de chiffrement n’est plus accepté. rechargez la page ; votre navigateur chiffre avec le format actuel.
+la révision chiffrée ne suit pas la révision actuelle. rechargez la page et modifiez à nouveau.
+le paste a changé pendant que vous écriviez. rechargez la page et renvoyez le commentaire.
+les commentaires sur ce paste doivent être chiffrés dans le navigateur, ce qui nécessite javascript.
+le titre d’un paste chiffré est chiffré avec lui.
+les pastes chiffrés n’acceptent pas de message de modification.
+votre commentaire a déjà été publié.
+cette révision a déjà été enregistrée.
+cette collection a déjà été créée.
+ce recours a déjà été déposé.

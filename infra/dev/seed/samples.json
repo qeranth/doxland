@@ -1,0 +1,442 @@
+{
+  "pinned": [
+    {
+      "file": "welcome.txt",
+      "title": "welcome to doxland",
+      "syntax": "text"
+    },
+    {
+      "file": "rules.txt",
+      "title": "paste rules",
+      "syntax": "text",
+      "comments_enabled": false
+    },
+    {
+      "file": "api.sh",
+      "title": "api quick start",
+      "syntax": "bash",
+      "display": "code"
+    }
+  ],
+  "pastes": [
+    {
+      "file": "fizzbuzz.py",
+      "title": "fizzbuzz in python",
+      "syntax": "python",
+      "display": "code"
+    },
+    {
+      "file": "server.go",
+      "title": "tiny http server in go",
+      "syntax": "go",
+      "display": "code"
+    },
+    {
+      "file": "kv.rs",
+      "title": "rust: parse key=value lines",
+      "syntax": "auto"
+    },
+    {
+      "file": "reverse.c",
+      "title": "c: reverse a string in place",
+      "syntax": "c",
+      "display": "code"
+    },
+    {
+      "file": "debounce.js",
+      "title": "debounce helper",
+      "syntax": "auto"
+    },
+    {
+      "file": "authors.sql",
+      "title": "top authors this month",
+      "syntax": "sql",
+      "display": "code"
+    },
+    {
+      "file": "rotate.sh",
+      "title": "backup rotation script",
+      "syntax": "auto"
+    },
+    {
+      "file": "route.php",
+      "title": "laravel route with constraint",
+      "syntax": "auto"
+    },
+    {
+      "file": "quicksort.hs",
+      "title": "haskell quicksort",
+      "syntax": "auto"
+    },
+    {
+      "file": "page.html",
+      "title": "minimal html page",
+      "syntax": "html",
+      "display": "code"
+    },
+    {
+      "file": "nocomments.py",
+      "title": "uppercase filter (comments off)",
+      "syntax": "text",
+      "display": "text",
+      "comments_enabled": false
+    },
+    {
+      "file": "shopping-list.txt",
+      "title": "shopping for the weekend",
+      "syntax": "auto"
+    },
+    {
+      "file": "alisveris.txt",
+      "title": "Türkçe not: alışveriş listesi",
+      "syntax": "text"
+    },
+    {
+      "file": "packliste.txt",
+      "title": "Packliste Wanderwochenende",
+      "syntax": "auto"
+    },
+    {
+      "file": "voisine.txt",
+      "title": "mot pour la voisine",
+      "syntax": "auto"
+    },
+    {
+      "file": "meeting-notes.txt",
+      "title": "team meeting notes",
+      "syntax": "auto"
+    },
+    {
+      "file": "minestrone.txt",
+      "title": "minestrone della domenica",
+      "syntax": "auto"
+    },
+    {
+      "file": "poema.txt",
+      "title": "poema de otoño",
+      "syntax": "auto"
+    },
+    {
+      "file": "haiku.txt",
+      "title": "俳句",
+      "syntax": "auto"
+    },
+    {
+      "file": "rasskaz.txt",
+      "title": "ночной автобус",
+      "syntax": "auto"
+    },
+    {
+      "file": "diario.txt",
+      "title": "diário de domingo",
+      "syntax": "auto"
+    },
+    {
+      "file": "notatki.txt",
+      "title": "notatki do egzaminu",
+      "syntax": "auto"
+    },
+    {
+      "file": "aankondiging.txt",
+      "title": "buurtfeest zaterdag",
+      "syntax": "auto"
+    },
+    {
+      "file": "faq-perpustakaan.txt",
+      "title": "tanya jawab perpustakaan",
+      "syntax": "auto"
+    },
+    {
+      "file": "changelog.txt",
+      "title": "what changed this month",
+      "syntax": "auto"
+    },
+    {
+      "file": "ukoly.txt",
+      "title": "úkoly na víkend",
+      "syntax": "auto"
+    },
+    {
+      "file": "fahrplan.txt",
+      "title": "Fahrplan Linie 7",
+      "syntax": "auto"
+    },
+    {
+      "file": "art-cat.txt",
+      "title": "a cat, in ascii",
+      "syntax": "auto"
+    },
+    {
+      "file": "art-notice.txt",
+      "title": "notice board",
+      "syntax": "auto"
+    },
+    {
+      "file": "essay.txt",
+      "title": "on keeping a notebook",
+      "syntax": "auto"
+    },
+    {
+      "file": "access-log.txt",
+      "title": "web server log excerpt",
+      "syntax": "auto"
+    },
+    {
+      "file": "ar-note.txt",
+      "title": "إلى الجيران",
+      "syntax": "auto"
+    },
+    {
+      "file": "fa-note.txt",
+      "title": "یادداشت سفر",
+      "syntax": "auto"
+    },
+    {
+      "file": "ur-note.txt",
+      "title": "ہفتے کی خریداری",
+      "syntax": "auto"
+    },
+    {
+      "file": "zh-note.txt",
+      "title": "周末计划",
+      "syntax": "auto"
+    },
+    {
+      "file": "ko-note.txt",
+      "title": "이사 준비 메모",
+      "syntax": "auto"
+    },
+    {
+      "file": "hi-note.txt",
+      "title": "रसोई की सूची",
+      "syntax": "auto"
+    },
+    {
+      "file": "bn-note.txt",
+      "title": "ছুটির পরিকল্পনা",
+      "syntax": "auto"
+    },
+    {
+      "file": "th-note.txt",
+      "title": "บันทึกประจำวัน",
+      "syntax": "auto"
+    },
+    {
+      "file": "vi-note.txt",
+      "title": "ghi chú đi chợ",
+      "syntax": "auto"
+    },
+    {
+      "file": "sw-note.txt",
+      "title": "tangazo la mkutano",
+      "syntax": "auto"
+    },
+    {
+      "file": "fil-note.txt",
+      "title": "paalala sa bahay",
+      "syntax": "auto"
+    },
+    {
+      "file": "ms-note.txt",
+      "title": "senarai tugasan",
+      "syntax": "auto"
+    },
+    {
+      "file": "ro-note.txt",
+      "title": "scrisoare pentru vecini",
+      "syntax": "auto"
+    },
+    {
+      "file": "uk-note.txt",
+      "title": "нотатки з зустрічі",
+      "syntax": "auto"
+    },
+    {
+      "file": "night-bus.txt",
+      "title": "the night bus",
+      "syntax": "auto"
+    },
+    {
+      "file": "log.json",
+      "title": "structured log line",
+      "syntax": "auto"
+    },
+    {
+      "file": "compose.yaml",
+      "title": "compose file for a dev database",
+      "syntax": "auto"
+    },
+    {
+      "file": "harvest.csv",
+      "title": "harvest numbers",
+      "syntax": "auto"
+    },
+    {
+      "file": "sitemap.xml",
+      "title": "sitemap fragment",
+      "syntax": "auto"
+    },
+    {
+      "file": "pager.diff",
+      "title": "fix off-by-one in pager",
+      "syntax": "auto"
+    },
+    {
+      "file": "question-stacktrace.txt",
+      "title": "photo sorter crashes on some files",
+      "syntax": "auto"
+    },
+    {
+      "file": "notes-shell.txt",
+      "title": "moving the photo archive",
+      "syntax": "auto"
+    },
+    {
+      "file": "message-json.txt",
+      "title": "weather station rain total missing",
+      "syntax": "auto"
+    },
+    {
+      "file": "unlisted.txt",
+      "title": "unlisted meeting notes",
+      "syntax": "text",
+      "visibility": "unlisted"
+    },
+    {
+      "file": "private.txt",
+      "title": "private scratchpad",
+      "syntax": "text",
+      "visibility": "private"
+    },
+    {
+      "file": "burn.txt",
+      "title": "burn after reading",
+      "syntax": "text",
+      "visibility": "unlisted",
+      "burn_after_read": true
+    },
+    {
+      "file": "locked.txt",
+      "title": "password protected",
+      "syntax": "text",
+      "visibility": "unlisted",
+      "password": true
+    },
+    {
+      "file": "expiring.txt",
+      "title": "expires in a day",
+      "syntax": "text",
+      "expiry": "1d"
+    }
+  ],
+  "anonymous": [
+    {
+      "file": "anon-note.txt",
+      "title": "",
+      "syntax": "text"
+    },
+    {
+      "file": "anon-ports.sh",
+      "title": "listening ports",
+      "syntax": "bash"
+    },
+    {
+      "file": "anon-config.json",
+      "title": "client config",
+      "syntax": "json",
+      "expiry": "1w"
+    },
+    {
+      "file": "anon-hello.py",
+      "title": "hello",
+      "syntax": "python"
+    }
+  ],
+  "flagged": [
+    {
+      "file": "aws.txt",
+      "title": "aws credentials sample",
+      "syntax": "text",
+      "flag": {
+        "flag_type": "secret_leak",
+        "severity": "high",
+        "detector": "secret.aws_access_key",
+        "summary": "AWS access key id",
+        "evidence": [
+          {
+            "line": 2,
+            "excerpt": "AKIA************MPLE"
+          }
+        ]
+      }
+    },
+    {
+      "file": "deploykey.txt",
+      "title": "deploy key (do not use)",
+      "syntax": "text",
+      "flag": {
+        "flag_type": "secret_leak",
+        "severity": "critical",
+        "detector": "secret.private_key",
+        "summary": "private key block",
+        "evidence": [
+          {
+            "line": 1,
+            "excerpt": "----*****************************----"
+          }
+        ]
+      }
+    },
+    {
+      "file": "emails.txt",
+      "title": "newsletter export",
+      "syntax": "text",
+      "flag": {
+        "flag_type": "personal_data",
+        "severity": "medium",
+        "detector": "pii.email_dump",
+        "summary": "25 distinct e-mail addresses",
+        "evidence": [
+          {
+            "count": 25,
+            "sample": "r***@example.com"
+          }
+        ]
+      }
+    },
+    {
+      "file": "spam.txt",
+      "title": "BEST DEALS CLICK NOW",
+      "syntax": "text",
+      "flag": {
+        "flag_type": "spam",
+        "severity": "medium",
+        "detector": "spam.repetition",
+        "summary": "60 identical lines",
+        "evidence": [
+          {
+            "count": 60,
+            "sample": "BEST DEALS CLICK NOW http://deals.example/offer"
+          }
+        ]
+      }
+    },
+    {
+      "file": "script-link.txt",
+      "title": "free gift",
+      "syntax": "text",
+      "flag": {
+        "flag_type": "malicious_link",
+        "severity": "high",
+        "detector": "link.script_uri",
+        "summary": "javascript: URI",
+        "evidence": [
+          {
+            "line": 1,
+            "excerpt": "javascript:alert(document.cookie)"
+          }
+        ]
+      }
+    }
+  ]
+}

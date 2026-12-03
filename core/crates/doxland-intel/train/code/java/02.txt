@@ -1,0 +1,10 @@
+public interface Greeter {
+    String greet(String name);
+}
+
+public final class PoliteGreeter implements Greeter {
+    @Override
+    public String greet(String name) {
+        return String.format("Good morning, %s.", name);
+    }
+}

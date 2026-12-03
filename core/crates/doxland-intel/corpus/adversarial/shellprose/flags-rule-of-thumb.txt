@@ -1,0 +1,1 @@
+Rule of thumb from our team wiki: never use --force without --dry-run first, always add --verbose when something fails, and if the tool has a --yes flag, read the prompt at least once before you start skipping it. The one time I ignored this I deleted the staging bucket.

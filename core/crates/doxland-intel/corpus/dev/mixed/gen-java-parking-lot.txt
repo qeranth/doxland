@@ -1,0 +1,18 @@
+Estoy trabajando en el proyecto del aparcamiento y esta parte se
+comporta de forma rara. Funciona sin errores, pero los números
+no coinciden con la hoja de cálculo.
+
+```java
+package org.example.parking;
+
+import java.util.ArrayDeque;
+import java.util.Deque;
+import java.util.HashMap;
+import java.util.Map;
+import java.util.Optional;
+
+public final class ParkingLot {
+```
+
+¿Alguna idea de qué se me escapa? Puedo compartir más código si
+hace falta.

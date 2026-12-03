@@ -1,0 +1,5 @@
+puts "hello, doxland"
+set name "world"
+puts "hello, $name"
+set n [string length $name]
+puts "length: $n"

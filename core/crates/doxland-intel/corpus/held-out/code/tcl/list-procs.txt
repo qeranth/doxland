@@ -1,0 +1,17 @@
+proc sum {numbers} {
+    set total 0
+    foreach n $numbers {
+        set total [expr {$total + $n}]
+    }
+    return $total
+}
+
+proc average {numbers} {
+    if {[llength $numbers] == 0} {
+        return 0
+    }
+    return [expr {double([sum $numbers]) / [llength $numbers]}]
+}
+
+set temps {12.5 14.1 9.8 16.0}
+puts [format "average %.2f" [average $temps]]

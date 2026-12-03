@@ -1,0 +1,17 @@
+Since the clocks changed on Sunday, every parking ticket in the
+report ends exactly one hour early. The data in the database
+looks right, so I think the problem is in how the report formats
+the times.
+
+```python
+from datetime import datetime
+
+def fmt(ts):
+    return datetime.fromtimestamp(ts).strftime("%H:%M")
+
+print(fmt(row["left_at"]))
+```
+
+The server runs in UTC but the report is read by people in local
+time. Is fromtimestamp the wrong function here, or should I
+store the zone with every ticket?

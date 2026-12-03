@@ -1,0 +1,32 @@
+{
+    "version": 1,
+    "rows": [
+        { "keys": [["?"]], "scope": "everywhere", "action": "help" },
+        { "keys": [["/"]], "scope": "everywhere", "action": "search" },
+        { "keys": [["c"]], "scope": "everywhere", "action": "new" },
+        { "keys": [["`"], [":"]], "scope": "everywhere", "action": "terminal" },
+        { "keys": [["g", "h"]], "scope": "everywhere", "action": "go_home" },
+        { "keys": [["g", "b"]], "scope": "everywhere", "action": "go_browse" },
+        { "keys": [["g", "t"]], "scope": "everywhere", "action": "go_trending" },
+        { "keys": [["g", "w"]], "scope": "everywhere", "action": "go_best" },
+        { "keys": [["g", "f"]], "scope": "everywhere", "action": "go_following" },
+        { "keys": [["g", "i"]], "scope": "signed_in", "action": "go_inbox" },
+        { "keys": [["g", "p"]], "scope": "signed_in", "action": "go_pastes" },
+        { "keys": [["g", "s"]], "scope": "signed_in", "action": "go_settings" },
+        { "keys": [["g", "m"]], "scope": "staff", "action": "go_moderation" },
+        { "keys": [["Escape"]], "scope": "everywhere", "action": "close" },
+        { "keys": [["j"]], "scope": "list", "action": "next_item" },
+        { "keys": [["k"]], "scope": "list", "action": "prev_item" },
+        { "keys": [["o"], ["Enter"]], "scope": "list", "action": "open_item" },
+        { "keys": [["p"]], "scope": "list", "action": "preview_item" },
+        { "keys": [["n"]], "scope": "paste", "action": "next_paste" },
+        { "keys": [["y"]], "scope": "paste", "action": "copy" },
+        { "keys": [["s"]], "scope": "paste", "action": "share" },
+        { "keys": [["m"]], "scope": "paste", "action": "menu" },
+        { "keys": [["r"]], "scope": "paste", "action": "raw" },
+        { "keys": [["e"]], "scope": "paste", "action": "edit" },
+        { "keys": [["."]], "scope": "paste", "action": "code_view" },
+        { "keys": [["+"]], "scope": "paste_signed_in", "action": "react" },
+        { "keys": [["Ctrl+Enter"], ["Meta+Enter"]], "scope": "form", "action": "submit" }
+    ]
+}

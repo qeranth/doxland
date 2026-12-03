@@ -1,0 +1,15 @@
+Hoi allemaal, op de website van de moestuin staat de footer midden
+op de pagina als er weinig tekst is. Ik wil dat hij altijd onderaan
+staat, ook op korte pagina's, maar zonder dat hij over de tekst heen
+valt.
+
+```css
+footer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+}
+```
+
+Met deze regels staat hij wel onderaan, maar op lange pagina's ligt
+hij over de inhoud. Wat is de nette manier om dit op te lossen?

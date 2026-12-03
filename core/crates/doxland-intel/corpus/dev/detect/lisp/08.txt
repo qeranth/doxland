@@ -1,0 +1,6 @@
+(defun classify (n)
+  (cond ((< n 0) 'negative)
+        ((= n 0) 'zero)
+        (t 'positive)))
+
+(mapcar #'classify '(-2 0 5))

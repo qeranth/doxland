@@ -1,0 +1,182 @@
+[
+    "div",
+    {
+        "class": "doc",
+        "data-kind": "data",
+        "data-user-content": "",
+        "data-view": "auto",
+        "dir": "ltr",
+        "id": "doc"
+    },
+    [
+        "figure",
+        {
+            "class": "b-data",
+            "data-format": "json"
+        },
+        [
+            "figcaption",
+            {
+                "class": "b-head"
+            },
+            [
+                "span",
+                {
+                    "class": "b-label"
+                },
+                "JSON"
+            ],
+            [
+                "span",
+                {
+                    "class": "b-meta"
+                },
+                " · 4 lines · valid"
+            ],
+            " ",
+            [
+                "button",
+                {
+                    "class": "linkish b-copy",
+                    "data-copy-lines": "1-4",
+                    "hidden": "",
+                    "type": "button"
+                },
+                "[ copy ]"
+            ]
+        ],
+        [
+            "pre",
+            {
+                "aria-label": "scrolls sideways",
+                "class": "b-body",
+                "data-cue": "<- scroll ->",
+                "data-scroll-box": "",
+                "dir": "ltr",
+                "role": "region",
+                "tabindex": "0"
+            },
+            [
+                "code",
+                {},
+                [
+                    "span",
+                    {
+                        "class": "ln-t",
+                        "id": "L1"
+                    },
+                    [
+                        "span",
+                        {
+                            "class": "t-pu"
+                        },
+                        "{"
+                    ]
+                ],
+                "\n",
+                [
+                    "span",
+                    {
+                        "class": "ln-t",
+                        "id": "L2"
+                    },
+                    "  ",
+                    [
+                        "span",
+                        {
+                            "class": "t-st"
+                        },
+                        "\"name\""
+                    ],
+                    [
+                        "span",
+                        {
+                            "class": "t-pu"
+                        },
+                        ": "
+                    ],
+                    [
+                        "span",
+                        {
+                            "class": "t-st"
+                        },
+                        "\"doxland\""
+                    ],
+                    [
+                        "span",
+                        {
+                            "class": "t-pu"
+                        },
+                        ","
+                    ]
+                ],
+                "\n",
+                [
+                    "span",
+                    {
+                        "class": "ln-t",
+                        "id": "L3"
+                    },
+                    "  ",
+                    [
+                        "span",
+                        {
+                            "class": "t-st"
+                        },
+                        "\"tags\""
+                    ],
+                    [
+                        "span",
+                        {
+                            "class": "t-pu"
+                        },
+                        ": ["
+                    ],
+                    [
+                        "span",
+                        {
+                            "class": "t-st"
+                        },
+                        "\"a\""
+                    ],
+                    [
+                        "span",
+                        {
+                            "class": "t-pu"
+                        },
+                        ", "
+                    ],
+                    [
+                        "span",
+                        {
+                            "class": "t-nu"
+                        },
+                        "1"
+                    ],
+                    [
+                        "span",
+                        {
+                            "class": "t-pu"
+                        },
+                        "]"
+                    ]
+                ],
+                "\n",
+                [
+                    "span",
+                    {
+                        "class": "ln-t",
+                        "id": "L4"
+                    },
+                    [
+                        "span",
+                        {
+                            "class": "t-pu"
+                        },
+                        "}"
+                    ]
+                ]
+            ]
+        ]
+    ]
+]

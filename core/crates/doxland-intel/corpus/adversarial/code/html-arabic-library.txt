@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <title>مكتبة الحي</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>مكتبة الحي</h1>
+    <nav>
+      <a href="/">الرئيسية</a>
+      <a href="/books">الكتب</a>
+      <a href="/events">الفعاليات</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hours">
+      <h2>ساعات العمل</h2>
+      <ul>
+        <li>من السبت إلى الخميس: 9 صباحاً – 8 مساءً</li>
+        <li>الجمعة: مغلق</li>
+      </ul>
+    </section>
+    <p>يمكن استعارة ثلاثة كتب لمدة أسبوعين.</p>
+  </main>
+</body>
+</html>

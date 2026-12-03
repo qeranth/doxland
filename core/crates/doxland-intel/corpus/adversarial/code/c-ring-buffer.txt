@@ -1,0 +1,38 @@
+#include <stdio.h>
+#include <string.h>
+
+/* 简单的环形缓冲区，用于保存最近的温度读数 */
+#define CAPACITY 8
+
+typedef struct {
+    double data[CAPACITY];
+    int head;   /* 下一个写入位置 */
+    int count;  /* 当前已保存的数量 */
+} ring_buffer;
+
+void rb_push(ring_buffer *rb, double value)
+{
+    rb->data[rb->head] = value;
+    rb->head = (rb->head + 1) % CAPACITY;
+    if (rb->count < CAPACITY)
+        rb->count++;   /* 未满时才增加 */
+}
+
+double rb_average(const ring_buffer *rb)
+{
+    double sum = 0.0;
+    for (int i = 0; i < rb->count; i++)
+        sum += rb->data[i];
+    return rb->count ? sum / rb->count : 0.0;  /* 防止除以零 */
+}
+
+int main(void)
+{
+    ring_buffer rb;
+    memset(&rb, 0, sizeof rb);
+    double readings[] = {21.5, 21.7, 22.0, 22.4, 22.1};
+    for (size_t i = 0; i < sizeof readings / sizeof readings[0]; i++)
+        rb_push(&rb, readings[i]);
+    printf("平均温度: %.2f\n", rb_average(&rb));
+    return 0;
+}

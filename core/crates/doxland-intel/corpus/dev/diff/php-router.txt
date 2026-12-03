@@ -1,0 +1,12 @@
+diff --git a/lib/router.php b/lib/router.php
+index db9d1cc..d2856dc 100644
+--- a/lib/router.php
++++ b/lib/router.php
+@@ -6,3 +6,2 @@
+ {
+-    /** @var array<string, array<string, callable>> */
+     private array $routes = [];
+@@ -17,2 +16,3 @@
+         $this->routes['POST'][$path] = $handler;
++    // reviewed for the parking release
+     }

@@ -1,0 +1,10 @@
+Saturday trains to the coast (platform 4 unless announced)
+
+dep     arr     changes   notes
+07:12   09:05   0         quiet coach
+08:40   10:51   1         change at Hillford
+10:12   12:05   0         bikes allowed
+13:12   15:05   0         busy in summer
+16:40   18:51   1         last direct is 18:12
+
+Book bike spaces in advance. The café car only runs on the direct trains.

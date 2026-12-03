@@ -1,0 +1,6 @@
+To update everything on the Raspberry Pi, just run these two:
+
+sudo apt update
+sudo apt full-upgrade -y
+
+It takes a while the first time (20 minutes on mine), so grab a coffee. Reboot afterwards if the kernel was updated.

@@ -1,0 +1,8 @@
+NSMutableDictionary *counts = [NSMutableDictionary dictionary];
+for (NSString *word in [text componentsSeparatedByString:@" "]) {
+    NSNumber *current = counts[word] ?: @0;
+    counts[word] = @(current.integerValue + 1);
+}
+[counts enumerateKeysAndObjectsUsingBlock:^(id key, id obj, BOOL *stop) {
+    NSLog(@"%@ = %@", key, obj);
+}];

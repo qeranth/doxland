@@ -1,0 +1,16 @@
+روی پروژه‌ی پارکینگ کار می‌کنم و این بخش رفتار عجیبی دارد. بدون
+خطا اجرا می‌شود، اما عددها با جدول یکی نیست.
+
+```d
+import std.stdio;
+import std.csv;
+import std.typecons;
+import std.algorithm : sum, map;
+
+void main(string[] args)
+{
+    auto file = File(args.length > 1 ? args[1] : "sales.csv");
+```
+
+کسی می‌داند چه چیزی را از قلم انداخته‌ام؟ اگر لازم باشد بقیه‌ی کد
+را هم می‌فرستم.

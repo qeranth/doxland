@@ -1,0 +1,21 @@
+module Fee (Ticket (..), fee, describe) where
+
+data Ticket = Ticket
+  { plate   :: String
+  , minutes :: Int
+  , weekend :: Bool
+  }
+
+hourly :: Bool -> Double
+hourly True  = 1.5
+hourly False = 2.5
+
+fee :: Ticket -> Double
+fee t
+  | minutes t <= 15 = 0
+  | otherwise       = fromIntegral hours * hourly (weekend t)
+  where
+    hours = (minutes t + 59) `div` 60
+
+describe :: Ticket -> String
+describe t = plate t ++ ": " ++ show (fee t)

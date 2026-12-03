@@ -1,0 +1,27 @@
+import csv
+import statistics
+from collections import defaultdict
+from pathlib import Path
+
+
+def load_readings(path: Path) -> dict[str, list[float]]:
+    readings: dict[str, list[float]] = defaultdict(list)
+    with path.open(newline="", encoding="utf-8") as fh:
+        for row in csv.DictReader(fh):
+            try:
+                readings[row["station"]].append(float(row["temp_c"]))
+            except (KeyError, ValueError):
+                continue
+    return readings
+
+
+def summarize(readings: dict[str, list[float]]) -> list[tuple[str, float, float]]:
+    rows = []
+    for station, values in sorted(readings.items()):
+        rows.append((station, statistics.mean(values), max(values) - min(values)))
+    return rows
+
+
+if __name__ == "__main__":
+    for station, mean, spread in summarize(load_readings(Path("readings.csv"))):
+        print(f"{station:<12} {mean:6.1f} {spread:6.1f}")

@@ -1,0 +1,13 @@
+declare -A sizes
+for path in /var/cache/app/*; do
+    name=$(basename "$path")
+    sizes[$name]=$(du -sk "$path" | cut -f1)
+done
+for name in "${!sizes[@]}"; do
+    if (( sizes[$name] > 1024 )); then
+        echo "$name uses ${sizes[$name]} KiB"
+    fi
+done
+trap 'echo interrupted; exit 130' INT
+read -rp "clear the cache? [y/N] " answer
+[ "$answer" = "y" ] && rm -rf /var/cache/app/*

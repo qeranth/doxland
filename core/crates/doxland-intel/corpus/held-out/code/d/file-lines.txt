@@ -1,0 +1,19 @@
+import std.stdio;
+import std.string : strip, indexOf;
+import std.exception : enforce;
+
+string[string] readConfig(string path)
+{
+    string[string] result;
+    auto f = File(path, "r");
+    foreach (line; f.byLineCopy)
+    {
+        auto s = line.strip;
+        if (s.length == 0 || s[0] == '#')
+            continue;
+        auto eq = s.indexOf('=');
+        enforce(eq > 0, "bad line: " ~ s);
+        result[s[0 .. eq].strip] = s[eq + 1 .. $].strip;
+    }
+    return result;
+}

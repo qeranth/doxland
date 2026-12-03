@@ -1,0 +1,5 @@
+www.example.org/essays/plain-text
+www.example.org/essays/diffs
+www.example.org/essays/revisions
+www.example.org/essays/moderation
+www.example.org/essays/feeds

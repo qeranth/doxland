@@ -1,0 +1,11 @@
+\section{Experience}
+\begin{itemize}
+  \item \textbf{2021--today} \hfill Maintenance planner, city tram depot
+  \item \textbf{2017--2021} \hfill Technician, bus workshop
+\end{itemize}
+
+\section{Skills}
+\begin{tabular}{@{}ll@{}}
+  Languages & German, English, some Spanish \\
+  Tools     & spreadsheets, scheduling software \\
+\end{tabular}

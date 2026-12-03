@@ -1,0 +1,16 @@
+SITE_DIR := public
+PAGES := $(patsubst content/%.md,$(SITE_DIR)/%.html,$(wildcard content/*.md))
+
+.PHONY: site serve clean
+
+site: $(PAGES)
+
+$(SITE_DIR)/%.html: content/%.md template.html
+	@mkdir -p $(dir $@)
+	pandoc --template=template.html -o $@ $<
+
+serve: site
+	python3 -m http.server --directory $(SITE_DIR) 8000
+
+clean:
+	rm -rf $(SITE_DIR)

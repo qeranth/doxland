@@ -1,0 +1,20 @@
+@echo off
+rem Masaüstündeki ekran görüntülerini tarihe göre klasörlere taşır
+setlocal enabledelayedexpansion
+
+set "KAYNAK=%USERPROFILE%\Desktop"
+set "HEDEF=%USERPROFILE%\Pictures\Ekran"
+
+if not exist "%HEDEF%" mkdir "%HEDEF%"
+
+for %%F in ("%KAYNAK%\Ekran*.png") do (
+    set "AD=%%~nF"
+    set "GUN=!AD:~13,10!"
+    if not exist "%HEDEF%\!GUN!" mkdir "%HEDEF%\!GUN!"
+    move "%%F" "%HEDEF%\!GUN!\" >nul
+    echo Tasindi: %%~nxF
+)
+
+echo Bitti.
+endlocal
+pause

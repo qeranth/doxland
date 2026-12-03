@@ -1,0 +1,6 @@
+[INFO] resolving dependencies
+[INFO] fetched 412 packages
+[WARN] deprecated package: request@2.88.2
+[WARN] 3 packages are looking for funding
+[ERROR] build failed: missing script "start"
+[INFO] see the log above for details

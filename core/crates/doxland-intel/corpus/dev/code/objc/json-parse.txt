@@ -1,0 +1,11 @@
+NSData *data = [NSData dataWithContentsOfFile:path];
+NSError *error = nil;
+NSDictionary *root = [NSJSONSerialization JSONObjectWithData:data options:0 error:&error];
+if (!root) {
+    NSLog(@"invalid JSON: %@", error.localizedDescription);
+    return;
+}
+NSArray *items = root[@"items"];
+for (NSDictionary *item in items) {
+    NSLog(@"%@ costs %@", item[@"name"], item[@"price"]);
+}

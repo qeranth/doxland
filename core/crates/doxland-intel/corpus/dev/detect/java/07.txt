@@ -1,0 +1,10 @@
+@RestController
+public class HealthController {
+    @Autowired
+    private HealthService service;
+
+    @GetMapping("/health")
+    public String health() {
+        return service.isUp() ? "ok" : "down";
+    }
+}

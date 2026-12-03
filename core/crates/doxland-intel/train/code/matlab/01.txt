@@ -1,0 +1,8 @@
+function y = smooth_signal(x, window)
+% SMOOTH_SIGNAL moving average of a signal
+    if nargin < 2
+        window = 5;
+    end
+    kernel = ones(1, window) / window;
+    y = conv(x, kernel, 'same');
+end

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Opening hours</title>
+  <style>
+    body { font-family: sans-serif; max-width: 40em; margin: 2em auto; }
+    table { border-collapse: collapse; }
+    td { padding: 0.25em 1em; }
+  </style>
+</head>
+<body>
+  <h1>Opening hours</h1>
+  <table>
+    <tr><td>Monday to Friday</td><td>9:00 to 18:00</td></tr>
+    <tr><td>Saturday</td><td>10:00 to 14:00</td></tr>
+    <tr><td>Sunday</td><td>closed</td></tr>
+  </table>
+  <p>Questions? Use the <a href="/contact">contact form</a>.</p>
+</body>
+</html>

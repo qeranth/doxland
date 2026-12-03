@@ -1,0 +1,15 @@
+[Unit]
+Description=doxland edge public socket
+PartOf=doxland.target
+
+[Socket]
+ListenStream=127.0.0.1:21080
+FileDescriptorName=public
+Service=doxland-edge.service
+NoDelay=yes
+Backlog=4096
+ReusePort=no
+FreeBind=no
+
+[Install]
+WantedBy=sockets.target

@@ -1,0 +1,1397 @@
+sekcje konta
+profil
+moje wklejki
+klucze api
+weryfikacja dwuetapowa
+usuń konto
+kolekcje
+zakładki
+odwołania
+klucze dostępu
+logowanie
+nazwa użytkownika
+zaloguj
+nie masz konta?
+zarejestruj się
+nieprawidłowe dane logowania
+za dużo prób. spróbuj ponownie za min.
+to konto jest zbanowane.
+logowanie trwało za długo. zacznij od nowa.
+za dużo błędnych kodów. zacznij od nowa.
+nieprawidłowy kod
+kod weryfikacji dwuetapowej
+wpisz kod z aplikacji uwierzytelniającej albo jeden z kodów zapasowych.
+ten krok pozostaje otwarty przez 5 minut od przyjęcia hasła.
+kody zapasowe wyglądają jak xxxx-xxxx-xxxx i działają raz.
+zweryfikuj
+zacznij od nowa
+wpisz jeden z kodów zapasowych albo użyj klucza dostępu poniżej.
+albo bez hasła:
+zaloguj się kluczem dostępu
+działają tu tylko klucze dostępu z włączonym logowaniem bez hasła. urządzenie zapyta o własną blokadę (odcisk palca, twarz lub pin).
+rejestracja
+od 3 do 24 znaków: a-z, 0-9 i nie można jej później zmienić.
+od 10 do 128 znaków. popularne hasła są odrzucane.
+powtórz
+adres e-mail nie jest potrzebny ani przechowywany. nie ma resetowania hasła, więc dobrze go pilnuj.
+utwórz konto
+masz już konto?
+dowód pracy nie został przyjęty. wyślij formularz ponownie.
+za dużo rejestracji z twojej sieci. spróbuj ponownie za min.
+konto utworzone. zalogowano cię.
+nazwa użytkownika ma od 3 do 24 znaków spośród a-z, 0-9 i
+ta nazwa użytkownika jest zarezerwowana.
+ta nazwa użytkownika jest zajęta.
+hasło musi mieć co najmniej 10 znaków.
+hasło może mieć najwyżej 128 znaków.
+hasło zawiera niedozwolone znaki.
+hasło nie może być nazwą użytkownika.
+to hasło jest zbyt popularne.
+hasła nie są takie same.
+nowe hasło musi się różnić od obecnego.
+wybierz język z listy.
+twoja sesja wygasła. zaloguj się ponownie.
+konta obsługi muszą mieć weryfikację dwuetapową, zanim skorzystają z panelu administracyjnego.
+zaloguj się ponownie z kodem z aplikacji uwierzytelniającej, żeby korzystać z panelu administracyjnego.
+utworzono
+ostatnie logowanie
+język wszystkich stron po zalogowaniu, na każdym urządzeniu.
+strona publiczna
+zapisz
+zarządzaj
+ustawienia zapisane.
+użytkownik
+moderator
+administrator
+potwierdź hasło
+ta operacja wymaga ponownego podania hasła. potwierdzenie jest ważne przez 15 minut.
+potwierdź
+anuluj
+złe hasło.
+albo potwierdź kluczem dostępu:
+potwierdź kluczem dostępu
+zmiana hasła
+po zmianie wszystkie inne sesje zostaną wylogowane.
+nowe hasło
+zmień hasło
+hasło zmienione. inne sesje zostały wylogowane.
+za dużo zmian hasła. spróbuj ponownie za min.
+wyłączona
+konfiguracja rozpoczęta, niepotwierdzona
+włączona
+weryfikacja dwuetapowa po haśle prosi o kod z aplikacji uwierzytelniającej (totp, rfc 6238).
+twoja rola wymaga weryfikacji dwuetapowej.
+konfiguracja
+potwierdź hasło, jeśli wpisano je ponad 15 minut temu.
+zeskanuj kod qr aplikacją uwierzytelniającą albo przepisz klucz ręcznie.
+wpisz kod z aplikacji, żeby włączyć weryfikację dwuetapową.
+skonfiguruj weryfikację dwuetapową
+zeskanuj ten kod aplikacją uwierzytelniającą.
+kod qr dla aplikacji uwierzytelniającej
+albo przepisz ten klucz ręcznie:
+oparty na czasie, 6 cyfr, 30 sekund.
+potwierdź hasło, żeby znów zobaczyć klucz konfiguracji.
+cyfr, które aplikacja pokazuje teraz.
+przerwij konfigurację
+niepotwierdzony klucz zostanie usunięty.
+przerwać konfigurację i usunąć niepotwierdzony klucz?
+weryfikacja dwuetapowa jest włączona. inne sesje zostały wylogowane.
+weryfikacja dwuetapowa jest wyłączona.
+wyłącz
+wyłączanie weryfikacji dwuetapowej
+bez drugiego składnika konto chroni tylko hasło.
+wpisz aktualny kod albo kod zapasowy, żeby wyłączyć weryfikację dwuetapową.
+wyłączyć weryfikację dwuetapową?
+konta obsługi nie mogą wyłączyć weryfikacji dwuetapowej.
+weryfikacja dwuetapowa jest już włączona.
+weryfikacja dwuetapowa nie jest włączona.
+nieprawidłowy kod.
+za dużo prób kodu. spróbuj ponownie za min.
+kody zapasowe
+twoje nowe kody zapasowe
+został niewykorzystany kod zapasowy.
+zostały niewykorzystane kody zapasowe.
+zostało niewykorzystanych kodów zapasowych.
+kod, działa jeden raz.
+kody, każdy działa jeden raz.
+kodów, każdy działa jeden raz.
+każdy kod raz pozwala się zalogować, gdy nie możesz użyć aplikacji.
+zapisz teraz te kody. są pokazywane tylko ten jeden raz.
+nowe kody zapasowe
+zastąpić wszystkie kody zapasowe? stare przestaną działać.
+wpisz aktualny kod albo kod zapasowy, żeby utworzyć nowe kody zapasowe.
+utworzono nowe kody zapasowe. stare już nie działają.
+kopiuj
+klucze dostępu działają też jako drugi składnik, obok aplikacji uwierzytelniającej albo zamiast niej.
+aplikacja uwierzytelniająca jest jedynym drugim składnikiem tego konta obsługi, więc nie można jej wyłączyć. najpierw dodaj klucz dostępu.
+urządzenia zalogowane na twoje konto. sesje wygasają po 12 godzinach albo po 2 godzinach nieużywania.
+rozpoczęta
+ostatnio
+przeglądarka
+nieznana
+ta sesja
+wyloguj
+wylogować sesję
+wyloguj wszystkie inne sesje
+wylogować wszystkie inne sesje?
+wyloguj wszędzie
+wylogować wszystkie sesje, łącznie z tą?
+wylogowanie
+użyj tego, gdy zgubisz urządzenie albo ktoś inny może znać twoje hasło.
+sesja wylogowana.
+wylogowane inne sesje:
+wszystkie sesje wylogowane.
+ta sesja nie istnieje albo już się zakończyła.
+brak sesji.
+klucze pozwalają api i cli działać w twoim imieniu. nigdy nie dostają uprawnień moderatora. aktywnych może być najwyżej 10 kluczy.
+etykieta dla ciebie, na przykład maszyna, która go używa.
+nowy klucz
+ostatnio użyty
+utwórz klucz
+skopiuj klucz teraz. jest pokazywany tylko ten jeden raz.
+odwołaj
+odwołać klucz „:name”? programy, które go używają, przestaną działać.
+klucz odwołany.
+brak aktywnych kluczy.
+nazwa ma od 1 do 64 znaków w jednym wierszu.
+masz już 10 aktywnych kluczy. najpierw odwołaj jeden.
+utworzono za dużo kluczy. spróbuj ponownie za min.
+ten klucz nie istnieje albo został już odwołany.
+wysyłaj go w tym nagłówku:
+weryfikacja dwuetapowa jest włączona: wpisz aktualny kod albo kod zapasowy, żeby utworzyć klucz.
+wszystkie utworzone przez ciebie wklejki, także niepubliczne, prywatne i ukryte.
+nie masz jeszcze wklejek.
+nowa wklejka
+usuń na zawsze
+usunięcie konta usuwa każdą utworzoną przez ciebie wklejkę, twoje komentarze, kolekcje i zakładki, unieważnia klucze api i wylogowuje cię. twojej nazwy użytkownika nie będzie można już nigdy użyć. tego nie da się cofnąć.
+wpisz swoją nazwę użytkownika
+wpisz dokładnie żeby potwierdzić.
+rozumiem, że tego nie da się cofnąć
+usuń moje konto
+usunąć twoje konto i wszystkie twoje wklejki?
+wpisz nazwę użytkownika i zaznacz pole, żeby potwierdzić.
+dotąd usunięte wklejki: wyślij ponownie za min, żeby kontynuować.
+części wklejek nie udało się usunąć. skontaktuj się z obsługą strony, zanim usuniesz konto.
+twoje konto i wklejki zostały usunięte.
+kont obsługi nie można usunąć. najpierw poproś administratora o zmianę twojej roli.
+to konto ma historię moderacji i nie można go usunąć. skontaktuj się z obsługą strony.
+twoje komentarze pod cudzymi wklejkami też zostaną usunięte.
+twoje kolekcje, zakładki, klucze dostępu i otwarte odwołania znikają razem z kontem.
+wklejki zdjęte przez moderatorów zostają jako dowód do czasu ich wymazania.
+przy wielu wklejkach usuwanie odbywa się partiami; jeśli przerwie się wcześniej, wyślij formularz ponownie, aby kontynuować.
+albo użyj klucza dostępu:
+użyj klucza dostępu
+każdy klucz dostępu tego konta działa jako drugi składnik.
+zamiast tego użyj klucza dostępu
+grupuj wklejki według tematu i udostępniaj grupę jej linkiem. najwyżej 100 kolekcji po 500 wklejek.
+nowa kolekcja
+nie masz jeszcze kolekcji.
+kolekcje nie mogą zbierać wklejek ani informacji o osobie. każdy może zgłosić kolekcję.
+widoczność
+wklejka
+notatka
+opcjonalnie, do 1000 znaków.
+utwórz kolekcję
+zarządzaj:
+wszystkie kolekcje
+wklejki
+dodaj wklejkę
+id wklejki albo jej pełny adres. możesz dodawać własne wklejki i publiczne wklejki innych.
+opcjonalnie, jeden wiersz, najwyżej 200 znaków.
+ustawienia
+usuń kolekcję
+kolekcja i jej lista zostaną usunięte; same wklejki pozostaną nietknięte.
+chcę usunąć tę kolekcję
+usunąć kolekcję „:title”?
+usuwanie znów poprosi o hasło, jeśli wpisano je ponad 15 minut temu.
+kolekcja utworzona.
+kolekcja zapisana.
+kolekcja usunięta.
+wklejka dodana.
+wklejka przeniesiona.
+wklejka usunięta z kolekcji.
+zaznacz pole, aby potwierdzić.
+możesz zmieniać tylko własne kolekcje.
+ta kolekcja nie istnieje.
+nie ma czytelnej wklejki o tym id.
+wpisz id wklejki albo adres wklejki.
+limit to kolekcji po wklejek.
+tytuł ma od 1 do znaków w jednym wierszu.
+opis ma najwyżej znaków zwykłego tekstu.
+notatka ma najwyżej znaków w jednym wierszu.
+pozycja to liczba całkowita od 1 do
+wybierz widoczność z listy.
+wklejki dodane do zakładek. tę listę widzisz tylko ty. najwyżej 1000.
+składnia
+zapisano
+już dla ciebie niedostępna
+nie ma jeszcze zakładek. użyj przy wklejce.
+twoje odwołania od decyzji moderatorów i ich wynik.
+decyzja
+zgłoszono
+ukryta
+zdjęta
+uwzględnione
+odrzucone
+zamknięte
+czeka na moderatora
+brak odwołań.
+twoja ukryta lub zdjęta wklejka ma na liście wklejek
+klucz dostępu to para kluczy przechowywana przez twoje urządzenie lub menedżer haseł. doxland przechowuje tylko połowę publiczną. klucze dostępu służą jako drugi składnik, do potwierdzania hasła i, jeśli pozwolisz, do logowania bez hasła.
+klucze dostępu nie są dostępne w tej instancji: jej adres to gołe ip, a klucze dostępu go nie akceptują.
+dodanie klucza dostępu wymaga javascriptu.
+brak kluczy dostępu.
+masz kluczy dostępu, czyli maksimum. najpierw usuń jeden.
+rodzaj
+dodano
+synchronizowany
+przypisany do urządzenia
+bez hasła
+tylko drugi składnik
+pozwól logować bez hasła
+tym kluczem dostępu nie można zalogować się bez hasła.
+zawieszony
+zawieszony, bo jego licznik się cofnął, co się zdarza, gdy klucz zostanie skopiowany. można go tylko usunąć.
+zmień nazwę
+nowa nazwa dla
+usunąć klucz dostępu „:name”?
+kod do usunięcia
+usunięcie wymaga bieżącego kodu z aplikacji lub kodu zapasowego albo innego klucza dostępu. konta obsługi zachowują co najmniej jeden drugi składnik.
+dodaj klucz dostępu
+nazwa dla ciebie, na przykład urządzenie albo menedżer haseł.
+pozwól logować się tym kluczem dostępu bez hasła
+wymaga klucza dostępu, który urządzenie potrafi samo znaleźć.
+weryfikacja dwuetapowa jest włączona: wpisz bieżący kod lub kod zapasowy albo potwierdź istniejącym kluczem dostępu.
+weryfikacja dwuetapowa jest teraz włączona. zapisz te kody zapasowe; są pokazywane tylko ten jeden raz.
+najwyżej 10 kluczy dostępu. dodanie i usunięcie klucza dostępu znów poprosi o hasło, jeśli wpisano je ponad 15 minut temu.
+nie udało się zweryfikować klucza dostępu. spróbuj ponownie.
+ostatniego drugiego składnika konta obsługi nie można usunąć.
+potwierdź, że klucz dostępu ma zostać usunięty.
+klucz dostępu usunięty.
+nazwa ma od 1 do znaków w jednym wierszu.
+klucz dostępu dodany.
+zmieniono nazwę klucza dostępu.
+konta obsługi zachowują co najmniej jeden drugi składnik. najpierw dodaj inny.
+dodano za dużo kluczy dostępu. spróbuj za godzinę.
+sekcje administracji
+pulpit
+zgłoszenia
+użytkownicy
+lista blokad
+zadania
+wszystkie
+filtruj
+jeden wiersz, najwyżej 500 znaków. trafia do dziennika audytu.
+opcjonalnie, jeden wiersz, najwyżej 500 znaków. jest zapisywana razem z decyzją.
+potwierdzam tę operację
+anonim
+nieznany
+ta wklejka już nie istnieje.
+operacje oznaczone * ponownie proszą o hasło, jeśli wpisano je ponad 15 minut temu.
+każdy pasek jest skalowany do największej wartości w swojej grupie.
+treści
+kolejki
+moderacja
+usługi
+aktywne wklejki
+publiczne wklejki, ostatnie 24 h
+ukryte wklejki
+zdjęte wklejki
+otwarte zgłoszenia
+otwarte flagi skanera
+aktywne bany
+zablokowane skróty
+obsługa
+zbanowani
+rejestracje, ostatnie 24 h
+skaner
+działa
+nie działa
+nowe wklejki są sprawdzane pod kątem wycieków, linków, spamu i danych osobowych.
+nowe wklejki nie są sprawdzane, dopóki skaner nie wróci; nic nie przepada.
+otwarte odwołania
+ukryte kolekcje
+zgłoszenie
+wróć do otwartych zgłoszeń
+wróć do załatwionych zgłoszeń
+wróć do odrzuconych zgłoszeń
+otwarte
+załatwione
+złośliwe oprogramowanie
+phishing
+dane osobowe
+prawa autorskie
+nękanie
+nielegalne treści
+wysoki priorytet
+średni priorytet
+niski priorytet
+priorytet według powodu: nielegalne treści, dane osobowe, złośliwe oprogramowanie i phishing; nękanie i prawa autorskie; spam i inne.
+komentarz
+dotyczy
+szczegóły
+zgłaszający
+zamknięto
+kolekcja
+całej wklejki
+jednego komentarza
+anonim (skrót ip)
+załatw, gdy podjęto działanie, odrzuć, gdy nie było potrzebne. jeśli wklejka musi się zmienić, najpierw ją zmoderuj.
+załatw
+odrzuć
+zgłoszenie załatwione.
+zgłoszenie odrzucone.
+brak zgłoszeń.
+dołączono klucz
+zgłaszający dołączył klucz, który otwiera dokładnie zgłoszoną wersję lub komentarz. zostanie wymazany po zamknięciu zgłoszenia.
+zaszyfrowana treść
+zgłoszona treść jest szyfrowana end-to-end. odszyfrowuje się ją w twojej przeglądarce dołączonym kluczem tylko na twoje żądanie; podgląd trafia do dziennika audytu.
+odszyfruj do przeglądu
+odszyfrowanie wymaga javascriptu.
+flagi skanera
+wróć do otwartych flag
+wróć do potwierdzonych flag
+wróć do odrzuconych flag
+otwarta
+potwierdzona
+odrzucona
+wyciek sekretu
+złośliwy link
+zablokowana treść
+średnia
+wysoka
+krytyczna
+wskaźnik biegnie od niska do krytyczna.
+detektor
+podsumowanie
+wykryto
+skrót treści
+wersje
+dowody (zamaskowane przez skaner)
+wiersz
+nie zapisano dowodów.
+potwierdź, gdy wskazówka była trafna, odrzuć, gdy nie była. flaga sama nigdy nie zmienia wklejki.
+flaga potwierdzona.
+flaga odrzucona.
+brak flag.
+flagi to wskazówki do sprawdzenia przez człowieka. skaner nigdy nie zmienia wklejki.
+oflagowana treść jest w tych wersjach; usuń wcześniejsze na stronie wklejki, aby wymazać ją z historii.
+aktywna
+usunięta
+wygasła
+zniszczona po odczycie
+usunięta przez autora
+usunięta tokenem usuwania
+wymazana przez administratora
+wyczerpany limit wyświetleń
+rozmiar
+metadane
+wyświetlenia
+komentarze
+wygasa
+zmiana stanu
+przypięta
+właściwości
+skrót ip autora
+wersja
+edytowana
+fork z
+limit wyświetleń
+wiersze
+wierszy
+szyfrowanie end-to-end
+zniszcz po odczycie
+komentarze wyłączone
+jednorazowa
+bez komentarzy
+przechowywany (można zbanować autora)
+już nieprzechowywany
+podgląd
+escapowany czysty tekst, pierwsze 200 wierszy. podgląd wklejki jednorazowej tutaj jej nie niszczy i trafia do audytu.
+podgląd skrócony.
+szyfrowanie end-to-end: serwer nie może pokazać treści.
+brak treści: wklejka jest usunięta.
+zgłoszenia tej wklejki
+flagi skanera dla tej wklejki
+ukryty
+brak komentarzy.
+ukryj zostawia wklejkę dostępną dla autora; zdejmij usuwa ją dla wszystkich i wymazuje po 30 dniach; przywróć cofa jedno i drugie.
+wklejka jest usunięta; nie ma już czego moderować.
+zdejmij
+przywróć
+przypnij
+odepnij
+operacje administratora
+wymaż natychmiast niszczy treść. zablokuj dodaje jej dokładny i znormalizowany skrót do listy blokad. zbanuj autora banuje skrót ip, z którego ją utworzono.
+wymaż *
+zablokuj skróty *
+zbanuj autora *
+ban na
+używane tylko przez zbanuj autora.
+tydzień
+bezterminowo
+ukryć wklejkę przed wszystkimi poza autorem?
+zdjąć wklejkę dla wszystkich? zostanie wymazana po 30 dniach.
+przywrócić wklejkę
+wymazać wklejkę teraz? tego nie da się cofnąć.
+dodać skróty treści wklejki do listy blokad?
+zbanować skrót ip, z którego utworzono wklejkę
+powód moderacji komentarza użytkownika
+ukryć ten komentarz użytkownika
+przywrócić ten komentarz użytkownika
+usunąć ten komentarz użytkownika tego nie da się cofnąć.
+brak wklejek.
+zostało z wyświetleń
+odwołanie
+szukaj
+początek nazwy
+a-z, 0-9 i dopasowywane od początku nazwy.
+szukaj od 1 do 24 znaków spośród a-z, 0-9 i
+zaczynające się od „:query”
+pokazywanych jest najwyżej 50 wyników.
+wszyscy użytkownicy
+żadna nazwa użytkownika tak się nie zaczyna.
+aktywny
+zbanowany
+aktywne sesje
+zbanowano
+zbanował
+powód bana
+próby logowania, ostatnie 30 dni
+brak zapisanych prób logowania.
+zalogowano
+złe hasło
+odmowa (ban)
+ograniczono
+poproszono o kod
+zły kod
+kod przyjęty
+logowanie kluczem dostępu
+klucz dostępu odrzucony
+klucz dostępu zawieszony
+klucz dostępu przyjęty jako drugi składnik
+najnowsze wklejki
+zbanuj *
+zdejmij bana *
+ban wylogowuje użytkownika wszędzie, odwołuje jego klucze api i blokuje mu pisanie czegokolwiek.
+zdjęcie bana pozwala użytkownikowi znów się logować i pisać; odwołane klucze api pozostają odwołane.
+zbanować i wylogować go wszędzie?
+zdjąć bana z
+zmień rolę *
+zmiana roli wylogowuje użytkownika wszędzie. role obsługi wymagają weryfikacji dwuetapowej przed użyciem panelu administracyjnego.
+zmienić rolę i wylogować go wszędzie?
+to twoje własne konto; zmiany roli i bany nie są możliwe.
+nie możesz zmienić własnej roli ani zbanować samego siebie.
+ten użytkownik jest już zbanowany.
+użytkownik zbanowany i wylogowany wszędzie.
+ban zdjęty.
+użytkownik ma już tę rolę.
+rola zmieniona. użytkownik został wylogowany wszędzie.
+brak użytkowników.
+nowe wklejki, których dokładny skrót treści jest na liście, są odrzucane. dopasowania znormalizowane trafiają do sprawdzenia.
+wklejka źródłowa
+dokładny
+znormalizowany
+dodaj wpis
+dokładny odrzuca te same bajty; znormalizowany oznacza kopie różniące się tylko wielkością liter lub odstępami.
+znaki szesnastkowe
+dodaj do listy blokad *
+dodać ten skrót do listy blokad?
+usuń *
+powód usunięcia
+usunąć z listy blokad?
+wybierz rodzaj, wpisz skrót szesnastkowy, podaj powód i potwierdź.
+wpis dodany.
+ten skrót jest już na liście blokad.
+wpis usunięty.
+ten wpis już nie istnieje.
+lista blokad jest pusta.
+bany użytkowników blokują konto; bany skrótu ip blokują sieć, z której przyszła wklejka. wygasłe bany kończą się same.
+skrót ip
+zdejmij *
+powód zdjęcia bana z
+ten ban nie jest aktywny.
+brak aktywnych banów.
+martwe
+w kolejce
+w toku
+zadania, których każda próba się nie powiodła. ponów jedno po usunięciu przyczyny; zacznie od nowa z nową pulą prób.
+zadania czekające na swój czas uruchomienia, w tym ponowienia z odczekaniem.
+zadania, na które proces core ma teraz dzierżawę.
+ostatni błąd
+porażka
+proces, który je wykonywał, zatrzymał się przed końcem.
+valkey był nieosiągalny; zadanie ruszy ponownie, gdy wróci.
+baza danych była nieosiągalna albo odmówiła pracy.
+krok retencji się nie powiódł; nic poza tym krokiem nie zostało usunięte.
+usuwanie treści bez odwołań się nie powiodło; pliki zostaną do następnego przebiegu.
+ta wersja core nie zna tego rodzaju zadania; dodała je do kolejki inna wersja.
+nie udało się obliczyć migawki trendów; zostaje poprzednia.
+nie udało się zsumować dziennych statystyk; liczby mogą być opóźnione o dzień.
+ponów *
+ponowić zadanie (:kind)?
+zadanie wróciło do kolejki.
+ponawiać można tylko martwe zadania.
+to zadanie już nie istnieje.
+brak martwych zadań.
+brak zadań w kolejce.
+brak zadań w toku.
+dziennik audytu
+panel administracyjny
+moderacja w core
+każda operacja administratora wykonana w tym panelu. tylko dopisywanie; każdy wpis zawiera skrót poprzedniego.
+każda zmiana moderacyjna zapisana przez core, w tej samej transakcji co zmiana.
+stan łańcucha
+ta strona
+łańcuch panelu
+łańcuch core
+pełne sprawdzenie
+na tej stronie nie ma powiązań do sprawdzenia.
+powiązanie z poprzednim wpisem się zgadza.
+wszystkie powiązania z poprzednimi wpisami się zgadzają.
+wszystkich powiązań z poprzednimi wpisami się zgadza.
+powiązanie z poprzednim wpisem nie zgadza się przy nr
+nie uruchomiono w tej sesji. przelicza każdy skrót obu łańcuchów.
+sprawdź oba łańcuchy
+przelicza każdy skrót; samo sprawdzenie też jest zapisywane.
+pełne sprawdzenie obu łańcuchów uruchomisz z dziennika panelu administracyjnego.
+oba łańcuchy audytu są poprawne.
+łańcuch audytu nie przeszedł weryfikacji.
+przerwany
+nienaruszony
+pierwszy błędny wpis przy nr
+nie udało się odczytać wpisu
+sprawdzono wpis
+sprawdzono wpisy
+sprawdzono wpisów
+ten wpis nie łączy się z wpisem pod nim
+najnowsze
+starsze
+brak wpisów.
+wklejka ukryta.
+wklejka zdjęta.
+wklejka przywrócona.
+wklejka wymazana.
+wklejka przypięta.
+wklejka odpięta.
+skróty treści dodane do listy blokad.
+wersja usunięta z historii.
+autor zbanowany.
+komentarz ukryty.
+komentarz przywrócony.
+komentarz usunięty.
+podaj powód (od 1 do 500 znaków, jeden wiersz) i zaznacz pole potwierdzenia.
+wybierz rolę i zaznacz pole potwierdzenia.
+notatka ma najwyżej 500 znaków w jednym wierszu.
+ta pozycja była już zamknięta.
+ten komentarz już nie istnieje albo nie może się tak zmienić.
+wklejka nie może się tak zmienić z obecnego stanu.
+przypinać można tylko aktywne wklejki publiczne.
+można przypiąć najwyżej 10 wklejek.
+skrót ip autora tej wklejki nie jest już przechowywany.
+to już jest ustawione.
+operacja koliduje z obecnym stanem.
+zapisana
+zmiany
+bieżąca
+usunięta przez obsługę
+usuń wersję
+powód usunięcia wersji
+usunąć na zawsze wersję wklejki jej treść, tytuł i opis zostaną wymazane.
+usunięcie wersji wymazuje jej treść, tytuł i opis; numer i czasy zostają w historii. bieżącej wersji nie można usunąć.
+brak wersji.
+autorzy proszą o ponowne rozpatrzenie decyzji moderatorów. uwzględnienie przywraca wklejkę; odrzucenie wymaga notatki, którą zobaczy autor.
+wróć do otwartych odwołań
+wróć do uwzględnionych odwołań
+wróć do odrzuconych odwołań
+wróć do zamkniętych odwołań
+rozstrzygnięto
+otwórz wklejkę, aby zobaczyć podgląd
+uwzględnienie przywraca wklejkę dla wszystkich; odrzucenie utrzymuje decyzję. autor widzi wynik i notatkę, nigdy twoje imię.
+wymagana przy odrzuceniu, opcjonalna przy uwzględnieniu, najwyżej 1000 znaków. autor ją zobaczy.
+uwzględnij
+uwzględnić odwołanie i przywrócić wklejkę
+odrzucić odwołanie dotyczące wklejki
+odwołanie uwzględnione; wklejka przywrócona.
+odwołanie odrzucone.
+wybierz „uwzględnij” lub „odrzuć”, przy odrzuceniu napisz notatkę i zaznacz pole potwierdzenia.
+brak otwartych odwołań.
+brak uwzględnionych odwołań.
+brak odrzuconych odwołań.
+brak zamkniętych odwołań.
+notatki moderatorów
+notatki widzi tylko obsługa. są przechowywane przy wklejce, koncie lub kolekcji.
+brak notatek.
+nowa notatka
+do 2000 znaków; trafia do dziennika audytu bez treści.
+dodaj notatkę
+powód usunięcia notatki od
+usunąć tę notatkę od
+notatka dodana.
+notatka usunięta.
+notatka ma od 1 do znaków zwykłego tekstu.
+ta notatka już nie istnieje.
+nie ma niczego o tym id, do czego można dołączyć notatkę.
+kolekcje można zgłaszać tak jak wklejki. ukryj kolekcję, aby widział ją tylko właściciel, albo zdejmij ją na zawsze.
+właściciel
+utworzona
+zaktualizowana
+wklejki w kolekcji
+zgłoszenia tej kolekcji
+ukrycie zachowuje kolekcję dla właściciela; zdjęcie usuwa ją na zawsze razem z listą; przywrócenie cofa ukrycie. wklejki nigdy nie są ruszane.
+zdjęcie znów poprosi o hasło, jeśli wpisano je ponad 15 minut temu.
+ukryć kolekcję przed wszystkimi oprócz właściciela?
+przywrócić kolekcję
+zdjąć na zawsze kolekcję
+kolekcja ukryta.
+kolekcja przywrócona.
+kolekcja zdjęta.
+ta kolekcja już nie istnieje.
+brak kolekcji.
+akcja zbiorcza
+wybierz akcję
+zaznacz
+zaznacz wiersze, wybierz akcję i obejrzyj podgląd. nic się nie zmieni, dopóki nie potwierdzisz na następnej stronie. najwyżej 100 naraz.
+ukryj wklejki
+zdejmij wklejki
+przywróć wklejki
+wymaż wklejki *
+ukryj komentarze
+załatw zgłoszenia
+odrzuć zgłoszenia
+potwierdź flagi
+odrzuć flagi
+id akcji zbiorczej
+zmieniłoby się: pominięto by:
+zmieniono: pominięto:
+wyniki
+to jest podgląd: na razie nic się nie zmieniło.
+gotowe: zmieniono każda zmiana jest w dzienniku audytu z tym id akcji zbiorczej.
+dlaczego
+zmieniono
+zmieniłoby się
+pominięto
+z obecnego stanu nie może się tak zmienić.
+nie istnieje.
+już nie istnieje.
+twoja rola tego nie pozwala.
+zabrakło czasu; dla reszty zrób podgląd ponownie.
+zastosuj
+stosuje akcję jeden raz do celów oznaczonych „zmieniłoby się” (:count).
+zastosować do celów (:count)?
+nic by się nie zmieniło.
+ten podgląd można zastosować do
+akcja zbiorcza wykonana: zmieniono pominięto
+wybierz akcję.
+zaznacz od 1 do wierszy.
+podaj powód (od 1 do 500 znaków, jeden wiersz).
+zaznacz pole potwierdzenia.
+wymazywać mogą tylko administratorzy, po potwierdzeniu hasła.
+za dużo akcji moderacyjnych. spróbuj za minutę.
+za dużo podglądów. spróbuj za min.
+ten podgląd został już zastosowany albo wygasł.
+dowód pracy: liczenie...
+dowód pracy: liczenie... formularz zostanie wysłany po zakończeniu
+dowód pracy: pobieranie nowego zadania...
+dowód pracy: gotowe
+dowód pracy: zatrzymano, formularz zostanie wysłany bez niego (obowiązują ostrzejsze limity)
+dowód pracy: niedostępny, formularz zostanie wysłany bez niego (obowiązują ostrzejsze limity)
+zatrzymaj ]
+od nowa ]
+bajtów
+· · ponad limit bajtów
+szyfrowanie w przeglądarce...
+zaszyfrowano w przeglądarce; wysyłanie...
+zaszyfrowane wklejki mogą mieć najwyżej bajtów tekstu
+nie da się odszyfrować tej wklejki: klucz lub fraza hasła są złe albo dane zostały zmienione
+szyfrowanie nie powiodło się, nic nie wysłano
+ta wklejka jest szyfrowana end-to-end, a link nie zawiera klucza; poproś autora o pełny link
+ten link jest niepełny: wklejka chroniona tylko frazą hasła wymaga pełnego linku z i frazy hasła
+część linku z kluczem jest uszkodzona
+ta wklejka jest chroniona frazą hasła; wpisz ją, aby odszyfrować
+to urządzenie nie zapewniło pamięci, której wymaga ochrona frazą hasła
+termin wygaśnięcia ustawiony przez autora minął, więc wklejka nie jest pokazywana
+ta przeglądarka nie może tu bezpiecznie szyfrować end-to-end (potrzebuje webcrypto, web workerów i webassembly przez bezpieczne połączenie)
+nie udało się przygotować szyfrowania z tych danych
+tekstu nie da się zaszyfrować: musi to być poprawny tekst bez znaków NUL i mieć najwyżej bajtów
+tytułu nie da się zaszyfrować: najwyżej 120 znaków, bez znaków sterujących i kierunkowych
+tej składni nie da się zaszyfrować razem z wklejką
+tego terminu wygaśnięcia nie da się zaszyfrować razem z wklejką
+komentarz musi mieć od 1 do 2000 znaków, bez znaków sterujących i kierunkowych
+fraza hasła musi mieć od 1 do bajtów
+wklejka chroniona tylko frazą hasła wymaga frazy o długości co najmniej znaków
+ta siła frazy hasła jest niedostępna
+wzmacnianie frazy hasła (:memory MiB, przebiegów); to może chwilę potrwać...
+sprawdzanie klucza...
+odszyfrowywanie... z
+szyfrowanie... z
+sprawdzanie zaszyfrowanego wyniku...
+odszyfrowywanie komentarzy... z
+sprawdzanie łańcucha wersji... z
+anuluj ]
+spróbuj ponownie ]
+odszyfruj ]
+przerwano; nic nie zostało odszyfrowane
+przerwano; nic nie zostało wysłane
+bez tytułu
+składnia:
+wygaśnięcie wg autora: UTC
+zapieczętowana jako „zniszcz po odczycie”
+zaszyfrowana wersja
+autor zapieczętował tę wklejkę jako „zniszcz po odczycie”, ale serwer pokazuje ją jako zwykłą
+ten link przypina wersję więc to ona jest pokazana
+link do tej wersji ]
+klucz usunięto z paska adresu; nadal kopiuje pełny link, ale po odświeżeniu znów będzie potrzebny link
+fraza hasła nigdy nie jest częścią linku: przekaż ją osobno
+wpisz frazę hasła dla tej ochrony
+frazy hasła się różnią
+standardowa: MiB, przebiegów
+silna: MiB, przebiegów
+maksymalna: MiB, przebiegów (na telefonach może się nie udać)
+fraza hasła
+formularz wrócił z twoim zaszyfrowanym tekstem; odszyfrowywanie do edytora...
+formularz wrócił; tekst został ponownie odszyfrowany do edytora
+formularz wrócił z zaszyfrowanym tekstem, ale w pasku adresu nie ma już jego klucza
+tego komentarza nie da się odszyfrować
+ten komentarz należy do wersji, której nie udało się zweryfikować
+szyfrowanie komentarza w przeglądarce...
+zanim skomentujesz, wklejkę trzeba odszyfrować
+tworzenie klucza do przeglądu w przeglądarce...
+klucz do przeglądu jest dołączony: moderatorzy będą mogli przeczytać dokładnie tę wersję
+klucz do przeglądu jest dołączony: moderatorzy będą mogli przeczytać dokładnie ten komentarz
+wpisz frazę hasła, aby dołączyć klucz do przeglądu
+klucz do przeglądu nie jest jeszcze gotowy; odznacz pole, aby zgłosić bez niego
+nie dołączono klucza do przeglądu
+odszyfrowywanie bieżącej wersji w przeglądarce...
+szyfrowanie nowej wersji tym samym kluczem...
+odszyfrowano; przy zapisie zmiany zostaną zaszyfrowane tym samym kluczem
+zanim wklejkę będzie można edytować, trzeba ją odszyfrować
+odszyfrowywanie źródła w przeglądarce...
+źródło odszyfrowano do edytora; fork dostanie nowy klucz i własny link
+odszyfrowywanie w przeglądarce...
+odszyfrowano w przeglądarce; klucz nigdy jej nie opuścił
+pokazano pierwsze z wierszy; całość dostaniesz przez kopiowanie albo cli
+odszyfrowywanie obu wersji i porównywanie w przeglądarce...
+nie udało się wykonać porównania
+dodano wiersz
+dodano wiersze
+dodano wierszy
+usunięto wiersz
+usunięto wiersze
+usunięto wierszy
+bez zmian wiersz
+bez zmian wiersze
+bez zmian wierszy
+obie wersje mają ten sam tekst
+zmiana jest zbyt duża na porównanie wiersz po wierszu, więc cały tekst pokazano jako zastąpiony
+porównanie urywa się po 5000 wierszach
+- oznacza usunięte wiersze, a + dodane; zmienione słowa są podkreślone
+kod zaszyfrowanej wklejki wymaga klucza z linku, więc powstaje tutaj, w twojej przeglądarce
+utworzono w przeglądarce z linku; nic nie zostało wysłane
+pobierz svg ]
+nie udało się utworzyć kodu dla tego linku
+przeglądarka poprosi o twój klucz dostępu
+czekanie na klucz dostępu...
+klucz dostępu potwierdzony; wysyłanie...
+klucz dostępu potwierdzony; możesz teraz wysłać formularz
+prośba o klucz dostępu została anulowana lub wygasła; spróbuj ponownie
+ta przeglądarka nie może tu używać kluczy dostępu
+ta strona jest zbyt stara dla klucza dostępu; odśwież ją i spróbuj ponownie
+nie udało się użyć klucza dostępu; spróbuj ponownie
+odszyfrowywanie kluczem do przeglądu ze zgłoszenia...
+odszyfrowano w przeglądarce kluczem do przeglądu ze zgłoszenia
+klucz do przeglądu nie otwiera tej treści
+pobieranie każdego pliku i porównywanie skrótów...
+niezgodność ]
+nieosiągalny ]
+(brak integralności)
+każdy plik zgadza się z opublikowanymi skrótami, a każdy skrypt i arkusz stylów tej strony jest nimi przypięty
+sprawdzenie nie powiodło się; nie ufaj temu klientowi
+sprawdzenia nie powiodły się; nie ufaj temu klientowi
+sprawdzeń nie powiodło się; nie ufaj temu klientowi
+digest nie zgadza się z listą plików; nie ufaj temu klientowi
+lista plików na tej stronie jest uszkodzona
+ta przeglądarka nie może tu liczyć skrótów (potrzebuje webcrypto przez bezpieczne połączenie)
+kopiuj ]
+skopiowano ]
+naciśnij ctrl+c, żeby skopiować
+przywrócono niewysłany szkic
+odrzuć ]
+został znak
+zostały znaki
+zostało znaków
+znak ponad limit
+znaki ponad limit
+znaków ponad limit
+hasła nie są takie same
+hasło musi mieć co najmniej znaków
+hasło jest dłuższe niż znaków
+hasło zawiera znaki sterujące
+hasło nie może być nazwą użytkownika
+przejdź do treści
+czysty tekst. bez ozdobników.
+menu główne
+archiwum
+na czasie
+wklejek
+regulamin
+prywatność
+kontakt
+statystyki
+weryfikacja
+strony
+pierwsza strona
+następna strona
+poprzednia strona
+czytelnicy
+na razie nic tu nie ma.
+wybierz język interfejsu. wklejki, tytuły i komentarze nigdy nie są tłumaczone.
+bieżący język:
+dowód pracy: wymaga javascriptu, formularz zostanie wysłany bez niego (obowiązują ostrzejsze limity)
+wróć na stronę główną
+błędne żądanie
+nie udało się zrozumieć żądania.
+brak dostępu
+nie masz uprawnień, żeby to zrobić.
+nie znaleziono
+pod tym adresem nic nie ma. może nigdy nie istniało albo nie jest dla ciebie widoczne.
+niedozwolona metoda
+ten adres nie przyjmuje żądań tego rodzaju.
+konflikt
+w obecnym stanie ta operacja nie jest możliwa.
+usunięto
+tej wklejki już nie ma.
+za duże
+żądanie jest większe, niż pozwala limit.
+strona wygasła
+formularz wygasł albo nie pochodzi z tej strony. wróć, odśwież stronę i spróbuj ponownie.
+nieprawidłowe
+żądanie było nieprawidłowe.
+zwolnij
+za dużo żądań. spróbuj ponownie za s.
+zablokowano
+ta treść została zablokowana przez moderatorów.
+błąd serwera
+coś zepsuło się po naszej stronie. błąd został zapisany.
+niedostępne
+usługa jest teraz niedostępna. spróbuj ponownie za minutę.
+błąd żądania
+nie udało się zrealizować żądania.
+ta wklejka wygasła.
+ta wklejka została zniszczona po przeczytaniu.
+ta wklejka została usunięta przez autora.
+ta wklejka została usunięta przez moderatorów.
+ta wklejka została otwarta tyle razy, ile pozwolił autor.
+ta wersja została usunięta z historii.
+twój dostęp do doxland został zawieszony.
+nie możesz usunąć tej wklejki.
+nie możesz zgłosić własnej wklejki.
+zaszyfrowanych wklejek nie można pobrać z serwera; odszyfruj je w przeglądarce albo przez cli.
+wklejek jednorazowych nie można pobrać; można je przeczytać tylko raz.
+najpierw odblokuj tę wklejkę jej hasłem.
+komentarze do tej wklejki są wyłączone.
+tej wklejki nie można już edytować: nie jest aktywna, wygasa albo ulega zniszczeniu, albo ma już 100 wersji.
+z tej wklejki nie można zrobić forka: wklejki niszczone po odczycie, z limitem wyświetleń i zabezpieczone hasłem zostają u autora.
+z wklejek niszczonych po odczycie i z limitem wyświetleń nie można robić forków.
+tych wersji nie da się porównać na serwerze.
+tej wklejki nie można dodać do kolekcji.
+dla tej wklejki nie ma decyzji moderatorów, od której można się odwołać.
+od tej decyzji złożono już odwołanie.
+wklejka została w międzyczasie zmieniona. odśwież ją i edytuj bieżącą wersję.
+nic się nie zmieniło, więc nie zapisano wersji.
+osiągnięto limit. najpierw coś usuń.
+tę wklejkę można otworzyć tylko ograniczoną liczbę razy. otwórz ją z jej strony.
+ta wklejka jest niszczona przy odczycie. otwórz ją z jej strony.
+serwer jest zajęty innymi porównaniami. spróbuj za chwilę.
+żądanie trwało zbyt długo i zostało przerwane. spróbuj ponownie.
+jeśli to była twoja wklejka, możesz odwołać się od decyzji ze swojej listy wklejek.
+moje wklejki i odwołania
+doxland: najnowsze wklejki
+najnowsze publiczne wklejki
+doxland: wklejki
+doxland:
+kolekcja użytkownika
+pod tym adresem nie ma kanału.
+kanał jest teraz niedostępny. spróbuj za minutę.
+zobacz w doxland
+pokazano tu tylko pierwszy wiersz.
+pokazano tu tylko pierwsze wiersze.
+pokazano tu tylko pierwszych wierszy.
+ta wklejka nie istnieje albo nie można jej osadzić.
+za dużo żądań. spróbuj za minutę.
+doxland jest teraz niedostępny.
+czysty tekst
+publiczna
+niepubliczna
+prywatna
+godzina
+miesiąc
+wyświetlenie
+wyświetleń
+nie wygasa
+edytowano
+fork z wer.
+fork z niedostępnej wklejki
+zostało wyświetlenie
+zostały wyświetlenia
+zostało wyświetleń
+przypięte
+nie ma jeszcze publicznych wklejek. dodaj pierwszą.
+więcej w archiwum
+teraz na czasie
+archiwum jest puste.
+zapytanie
+przeszukuje tytuły i treść publicznych wklejek. wklejki niepubliczne, prywatne, z hasłem, jednorazowe i zaszyfrowane nigdy nie są przeszukiwane. od 2 do 100 znaków.
+szukaj:
+żadna publiczna wklejka nie pasuje.
+brak dokładnych dopasowań słów. pokazujemy podobne tytuły.
+z nami od
+publiczne wklejki użytkownika
+brak publicznych wklejek.
+wklej tutaj swój tekst
+(opcjonalnie)
+utwórz wklejkę
+anonimowe wklejki dostają jednorazowy token usuwania. zaloguj się, żeby zarządzać swoimi wklejkami i dodawać prywatne.
+tekst, tytuł i ustawienia są szyfrowane w przeglądarce przed wysłaniem. serwer przechowuje tylko zaszyfrowaną kopertę i nigdy nie może jej odczytać. każdy, kto ma pełny link, może przeczytać wklejkę, chyba że potrzebna jest też fraza hasła.
+szyfruj w przeglądarce (wymaga javascriptu)
+(opcjonalnie, tylko przy szyfrowaniu)
+wygaśnięcie
+zezwól na komentarze
+szyfrowanie
+szyfruj w przeglądarce
+wykryj automatycznie
+wklejka nie została utworzona. popraw pola oznaczone poniżej.
+dowód pracy nie został przyjęty. odnowiono go; wyślij ponownie.
+za dużo wklejek z twojego adresu. spróbuj ponownie za s. twój tekst jest poniżej.
+ta treść jest na liście blokad i nie można jej dodać.
+silnik wklejek jest niedostępny. twój tekst jest poniżej; spróbuj ponownie za minutę.
+wklejka nie została przyjęta.
+z wklejki, od której zaczęto, nie można już zrobić forka.
+od 1 do 1000 wyświetleń, potem wklejka znika.
+ochrona
+klucz w linku
+klucz w linku i fraza hasła
+tylko fraza hasła
+każdy, kto ma pełny link, może przeczytać wklejkę.
+sam link nie wystarczy: przekaż frazę hasła inną drogą.
+link nie zawiera klucza. użyj co najmniej 12 znaków; każdy z linkiem może próbować odgadnąć słabą frazę hasła.
+nigdy nie jest wysyłana ani przechowywana. zgubionej frazy hasła nie da się odzyskać.
+standardowa
+silna (wolniej)
+najsilniejsza (dużo wolniej, wymaga więcej pamięci)
+jak trudno odgadnąć frazę hasła metodą siłową. silniejsze ustawienia wydłużają otwieranie na każdym urządzeniu.
+usuń klucz z paska adresu po utworzeniu
+ta wklejka została zniszczona. widzisz ją tylko ten jeden raz; odświeżenie strony jej nie przywróci.
+ta wklejka jest ukryta przez moderatorów. widzisz ją tylko ty i obsługa.
+ta wklejka została zdjęta przez moderatorów (widok obsługi).
+ta wklejka jest zaszyfrowana end-to-end. można ją odczytać tylko z javascriptem i pełnym linkiem, łącznie z częścią po
+odszyfruj
+pokazano pierwszy wiersz z użyj lub
+pokazano pierwsze wierszy z użyj lub
+pokazano pierwszych wierszy z użyj lub
+pobierz
+forkuj
+historia
+udostępnij
+do zakładek
+usuń z zakładek
+dodaj do kolekcji
+edytuj
+komentarze (:count)
+usunąć ten komentarz?
+nie ma jeszcze komentarzy.
+dodaj komentarz
+(zaloguj się, żeby komentować)
+komentarz dodany.
+komentarze do
+wróć do wklejki
+zaszyfrowany komentarz]
+twój komentarz jest szyfrowany w przeglądarce kluczem tej wklejki. przeczytać go mogą tylko osoby z linkiem.
+komentowanie zaszyfrowanej wklejki wymaga javascriptu.
+wymagane hasło
+ta wklejka jest chroniona hasłem.
+odblokuj
+ta wklejka zostanie zniszczona, gdy ją przeczytasz.
+można ją przeczytać dokładnie raz. gdy przejdziesz dalej, nikt, łącznie z tobą, nie otworzy jej ponownie. skopiuj, czego potrzebujesz, zanim opuścisz stronę.
+przeczytaj i zniszcz
+nie teraz
+ta wklejka jest zniszczona. tę stronę można odświeżyć jeszcze przez s; potem nikt już jej nie otworzy.
+token usuwania
+wklejka utworzona.
+zapisz teraz ten token usuwania. jest pokazywany tylko raz i nie da się go odzyskać.
+kopiuj token
+żeby później usunąć wklejkę, otwórz ten adres i wpisz token:
+token usuwania tej wklejki został już pokazany. nie można go pokazać ponownie.
+adres wklejki:
+zobacz wklejkę
+usuń wklejkę
+wpisz token usuwania otrzymany przy tworzeniu wklejki.
+ta wklejka jest twoja. usunięcia nie da się cofnąć.
+usunąć tę wklejkę? tego nie da się cofnąć.
+wklejka usunięta.
+zgłoś wklejkę
+zgłoś komentarz
+wklejka:
+wybierz powód
+dane osobowe innych osób
+zgłoszenia trafiają do moderatorów, czyli ludzi. napisz, co jest nie tak i gdzie; nie powtarzaj danych osobowych z wklejki.
+wyślij zgłoszenie
+zgłoszenie przyjęte. dziękujemy; moderator się temu przyjrzy.
+to już zostało przez ciebie zgłoszone. moderator się temu przyjrzy.
+pozwól moderatorom przeczytać tę wersję
+pozwól moderatorom przeczytać ten komentarz
+moderatorzy nie mogą czytać zaszyfrowanych wklejek. zaznaczenie dołącza klucze, które otwierają dokładnie tę wersję, tylko dla moderatorów. nigdy nie zawierają twojego linku ani frazy hasła i są usuwane po zamknięciu zgłoszenia.
+moderatorzy nie mogą czytać zaszyfrowanych komentarzy. zaznaczenie dołącza klucz, który otwiera komentarze tej wklejki, tylko dla moderatorów. jest usuwany po zamknięciu zgłoszenia.
+ta wklejka jest zaszyfrowana. moderatorzy mogą ją przeczytać tylko po dołączeniu klucza, co wymaga javascriptu i pełnego linku.
+zgłoś kolekcję
+kolekcja:
+zgłoszenia trafiają do moderatorów, czyli ludzi. kolekcje nie mogą zbierać informacji o osobach. napisz, co jest nie tak; nie powtarzaj danych osobowych.
+za dużo prób. spróbuj ponownie za s.
+ten token usuwania nie pasuje do tej wklejki.
+najpierw coś napisz.
+komentarz może mieć najwyżej znaków.
+komentarz nie został przyjęty.
+zaszyfrowany komentarz nie został przyjęty; odśwież stronę i spróbuj ponownie.
+ta wklejka osiągnęła limit komentarzy.
+komentarze do tej wklejki muszą być szyfrowane w przeglądarce; włącz javascript i odśwież stronę.
+wklejka zmieniła się w trakcie pisania; odśwież stronę i wyślij komentarz jeszcze raz.
+wybierz powód.
+szczegóły muszą być czystym tekstem.
+szczegóły mogą mieć najwyżej znaków.
+zgłoszenie nie zostało przyjęte.
+wpisz od 2 do 100 znaków.
+dołączony klucz nie pasuje do tej wklejki. odśwież stronę i spróbuj ponownie albo wyślij zgłoszenie bez niego.
+doxland ma małe api json dla skryptów i cli. wszystko, co strona robi z wklejkami, potrafi też api, poza moderacją.
+bazowy url:
+dokument openapi
+endpointy
+metoda
+ścieżka
+autoryzacja
+co robi
+reguła
+status
+opcjonalny klucz
+klucz właściciela albo token usuwania
+klucz właściciela
+sprawdzenie, czy usługa żyje
+identyfikatory i nazwy składni
+zadanie proof of work dla anonimowych wklejek, zgłoszeń i rejestracji
+tworzy wklejkę
+metadane i treść wklejki; liczy wyświetlenie (wklejki z limitem wyświetleń wymagają
+odczytuje wklejkę chronioną hasłem
+odczyt wklejki niszczonej po odczycie lub z limitem wyświetleń; zużywa jedno wyświetlenie i zwraca zezwolenie na ponowny odczyt
+usuwa wklejkę (nagłówek X-Delete-Token dla anonimowych wklejek)
+publiczne archiwum, od najnowszych
+wszystkie wklejki właściciela klucza
+to api jako dokument openapi
+zapisane bajty jako
+historia wersji, od najnowszej
+jedna wersja z treścią
+zapisz nową wersję (wymagane
+wymaż na zawsze wcześniejszą wersję
+porównaj dwie wersje wiersz po wierszu
+publiczne forki wklejki
+zaszyfrowana wersja o tym id koperty (przypięte linki)
+publiczna lub niepubliczna kolekcja, 50 pozycji na stronę
+migawka trendów
+dzienne statystyki publiczne
+jedna wersja jako
+tworzenie wklejki
+każde pole jest wymagane; nieznane pola są odrzucane. pow może być null.
+string, do 120 znaków po usunięciu znaków sterujących i bidi; pusty wyświetla się jako bez tytułu
+string, od 1 bajtu do 2 MiB bez nul; zapisywany bajt w bajt
+id z albo auto do wykrycia; text przy szyfrowaniu
+never, (30 dni) albo
+public, unlisted albo private (wymaga klucza)
+boolean; wklejka jest niszczona przy pierwszym odczycie przez
+null albo od 6 do 128 znaków; czytelnicy potrzebują go do odblokowania
+boolean; content musi wtedy być kopertą end-to-end w formacie
+boolean; zawsze false dla wklejek jednorazowych
+null albo przy anonimowym wklejaniu
+null albo od 1 do 1000; wklejka znika po tylu odczytach przez nie z
+null albo fork nigdy nie jest bardziej widoczny niż źródło
+null; wszystko, czego potrzebuje szyfrowanie, jest w kopercie
+dowód pracy
+limity żądań
+każda odpowiedź api mówi, który limit zadziałał i ile jeszcze zostało. odpowiedź 429 dodaje retry-after w sekundach.
+błędy to json ze stałym kodem. message to krótkie zdanie po angielsku; fields wymienia kody pól przy błędach walidacji.
+zaszyfrowane wklejki szyfruje klient; serwer przechowuje i zwraca tylko kopertę (format w blokach po 64 kib, zobowiązanie klucza, opcjonalna fraza hasła klucz podróżuje tylko w części linku, fraza hasła nigdy. wersje i komentarze zaszyfrowanej wklejki też są szyfrowane.
+edycja
+limity wyświetleń
+doxland to także klient wiersza poleceń. publikuje, edytuje i czyta wklejki, rozwiązuje za ciebie proof of work i szyfruje w tym samym formacie co przeglądarka.
+budowanie
+klient to pojedynczy plik binarny go w katalogu cli źródeł.
+użycie
+polecenia
+polecenie
+zmienna
+znaczenie
+tworzy wklejkę ze standardowego wejścia albo z każdego pliku ("-" to standardowe wejście)
+wypisz wklejkę albo, z --rev, jedną wersję; odszyfrowuje, gdy url zawiera klucz
+usuwa wklejkę kluczem api albo jej anonimowym tokenem usuwania
+wyświetla twoje wklejki (z kluczem api) albo publiczne archiwum
+wyświetla identyfikatory składni
+pokazuje lub zmienia konfigurację; klucz api nigdy nie jest wypisywany ani brany z argumentów
+wypisuje wersję albo pełną pomoc
+zapisz nową wersję z pliku lub standardowego wejścia; zaszyfrowane wklejki są szyfrowane ponownie kluczem z url
+wypisz wersje wklejki
+porównaj dwie wersje; kolory tylko w terminalu i nigdy przy
+utwórz własną kopię wklejki lub jednej wersji
+pokaż wklejki na czasie
+pokaż statystyki publiczne
+narysuj w terminalu kod qr linku; link nigdy nie opuszcza twojego komputera
+porównaj skrypty serwowane przez instancję z twoim własnym odtwarzalnym buildem
+flagi paste
+tytuł (domyślnie: nazwa pliku)
+id składni z doxland langs albo auto (domyślnie: z rozszerzenia pliku, w przeciwnym razie text)
+never, albo (domyślnie never)
+public, unlisted albo private (private wymaga klucza api)
+niszczy wklejkę po pierwszym odczycie
+wyłącza komentarze
+chroni hasłem po stronie serwera, pytając o nie w terminalu
+czyta to hasło z pierwszego wiersza standardowego wejścia
+szyfruje end-to-end; klucz jest tylko w wypisanym url
+wymaga też frazy hasła, o którą pyta w terminalu (włącza --encrypt)
+czyta tę frazę hasła z pierwszego wiersza standardowego wejścia (włącza --encrypt)
+pomija dowód pracy dla anonimowych wklejek (obowiązują ostrzejsze limity)
+pozwól na N wyświetleń (od 1 do 1000), potem wklejka znika
+środowisko
+instancja doxland (domyślnie
+klucz api; wklejki należą wtedy do twojego konta i można dodawać prywatne
+token usuwania dla doxland delete
+przykłady
+kody wyjścia
+niepowodzenie
+błąd użycia
+nie znaleziono albo usunięto
+brak autoryzacji albo dostępu
+przekroczono limit
+odrzucone przez serwer
+serwer albo sieć niedostępne
+odszyfrowanie nie powiodło się albo brak klucza
+flagi edycji i forka
+nowy tytuł
+nowe id składni albo auto
+nowa widoczność; fork nigdy nie jest bardziej widoczny niż źródło
+nowy termin wygaśnięcia liczony od teraz albo keep
+jednowierszowy opis do historii (nie dla zaszyfrowanych wklejek)
+wersja do odczytu lub forka
+doxland to miejsce na tekst: kod, logi, notatki, konfiguracje. dodając treść, akceptujesz ten regulamin. jest celowo krótki.
+zakazane treści
+kolekcje, forki i osadzanie
+twoje treści
+brak gwarancji
+doxland przechowuje tak mało, jak się da. nie ma tu analityki, skryptów firm trzecich, czcionek ani obrazów z innych stron i nie ma reklam.
+co jest przechowywane
+adresy ip
+ciasteczka
+zaszyfrowane wklejki
+zgłoszenia nadużyć, wnioski o usunięcie treści i zawiadomienia prawne wysyłaj na adres:
+nadużycia i usuwanie treści:
+ta instancja nie ma ustawionego adresu kontaktowego. zamiast tego użyj przy wklejce.
+co dołączyć
+czego się spodziewać
+najszybciej zgłosisz pojedynczą wklejkę, komentarz lub kolekcję linkiem
+zaszyfrowana wklejka
+ta wklejka jest szyfrowana end-to-end. otwiera się w przeglądarce kluczem z linku.
+ta wklejka jest szyfrowana end-to-end i wymaga klucza z linku oraz frazy hasła.
+ta wklejka jest szyfrowana end-to-end frazą hasła.
+czytanie zaszyfrowanej wklejki wymaga javascriptu. serwer nie może jej odszyfrować za ciebie.
+fraza hasła jest sprawdzana tylko w twojej przeglądarce.
+kopiuj link
+ukryj klucz
+link zawiera klucz: każdy, komu go dasz, może przeczytać tę wklejkę. usuwa go z paska adresu i z historii tej karty.
+zweryfikuj tego klienta
+sprawdź, czy kod szyfrujący w twojej przeglądarce to opublikowany build.
+wklejka z limitem wyświetleń
+tę wklejkę można otworzyć jeszcze raz. otwarcie zużywa jedno wyświetlenie.
+tę wklejkę można otworzyć jeszcze razy. otwarcie zużywa jedno wyświetlenie.
+liczy się każde otwarcie, niezależnie od tego, kto otwiera. po ostatnim wklejka znika na zawsze. skopiuj, czego potrzebujesz, zanim opuścisz stronę.
+otwórz (zużywa wyświetlenie)
+to twoja wklejka: otwarcie przez autora nie zużywa wyświetlenia.
+to twoja wklejka: twój odczyt nie zużywa wyświetlenia.
+zostało wyświetlenie. odświeżenie tej strony w ciągu s nie zużywa kolejnego.
+zostały wyświetlenia. odświeżenie tej strony w ciągu s nie zużywa kolejnego.
+zostało wyświetleń. odświeżenie tej strony w ciągu s nie zużywa kolejnego.
+to było ostatnie wyświetlenie. tę stronę można odświeżyć jeszcze przez s; potem wklejka zniknie.
+wersji
+każda edycja zachowuje poprzednią wersję. usunięte wersje są wymazane na zawsze.
+każda edycja zachowuje poprzednią wersję. usuń wersję, aby na zawsze wymazać jej treść, tytuł i opis, na przykład po przypadkowym wklejeniu sekretu.
+utworzenie
+usunąć na zawsze wersję jej treść, tytuł i opis zostaną wymazane.
+potwierdź, że wersja ma zostać usunięta.
+tej wersji nie można usunąć: jest bieżąca albo już usunięta.
+wersja usunięta.
+usunięta przez moderatorów
+wersja wklejki
+wersja z
+porównaj z bieżącą
+forkuj tę wersję
+zmiany od wer. do wer.
+diff wer.
++:count wiersz
++:count wiersze
++:count wierszy
+-:count wiersz
+-:count wiersze
+-:count wierszy
+bez zmian
+obie wersje mają tę samą treść. zmienił się tylko tytuł lub ustawienia.
+te wersje różnią się zbyt mocno na porównanie wiersz po wierszu. każdy zmieniony wiersz pokazano jako usunięty i dodany.
+porównanie ma ponad 5000 wierszy i zostało ucięte. liczby powyżej obejmują całość.
+usunięte wiersze są czerwone, dodane zielone, zmienione słowa podkreślone. oznacza znaki niewidoczne i kierunkowe.
+ta wklejka jest szyfrowana end-to-end, więc obie wersje porównuje się w twojej przeglądarce.
+porównywanie zaszyfrowanych wersji wymaga javascriptu.
+edytuj wklejkę
+możliwa jeszcze wersja
+możliwe jeszcze wersje
+możliwych jeszcze wersji
+opcjonalnie, jeden wiersz, najwyżej 200 znaków. widoczny w historii.
+zapis tworzy nową wersję; poprzednia zostaje w historii. hasła, komentarzy, zniszczenia po odczycie i limitu wyświetleń nie można zmienić.
+zapisz wersję
+wersja zapisana.
+ta wklejka zmieniła się w trakcie edycji; jest teraz w wersji twój tekst jest zachowany poniżej. pokazuje, co się zmieniło. ponowny zapis zastąpi bieżącą wersję.
+zobacz zmiany
+zanim zaczniesz edytować, bieżąca wersja zostanie odszyfrowana w przeglądarce.
+edytowanie zaszyfrowanej wklejki wymaga javascriptu.
+zaszyfrowane wklejki nie mają opisów zmian: opis zdradziłby serwerowi, co się zmieniło.
+wersja nie została zapisana. popraw oznaczone pola poniżej.
+wklejka została w międzyczasie zmieniona.
+tej wklejki nie można już edytować.
+ta wklejka ma 100 wersji, czyli maksimum. zrób forka, aby kontynuować.
+za dużo edycji. spróbuj za s. twój tekst jest zachowany poniżej.
+wersja nie została przyjęta.
+fork z wer. nowa wklejka należy do ciebie i zaczyna jako kopia.
+anuluj fork
+źródło jest odszyfrowywane w przeglądarce, a fork szyfrowany ponownie nowym kluczem.
+pokazano tylko forki widoczne publicznie oraz twoje własne.
+brak forków.
+adres powyżej nie zawiera klucza. udostępnij pełny link ze strony wklejki albo kod poniżej, tworzony w przeglądarce z klucza.
+wklej to na stronę internetową, aby pokazać wklejkę w ramce. ramka pokazuje pierwsze 1000 wierszy i nie uruchamia skryptów.
+kopiuj kod osadzenia
+kod qr
+zeskanuj aparatem telefonu. oba kody zawierają ten sam link.
+znaki blokowe
+zwykłe ascii
+pobierz svg
+kod zaszyfrowanej wklejki powstaje w przeglądarce z klucza w twoim linku.
+bez javascriptu kodu nie da się narysować, bo klucz nigdy nie trafia na serwer.
+kod zawiera klucz: każdy, kto go zeskanuje, może przeczytać wklejkę.
+twoje kolekcje
+już jest
+więcej kolekcji
+nowa kolekcja z tą wklejką
+utwórz i dodaj
+masz 100 kolekcji, czyli maksimum.
+notatka (opcjonalna)
+notatka do tej wklejki w
+dodano do kolekcji.
+ta wklejka już jest w tej kolekcji.
+możesz dodawać tylko do własnych kolekcji.
+wybierz kolekcję.
+masz zakładek, czyli maksimum. najpierw usuń jedną.
+dodano do zakładek.
+usunięto z zakładek.
+pozycje
+zaktualizowano
+kanał atom kolekcji
+ta kolekcja została ukryta przez moderatorów. widzisz ją tylko ty i obsługa.
+już niedostępna
+ta kolekcja jest pusta.
+kolekcje użytkownika
+kolekcje publiczne pokazują innym tylko publiczne wklejki; niepubliczne pokazują osobom z linkiem także twoje niepubliczne wklejki; prywatne widzisz tylko ty.
+w górę
+w dół
+przenieś
+przenieś pozycję w górę
+przenieś pozycję w dół
+nowe miejsce pozycji
+usunąć tę wklejkę z kolekcji? sama wklejka pozostanie nietknięta.
+aktualizowane co 5 minut; ostatnia aktualizacja
+jeszcze nie obliczono.
+teraz nic nie jest na czasie.
+publiczne wklejki z największą liczbą różnych czytelników z ostatnich dni, przy czym nowsze wyświetlenia liczą się bardziej. autorzy, obsługa i twórca się nie liczą, a wklejki z otwartymi zgłoszeniami lub flagami skanera są pomijane.
+jak bardzo używany jest doxland, liczone raz dziennie. nic tutaj nie dotyczy konkretnej osoby: nie ma liczb na użytkownika, na adres ani na wklejkę.
+obliczono
+nowe wklejki dziennie, ostatnie 30 dni
+każda wklejka utworzona tego dnia, publiczna lub nie.
+nie ma jeszcze liczb dziennych.
+najczęstsze składnie, ostatnie 30 dni
+tylko publiczne, niezaszyfrowane wklejki; zwykły tekst jest pomijany.
+nie ma jeszcze liczb dla składni.
+publiczne wklejki
+wklejki, ostatnie 24 h
+wklejki, ostatnie 30 dni
+publiczne kolekcje
+liczby to sumy dzienne, przechowywane przez 400 dni.
+odwołaj się
+możesz poprosić moderatorów o ponowne rozpatrzenie tej decyzji.
+moderatorzy ukryli tę wklejkę. ty nadal ją widzisz.
+moderatorzy zdjęli tę wklejkę. zostanie wymazana 30 dni po decyzji, chyba że odwołanie zostanie uwzględnione.
+wyjaśnij moderatorom, dlaczego decyzja powinna się zmienić. zobaczą twoje odwołanie obok zgłoszeń i flag, które do niej doprowadziły.
+od każdej decyzji możesz odwołać się raz.
+odwołanie i jego wynik widzisz tylko ty i obsługa.
+od do znaków.
+złóż odwołanie
+od tej decyzji nie można się już odwołać.
+moje odwołania
+notatka moderatorów:
+twoje odwołanie z czeka na moderatora.
+twoje odwołanie uwzględniono
+twoje odwołanie odrzucono
+twoje odwołanie zamknięto bo wklejka się zmieniła.
+odwołanie złożone. moderator je rozpatrzy.
+od tej decyzji już się odwołano.
+napisz od do znaków.
+napisz od do znaków zwykłego tekstu.
+kod, który szyfruje wklejki, działa w twojej przeglądarce, a dostarcza go serwer. ta strona wymienia każdy skrypt i arkusz stylów tego buildu z jego skrótem, aby można było sprawdzić, czy to, co dociera do przeglądarki, jest tym, co opublikowano.
+ta instancja nie ma manifestu buildu, więc nie ma czego sprawdzić.
+commit
+zbudowano
+digest
+zgodny z listą
+niezgodny z listą
+sprawdzanie każdego pliku w przeglądarce...
+sprawdzanie działa w przeglądarce i wymaga javascriptu. skróty można też porównać ręcznie.
+nie sprawdzono
+wartości integralności, z którymi wczytano samą tę stronę:
+odtwórz build
+przełącz się na commit, zbuduj klienta i porównaj skróty:
+albo pozwól klientowi wiersza poleceń porównać instancję z twoim buildem:
+przejęty serwer mógłby zmienić także tę stronę. porównaj digest z tym opublikowanym razem z wydaniem, poza tą witryną.
+pole „:field” jest wymagane.
+pole „:field” jest za długie.
+pole „:field” jest za krótkie.
+pole „:field” jest nieprawidłowe.
+pole „:field” musi zawierać poprawny tekst
+pole „:field” nie może zawierać znaków nul.
+wybierz składnię z listy.
+wybierz czas wygaśnięcia z listy.
+prywatne wklejki wymagają konta. zaloguj się albo wybierz „niepubliczna”.
+zaszyfrowana treść jest uszkodzona. odśwież stronę i spróbuj ponownie.
+zaszyfrowane wklejki zawsze używają czystego tekstu.
+ten formularz wygasł albo został już wysłany. sprawdź tekst i wyślij go jeszcze raz.
+pierwsze wysłanie tego formularza wciąż się zapisuje. odczekaj chwilę i zajrzyj do swoich wklejek, zanim spróbujesz ponownie.
+najpierw zaznacz pole potwierdzenia.
+limitu wyświetleń nie można łączyć ze zniszczeniem po odczycie.
+fork nie może być bardziej widoczny niż wklejka, z której pochodzi.
+fork zaszyfrowanej wklejki też musi być zaszyfrowany.
+osiągnęło limit.
+nic się nie zmieniło.
+tej wklejki nie można edytować.
+z tej wklejki nie można zrobić forka.
+nie ma decyzji, od której można się odwołać.
+masz już 10 kluczy dostępu. najpierw usuń jeden.
+tym kluczem dostępu nie można zalogować się bez hasła. dodaj go bez tej opcji albo użyj innego.
+ten klucz dostępu jest zawieszony, bo jego licznik się cofnął. usuń go i dodaj ponownie.
+ten format szyfrowania nie jest już przyjmowany. odśwież stronę; przeglądarka zaszyfruje w bieżącym formacie.
+zaszyfrowana wersja nie jest kontynuacją bieżącej. odśwież stronę i edytuj jeszcze raz.
+wklejka zmieniła się w trakcie pisania. odśwież stronę i wyślij komentarz jeszcze raz.
+komentarze do tej wklejki muszą być szyfrowane w przeglądarce, a to wymaga javascriptu.
+tytuł zaszyfrowanej wklejki jest szyfrowany razem z nią.
+zaszyfrowane wklejki nie mają opisu zmiany.
+twój komentarz został już dodany.
+ta wersja została już zapisana.
+ta kolekcja została już utworzona.
+to odwołanie zostało już złożone.

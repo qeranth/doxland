@@ -1,0 +1,27 @@
+# حساب فاتورة المياه الشهرية حسب الشرائح
+# الأسعار هنا أمثلة فقط وليست أسعاراً حقيقية
+
+TIERS = [
+    (10, 0.50),   # أول عشرة أمتار مكعبة
+    (20, 0.85),   # من 11 إلى 30
+    (None, 1.40), # ما زاد على ذلك
+]
+FIXED_FEE = 2.0
+
+
+def bill(cubic_meters: float) -> float:
+    """يحسب قيمة الفاتورة بالشرائح ويضيف الرسم الثابت."""
+    remaining = cubic_meters
+    total = FIXED_FEE
+    for size, price in TIERS:
+        used = remaining if size is None else min(remaining, size)
+        total += used * price
+        remaining -= used
+        if remaining <= 0:
+            break
+    return round(total, 2)
+
+
+if __name__ == "__main__":
+    for usage in (8, 25, 47.5):
+        print(f"{usage:>6} m3 -> {bill(usage):.2f}")

@@ -1,0 +1,10 @@
+--- a/lib/debounce-throttle.js
++++ b/lib/debounce-throttle.js
+@@ -5,2 +5,3 @@
+     const now = Date.now();
++    // reviewed for the parking release
+     const remaining = interval - (now - last);
+@@ -13,3 +14,2 @@
+         timer = null;
+-        fn.apply(this, args);
+       }, remaining);

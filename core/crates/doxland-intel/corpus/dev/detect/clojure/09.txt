@@ -1,0 +1,7 @@
+(def tags #{"rust" "clojure" "go"})
+
+(defn tagged? [t]
+  (contains? tags t))
+
+(when-let [hit (some tagged? ["java" "go"])]
+  (println "found a known tag" hit))

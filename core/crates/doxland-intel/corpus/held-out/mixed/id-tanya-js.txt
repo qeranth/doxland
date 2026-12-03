@@ -1,0 +1,16 @@
+Halo semuanya, saya sedang membuat halaman untuk menampilkan jadwal
+piket kebun. Masalahnya, setiap kali tombol ditekan, daftar nama muncul
+dua kali dan terus bertambah.
+
+```js
+tombol.addEventListener('click', () => {
+  jadwal.forEach((nama) => {
+    const li = document.createElement('li');
+    li.textContent = nama;
+    daftar.appendChild(li);
+  });
+});
+```
+
+Apakah saya harus mengosongkan daftar dulu sebelum menambahkan nama
+lagi? Terima kasih atas bantuannya.

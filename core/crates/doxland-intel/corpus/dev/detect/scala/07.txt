@@ -1,0 +1,8 @@
+import scala.concurrent.Future
+import scala.concurrent.ExecutionContext.Implicits.global
+
+def fetch(id: Int): Future[String] = Future {
+  s"item $id"
+}
+
+fetch(1).map(_.toUpperCase).foreach(println)

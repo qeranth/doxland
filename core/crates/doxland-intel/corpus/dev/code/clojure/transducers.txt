@@ -1,0 +1,8 @@
+(def xf
+  (comp (filter even?)
+        (map #(* % %))
+        (take-while #(< % 1000))))
+
+(transduce xf + (range))
+
+(into [] xf (range 50))

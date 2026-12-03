@@ -1,0 +1,6 @@
+-module(util).
+-export([squares/1, evens/1]).
+
+squares(L) -> lists:map(fun(X) -> X * X end, L).
+
+evens(L) -> [X || X <- L, X rem 2 =:= 0].

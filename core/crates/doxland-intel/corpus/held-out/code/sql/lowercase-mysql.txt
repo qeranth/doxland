@@ -1,0 +1,11 @@
+select p.sku, p.name, s.qty
+from products p
+join stock s on s.product_id = p.id
+where s.qty < p.reorder_level
+order by s.qty asc;
+
+update stock
+set qty = qty + 50
+where product_id in (select id from products where supplier_id = 7);
+
+delete from stock where qty = 0 and updated_at < date_sub(now(), interval 1 year);

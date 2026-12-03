@@ -1,0 +1,21 @@
+#include <thread>
+#include <mutex>
+#include <vector>
+
+int main() {
+    std::mutex lock;
+    int counter = 0;
+    std::vector<std::thread> workers;
+    for (int i = 0; i < 4; ++i) {
+        workers.emplace_back([&lock, &counter] {
+            for (int j = 0; j < 1000; ++j) {
+                std::lock_guard<std::mutex> guard(lock);
+                ++counter;
+            }
+        });
+    }
+    for (auto& t : workers) {
+        t.join();
+    }
+    return counter == 4000 ? 0 : 1;
+}

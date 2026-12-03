@@ -1,0 +1,9 @@
+int main(int argc, const char *argv[]) {
+    @autoreleasepool {
+        NSArray *names = @[@"river", @"stone", @"leaf"];
+        for (NSString *name in names) {
+            NSLog(@"%@ has %lu letters", name, (unsigned long)name.length);
+        }
+    }
+    return 0;
+}

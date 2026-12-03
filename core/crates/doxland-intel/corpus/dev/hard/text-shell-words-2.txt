@@ -1,0 +1,1 @@
+My laptop decided to update itself in the middle of the presentation. After that the wifi would not connect, so I tried to sudo my way out of it, restarted the network manager twice and finally just rebooted. It worked after the third try, but I think I will take the old one next time.

@@ -1,0 +1,7 @@
+id,rating,comment
+1,5,"Great workshop, would come again."
+2,4,"Good pace; the second half was a bit rushed."
+3,3,"Interesting, but the room was too warm."
+4,5,"Clear explanations and useful examples, thank you!"
+5,2,"Too basic for me, I expected more advanced topics."
+6,4,"Nice people, good coffee, solid content."

@@ -1,0 +1,8 @@
+my @queue = (1, 2, 3);
+unless (@queue) {
+    print "empty\n";
+}
+elsif (@queue > 2) {
+    print "busy\n";
+}
+local $| = 1;

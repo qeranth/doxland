@@ -1,0 +1,10 @@
+/var/log/doxland/*.log {
+	weekly
+	rotate 8
+	maxage 60
+	missingok
+	notifempty
+	compress
+	delaycompress
+	create 0600 root root
+}

@@ -1,0 +1,15 @@
+proc fee {vehicle minutes} {
+    set rates [dict create car 2.5 motorbike 1.0 van 4.0]
+    if {![dict exists $rates $vehicle]} {
+        error "unknown vehicle $vehicle"
+    }
+    if {$minutes <= 15} {
+        return 0.0
+    }
+    set hours [expr {($minutes + 59) / 60}]
+    return [expr {$hours * [dict get $rates $vehicle]}]
+}
+
+foreach {plate vehicle minutes} {AB12 car 95 CD34 van 10 EF56 motorbike 200} {
+    puts [format "%-6s %6.2f" $plate [fee $vehicle $minutes]]
+}

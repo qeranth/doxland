@@ -1,0 +1,16 @@
+# API reference
+
+## GET /levels
+
+Returns every level with its number of free slots.
+
+```json
+[
+  {"name": "ground", "free": 12},
+  {"name": "upper", "free": 0}
+]
+```
+
+## POST /stays
+
+Body: `{"plate": "AB-12", "level": "ground"}`. Answers **201** or **409** when the car is already inside.

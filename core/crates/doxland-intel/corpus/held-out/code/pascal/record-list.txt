@@ -1,0 +1,19 @@
+type
+  TItem = record
+    Name: string[40];
+    Price: Real;
+    InStock: Boolean;
+  end;
+
+var
+  Items: array[1..3] of TItem;
+  I: Integer;
+
+begin
+  Items[1].Name := 'Lamp';   Items[1].Price := 19.5; Items[1].InStock := True;
+  Items[2].Name := 'Chair';  Items[2].Price := 45.0; Items[2].InStock := False;
+  Items[3].Name := 'Shelf';  Items[3].Price := 30.0; Items[3].InStock := True;
+  for I := 1 to 3 do
+    if Items[I].InStock then
+      WriteLn(Items[I].Name:10, Items[I].Price:8:2);
+end.

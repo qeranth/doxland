@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community Garden</title>
+  <link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+  <header>
+    <h1>Community Garden</h1>
+    <nav>
+      <a href="/plots">Plots</a>
+      <a href="/events">Events</a>
+      <a href="/join">Join</a>
+    </nav>
+  </header>
+  <main>
+    <p>Open every day from dawn until dusk. Tools are in the green shed.</p>
+  </main>
+  <footer>
+    <small>Run by volunteers since 2009.</small>
+  </footer>
+</body>
+</html>

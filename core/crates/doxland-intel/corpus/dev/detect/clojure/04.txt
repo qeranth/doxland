@@ -1,0 +1,7 @@
+(defrecord User [name email])
+
+(defn user-label [{:keys [name email]}]
+  (format "%s <%s>" name email))
+
+(let [u (->User "ada" "ada.example")]
+  (println (user-label u)))

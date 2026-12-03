@@ -1,0 +1,31 @@
+import std.stdio;
+import std.algorithm : map, sum, filter;
+import std.array : array;
+
+// Berechnet Durchschnittsnoten einer Klasse
+struct Schueler
+{
+    string kennung;
+    double[] noten;
+
+    double durchschnitt() const
+    {
+        return noten.length ? noten.sum / noten.length : 0.0;
+    }
+}
+
+void main()
+{
+    auto klasse = [
+        Schueler("s01", [1.7, 2.0, 1.3]),
+        Schueler("s02", [3.0, 2.7, 3.3]),
+        Schueler("s03", [2.0, 1.0, 1.7]),
+    ];
+
+    // nur wer besser als 2,0 ist
+    auto gute = klasse.filter!(s => s.durchschnitt < 2.0).array;
+    foreach (s; gute)
+        writefln("%s: %.2f", s.kennung, s.durchschnitt);
+
+    writefln("Klassenschnitt: %.2f", klasse.map!(s => s.durchschnitt).sum / klasse.length);
+}

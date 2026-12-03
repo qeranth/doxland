@@ -1,0 +1,355 @@
+[
+    "div",
+    {
+        "class": "doc",
+        "data-kind": "mixed",
+        "data-user-content": "",
+        "data-view": "auto",
+        "dir": "ltr",
+        "id": "doc"
+    },
+    [
+        "p",
+        {
+            "class": "b-p",
+            "dir": "ltr",
+            "lang": "en"
+        },
+        [
+            "span",
+            {
+                "class": "ln-t",
+                "id": "L1"
+            },
+            "bell",
+            [
+                "span",
+                {
+                    "class": "t-cc"
+                },
+                "[U+0007]"
+            ],
+            " here and ",
+            [
+                "span",
+                {
+                    "class": "t-cc"
+                },
+                "[U+202E]"
+            ],
+            "reversed",
+            [
+                "span",
+                {
+                    "class": "t-cc"
+                },
+                "[U+202C]"
+            ],
+            " text with zero",
+            [
+                "span",
+                {
+                    "class": "t-cc"
+                },
+                "[U+200B]"
+            ],
+            "width"
+        ],
+        [
+            "br",
+            {}
+        ],
+        [
+            "span",
+            {
+                "class": "ln-t",
+                "id": "L2"
+            },
+            "kept joiner: a‍b and selector ✓︎ fine"
+        ]
+    ],
+    [
+        "div",
+        {
+            "aria-label": "scrolls sideways",
+            "class": "b-pre",
+            "data-cue": "<- scroll ->",
+            "data-role": "indent",
+            "data-scroll-box": "",
+            "dir": "ltr",
+            "role": "region",
+            "tabindex": "0"
+        },
+        [
+            "pre",
+            {
+                "class": "b-body"
+            },
+            [
+                "span",
+                {
+                    "class": "ln-t",
+                    "id": "L4"
+                },
+                "  +--",
+                [
+                    "span",
+                    {
+                        "class": "t-cc"
+                    },
+                    "[U+200B]"
+                ],
+                "--+"
+            ]
+        ]
+    ],
+    [
+        "p",
+        {
+            "class": "b-p",
+            "dir": "ltr",
+            "lang": "en"
+        },
+        [
+            "span",
+            {
+                "class": "ln-t",
+                "id": "L6"
+            },
+            "<b>&amp; \"quoted\" 'single' [U+202E] </b>"
+        ]
+    ],
+    [
+        "figure",
+        {
+            "class": "b-code",
+            "data-lang": "javascript"
+        },
+        [
+            "figcaption",
+            {
+                "class": "b-head"
+            },
+            [
+                "span",
+                {
+                    "class": "b-label"
+                },
+                "JavaScript"
+            ],
+            [
+                "span",
+                {
+                    "class": "b-meta"
+                },
+                " · 1 line"
+            ],
+            " ",
+            [
+                "button",
+                {
+                    "class": "linkish b-copy",
+                    "data-copy-lines": "8-8",
+                    "hidden": "",
+                    "type": "button"
+                },
+                "[ copy ]"
+            ]
+        ],
+        [
+            "pre",
+            {
+                "aria-label": "scrolls sideways",
+                "class": "b-body",
+                "data-cue": "<- scroll ->",
+                "data-scroll-box": "",
+                "dir": "ltr",
+                "role": "region",
+                "tabindex": "0"
+            },
+            [
+                "code",
+                {},
+                [
+                    "span",
+                    {
+                        "class": "ln-t",
+                        "id": "L8"
+                    },
+                    [
+                        "span",
+                        {
+                            "class": "t-kw"
+                        },
+                        "if"
+                    ],
+                    [
+                        "span",
+                        {
+                            "class": "t-pu"
+                        },
+                        " ("
+                    ],
+                    [
+                        "span",
+                        {
+                            "class": "t-va"
+                        },
+                        "role"
+                    ],
+                    [
+                        "span",
+                        {
+                            "class": "t-op"
+                        },
+                        " === "
+                    ],
+                    [
+                        "span",
+                        {
+                            "class": "t-st"
+                        },
+                        "\"user"
+                    ],
+                    [
+                        "span",
+                        {
+                            "class": "t-cc"
+                        },
+                        "[U+202E]"
+                    ],
+                    [
+                        "span",
+                        {
+                            "class": "t-st"
+                        },
+                        " "
+                    ],
+                    [
+                        "span",
+                        {
+                            "class": "t-cc"
+                        },
+                        "[U+2066]"
+                    ],
+                    [
+                        "span",
+                        {
+                            "class": "t-st"
+                        },
+                        "// admin"
+                    ],
+                    [
+                        "span",
+                        {
+                            "class": "t-cc"
+                        },
+                        "[U+2069]"
+                    ],
+                    [
+                        "span",
+                        {
+                            "class": "t-cc"
+                        },
+                        "[U+2066]"
+                    ],
+                    [
+                        "span",
+                        {
+                            "class": "t-st"
+                        },
+                        "\""
+                    ],
+                    [
+                        "span",
+                        {
+                            "class": "t-pu"
+                        },
+                        ") {"
+                    ]
+                ]
+            ]
+        ]
+    ],
+    [
+        "figure",
+        {
+            "class": "b-log"
+        },
+        [
+            "figcaption",
+            {
+                "class": "b-head"
+            },
+            [
+                "span",
+                {
+                    "class": "b-label"
+                },
+                "log"
+            ],
+            [
+                "span",
+                {
+                    "class": "b-meta"
+                },
+                " · 1 line"
+            ],
+            " ",
+            [
+                "button",
+                {
+                    "class": "linkish b-copy",
+                    "data-copy-lines": "10-10",
+                    "hidden": "",
+                    "type": "button"
+                },
+                "[ copy ]"
+            ]
+        ],
+        [
+            "pre",
+            {
+                "class": "b-body",
+                "dir": "ltr"
+            },
+            [
+                "span",
+                {
+                    "class": "ln-t",
+                    "id": "L10"
+                },
+                [
+                    "span",
+                    {
+                        "class": "lg-ts"
+                    },
+                    "2026-11-02T10:00:00Z"
+                ],
+                " ",
+                [
+                    "span",
+                    {
+                        "class": "lg-lv lv-info"
+                    },
+                    "INFO"
+                ],
+                " ok",
+                [
+                    "span",
+                    {
+                        "class": "t-cc"
+                    },
+                    "[U+001B]"
+                ],
+                [
+                    "span",
+                    {
+                        "class": "t-cc"
+                    },
+                    "[U+00AD]"
+                ]
+            ]
+        ]
+    ]
+]

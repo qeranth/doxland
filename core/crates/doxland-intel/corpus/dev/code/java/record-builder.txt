@@ -1,0 +1,15 @@
+sealed interface Shape permits Circle, Square, Triangle {}
+
+record Circle(double radius) implements Shape {}
+record Square(double side) implements Shape {}
+record Triangle(double base, double height) implements Shape {}
+
+final class Areas {
+    static double area(Shape s) {
+        return switch (s) {
+            case Circle c -> Math.PI * c.radius() * c.radius();
+            case Square q -> q.side() * q.side();
+            case Triangle t -> 0.5 * t.base() * t.height();
+        };
+    }
+}

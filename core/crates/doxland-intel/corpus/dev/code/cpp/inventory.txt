@@ -1,0 +1,39 @@
+#include <algorithm>
+#include <iostream>
+#include <string>
+#include <vector>
+
+struct Item {
+    std::string name;
+    int quantity;
+    double price;
+};
+
+class Inventory {
+public:
+    void add(Item item) { items_.push_back(std::move(item)); }
+
+    double total_value() const {
+        double total = 0.0;
+        for (const auto& i : items_) total += i.quantity * i.price;
+        return total;
+    }
+
+    std::vector<Item> low_stock(int limit) const {
+        std::vector<Item> out;
+        std::copy_if(items_.begin(), items_.end(), std::back_inserter(out),
+                     [limit](const Item& i) { return i.quantity < limit; });
+        return out;
+    }
+
+private:
+    std::vector<Item> items_;
+};
+
+int main() {
+    Inventory inv;
+    inv.add({"bolts", 120, 0.05});
+    inv.add({"nuts", 8, 0.04});
+    std::cout << inv.total_value() << '\n';
+    for (const auto& i : inv.low_stock(10)) std::cout << "low: " << i.name << '\n';
+}

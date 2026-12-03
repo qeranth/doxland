@@ -1,0 +1,5 @@
+[
+  {"id": 1, "plant": "tomato", "days": 70, "indoor": false},
+  {"id": 2, "plant": "basil", "days": 30, "indoor": true},
+  {"id": 3, "plant": "pepper", "days": 85, "indoor": false}
+]

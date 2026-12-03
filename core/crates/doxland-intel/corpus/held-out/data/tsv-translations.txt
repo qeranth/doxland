@@ -1,0 +1,6 @@
+key	en	tr	de
+save	save	kaydet	speichern
+cancel	cancel	iptal	abbrechen
+delete	delete	sil	löschen
+search	search	ara	suchen
+settings	settings	ayarlar	Einstellungen

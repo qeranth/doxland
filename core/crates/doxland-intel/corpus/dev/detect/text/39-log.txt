@@ -1,0 +1,5 @@
+INFO  2026-10-31T10:00:00Z worker started id=3
+DEBUG 2026-10-31T10:00:01Z picked job kind=retention.run
+DEBUG 2026-10-31T10:00:03Z job done rows=128
+WARN  2026-10-31T10:05:00Z lease almost expired
+INFO  2026-10-31T10:05:01Z worker idle

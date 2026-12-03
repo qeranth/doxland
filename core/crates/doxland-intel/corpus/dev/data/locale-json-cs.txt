@@ -1,0 +1,13 @@
+{
+  "title": "nákup na oslavu",
+  "items": [
+    "brambůrky, oříšky a tyčinky",
+    "chlebíčky, objednat v lahůdkách",
+    "velký čokoládový dort",
+    "svíčky ve tvaru čísel",
+    "limonády, minerálka a hodně ledu",
+    "ubrousky, kelímky a papírové talíře",
+    "barevné balonky"
+  ],
+  "done": []
+}

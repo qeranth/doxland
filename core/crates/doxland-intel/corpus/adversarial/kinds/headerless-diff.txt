@@ -1,0 +1,6 @@
+Changes I made to the shopping list:
+- milk
+- white bread
++ oat milk
++ rye bread
++ two lemons

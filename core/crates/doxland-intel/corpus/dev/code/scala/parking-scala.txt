@@ -1,0 +1,23 @@
+package parking
+
+import scala.concurrent.duration._
+
+enum Vehicle(val hourly: BigDecimal):
+  case Car extends Vehicle(2.5)
+  case Motorbike extends Vehicle(1.0)
+  case Van extends Vehicle(4.0)
+
+final case class Ticket(plate: String, vehicle: Vehicle, stay: FiniteDuration)
+
+object Fees:
+  private val FreeMinutes = 15L
+
+  def fee(t: Ticket): BigDecimal =
+    val minutes = t.stay.toMinutes
+    if minutes <= FreeMinutes then BigDecimal(0)
+    else
+      val hours = (minutes + 59) / 60
+      t.vehicle.hourly * hours
+
+  def report(tickets: Seq[Ticket]): Map[Vehicle, BigDecimal] =
+    tickets.groupMapReduce(_.vehicle)(fee)(_ + _)

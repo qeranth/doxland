@@ -1,0 +1,9 @@
+dispatch_async(dispatch_get_global_queue(QOS_CLASS_UTILITY, 0), ^{
+    NSData *data = [NSData dataWithContentsOfURL:self.feedURL];
+    NSArray *items = data ? [self parseFeed:data] : @[];
+    dispatch_async(dispatch_get_main_queue(), ^{
+        self.items = items;
+        [self.tableView reloadData];
+        [self.refreshControl endRefreshing];
+    });
+});

@@ -1,0 +1,3 @@
+meeting notes, not for the archive:
+- move the deploy window to thursday
+- rotate the staging database password after the demo

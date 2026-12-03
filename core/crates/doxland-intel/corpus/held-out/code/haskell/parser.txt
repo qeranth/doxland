@@ -1,0 +1,16 @@
+import Data.Char (isDigit, isSpace)
+
+data Token = TNum Int | TPlus | TMinus | TLParen | TRParen
+  deriving (Show, Eq)
+
+tokenize :: String -> Either String [Token]
+tokenize [] = Right []
+tokenize (c:cs)
+  | isSpace c = tokenize cs
+  | isDigit c = let (ds, rest) = span isDigit (c:cs)
+                in (TNum (read ds) :) <$> tokenize rest
+  | c == '+'  = (TPlus :) <$> tokenize cs
+  | c == '-'  = (TMinus :) <$> tokenize cs
+  | c == '('  = (TLParen :) <$> tokenize cs
+  | c == ')'  = (TRParen :) <$> tokenize cs
+  | otherwise = Left ("unexpected character: " ++ [c])

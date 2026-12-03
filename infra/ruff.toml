@@ -1,0 +1,18 @@
+line-length = 120
+target-version = "py314"
+extend-exclude = ["**/seed/pastes"]
+
+[lint]
+select = ["E", "W", "F", "I", "B", "UP", "S", "N", "C4", "SIM", "RUF", "PL", "TRY", "BLE", "A", "ERA", "T20"]
+ignore = ["PLR2004", "PLR0913", "PLR0915", "PLR0912", "PLR0917", "S310", "TRY003", "RUF001"]
+
+[format]
+quote-style = "double"
+
+[lint.per-file-ignores]
+"**/dev/pay/provision.py" = ["S603"]
+"**/dev/seed/content.py" = ["S603"]
+"**/dev/smoke.py" = ["S603"]
+"**/dev/smoke_prod.py" = ["S603"]
+"**/prod/scripts/onion-probe.py" = ["S603"]
+"**/ci/tests/*.py" = ["S101"]

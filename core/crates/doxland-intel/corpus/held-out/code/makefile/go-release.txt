@@ -1,0 +1,12 @@
+VERSION ?= $(shell git describe --tags --always --dirty)
+LDFLAGS := -s -w -X main.version=$(VERSION)
+PLATFORMS := linux/amd64 linux/arm64 darwin/arm64
+
+.PHONY: release
+release:
+	@for p in $(PLATFORMS); do \
+		os=$${p%/*}; arch=$${p#*/}; \
+		echo "building $$os/$$arch"; \
+		GOOS=$$os GOARCH=$$arch go build -ldflags "$(LDFLAGS)" \
+			-o dist/app-$$os-$$arch ./cmd/app; \
+	done

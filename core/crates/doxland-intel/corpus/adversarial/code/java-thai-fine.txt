@@ -1,0 +1,26 @@
+import java.time.LocalDate;
+import java.time.temporal.ChronoUnit;
+
+// คำนวณค่าปรับหนังสือคืนช้าของห้องสมุด
+public class FineCalculator {
+
+    private static final int FREE_DAYS = 14;        // ยืมฟรี 14 วัน
+    private static final double FINE_PER_DAY = 5.0; // ค่าปรับวันละ 5 บาท
+    private static final double MAX_FINE = 200.0;   // ค่าปรับสูงสุด
+
+    public static double fine(LocalDate borrowed, LocalDate returned) {
+        long days = ChronoUnit.DAYS.between(borrowed, returned);
+        long late = days - FREE_DAYS;
+        if (late <= 0) {
+            return 0.0;
+        }
+        // ไม่เกินค่าปรับสูงสุด
+        return Math.min(late * FINE_PER_DAY, MAX_FINE);
+    }
+
+    public static void main(String[] args) {
+        LocalDate borrowed = LocalDate.of(2026, 10, 1);
+        LocalDate returned = LocalDate.of(2026, 10, 25);
+        System.out.printf("ค่าปรับ: %.2f บาท%n", fine(borrowed, returned));
+    }
+}

@@ -1,0 +1,9 @@
+Kitchen rota for the flat, autumn term
+
+week   dishes   floor    bins
+1      room A   room B   room C
+2      room B   room C   room A
+3      room C   room A   room B
+4      room A   room B   room C
+
+Swap with someone if you are away, and write it on the fridge.

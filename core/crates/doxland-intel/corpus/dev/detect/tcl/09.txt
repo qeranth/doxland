@@ -1,0 +1,6 @@
+if {[catch {open missing.txt r} fh]} {
+    puts "error: $fh"
+} else {
+    close $fh
+}
+set n [string length "doxland"]

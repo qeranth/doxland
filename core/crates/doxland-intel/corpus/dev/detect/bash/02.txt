@@ -1,0 +1,7 @@
+set -e
+DEST="$HOME/backups/$(date +%Y%m%d)"
+mkdir -p "$DEST"
+for dir in Documents Pictures; do
+  tar czf "$DEST/$dir.tar.gz" "$HOME/$dir" 2>/dev/null
+done
+echo "backup finished: $DEST"

@@ -1,0 +1,1 @@
+{"id":4182,"status":"shipped","items":[{"sku":"lamp-02","qty":1},{"sku":"bulb-e27","qty":4}],"total":{"amount":"64.90","currency":"EUR"},"gift":false}

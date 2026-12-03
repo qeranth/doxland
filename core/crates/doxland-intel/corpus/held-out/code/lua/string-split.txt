@@ -1,0 +1,12 @@
+local function split(s, sep)
+  local parts = {}
+  for piece in string.gmatch(s, "([^" .. sep .. "]+)") do
+    parts[#parts + 1] = piece
+  end
+  return parts
+end
+
+local fields = split("north,south,east,west", ",")
+for i, v in ipairs(fields) do
+  print(i, v)
+end

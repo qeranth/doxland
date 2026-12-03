@@ -1,0 +1,14 @@
+Oi, gente. No painel do estacionamento, o número de vagas livres só
+atualiza quando eu recarrego a página. Queria que ele atualizasse
+sozinho a cada minuto, sem piscar a tela.
+
+```js
+fetch('/api/levels')
+  .then((r) => r.json())
+  .then((levels) => {
+    painel.innerText = levels.map((l) => l.free).join(' / ');
+  });
+```
+
+Devo colocar isso dentro de um setInterval ou existe um jeito
+melhor? Valeu pela ajuda!

@@ -1,0 +1,6 @@
+var Q=function(s){return document.querySelectorAll(s)};var on=function(el,ev,fn){el.addEventListener(ev,fn,false)};
+function toggle(el){el.classList.toggle('open');el.setAttribute('aria-expanded',el.classList.contains('open'))}
+function debounce(fn,ms){var t;return function(){var a=arguments,c=this;clearTimeout(t);t=setTimeout(function(){fn.apply(c,a)},ms)}}
+Q('.accordion button').forEach(function(b){on(b,'click',function(){toggle(b.parentNode)})});
+on(window,'resize',debounce(function(){document.body.classList.toggle('narrow',window.innerWidth<640)},150));
+if(window.localStorage){try{var v=localStorage.getItem('theme');if(v){document.documentElement.dataset.theme=v}}catch(e){}}

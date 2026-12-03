@@ -1,0 +1,8 @@
+public async Task<int> DownloadAsync(HttpClient client, string url)
+{
+    using var response = await client.GetAsync(url);
+    response.EnsureSuccessStatusCode();
+    var body = await response.Content.ReadAsStringAsync();
+    Console.WriteLine($"received {body.Length} characters");
+    return body.Length;
+}

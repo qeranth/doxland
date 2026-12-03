@@ -1,0 +1,17 @@
+<?php
+
+interface Shape
+{
+    public function area(): float;
+}
+
+enum Unit: string
+{
+    case Metre = 'm';
+    case Foot = 'ft';
+}
+
+function describe(Shape $shape, Unit $unit = Unit::Metre): string
+{
+    return sprintf('%.2f %s²', $shape->area(), $unit->value);
+}

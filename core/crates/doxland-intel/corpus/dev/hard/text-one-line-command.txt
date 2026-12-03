@@ -1,0 +1,1 @@
+The clock on the old server was eleven minutes behind. Running timedatectl set-ntp true fixed it, and after a restart of the scheduler the nightly reports went out at the right time again.

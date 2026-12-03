@@ -1,0 +1,8 @@
+tr:
+  welcome: Bahçeye hoş geldiniz
+  book: Parsel ayırt
+  free: boş
+  taken: dolu
+  reminder: |
+    Yarın sabah sulama sırası sizde.
+    Lütfen vanayı kapatmayı unutmayın.

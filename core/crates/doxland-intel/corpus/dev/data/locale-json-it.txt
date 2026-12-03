@@ -1,0 +1,13 @@
+{
+  "title": "spesa per la festa",
+  "items": [
+    "patatine, olive e taralli",
+    "pizzette e focaccia dal forno sotto casa",
+    "una torta grande al cioccolato",
+    "candeline a forma di numero",
+    "bibite, acqua frizzante e tanto ghiaccio",
+    "tovaglioli, bicchieri e piatti di carta",
+    "palloncini colorati"
+  ],
+  "done": []
+}

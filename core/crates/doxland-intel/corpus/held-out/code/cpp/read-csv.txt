@@ -1,0 +1,22 @@
+#include <fstream>
+#include <iostream>
+#include <sstream>
+#include <string>
+#include <map>
+
+int main(int argc, char* argv[]) {
+    std::ifstream in(argc > 1 ? argv[1] : "scores.txt");
+    std::map<std::string, int> totals;
+    std::string line;
+    while (std::getline(in, line)) {
+        std::istringstream ss(line);
+        std::string name;
+        int points = 0;
+        if (std::getline(ss, name, ',') && ss >> points) {
+            totals[name] += points;
+        }
+    }
+    for (const auto& [name, total] : totals) {
+        std::cout << name << ": " << total << '\n';
+    }
+}

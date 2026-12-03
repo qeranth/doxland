@@ -1,0 +1,6 @@
+Nov  2 03:12:44 worker-2 kernel: [812345.120001] java invoked oom-killer: gfp_mask=0x140cca, order=0, oom_score_adj=0
+Nov  2 03:12:44 worker-2 kernel: [812345.120044] CPU: 3 PID: 22104 Comm: java Not tainted 6.8.0-45-generic
+Nov  2 03:12:44 worker-2 kernel: [812345.120310] Out of memory: Killed process 22104 (java) total-vm:8123456kB, anon-rss:3998720kB
+Nov  2 03:12:45 worker-2 systemd[1]: parking-api.service: A process of this unit has been killed by the OOM killer.
+Nov  2 03:12:45 worker-2 systemd[1]: parking-api.service: Failed with result 'oom-kill'.
+Nov  2 03:12:50 worker-2 systemd[1]: parking-api.service: Scheduled restart job, restart counter is at 1.

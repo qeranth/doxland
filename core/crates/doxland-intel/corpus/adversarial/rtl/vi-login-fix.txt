@@ -1,0 +1,1 @@
+Hôm nay mình sửa xong lỗi đăng nhập rồi nhé. Nguyên nhân là hàm checkToken trả về undefined khi token hết hạn, nên trang cứ tải mãi không dừng. Mình đã thêm điều kiện kiểm tra và viết thêm 3 test case. Mọi người pull code mới về rồi chạy lại npm test giúp mình nha.

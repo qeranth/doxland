@@ -1,0 +1,26 @@
+// फ़ॉर्म जमा करने से पहले इनपुट की जाँच
+document.addEventListener('DOMContentLoaded', () => {
+  const form = document.querySelector('#signup');
+  const message = document.querySelector('#message');
+
+  form.addEventListener('submit', (event) => {
+    const nick = form.elements.nickname.value.trim();
+    const age = Number(form.elements.age.value);
+    const errors = [];
+
+    // उपनाम कम से कम 3 अक्षर का होना चाहिए
+    if (nick.length < 3) {
+      errors.push('उपनाम बहुत छोटा है');
+    }
+    // उम्र 13 से 120 के बीच
+    if (!Number.isInteger(age) || age < 13 || age > 120) {
+      errors.push('उम्र सही नहीं है');
+    }
+
+    if (errors.length > 0) {
+      event.preventDefault();
+      message.textContent = errors.join(' • ');
+      message.hidden = false;
+    }
+  });
+});

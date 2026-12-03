@@ -1,0 +1,14 @@
+# FAQ
+
+## Can I edit a paste?
+
+Yes. Open the paste and choose *edit*; every change keeps a revision.
+
+## How long do pastes live?
+
+Until they expire. See the table below:
+
+| expiry | lifetime |
+|--------|----------|
+| 1h     | one hour |
+| 1d     | one day  |

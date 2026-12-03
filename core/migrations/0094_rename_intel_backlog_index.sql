@@ -1,0 +1,1 @@
+ALTER INDEX pastes_intel_backlog_covering RENAME TO pastes_intel_backlog;

@@ -1,0 +1,12 @@
+(def inventory (atom {}))
+
+(defn add-item! [item qty]
+  (swap! inventory update item (fnil + 0) qty))
+
+(defn remove-item! [item qty]
+  (swap! inventory
+         (fn [inv]
+           (let [left (- (get inv item 0) qty)]
+             (if (pos? left)
+               (assoc inv item left)
+               (dissoc inv item))))))

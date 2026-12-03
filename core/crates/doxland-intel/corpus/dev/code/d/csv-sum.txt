@@ -1,0 +1,18 @@
+import std.stdio;
+import std.csv;
+import std.typecons;
+import std.algorithm : sum, map;
+
+void main(string[] args)
+{
+    auto file = File(args.length > 1 ? args[1] : "sales.csv");
+    double[string] totals;
+    foreach (record; csvReader!(Tuple!(string, double))(file.byLine.joiner("\n"), null))
+    {
+        totals[record[0]] += record[1];
+    }
+    foreach (region, total; totals)
+    {
+        writefln("%-10s %10.2f", region, total);
+    }
+}

@@ -1,0 +1,5 @@
+<message>
+  <id>42</id>
+  <body><![CDATA[a < b && c > d]]></body>
+  <!-- generated -->
+</message>

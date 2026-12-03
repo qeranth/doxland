@@ -1,0 +1,6 @@
+object Tool {
+  def main(args: Array[String]): Unit = {
+    val count = args.length
+    println(s"got $count arguments")
+  }
+}

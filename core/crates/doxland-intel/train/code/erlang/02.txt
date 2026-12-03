@@ -1,0 +1,8 @@
+-module(lists_demo).
+-export([sum/1, evens/1]).
+
+sum([]) -> 0;
+sum([H | T]) -> H + sum(T).
+
+evens(List) ->
+    [X || X <- List, X rem 2 =:= 0].

@@ -1,0 +1,10 @@
+<header>
+  <nav><a href="/">doxland</a></nav>
+</header>
+<main>
+  <section id="intro">
+    <h1>Welcome</h1>
+    <p>Paste something.</p>
+  </section>
+</main>
+<footer>&copy; 2026</footer>

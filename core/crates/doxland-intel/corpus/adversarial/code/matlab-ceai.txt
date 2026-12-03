@@ -1,0 +1,20 @@
+% Simulare simplă: răcirea unei căni de ceai (legea lui Newton)
+T_camera = 21;        % temperatura camerei, grade C
+T0 = 90;              % temperatura inițială a ceaiului
+k = 0.045;            % constanta de răcire, 1/min
+t = 0:0.5:60;         % timp, minute
+
+T = T_camera + (T0 - T_camera) * exp(-k * t);
+
+% momentul în care ceaiul poate fi băut (sub 60 de grade)
+idx = find(T < 60, 1);
+fprintf('Ceaiul ajunge sub 60 C după %.1f minute\n', t(idx));
+
+figure;
+plot(t, T, 'LineWidth', 1.5);
+hold on;
+yline(60, '--r', 'prag');
+xlabel('timp (min)');
+ylabel('temperatura (C)');
+title('Răcirea ceaiului');
+grid on;

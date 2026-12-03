@@ -1,0 +1,12 @@
+ifeq ($(DEBUG),1)
+  CFLAGS += -g -O0 -DDEBUG
+else
+  CFLAGS += -O2 -DNDEBUG
+endif
+
+ifneq ($(shell uname -s),Darwin)
+  LDLIBS += -lrt
+endif
+
+prog: main.o util.o
+	$(CC) $(CFLAGS) -o $@ $^ $(LDLIBS)

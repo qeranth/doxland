@@ -1,0 +1,156 @@
+[
+    "div",
+    {
+        "class": "doc",
+        "data-kind": "text",
+        "data-user-content": "",
+        "data-view": "auto",
+        "dir": "rtl",
+        "id": "doc"
+    },
+    [
+        "p",
+        {
+            "class": "b-p",
+            "dir": "rtl",
+            "lang": "ar"
+        },
+        [
+            "span",
+            {
+                "class": "ln-t",
+                "id": "L1"
+            },
+            "مرحبا يا جاري، سأمر عليك مساء الجمعة."
+        ]
+    ],
+    [
+        "p",
+        {
+            "class": "b-p",
+            "dir": "rtl",
+            "lang": "fa"
+        },
+        [
+            "span",
+            {
+                "class": "ln-t",
+                "id": "L2"
+            },
+            "می‌خواهم فردا بیایم."
+        ]
+    ],
+    [
+        "p",
+        {
+            "class": "b-p",
+            "dir": "ltr",
+            "lang": "ja"
+        },
+        [
+            "span",
+            {
+                "class": "ln-t",
+                "id": "L4"
+            },
+            "明日は雨が降るでしょう。傘を持ってきてください。"
+        ]
+    ],
+    [
+        "p",
+        {
+            "class": "b-p",
+            "dir": "ltr",
+            "lang": "zh-CN"
+        },
+        [
+            "span",
+            {
+                "class": "ln-t",
+                "id": "L6"
+            },
+            "我们明天见。"
+        ]
+    ],
+    [
+        "div",
+        {
+            "aria-label": "scrolls sideways",
+            "class": "b-pre",
+            "data-cue": "<- scroll ->",
+            "data-role": "indent",
+            "data-scroll-box": "",
+            "dir": "rtl",
+            "role": "region",
+            "tabindex": "0"
+        },
+        [
+            "pre",
+            {
+                "class": "b-body"
+            },
+            [
+                "span",
+                {
+                    "class": "ln-t",
+                    "id": "L8"
+                },
+                "  - بند أول"
+            ],
+            "\n",
+            [
+                "span",
+                {
+                    "class": "ln-t",
+                    "id": "L9"
+                },
+                "      - بند فرعي"
+            ]
+        ]
+    ],
+    [
+        "div",
+        {
+            "aria-label": "scrolls sideways",
+            "class": "b-pre",
+            "data-cue": "<- scroll ->",
+            "data-role": "art",
+            "data-scroll-box": "",
+            "dir": "ltr",
+            "role": "region",
+            "tabindex": "0"
+        },
+        [
+            "pre",
+            {
+                "class": "b-body"
+            },
+            [
+                "span",
+                {
+                    "class": "ln-t",
+                    "id": "L11"
+                },
+                "  +----+"
+            ],
+            "\n",
+            [
+                "span",
+                {
+                    "class": "ln-t",
+                    "id": "L12"
+                },
+                "  | ع  |"
+            ],
+            "\n",
+            [
+                "span",
+                {
+                    "class": "ln-t",
+                    "id": "L13"
+                },
+                "  +----+"
+            ]
+        ]
+    ]
+]

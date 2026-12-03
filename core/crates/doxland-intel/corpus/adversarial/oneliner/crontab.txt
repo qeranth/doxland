@@ -1,0 +1,5 @@
+# m h dom mon dow command
+15 3 * * * /usr/local/bin/backup-notes >/dev/null 2>&1
+0 */6 * * * /usr/local/bin/refresh-feeds
+30 7 * * 1-5 /usr/local/bin/morning-report
+@reboot /usr/local/bin/mount-shares

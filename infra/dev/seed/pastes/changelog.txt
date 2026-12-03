@@ -1,0 +1,7 @@
+what changed this month
+
+The site is now plain text first: a paste is shown as readable text unless it really is code, data, a log or a diff. You can still switch any paste to the code view, with line numbers, from the header.
+
+Search learned a few more languages, so a German note now finds "Häuser" when you type "Haus". The archive can be filtered by kind, for example only logs or only markdown.
+
+The command-line client got a --display option and can print a paste's details with get --info.

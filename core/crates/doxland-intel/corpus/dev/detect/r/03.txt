@@ -1,0 +1,5 @@
+square <- function(x) {
+  x^2
+}
+values <- sapply(1:10, square)
+print(values)

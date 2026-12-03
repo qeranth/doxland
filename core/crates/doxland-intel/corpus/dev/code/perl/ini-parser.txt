@@ -1,0 +1,25 @@
+#!/usr/bin/perl
+use strict;
+use warnings;
+
+my %config;
+my $section = 'main';
+
+open my $fh, '<', $ARGV[0] // 'app.ini' or die "cannot open config: $!\n";
+while (my $line = <$fh>) {
+    chomp $line;
+    next if $line =~ /^\s*(?:[#;]|$)/;
+    if ($line =~ /^\s*\[([^\]]+)\]\s*$/) {
+        $section = $1;
+        next;
+    }
+    if (my ($key, $value) = $line =~ /^\s*([^=]+?)\s*=\s*(.*?)\s*$/) {
+        $config{$section}{$key} = $value;
+    }
+}
+close $fh;
+
+for my $s (sort keys %config) {
+    print "[$s]\n";
+    print "  $_ = $config{$s}{$_}\n" for sort keys %{ $config{$s} };
+}

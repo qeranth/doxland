@@ -1,0 +1,13 @@
+import scala.concurrent.{Await, Future}
+import scala.concurrent.ExecutionContext.Implicits.global
+import scala.concurrent.duration._
+
+def fetchPrice(item: String): Future[Double] = Future {
+  Thread.sleep(100)
+  item.length * 1.5
+}
+
+val items = List("bread", "milk", "coffee")
+val total = Future.sequence(items.map(fetchPrice)).map(_.sum)
+
+println(Await.result(total, 2.seconds))

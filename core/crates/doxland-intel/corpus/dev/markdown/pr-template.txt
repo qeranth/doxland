@@ -1,0 +1,13 @@
+## What does this change?
+
+Describe the change in one or two sentences and link the issue, for example `Fixes #123`.
+
+## How was it tested?
+
+- [ ] unit tests
+- [ ] tried it on the staging server
+- [ ] checked the logs for new warnings
+
+## Anything risky?
+
+> Migrations, config changes and anything that touches payments need a second reviewer.

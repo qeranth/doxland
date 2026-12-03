@@ -1,0 +1,7 @@
+Oct 29 02:00:01 nas systemd[1]: Starting backup.service - Nightly backup...
+Oct 29 02:00:01 nas backup.sh[4410]: snapshot photos-2026-10-29 created
+Oct 29 02:03:47 nas backup.sh[4410]: uploaded 1.8 GiB in 226 s
+Oct 29 02:03:48 nas backup.sh[4410]: pruned 3 snapshots older than 30 days
+Oct 29 02:03:48 nas systemd[1]: backup.service: Deactivated successfully.
+Oct 29 02:03:48 nas systemd[1]: Finished backup.service - Nightly backup.
+Oct 29 02:03:48 nas systemd[1]: backup.service: Consumed 41.112s CPU time.

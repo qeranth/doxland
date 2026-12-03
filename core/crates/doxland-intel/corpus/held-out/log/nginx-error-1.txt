@@ -1,0 +1,10 @@
+2026/10/26 02:05:46 [error] 868#0: *48316 open() "/srv/www/garden/favicon.ico" failed (2: No such file or directory), client: 198.51.100.33, server: garden.example.org
+2026/10/26 02:09:01 [crit] 834#0: *76995 connect() failed (111: Connection refused) while connecting to upstream, client: 192.0.2.101
+2026/10/26 02:12:36 [error] 890#0: *46717 open() "/srv/www/garden/favicon.ico" failed (2: No such file or directory), client: 198.51.100.33, server: garden.example.org
+2026/10/26 02:13:53 [error] 857#0: *59381 open() "/srv/www/garden/favicon.ico" failed (2: No such file or directory), client: 198.51.100.33, server: garden.example.org
+2026/10/26 02:14:10 [error] 836#0: *27185 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 203.0.113.5
+2026/10/26 02:18:09 [warn] 862#0: *92792 client intended to send too large body: 12582912 bytes, client: 192.0.2.58
+2026/10/26 02:18:56 [crit] 851#0: *99948 connect() failed (111: Connection refused) while connecting to upstream, client: 192.0.2.101
+2026/10/26 02:20:04 [error] 819#0: *48732 open() "/srv/www/garden/favicon.ico" failed (2: No such file or directory), client: 198.51.100.33, server: garden.example.org
+2026/10/26 02:20:18 [error] 872#0: *33023 open() "/srv/www/garden/favicon.ico" failed (2: No such file or directory), client: 198.51.100.33, server: garden.example.org
+2026/10/26 02:20:26 [crit] 882#0: *67400 connect() failed (111: Connection refused) while connecting to upstream, client: 192.0.2.101

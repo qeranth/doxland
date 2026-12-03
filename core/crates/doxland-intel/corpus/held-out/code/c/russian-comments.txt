@@ -1,0 +1,27 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+/* Печатает справку и выходит */
+static void usage(const char *prog) {
+    fprintf(stderr, "usage: %s [-n count] file\n", prog);
+    exit(2);
+}
+
+int main(int argc, char **argv) {
+    int count = 10;
+    int i;
+    /* Разбираем аргументы командной строки */
+    for (i = 1; i < argc && argv[i][0] == '-'; i++) {
+        if (strcmp(argv[i], "-n") == 0 && i + 1 < argc) {
+            count = atoi(argv[++i]);
+        } else {
+            usage(argv[0]);
+        }
+    }
+    if (i >= argc) {
+        usage(argv[0]);
+    }
+    printf("file=%s count=%d\n", argv[i], count);
+    return 0;
+}

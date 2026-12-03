@@ -1,0 +1,6 @@
+me: did you try rm -rf node_modules and npm install again?
+them: yes, twice. still says "cannot find module express"
+me: weird. what does node -v say?
+them: v12.22 something
+me: there it is, that's way too old. install 20 with nvm install 20 && nvm use 20 and try again
+them: ok that worked!! thanks

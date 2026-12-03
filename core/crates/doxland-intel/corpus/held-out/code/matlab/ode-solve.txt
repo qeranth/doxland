@@ -1,0 +1,10 @@
+f = @(t, y) -0.5 * y + sin(t);
+tspan = [0 20];
+y0 = 1;
+
+[t, y] = ode45(f, tspan, y0);
+
+plot(t, y);
+xlabel('t');
+ylabel('y(t)');
+legend('solution', 'Location', 'northeast');

@@ -1,0 +1,14 @@
+diff --git a/README b/README
+index 1111111..2222222 100644
+--- a/README
++++ b/README
+@@ -1,3 +1,3 @@
+ a small tool
+-that counts words
++that counts words and lines
+ in text files
+\ No newline at end of file
+diff --git a/old.txt b/new.txt
+similarity index 90%
+rename from old.txt
+rename to new.txt

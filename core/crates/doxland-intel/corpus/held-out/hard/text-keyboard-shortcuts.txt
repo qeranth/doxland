@@ -1,0 +1,7 @@
+Shortcuts I keep forgetting
+
+Ctrl+Shift+T reopens the tab you just closed by accident.
+Ctrl+L jumps straight to the address bar.
+Alt+Tab switches windows, and holding Shift goes backwards.
+Win+Shift+S takes a screenshot of part of the screen.
+In the text editor, Ctrl+D selects the next match of the word under the cursor.

@@ -1,0 +1,5 @@
+SELECT syntax, COUNT(*) AS n, AVG(size_bytes) AS avg_size
+FROM pastes
+GROUP BY syntax
+HAVING COUNT(*) > 5
+ORDER BY n DESC;

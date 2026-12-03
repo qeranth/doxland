@@ -1,0 +1,6 @@
+2026-10-31 00:00:01 [backup] starting nightly run
+2026-10-31 00:00:01 [backup] database dump: 41 MB
+2026-10-31 00:00:09 [backup] photos: 112 new files, 380 MB
+2026-10-31 00:02:44 [backup] upload finished
+2026-10-31 00:02:45 [backup] WARNING: 2 files skipped (permission denied)
+2026-10-31 00:02:45 [backup] done in 164 s

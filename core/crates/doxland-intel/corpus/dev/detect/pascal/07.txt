@@ -1,0 +1,11 @@
+program Guess;
+uses SysUtils;
+var
+  n: integer;
+begin
+  repeat
+    write('Number: ');
+    readln(n);
+  until n = 42;
+  writeln('Correct');
+end.

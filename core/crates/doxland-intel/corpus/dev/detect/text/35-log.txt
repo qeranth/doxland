@@ -1,0 +1,5 @@
+[10:00:01] connected to irc.example.org
+[10:00:02] joined #doxland
+[10:01:15] ada: has anyone seen the new diff view?
+[10:01:40] linus: yes, it looks good
+[10:02:03] ada: great, shipping it today

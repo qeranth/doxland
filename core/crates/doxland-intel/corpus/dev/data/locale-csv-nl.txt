@@ -1,0 +1,8 @@
+item,qty
+"chips, nootjes en kaasblokjes",1
+"stokbrood met kruidenboter",3
+"een grote taart van de bakker",5
+"kaarsjes in de vorm van cijfers",2
+"frisdrank, spa rood en veel ijs",4
+"servetten, bekers en bordjes",1
+"slingers en ballonnen",3

@@ -1,0 +1,12 @@
+type
+  TPoint = record
+    X, Y: real;
+  end;
+
+var
+  P: TPoint;
+begin
+  P.X := 1.5;
+  P.Y := 2.5;
+  writeln(P.X:0:2, ' ', P.Y:0:2);
+end.

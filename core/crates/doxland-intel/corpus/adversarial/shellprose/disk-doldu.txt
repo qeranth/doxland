@@ -1,0 +1,1 @@
+Dün sunucuda disk doldu. df -h ile baktım, /var yüzde yüz olmuş; journalctl --vacuum-size=200M ile eski logları sildim, sonra docker system prune ile kullanılmayan imajları temizledim. Şimdi yüzde altmışta. Bir dahaki sefere log rotasyonunu baştan ayarlayalım, lütfen.

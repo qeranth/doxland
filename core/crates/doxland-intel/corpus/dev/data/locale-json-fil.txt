@@ -1,0 +1,13 @@
+{
+  "title": "bibilhin para sa handaan",
+  "items": [
+    "chichirya, mani at kropek",
+    "tinapay, keso at hotdog para sa sandwich",
+    "isang malaking chocolate cake",
+    "kandilang hugis numero",
+    "juice, tubig at maraming yelo",
+    "tisyu, baso at platong papel",
+    "makukulay na lobo"
+  ],
+  "done": []
+}

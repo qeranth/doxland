@@ -1,0 +1,6 @@
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.8\textwidth]{plot.pdf}
+  \caption{Latency over time}
+  \label{fig:latency}
+\end{figure}

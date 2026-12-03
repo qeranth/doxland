@@ -1,0 +1,13 @@
+diff --git a/RULES.txt b/RULES.txt
+index aa11bb2..cc33dd4 100644
+--- a/RULES.txt
++++ b/RULES.txt
+@@ -1,5 +1,6 @@
+ Parking rules
+ 
+-The car park opens at six.
+-Tickets are paid at the machine.
++The car park opens at half past five.
++Tickets are paid at the machine or by card at the exit.
+ Lost tickets cost the day maximum.
++Bicycles park for free on level 1.

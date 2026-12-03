@@ -1,0 +1,7 @@
+2026/10/31 06:10:00 starting booking-worker version 1.7.3
+2026/10/31 06:10:00 connected to queue at 127.0.0.1:5672
+2026/10/31 06:10:02 processing batch 1 (40 messages)
+2026/10/31 06:10:04 processing batch 2 (40 messages)
+2026/10/31 06:10:05 error: message 8812 rejected: plot 14 not found
+2026/10/31 06:10:07 processing batch 3 (12 messages)
+2026/10/31 06:10:07 queue empty, sleeping 30s

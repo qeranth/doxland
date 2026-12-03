@@ -1,0 +1,1 @@
+{"status":"ok","uptime_s":86400,"checks":{"db":"ok","cache":"degraded"},"version":"2.3.1"}

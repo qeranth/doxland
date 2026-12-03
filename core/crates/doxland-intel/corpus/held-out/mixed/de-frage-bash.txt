@@ -1,0 +1,13 @@
+Hallo zusammen, mein kleines Skript zum Sichern der Fotos bricht ab, sobald
+ein Dateiname ein Leerzeichen enthält. Ich habe schon Anführungszeichen
+ausprobiert, aber irgendwo fehlt wohl noch etwas.
+
+```bash
+for f in $(ls ~/Bilder/*.jpg); do
+    cp $f /mnt/sicherung/
+done
+echo fertig
+```
+
+Die Fehlermeldung lautet jedes Mal, dass die Datei nicht gefunden wurde, und
+zwar mit einem halben Dateinamen. Was mache ich falsch?

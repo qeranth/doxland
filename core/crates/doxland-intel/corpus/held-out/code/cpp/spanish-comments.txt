@@ -1,0 +1,17 @@
+#include <iostream>
+#include <unordered_map>
+#include <string>
+
+// Cuenta cuántas veces aparece cada palabra en la entrada estándar
+int main() {
+    std::unordered_map<std::string, int> cuenta;
+    std::string palabra;
+    while (std::cin >> palabra) {
+        ++cuenta[palabra];
+    }
+    // Muestra el resultado
+    for (const auto& par : cuenta) {
+        std::cout << par.first << " " << par.second << std::endl;
+    }
+    return 0;
+}

@@ -1,0 +1,20 @@
+## Summary
+
+Adds a waitlist for fully booked plots. When a booking is cancelled, the first person on the list gets an offer that expires after **24 hours**.
+
+## Changes
+
+- new `waitlist` table and model
+- offer job that runs every ten minutes
+- email template for offers
+
+## Testing
+
+```
+npm test -- waitlist
+npm run e2e -- --grep waitlist
+```
+
+- [x] unit tests
+- [x] e2e test for the offer flow
+- [ ] load test with 500 waiting members

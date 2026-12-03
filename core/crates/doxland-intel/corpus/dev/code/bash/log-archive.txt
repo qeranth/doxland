@@ -1,0 +1,11 @@
+#!/bin/sh
+LOG_DIR=/var/log/myapp
+ARCHIVE=/var/log/myapp/archive
+DAYS=14
+
+mkdir -p "$ARCHIVE"
+find "$LOG_DIR" -maxdepth 1 -name '*.log' -mtime +"$DAYS" | while read -r f; do
+    gzip -9 "$f"
+    mv "$f.gz" "$ARCHIVE/"
+done
+find "$ARCHIVE" -name '*.gz' -mtime +90 -delete

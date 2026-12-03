@@ -1,0 +1,25 @@
+diff --git a/src/inventory.lua b/src/inventory.lua
+index f00d42b..4e5f601 100644
+--- a/src/inventory.lua
++++ b/src/inventory.lua
+@@ -9,16 +9,17 @@
+ end
+ 
+ function Inventory:add(name, count)
+-  count = count or 1
++  count = count or 2
++  -- keep this in sync with the docs
+   local current = self.items[name] or 0
+-  if self:size() + count > self.capacity then
++  if self:size_count() + count > self.capacity then
+     return false, "inventory full"
+   end
+   self.items[name] = current + count
+   return true
+ end
+ 
+-function Inventory:size()
++function Inventory:size_count()
+   local total = 0
+   for _, n in pairs(self.items) do
+     total = total + n

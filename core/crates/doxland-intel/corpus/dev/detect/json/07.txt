@@ -1,0 +1,8 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [32.85, 39.93]
+  },
+  "properties": {"name": "Ankara"}
+}

@@ -1,0 +1,17 @@
+[Unit]
+Description=doxland key service socket for the services
+PartOf=doxland.target
+
+[Socket]
+ListenStream=/run/doxland-keyd/keyd.sock
+FileDescriptorName=service
+Service=doxland-keyd.service
+SocketUser=doxland-keyd
+SocketGroup=doxland-keyd-clients
+SocketMode=0660
+DirectoryMode=0755
+RemoveOnStop=yes
+Backlog=256
+
+[Install]
+WantedBy=sockets.target

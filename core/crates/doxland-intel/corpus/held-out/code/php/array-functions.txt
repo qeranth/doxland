@@ -1,0 +1,14 @@
+<?php
+$items = [
+    ['name' => 'tea', 'price' => 3.5, 'qty' => 2],
+    ['name' => 'cake', 'price' => 4.0, 'qty' => 1],
+    ['name' => 'juice', 'price' => 2.75, 'qty' => 3],
+];
+
+$total = array_sum(array_map(fn ($i) => $i['price'] * $i['qty'], $items));
+usort($items, fn ($a, $b) => $b['price'] <=> $a['price']);
+
+foreach ($items as $item) {
+    printf("%-6s %5.2f x %d\n", $item['name'], $item['price'], $item['qty']);
+}
+echo "total: " . number_format($total, 2) . PHP_EOL;

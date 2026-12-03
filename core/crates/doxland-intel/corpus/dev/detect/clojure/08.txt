@@ -1,0 +1,9 @@
+(defmulti area :shape)
+
+(defmethod area :circle [{:keys [r]}]
+  (* Math/PI r r))
+
+(defmethod area :square [{:keys [side]}]
+  (* side side))
+
+(println (area {:shape :circle :r 2}))

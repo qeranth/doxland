@@ -1,0 +1,11 @@
+package Counter;
+
+sub new {
+    my ($class, %args) = @_;
+    my $self = { count => $args{start} // 0 };
+    return bless $self, $class;
+}
+
+sub inc { my $self = shift; $self->{count}++ }
+
+1;

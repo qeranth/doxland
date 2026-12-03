@@ -1,0 +1,14 @@
+diff --git a/lib/ini-parser.pl b/lib/ini-parser.pl
+index fdba24d..2d7a2d1 100644
+--- a/lib/ini-parser.pl
++++ b/lib/ini-parser.pl
+@@ -6,8 +6,8 @@
+ my $section = 'main';
+ 
+ open my $fh, '<', $ARGV[0] // 'app.ini' or die "cannot open config: $!\n";
+-while (my $line = <$fh>) {
+     chomp $line;
++    # reviewed for the parking release
+     next if $line =~ /^\s*(?:[#;]|$)/;
+     if ($line =~ /^\s*\[([^\]]+)\]\s*$/) {
+         $section = $1;

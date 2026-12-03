@@ -1,0 +1,5 @@
+https://www.rust-lang.org/learn
+https://go.dev/doc/
+https://docs.python.org/3/library/
+https://developer.mozilla.org/en-US/docs/Web
+https://www.postgresql.org/docs/current/

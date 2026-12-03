@@ -1,0 +1,84 @@
+[package]
+name = "doxland-e2e"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+license = "LicenseRef-proprietary"
+publish = false
+
+[workspace]
+
+[features]
+default = ["rng"]
+rng = ["dep:getrandom"]
+wasm = ["dep:wasm-bindgen"]
+vectors = ["rng", "dep:serde_json"]
+
+[dependencies]
+aes-gcm = { version = "=0.11.1", default-features = false, features = ["aes", "alloc", "zeroize"] }
+argon2 = { version = "=0.6.0", default-features = false, features = ["alloc", "zeroize"] }
+base64 = { version = "=0.23.1", default-features = false, features = ["alloc"] }
+hkdf = "=0.13.0"
+hmac = { version = "=0.13.0", features = ["zeroize"] }
+pbkdf2 = { version = "=0.13.0", default-features = false, features = ["hmac"] }
+sha2 = { version = "=0.11.1", default-features = false, features = ["zeroize"] }
+subtle = "=2.6.1"
+unicode-normalization = "=0.1.26"
+zeroize = { version = "=1.9.1", features = ["derive"] }
+getrandom = { version = "=0.4.3", optional = true }
+wasm-bindgen = { version = "=0.2.130", optional = true }
+serde_json = { version = "=1.0.154", optional = true }
+
+[dev-dependencies]
+proptest = "=1.12.0"
+serde_json = "=1.0.154"
+
+[[example]]
+name = "vectors"
+required-features = ["vectors"]
+
+[[example]]
+name = "verdicts"
+required-features = ["vectors"]
+
+[[example]]
+name = "account_vectors"
+required-features = ["vectors"]
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_debug_implementations = "warn"
+unused_must_use = "deny"
+
+[lints.clippy]
+all = { level = "deny", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+todo = "deny"
+unimplemented = "deny"
+dbg_macro = "deny"
+print_stdout = "deny"
+print_stderr = "deny"
+module_name_repetitions = "allow"
+missing_errors_doc = "allow"
+missing_panics_doc = "allow"
+must_use_candidate = "allow"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+strip = "symbols"
+overflow-checks = true
+
+[profile.release.package.doxland-e2e]
+opt-level = 3
+
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+debug = false
+opt-level = 3

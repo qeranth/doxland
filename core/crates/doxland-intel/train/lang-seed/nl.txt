@@ -1,0 +1,1369 @@
+account
+acties
+accountonderdelen
+profiel
+mijn pastes
+api-sleutels
+sessies
+tweestaps
+wachtwoord
+account verwijderen
+verzamelingen
+bladwijzers
+bezwaren
+toegangssleutels
+inloggen
+gebruikersnaam
+geen account?
+registreren
+ongeldige inloggegevens
+te veel pogingen. probeer het over min opnieuw.
+dit account is verbannen.
+het inloggen duurde te lang. begin opnieuw.
+te veel verkeerde codes. begin opnieuw.
+ongeldige code
+tweestapscode
+voer de code uit je authenticator-app in, of een van je herstelcodes.
+deze stap blijft 5 minuten open nadat je wachtwoord is geaccepteerd.
+herstelcodes zien eruit als xxxx-xxxx-xxxx en werken één keer.
+verifiëren
+opnieuw beginnen
+voer een van je herstelcodes in, of gebruik hieronder een toegangssleutel.
+of, zonder wachtwoord:
+inloggen met een toegangssleutel
+hier werken alleen toegangssleutels waarvoor je inloggen zonder wachtwoord hebt toegestaan. je apparaat vraagt om zijn eigen vergrendeling (vingerafdruk, gezicht of pincode).
+tot 24 tekens: a-z, 0-9 en kan later niet worden gewijzigd.
+tot 128 tekens. veelgebruikte wachtwoorden worden geweigerd.
+herhalen
+er is geen e-mailadres nodig en er wordt er ook geen bewaard. er is geen wachtwoordherstel, dus bewaar je wachtwoord goed.
+account aanmaken
+al geregistreerd?
+de proof of work is niet geaccepteerd. verstuur het formulier opnieuw.
+te veel registraties vanaf je netwerk. probeer het over min opnieuw.
+account aangemaakt. je bent ingelogd.
+gebruikersnamen zijn 3 tot 24 tekens uit a-z, 0-9 en
+die gebruikersnaam is gereserveerd.
+die gebruikersnaam is al bezet.
+het wachtwoord moet minstens 10 tekens hebben.
+het wachtwoord mag maximaal 128 tekens hebben.
+het wachtwoord bevat tekens die niet zijn toegestaan.
+het wachtwoord mag niet je gebruikersnaam zijn.
+dat wachtwoord komt te vaak voor.
+de wachtwoorden komen niet overeen.
+het nieuwe wachtwoord moet verschillen van het huidige.
+kies een taal uit de lijst.
+je sessie is beëindigd. log opnieuw in.
+teamaccounts hebben tweestapsverificatie nodig voordat ze het beheerpaneel kunnen gebruiken.
+log opnieuw in met je authenticatorcode om het beheerpaneel te gebruiken.
+aangemaakt
+laatste login
+de taal van elke pagina zolang je bent ingelogd, op elk apparaat.
+openbare pagina
+opslaan
+beheren
+voorkeuren opgeslagen.
+gebruiker
+moderator
+beheerder
+bevestig je wachtwoord
+deze actie vraagt opnieuw om je wachtwoord. de bevestiging blijft 15 minuten geldig.
+bevestigen
+annuleren
+verkeerd wachtwoord.
+of bevestig met een toegangssleutel:
+bevestigen met een toegangssleutel
+wachtwoord wijzigen
+na de wijziging worden alle andere sessies uitgelogd.
+nieuw wachtwoord
+wachtwoord gewijzigd. andere sessies zijn uitgelogd.
+te veel wachtwoordwijzigingen. probeer het over min opnieuw.
+tweestapsverificatie
+instellen gestart, niet bevestigd
+status
+tweestapsverificatie vraagt na je wachtwoord om een code uit een authenticator-app (totp, rfc 6238).
+je rol vereist tweestapsverificatie.
+instellen
+bevestig je wachtwoord als je het meer dan 15 minuten geleden hebt ingevoerd.
+scan de qr-code met een authenticator-app, of typ de sleutel met de hand over.
+voer de code van de app in om tweestapsverificatie aan te zetten.
+tweestaps instellen
+scan deze code met je authenticator-app.
+qr-code voor je authenticator-app
+of typ deze sleutel met de hand over:
+tijdgebaseerd, 6 cijfers, 30 seconden.
+bevestig je wachtwoord om de instelsleutel opnieuw te zien.
+wachtwoord bevestigen
+de 6 cijfers die je app nu toont.
+instellen annuleren
+de onbevestigde sleutel wordt verwijderd.
+instellen annuleren en de onbevestigde sleutel verwijderen?
+tweestapsverificatie staat aan. andere sessies zijn uitgelogd.
+tweestapsverificatie staat uit.
+uitzetten
+tweestaps uitzetten
+zonder tweede factor beschermt alleen je wachtwoord het account.
+voer een actuele code of een herstelcode in om tweestapsverificatie uit te zetten.
+tweestapsverificatie uitzetten?
+teamaccounts kunnen tweestapsverificatie niet uitzetten.
+tweestapsverificatie staat al aan.
+tweestapsverificatie staat niet aan.
+ongeldige code.
+te veel codes geprobeerd. probeer het over min opnieuw.
+herstelcodes
+je nieuwe herstelcodes
+nog ongebruikte herstelcode.
+nog ongebruikte herstelcodes.
+code, één keer bruikbaar.
+codes, elk één keer bruikbaar.
+elke code logt je één keer in als je de app niet kunt gebruiken.
+bewaar deze codes nu. ze worden alleen deze ene keer getoond.
+nieuwe herstelcodes
+alle herstelcodes vervangen? de oude werken dan niet meer.
+voer een actuele code of een herstelcode in om nieuwe herstelcodes te maken.
+nieuwe herstelcodes aangemaakt. de oude werken niet meer.
+kopiëren
+toegangssleutels werken ook als tweede stap, naast of in plaats van de authenticator-app.
+de authenticator-app is de enige tweede stap van dit teamaccount en kan dus niet worden uitgezet. voeg eerst een toegangssleutel toe.
+apparaten die op je account zijn ingelogd. sessies eindigen na 12 uur, of na 2 uur zonder gebruik.
+gestart
+laatst gezien
+browser
+onbekend
+deze sessie
+uitloggen
+de sessie van uitloggen?
+alle andere sessies uitloggen
+alle andere sessies uitloggen?
+overal uitloggen
+alle sessies uitloggen, ook deze?
+gebruik dit als een apparaat kwijt is of iemand anders je wachtwoord kan kennen.
+sessie uitgelogd.
+andere sessies uitgelogd:
+alle sessies uitgelogd.
+die sessie bestaat niet of is al beëindigd.
+geen sessies.
+met sleutels kunnen de api en de cli namens jou handelen. ze krijgen nooit moderatorrechten. er kunnen maximaal 10 sleutels actief zijn.
+een label voor jezelf, bijvoorbeeld de machine die hem gebruikt.
+nieuwe sleutel
+sleutel
+laatst gebruikt
+sleutel aanmaken
+kopieer de sleutel nu. hij wordt alleen deze ene keer getoond.
+intrekken
+de sleutel “:name” intrekken? programma’s die hem gebruiken werken dan niet meer.
+sleutel ingetrokken.
+geen actieve sleutels.
+namen zijn 1 tot 64 tekens op één regel.
+je hebt al 10 actieve sleutels. trek er eerst een in.
+te veel sleutels aangemaakt. probeer het over min opnieuw.
+die sleutel bestaat niet of is al ingetrokken.
+stuur hem mee in deze header:
+tweestaps staat aan: voer een actuele code of een herstelcode in om een sleutel aan te maken.
+elke paste die je hebt gemaakt, ook niet-vermelde, privé- en verborgen pastes.
+je hebt nog geen pastes.
+nieuwe paste
+definitief verwijderen
+als je je account verwijdert, worden elke paste die je hebt gemaakt, je reacties, verzamelingen en bladwijzers verwijderd, je api-sleutels ingetrokken en word je uitgelogd. je gebruikersnaam kan nooit meer worden gebruikt. dit kan niet ongedaan worden gemaakt.
+typ je gebruikersnaam
+typ precies om te bevestigen.
+ik begrijp dat dit niet ongedaan kan worden gemaakt
+mijn account verwijderen
+je account en al je pastes verwijderen?
+typ je gebruikersnaam en vink het vakje aan om te bevestigen.
+tot nu toe gewiste pastes: verstuur over min opnieuw om door te gaan.
+sommige pastes konden niet worden gewist. neem contact op met de site voordat je het account verwijdert.
+je account en pastes zijn verwijderd.
+teamaccounts kunnen niet worden verwijderd. vraag eerst een beheerder je rol te wijzigen.
+dit account heeft een moderatiegeschiedenis en kan niet worden verwijderd. neem contact op met de site.
+reacties die je bij andere pastes hebt geschreven, worden ook verwijderd.
+je verzamelingen, bladwijzers, toegangssleutels en lopende bezwaren verdwijnen met het account.
+pastes die de moderators hebben verwijderd, blijven als bewijs tot ze definitief worden gewist.
+bij veel pastes gebeurt het verwijderen in delen; stopt het voortijdig, verzend het formulier dan opnieuw om door te gaan.
+of gebruik een toegangssleutel:
+toegangssleutel gebruiken
+elke toegangssleutel van dit account werkt als tweede stap.
+in plaats daarvan een toegangssleutel gebruiken
+groepeer pastes per onderwerp en deel de groep via zijn link. hoogstens 100 verzamelingen met elk 500 pastes.
+nieuwe verzameling
+je hebt nog geen verzamelingen.
+verzamelingen mogen geen pastes of informatie over een persoon bundelen. iedereen kan een verzameling melden.
+beschrijving
+zichtbaarheid
+notitie
+optioneel, tot 1000 tekens.
+verzameling aanmaken
+alle verzamelingen
+pastes
+een paste toevoegen
+een paste-id of het volledige adres. je eigen pastes en openbare pastes van anderen kunnen worden toegevoegd.
+optioneel, één regel, hoogstens 200 tekens.
+toevoegen
+instellingen
+verzameling verwijderen
+de verzameling en haar lijst worden verwijderd; de pastes blijven onaangeroerd.
+ik wil deze verzameling verwijderen
+de verzameling ‘:title’ verwijderen?
+bij verwijderen wordt opnieuw om je wachtwoord gevraagd als je het meer dan 15 minuten geleden hebt ingevoerd.
+verzameling aangemaakt.
+verzameling opgeslagen.
+verzameling verwijderd.
+paste toegevoegd.
+paste verplaatst.
+paste uit de verzameling gehaald.
+vink het vakje aan om te bevestigen.
+je kunt alleen je eigen verzamelingen wijzigen.
+die verzameling bestaat niet.
+er is geen leesbare paste met die id.
+voer een paste-id van 12 tekens of het adres van een paste in.
+de limiet is verzamelingen met elk pastes.
+titels hebben 1 tot tekens op één regel.
+beschrijvingen hebben hoogstens tekens platte tekst.
+notities hebben hoogstens tekens op één regel.
+posities zijn hele getallen van 1 tot
+kies een zichtbaarheid uit de lijst.
+pastes met een bladwijzer. alleen jij ziet deze lijst. hoogstens 1000.
+auteur
+syntaxis
+opgeslagen
+niet meer beschikbaar voor jou
+verwijderen
+nog geen bladwijzers. gebruik bij een paste.
+je bezwaren tegen moderatiebeslissingen en de uitkomst.
+beslissing
+ingediend
+uitkomst
+verborgen
+verwijderd
+in behandeling
+toegekend
+afgewezen
+gesloten
+wacht op een moderator
+geen bezwaren.
+een verborgen of verwijderde paste van jou toont in je pastelijst. tegen elke beslissing kun je één keer bezwaar maken.
+een toegangssleutel is een sleutelpaar dat je apparaat of wachtwoordbeheerder bewaart. doxland slaat alleen de openbare helft op. toegangssleutels werken als tweede stap, om je wachtwoord te bevestigen en, als je dat toestaat, om zonder wachtwoord in te loggen.
+toegangssleutels zijn op deze instantie niet beschikbaar: het adres is een kaal ip-adres, en dat accepteren toegangssleutels niet.
+voor het toevoegen van een toegangssleutel is javascript nodig.
+nog geen toegangssleutels.
+je hebt toegangssleutels, het maximum. verwijder er eerst een.
+toegevoegd
+gesynchroniseerd
+apparaatgebonden
+zonder wachtwoord
+alleen tweede stap
+inloggen zonder wachtwoord toestaan
+met deze toegangssleutel kun je niet zonder wachtwoord inloggen.
+geblokkeerd
+geblokkeerd omdat zijn teller terugsprong, wat gebeurt als een sleutel is gekopieerd. hij kan alleen nog worden verwijderd.
+hernoemen
+nieuwe naam voor
+de toegangssleutel ‘:name’ verwijderen?
+code om te verwijderen
+verwijderen vraagt om een actuele authenticator- of herstelcode, of een andere toegangssleutel. teamaccounts houden minstens één tweede stap.
+een toegangssleutel toevoegen
+toegangssleutel toevoegen
+een naam voor jezelf, bijvoorbeeld het apparaat of de wachtwoordbeheerder.
+inloggen met deze toegangssleutel zonder wachtwoord toestaan
+vereist een toegangssleutel die je apparaat zelf kan vinden.
+tweestaps staat aan: voer een actuele code of een herstelcode in, of bevestig met een bestaande toegangssleutel.
+tweestapsverificatie staat nu aan. bewaar deze herstelcodes; ze worden alleen deze ene keer getoond.
+hoogstens 10 toegangssleutels. bij toevoegen en verwijderen van een toegangssleutel wordt opnieuw om je wachtwoord gevraagd als je het meer dan 15 minuten geleden hebt ingevoerd.
+de toegangssleutel kon niet worden gecontroleerd. probeer het opnieuw.
+de laatste tweede stap van een teamaccount kan niet worden verwijderd.
+bevestig dat de toegangssleutel moet worden verwijderd.
+toegangssleutel verwijderd.
+namen hebben 1 tot tekens op één regel.
+toegangssleutel toegevoegd.
+toegangssleutel hernoemd.
+teamaccounts houden minstens één tweede stap. voeg eerst een andere toe.
+te veel toegangssleutels toegevoegd. probeer het over een uur opnieuw.
+beheer
+beheeronderdelen
+dashboard
+meldingen
+markeringen
+gebruikers
+blokkeerlijst
+filteren
+één regel, maximaal 500 tekens. wordt bewaard in het auditlog.
+optioneel, één regel, maximaal 500 tekens. wordt bij de beslissing bewaard.
+ik bevestig deze actie
+anoniem
+de paste bestaat niet meer.
+beheeracties met * vragen opnieuw om je wachtwoord als je het meer dan 15 minuten geleden hebt ingevoerd.
+elke balk is geschaald naar de grootste waarde in zijn groep.
+inhoud
+wachtrijen
+moderatie
+accounts
+diensten
+actieve pastes
+openbare pastes, laatste 24 u
+verborgen pastes
+verwijderde pastes
+open meldingen
+open scannermarkeringen
+actieve bans
+geblokkeerde hashes
+verbannen
+geregistreerd, laatste 24 u
+scanner
+actief
+nieuwe pastes worden gecontroleerd op lekken, links, spam en persoonsgegevens.
+nieuwe pastes worden pas gecontroleerd als de scanner terug is; er gaat niets verloren.
+open bezwaren
+verborgen verzamelingen
+melding
+terug naar open meldingen
+terug naar afgehandelde meldingen
+terug naar afgewezen meldingen
+afgehandeld
+malware
+phishing
+persoonsgegevens
+auteursrecht
+intimidatie
+illegale inhoud
+anders
+hoge prioriteit
+gemiddelde prioriteit
+lage prioriteit
+prioriteit per reden: illegale inhoud, persoonsgegevens, malware en phishing; intimidatie en auteursrecht; spam en anders.
+reactie
+details
+melder
+verzameling
+de paste
+één reactie
+anoniem (ip-hash)
+handel af als er actie is ondernomen, wijs af als dat niet nodig was. modereer eerst de paste als die moet veranderen.
+afhandelen
+afwijzen
+melding afgehandeld.
+melding afgewezen.
+geen meldingen.
+de verzameling
+sleutel bijgevoegd
+de melder heeft een sleutel bijgevoegd die precies de gemelde versie of reactie opent. hij wordt gewist als de melding wordt gesloten.
+versleutelde inhoud
+de gemelde inhoud is end-to-end versleuteld. hij wordt alleen op jouw verzoek met de bijgevoegde sleutel in je browser ontsleuteld; het bekijken wordt in het auditlog vastgelegd.
+ontsleutelen voor beoordeling
+ontsleutelen vereist javascript.
+scannermarkeringen
+markering
+terug naar open markeringen
+terug naar bevestigde markeringen
+terug naar afgewezen markeringen
+bevestigd
+gelekt geheim
+kwaadaardige link
+geblokkeerde inhoud
+gemiddeld
+kritiek
+de meter loopt van laag tot kritiek.
+detector
+samenvatting
+gevonden
+inhoudshash
+versies
+bewijs (door de scanner afgeschermd)
+geen bewijs vastgelegd.
+bevestig als de hint klopte, wijs af als dat niet zo was. een markering verandert de paste nooit zelf.
+markering bevestigd.
+markering afgewezen.
+geen markeringen.
+markeringen zijn hints voor menselijke beoordeling. de scanner verandert nooit een paste.
+de gemarkeerde inhoud zit in deze versies; verwijder de oudere op de pastepagina om hem uit de geschiedenis te wissen.
+gewist
+verlopen
+vernietigd na lezen
+gewist door de auteur
+gewist met het verwijdertoken
+definitief gewist door een beheerder
+weergavelimiet bereikt
+zichtbaar
+grootte
+gemaakt
+metadata
+weergaven
+reacties
+verloopt
+status gewijzigd
+vastgezet
+eigenschappen
+ip-hash van de maker
+versie
+bewerkt
+geforkt van
+weergavelimiet
+regels
+end-to-end versleuteld
+na lezen vernietigen
+reacties uit
+eenmalig
+geen reacties
+bewaard (een ban op de maker is mogelijk)
+niet meer bewaard
+voorbeeld
+ge-escapete platte tekst, eerste 200 regels. een eenmalig leesbare paste hier bekijken vernietigt hem niet en wordt gelogd.
+voorbeeld ingekort.
+end-to-end versleuteld: de server kan de inhoud niet tonen.
+geen inhoud: de paste is gewist.
+meldingen over deze paste
+scannermarkeringen bij deze paste
+geen reacties.
+modereren
+verbergen houdt de paste beschikbaar voor de auteur; verwijderen haalt hem voor iedereen weg en wist hem na 30 dagen definitief; herstellen maakt beide ongedaan.
+de paste is gewist; er valt niets meer te modereren.
+verbergen
+herstellen
+vastzetten
+losmaken
+beheeracties
+definitief wissen vernietigt de inhoud meteen. hashes blokkeren zet de exacte en genormaliseerde hashes op de blokkeerlijst. maker bannen verbant de ip-hash waarmee de paste is gemaakt.
+definitief wissen *
+hashes blokkeren *
+maker bannen *
+ban voor
+alleen gebruikt bij maker bannen.
+onbeperkt
+paste verbergen voor iedereen behalve de auteur?
+paste voor iedereen verwijderen? na 30 dagen wordt hij definitief gewist.
+paste herstellen?
+paste nu definitief wissen? dit kan niet ongedaan worden gemaakt.
+de inhoudshashes van paste op de blokkeerlijst zetten?
+de ip-hash waarmee paste is gemaakt bannen?
+reden voor het modereren van de reactie van
+deze reactie van verbergen?
+deze reactie van herstellen?
+deze reactie van verwijderen? dit kan niet ongedaan worden gemaakt.
+geen pastes.
+nog van weergaven
+bezwaar
+zoeken
+begin van de naam
+a-z, 0-9 en vergeleken vanaf het begin van de naam.
+zoek met 1 tot 24 tekens uit a-z, 0-9 en
+beginnend met “:query”
+er worden maximaal 50 resultaten getoond.
+alle gebruikers
+geen gebruikersnaam begint zo.
+wachtwoord gewijzigd
+actieve sessies
+verbannen op
+verbannen door
+reden van de ban
+inlogpogingen, laatste 30 dagen
+geen inlogpogingen vastgelegd.
+ingelogd
+verkeerd wachtwoord
+geweigerd (verbannen)
+afgeremd
+code gevraagd
+verkeerde code
+code geaccepteerd
+ingelogd met een toegangssleutel
+toegangssleutel geweigerd
+toegangssleutel geblokkeerd
+toegangssleutel geaccepteerd als tweede stap
+recente pastes
+bannen *
+ban opheffen *
+een ban logt de gebruiker overal uit, trekt de api-sleutels in en voorkomt dat hij nog iets schrijft.
+na het opheffen van de ban kan de gebruiker weer inloggen en schrijven; ingetrokken api-sleutels blijven ingetrokken.
+bannen en overal uitloggen?
+de ban van opheffen?
+rol wijzigen *
+een rolwijziging logt de gebruiker overal uit. teamrollen hebben tweestapsverificatie nodig voordat ze het beheerpaneel kunnen gebruiken.
+de rol van wijzigen en overal uitloggen?
+dit is je eigen account; rol- en banwijzigingen zijn niet mogelijk.
+je kunt je eigen rol niet wijzigen en jezelf niet bannen.
+die gebruiker is al verbannen.
+gebruiker verbannen en overal uitgelogd.
+ban opgeheven.
+de gebruiker heeft die rol al.
+rol gewijzigd. de gebruiker is overal uitgelogd.
+geen gebruikers.
+nieuwe pastes waarvan de exacte inhoudshash op de lijst staat, worden geweigerd. genormaliseerde overeenkomsten worden gemarkeerd voor beoordeling.
+bronpaste
+genormaliseerd
+item toevoegen
+exact weigert dezelfde bytes; genormaliseerd markeert kopieën die alleen in hoofdletters of witruimte verschillen.
+hexadecimale tekens
+op de blokkeerlijst zetten *
+deze hash op de blokkeerlijst zetten?
+verwijderen *
+reden voor het verwijderen van
+van de blokkeerlijst verwijderen?
+kies een soort, voer een hexadecimale hash van 64 tekens in, geef een reden en bevestig.
+item toegevoegd.
+die hash staat al op de blokkeerlijst.
+item verwijderd.
+dat item bestaat niet meer.
+de blokkeerlijst is leeg.
+gebruikersbans blokkeren een account; ip-hashbans blokkeren het netwerk waar een paste vandaan kwam. verlopen bans stoppen vanzelf.
+onderwerp
+ip-hash
+opheffen *
+reden voor het opheffen van de ban op
+de ban op opheffen?
+die ban is niet actief.
+geen actieve bans.
+in wachtrij
+taken waarvan elke poging is mislukt. probeer er een opnieuw nadat je de oorzaak hebt verholpen; hij begint dan opnieuw met nieuwe pogingen.
+taken die op hun starttijd wachten, inclusief nieuwe pogingen met back-off.
+taken waarop een core-proces nu een lease heeft.
+pogingen
+laatste fout
+start om
+mislukt
+het proces dat de taak uitvoerde, stopte voordat hij klaar was.
+valkey was onbereikbaar; de taak draait opnieuw zodra het terug is.
+de database was onbereikbaar of weigerde het werk.
+een bewaarstap is mislukt; na die stap is niets verwijderd.
+het verwijderen van niet-gerefereerde inhoud is mislukt; de bestanden blijven tot de volgende ronde.
+deze core-versie kent dit taaktype niet; het is door een andere versie in de wachtrij gezet.
+het berekenen van de trending-momentopname is mislukt; de vorige blijft staan.
+het samenvatten van de dagstatistieken is mislukt; de cijfers kunnen een dag achterlopen.
+opnieuw proberen *
+taak (:kind) opnieuw proberen?
+taak opnieuw in de wachtrij gezet.
+alleen dode taken kunnen opnieuw worden geprobeerd.
+die taak bestaat niet meer.
+geen dode taken.
+geen taken in de wachtrij.
+geen lopende taken.
+auditlog
+beheerpaneel
+core-moderatie
+elke beheeractie in dit paneel. alleen toevoegen; elk item bevat de hash van het vorige.
+elke moderatiewijziging die core vastlegt, in dezelfde transactie als de wijziging.
+ketenstatus
+deze pagina
+keten van het beheerpaneel
+core-keten
+volledige controle
+geen schakels om te controleren op deze pagina.
+schakel naar het vorige item klopt.
+alle schakels naar de vorige items kloppen.
+de schakel naar het vorige item klopt niet bij nr
+niet uitgevoerd in deze sessie. herberekent elke hash van beide ketens.
+beide ketens verifiëren
+herberekent elke hash; de controle zelf wordt ook vastgelegd.
+voer de volledige controle van beide ketens uit vanuit het log van het beheerpaneel.
+beide auditketens geverifieerd.
+een auditketen heeft de verificatie niet doorstaan.
+gebroken
+intact
+eerste foute item bij nr
+een item kon niet worden gelezen
+item gecontroleerd
+items gecontroleerd
+dit item sluit niet aan op het item eronder
+nieuwste
+geen items.
+paste verborgen.
+paste verwijderd.
+paste hersteld.
+paste definitief gewist.
+paste vastgezet.
+paste losgemaakt.
+inhoudshashes op de blokkeerlijst gezet.
+versie uit de geschiedenis verwijderd.
+maker verbannen.
+reactie verborgen.
+reactie hersteld.
+reactie verwijderd.
+geef een reden (1 tot 500 tekens, één regel) en vink het bevestigingsvakje aan.
+kies een rol en vink het bevestigingsvakje aan.
+notities zijn maximaal 500 tekens op één regel.
+dat item was al gesloten.
+die reactie bestaat niet meer of kan niet zo veranderen.
+de paste kan vanuit de huidige status niet zo veranderen.
+alleen actieve openbare pastes kunnen worden vastgezet.
+er kunnen maximaal 10 pastes worden vastgezet.
+de ip-hash van de maker wordt voor deze paste niet meer bewaard.
+dat is al zo ingesteld.
+de actie botst met de huidige status.
+wijzigingen
+huidig
+verwijderd door de auteur
+verwijderd door het team
+versie verwijderen
+reden voor het verwijderen van versie
+versie van paste definitief verwijderen? inhoud, titel en bericht worden gewist.
+een versie verwijderen wist haar inhoud, titel en bericht; nummer en tijden blijven in de geschiedenis. de huidige versie kan niet worden verwijderd.
+geen versies.
+auteurs vragen om een moderatiebeslissing te herzien. toekennen herstelt de paste; afwijzen vereist een notitie, die de auteur ziet.
+terug naar open bezwaren
+terug naar toegekende bezwaren
+terug naar afgewezen bezwaren
+terug naar gesloten bezwaren
+beslist
+paste openen voor de voorvertoning
+toekennen herstelt de paste voor iedereen; afwijzen laat de beslissing staan. de auteur ziet de uitkomst en de notitie, nooit je naam.
+verplicht bij afwijzen, optioneel bij toekennen, hoogstens 1000 tekens. de auteur ziet hem.
+toekennen
+het bezwaar toekennen en paste herstellen?
+het bezwaar voor paste afwijzen?
+bezwaar toegekend; de paste is hersteld.
+bezwaar afgewezen.
+kies toekennen of afwijzen, schrijf bij afwijzen een notitie en vink het bevestigingsvakje aan.
+geen open bezwaren.
+geen toegekende bezwaren.
+geen afgewezen bezwaren.
+geen gesloten bezwaren.
+moderatienotities
+alleen het team ziet notities. ze blijven bij de paste, het account of de verzameling.
+geen notities.
+nieuwe notitie
+tot 2000 tekens; wordt zonder de tekst in het auditlog vastgelegd.
+notitie toevoegen
+reden voor het verwijderen van de notitie van
+deze notitie van verwijderen?
+notitie toegevoegd.
+notitie verwijderd.
+notities hebben 1 tot tekens platte tekst.
+die notitie bestaat niet meer.
+er is niets met die id om een notitie aan te hangen.
+verzamelingen kunnen net als pastes worden gemeld. verberg er een om hem voor iedereen behalve de eigenaar uit beeld te halen, of verwijder hem definitief.
+eigenaar
+bijgewerkt
+pastes in de verzameling
+meldingen over deze verzameling
+verbergen houdt de verzameling voor de eigenaar; verwijderen wist hem samen met zijn lijst definitief; herstellen maakt verbergen ongedaan. de pastes blijven altijd onaangeroerd.
+verzameling verbergen voor iedereen behalve de eigenaar?
+verzameling herstellen?
+verzameling definitief verwijderen?
+verzameling verborgen.
+verzameling hersteld.
+de verzameling bestaat niet meer.
+geen verzamelingen.
+bulkactie
+kies een actie
+selecteren
+vink rijen aan, kies een actie en bekijk de voorvertoning. er verandert niets voordat je op de volgende pagina bevestigt. hoogstens 100 tegelijk.
+pastes verbergen
+pastes verwijderen
+pastes herstellen
+pastes definitief wissen *
+reacties verbergen
+meldingen afhandelen
+meldingen afwijzen
+markeringen bevestigen
+markeringen afwijzen
+doelen
+bulk-id
+zouden veranderen, zouden worden overgeslagen
+gewijzigd, overgeslagen
+resultaten
+dit is een voorvertoning: er is nog niets veranderd.
+klaar: gewijzigd. elke wijziging staat met deze bulk-id in het auditlog.
+waarom
+gewijzigd
+zou veranderen
+overgeslagen
+het kan vanuit de huidige staat niet zo veranderen.
+het bestaat niet.
+het is al weg.
+je rol mag dit niet.
+er was geen tijd meer; maak voor de rest een nieuwe voorvertoning.
+toepassen
+past de actie één keer toe op de doelen die als ‘zou veranderen’ zijn gemarkeerd.
+toepassen op doelen?
+er zou niets veranderen.
+deze voorvertoning kan tot worden toegepast.
+bulkactie klaar: gewijzigd, overgeslagen.
+kies een actie.
+vink 1 tot rijen aan.
+geef een reden (1 tot 500 tekens, één regel).
+vink het bevestigingsvakje aan.
+alleen admins mogen definitief wissen, na bevestiging van hun wachtwoord.
+te veel moderatieacties. probeer het over een minuut opnieuw.
+te veel voorvertoningen. probeer het over min opnieuw.
+deze voorvertoning is al toegepast of verlopen.
+proof of work: bezig...
+proof of work: bezig... het formulier gaat weg zodra het klaar is
+proof of work: nieuwe opgave ophalen...
+proof of work: klaar
+proof of work: gestopt, het formulier gaat zonder (er gelden strengere limieten)
+proof of work: niet beschikbaar, het formulier gaat zonder (er gelden strengere limieten)
+stop ]
+opnieuw ]
+· · boven de limiet van bytes
+versleutelen in je browser...
+versleuteld in je browser; verzenden...
+versleutelde pastes mogen maximaal bytes tekst bevatten
+deze paste kan niet worden ontsleuteld: de sleutel of de wachtzin is verkeerd, of de gegevens zijn gewijzigd
+versleutelen mislukt, er is niets verzonden
+deze paste is end-to-end versleuteld en de link bevat geen sleutel; vraag de auteur om de volledige link
+deze link is onvolledig: een paste met alleen een wachtzin heeft de volledige link met en de wachtzin nodig
+het sleuteldeel van de link is ongeldig
+deze paste is beveiligd met een wachtzin; voer die in om te ontsleutelen
+dit apparaat kon het geheugen niet leveren dat de wachtzinbeveiliging nodig heeft
+de vervaltijd die de auteur voor deze paste instelde is voorbij, dus hij wordt niet getoond
+deze browser kan hier niet veilig end-to-end versleutelen (er is webcrypto, web workers en webassembly via een beveiligde verbinding nodig)
+met deze invoer kon de versleuteling niet worden voorbereid
+de tekst kan niet worden versleuteld: hij moet geldige tekst zonder NUL-tekens zijn en mag hoogstens bytes hebben
+de titel kan niet worden versleuteld: hoogstens 120 tekens, zonder stuur- of richtingstekens
+deze syntaxis kan niet met de paste worden versleuteld
+deze vervaltijd kan niet met de paste worden versleuteld
+de reactie moet 1 tot 2000 tekens hebben, zonder stuur- of richtingstekens
+de wachtzin moet 1 tot bytes lang zijn
+een paste met alleen een wachtzin heeft een wachtzin van minstens tekens nodig
+deze wachtzinsterkte is niet beschikbaar
+de wachtzin wordt versterkt (:memory MiB, rondes); dit kan even duren...
+sleutel controleren...
+ontsleutelen... van
+versleutelen... van
+versleuteld resultaat controleren...
+reacties ontsleutelen... van
+versieketen controleren... van
+annuleren ]
+ontsleutelen ]
+gestopt; er is niets ontsleuteld
+gestopt; er is niets verzonden
+zonder titel
+syntaxis:
+vervaltijd van de auteur: UTC
+verzegeld als na lezen vernietigen
+versleutelde versie
+de auteur verzegelde deze paste als na lezen vernietigen, maar de server toont hem als gewone paste
+deze link zet versie vast, dus die versie wordt getoond
+link naar deze versie ]
+de sleutel is uit de adresbalk gehaald; kopieert nog steeds de volledige link, en voor opnieuw laden is de link weer nodig
+de wachtzin is nooit deel van de link: deel hem apart
+voer een wachtzin in voor deze beveiliging
+de wachtzinnen komen niet overeen
+standaard: MiB, rondes
+sterk: MiB, rondes
+maximaal: MiB, rondes (kan op telefoons mislukken)
+wachtzin
+het formulier kwam terug met je versleutelde tekst; die wordt weer in de editor ontsleuteld...
+het formulier kwam terug; je tekst is opnieuw ontsleuteld in de editor gezet
+het formulier kwam terug met versleutelde tekst, maar de adresbalk bevat de sleutel niet meer
+deze reactie kan niet worden ontsleuteld
+deze reactie hoort bij een versie die niet kon worden gecontroleerd
+je reactie wordt in je browser versleuteld...
+de paste moet eerst worden ontsleuteld voordat je kunt reageren
+beoordelingssleutel wordt in je browser gemaakt...
+de beoordelingssleutel is bijgevoegd: moderators kunnen precies deze versie lezen
+de beoordelingssleutel is bijgevoegd: moderators kunnen precies deze reactie lezen
+voer de wachtzin in om de beoordelingssleutel bij te voegen
+de beoordelingssleutel is nog niet klaar; vink het vakje uit om zonder te melden
+er is geen beoordelingssleutel bijgevoegd
+huidige versie wordt in je browser ontsleuteld...
+nieuwe versie wordt met dezelfde sleutel versleuteld...
+ontsleuteld; je wijzigingen worden bij opslaan met dezelfde sleutel versleuteld
+de paste moet eerst worden ontsleuteld voordat hij kan worden bewerkt
+bron wordt in je browser ontsleuteld...
+de bron is in de editor ontsleuteld; de fork krijgt een nieuwe sleutel en een eigen link
+ontsleutelen in je browser...
+ontsleuteld in je browser; de sleutel heeft hem nooit verlaten
+de eerste van regels worden getoond; kopiëren of de cli geeft je de hele tekst
+beide versies worden ontsleuteld en in je browser vergeleken...
+de vergelijking kon niet worden gemaakt
+regel toegevoegd
+regels toegevoegd
+regel verwijderd
+regels verwijderd
+regel ongewijzigd
+regels ongewijzigd
+beide versies hebben dezelfde tekst
+de wijziging is te groot voor een vergelijking per regel, dus de hele tekst wordt als vervangen getoond
+de vergelijking stopt na 5000 regels
+- markeert verwijderde regels en + toegevoegde; gewijzigde woorden zijn onderstreept
+de code van een versleutelde paste heeft de sleutel uit de link nodig, dus hij wordt hier in je browser gemaakt
+in je browser gemaakt uit de link; er is niets verzonden
+svg downloaden ]
+voor deze link kon geen code worden gemaakt
+je browser vraagt zo om je toegangssleutel
+wachten op je toegangssleutel...
+toegangssleutel bevestigd; verzenden...
+toegangssleutel bevestigd; je kunt het formulier nu verzenden
+de vraag om je toegangssleutel is geannuleerd of verlopen; probeer het opnieuw
+deze browser kan hier geen toegangssleutels gebruiken
+deze pagina is te oud voor een toegangssleutel; laad hem opnieuw en probeer het nog eens
+de toegangssleutel kon niet worden gebruikt; probeer het opnieuw
+ontsleutelen met de beoordelingssleutel van de melder...
+in je browser ontsleuteld met de beoordelingssleutel van de melder
+de beoordelingssleutel opent deze inhoud niet
+elk bestand ophalen en de hashes vergelijken...
+afwijking ]
+onbereikbaar ]
+(geen integriteit)
+elk bestand komt overeen met de gepubliceerde hashes, en elk script en elke stylesheet van deze pagina is erdoor vastgelegd
+controle mislukt; vertrouw deze client niet
+controles mislukt; vertrouw deze client niet
+de digest komt niet overeen met de vermelde bestanden; vertrouw deze client niet
+de bestandslijst op deze pagina is ongeldig
+deze browser kan hier geen hashes berekenen (er is webcrypto via een beveiligde verbinding nodig)
+kopiëren ]
+gekopieerd ]
+druk op ctrl+c om te kopiëren
+je niet-verzonden concept is hersteld
+weggooien ]
+teken over
+tekens over
+teken boven de limiet
+tekens boven de limiet
+de wachtwoorden komen niet overeen
+het wachtwoord moet minstens tekens hebben
+het wachtwoord is langer dan tekens
+het wachtwoord bevat besturingstekens
+het wachtwoord mag niet je gebruikersnaam zijn
+naar de inhoud
+platte tekst. zonder franje.
+hoofdmenu
+archief
+trending
+vandaag
+voorwaarden
+privacy
+contact
+statistieken
+controleren
+pagina’s
+eerste pagina
+volgende pagina
+vorige pagina
+bekeken
+lezers
+hier staat nog niets.
+kies de taal van de interface. pastes, titels en reacties worden nooit vertaald.
+huidige taal:
+proof of work: vereist javascript, het formulier gaat zonder (er gelden strengere limieten)
+terug naar home
+ongeldig verzoek
+het verzoek kon niet worden begrepen.
+verboden
+dat mag je niet doen.
+niet gevonden
+op dit adres staat niets. het heeft misschien nooit bestaan, of het is niet zichtbaar voor jou.
+methode niet toegestaan
+dit adres accepteert dit soort verzoek niet.
+conflict
+die actie is in de huidige toestand niet mogelijk.
+verdwenen
+deze paste bestaat niet meer.
+te groot
+het verzoek is groter dan toegestaan.
+pagina verlopen
+het formulier is verlopen of kwam niet van deze site. ga terug, laad de pagina opnieuw en probeer het nog eens.
+ongeldig
+het verzoek was niet geldig.
+rustig aan
+te veel verzoeken. probeer het over s opnieuw.
+deze inhoud is geblokkeerd door de moderators.
+serverfout
+er ging iets mis aan onze kant. de fout is gelogd.
+niet beschikbaar
+de dienst is nu niet beschikbaar. probeer het over een minuut opnieuw.
+fout in verzoek
+het verzoek kon niet worden voltooid.
+deze paste is verlopen.
+deze paste is vernietigd nadat hij gelezen werd.
+deze paste is gewist door de auteur.
+deze paste is verwijderd door de moderators.
+deze paste is zo vaak geopend als de auteur toestond.
+deze versie is uit de geschiedenis verwijderd.
+je toegang tot doxland is opgeschort.
+je kunt deze paste niet verwijderen.
+je kunt je eigen paste niet melden.
+versleutelde pastes kunnen niet van de server worden gedownload; ontsleutel ze in de browser of met de cli.
+eenmalig leesbare pastes kunnen niet worden gedownload; ze kunnen maar één keer worden gelezen.
+ontgrendel deze paste eerst met het wachtwoord.
+reacties zijn gesloten bij deze paste.
+deze paste kan niet meer worden bewerkt: hij is niet actief, verloopt of wordt vernietigd, of hij heeft al 100 versies.
+deze paste kan niet worden geforkt: pastes met na lezen vernietigen, een weergavelimiet of een wachtwoord blijven bij hun auteur.
+pastes met na lezen vernietigen of een weergavelimiet kunnen niet worden geforkt.
+deze versies kunnen niet op de server worden vergeleken.
+deze paste kan niet aan een verzameling worden toegevoegd.
+voor deze paste is er geen moderatiebeslissing om bezwaar tegen te maken.
+tegen deze beslissing is al bezwaar gemaakt.
+de paste is intussen gewijzigd. laad hem opnieuw en bewerk de huidige versie.
+er is niets veranderd, dus er is geen versie opgeslagen.
+er is een limiet bereikt. verwijder eerst iets.
+deze paste kan maar een beperkt aantal keren worden geopend. open hem via zijn pagina.
+deze paste wordt bij het lezen vernietigd. open hem via zijn pagina.
+de server is bezig met andere vergelijkingen. probeer het zo opnieuw.
+het verzoek duurde te lang en is gestopt. probeer het opnieuw.
+als dit jouw paste was, kun je via je pastelijst bezwaar maken tegen de beslissing.
+mijn pastes en bezwaren
+doxland: recente pastes
+de nieuwste openbare pastes
+doxland: pastes van
+de nieuwste openbare pastes van
+doxland:
+een verzameling van
+op dit adres is geen feed.
+de feed is nu niet beschikbaar. probeer het over een minuut opnieuw.
+bekijken op doxland
+hier wordt alleen de eerste regel getoond.
+hier worden alleen de eerste regels getoond.
+deze paste bestaat niet of kan niet worden ingesloten.
+te veel verzoeken. probeer het over een minuut opnieuw.
+doxland is nu niet beschikbaar.
+platte tekst
+openbaar
+niet vermeld
+minuten
+weergave
+verloopt nooit
+geforkt van versie
+geforkt van een paste die niet beschikbaar is
+nog weergave
+nog weergaven
+nog geen openbare pastes. wees de eerste.
+meer in het archief
+nu trending
+het archief is leeg.
+zoekterm
+doorzoekt titels en tekst van openbare pastes. niet-vermelde, privé-, wachtwoord-, eenmalig leesbare en versleutelde pastes zijn nooit doorzoekbaar. 2 tot 100 tekens.
+zoeken:
+geen openbare paste gevonden.
+geen exacte woordovereenkomsten. vergelijkbare titels worden getoond.
+lid sinds
+openbare pastes van
+geen openbare pastes.
+plak hier je tekst
+(optioneel)
+paste aanmaken
+anonieme pastes krijgen een eenmalig verwijdertoken. log in om je pastes te beheren en privépastes te plaatsen.
+de tekst, de titel en de instellingen worden in je browser versleuteld voordat ze worden verzonden. de server bewaart alleen de versleutelde envelop en kan die nooit lezen. wie de volledige link heeft, kan de paste lezen, tenzij er ook een wachtzin nodig is.
+versleutelen in de browser (vereist javascript)
+(optioneel, alleen bij versleuteling)
+looptijd
+reacties toestaan
+versleuteling
+versleutelen in browser
+automatisch herkennen
+de paste is niet aangemaakt. verbeter de velden die hieronder zijn gemarkeerd.
+de proof of work is niet geaccepteerd. hij is vernieuwd; verstuur opnieuw.
+te veel pastes vanaf je adres. probeer het over s opnieuw. je tekst staat hieronder.
+deze inhoud staat op de blokkeerlijst en kan niet worden geplaatst.
+de paste-engine is niet beschikbaar. je tekst staat hieronder; probeer het over een minuut opnieuw.
+de paste is niet geaccepteerd.
+de paste waarmee je begon, kan niet meer worden geforkt.
+tot 1000 weergaven, daarna is de paste weg.
+beveiliging
+sleutel in de link
+sleutel in de link en een wachtzin
+alleen een wachtzin
+iedereen met de volledige link kan de paste lezen.
+de link alleen is niet genoeg: deel de wachtzin op een andere manier.
+de link bevat geen sleutel. gebruik minstens 12 tekens; iedereen met de link kan proberen een zwakke wachtzin te raden.
+wordt nooit verzonden en nooit opgeslagen. een vergeten wachtzin kan niet worden hersteld.
+sterkte
+standaard
+sterk (trager)
+sterkst (veel trager, vraagt meer geheugen)
+hoe moeilijk de wachtzin met brute kracht te raden is. sterkere instellingen maken het openen op elk apparaat trager.
+de sleutel na het aanmaken uit de adresbalk halen
+deze paste is vernietigd. dit is de enige keer dat hij wordt getoond; herladen brengt hem niet terug.
+deze paste is verborgen door moderators. alleen jij en het team kunnen hem zien.
+deze paste is verwijderd door moderators (teamweergave).
+deze paste is end-to-end versleuteld. hij is alleen te lezen met javascript en de volledige link, inclusief het deel na
+ontsleutelen
+de eerste van regel wordt getoond. gebruik of voor de hele paste.
+de eerste van regels worden getoond. gebruik of voor de hele paste.
+downloaden
+melden
+forken
+geschiedenis
+bladwijzer
+bladwijzer verwijderen
+aan verzameling toevoegen
+bewerken
+reacties (:count)
+deze reactie verwijderen?
+nog geen reacties.
+reactie plaatsen
+(log in om te reageren)
+reactie geplaatst.
+reacties op
+terug naar de paste
+versleutelde reactie]
+je reactie wordt in je browser versleuteld met de sleutel van deze paste. alleen wie de link heeft, kan hem lezen.
+reageren op een versleutelde paste vereist javascript.
+wachtwoord vereist
+deze paste is beveiligd met een wachtwoord.
+ontgrendelen
+deze paste wordt vernietigd nadat je hem hebt gelezen.
+hij kan precies één keer worden gelezen. als je doorgaat, kan niemand hem nog openen, jij ook niet. kopieer wat je nodig hebt voordat je de pagina verlaat.
+lezen en vernietigen
+niet nu
+deze paste is vernietigd. deze pagina kan nog seconden opnieuw worden geladen; daarna kan niemand hem meer openen.
+verwijdertoken
+paste aangemaakt.
+bewaar dit verwijdertoken nu. het wordt maar één keer getoond en kan niet worden hersteld.
+token kopiëren
+om de paste later te verwijderen, open je dit adres en voer je het token in:
+het verwijdertoken van deze paste is al getoond. het kan niet opnieuw worden getoond.
+adres van de paste:
+paste bekijken
+paste verwijderen
+voer het verwijdertoken in dat je kreeg toen de paste werd aangemaakt.
+deze paste is van jou. verwijderen kan niet ongedaan worden gemaakt.
+deze paste verwijderen? dit kan niet ongedaan worden gemaakt.
+paste melden
+reactie melden
+kies een reden
+persoonsgegevens van anderen
+meldingen gaan naar menselijke moderators. zeg wat er mis is en waar; herhaal geen persoonsgegevens uit de paste.
+melding versturen
+melding ontvangen. bedankt; een moderator kijkt ernaar.
+je hebt dit al gemeld. een moderator kijkt ernaar.
+moderators deze versie laten lezen
+moderators deze reactie laten lezen
+moderators kunnen versleutelde pastes niet lezen. als je dit aanvinkt, voeg je sleutels toe die precies deze versie openen, alleen voor moderators. ze bevatten nooit je link of een wachtzin en worden verwijderd als de melding wordt gesloten.
+moderators kunnen versleutelde reacties niet lezen. als je dit aanvinkt, voeg je een sleutel toe die de reacties van deze paste opent, alleen voor moderators. hij wordt verwijderd als de melding wordt gesloten.
+deze paste is versleuteld. moderators kunnen hem alleen lezen als je de sleutel bijvoegt, en daarvoor zijn javascript en de volledige link nodig.
+verzameling melden
+verzameling:
+meldingen gaan naar menselijke moderators. verzamelingen mogen geen informatie over personen bundelen. zeg wat er mis is; herhaal geen persoonsgegevens.
+te veel pogingen. probeer het over s opnieuw.
+dat verwijdertoken is niet geldig voor deze paste.
+schrijf eerst iets.
+reacties mogen maximaal tekens hebben.
+de reactie is niet geaccepteerd.
+de versleutelde reactie is niet geaccepteerd; laad de pagina opnieuw en probeer het nog eens.
+deze paste heeft zijn reactielimiet bereikt.
+reacties op deze paste moeten in je browser worden versleuteld; zet javascript aan en laad de pagina opnieuw.
+de paste is gewijzigd terwijl je schreef; laad de pagina opnieuw en verzend de reactie nogmaals.
+kies een reden.
+de details moeten platte tekst zijn.
+details mogen maximaal tekens hebben.
+de melding is niet geaccepteerd.
+zoek op 2 tot 100 tekens.
+de bijgevoegde sleutel past niet bij deze paste. laad de pagina opnieuw en probeer het nog eens, of verzend de melding zonder sleutel.
+doxland heeft een kleine json-api voor scripts en de cli. alles wat de site met pastes doet, kan de api ook, behalve moderatie.
+basis-url:
+openapi
+endpoints
+methode
+wat het doet
+optionele sleutel
+sleutel van de eigenaar of verwijdertoken
+eigenaarssleutel
+liveness-check
+syntax-id’s en namen
+een proof-of-work-opgave voor anonieme pastes, meldingen en registraties
+een paste aanmaken
+metadata en inhoud van een paste; telt een weergave (pastes met een weergavelimiet vereisen
+een paste met wachtwoord lezen
+een paste met na lezen vernietigen of een weergavelimiet lezen; verbruikt één weergave en geeft een toestemming van 60 s om hem opnieuw te lezen
+een paste verwijderen (header X-Delete-Token voor anonieme pastes)
+het openbare archief, nieuwste eerst
+alle pastes van de eigenaar van de sleutel
+deze api als openapi-document
+de opgeslagen bytes als
+de versiegeschiedenis, nieuwste eerst
+één versie met haar inhoud
+een nieuwe versie opslaan verplicht)
+een eerdere versie definitief wissen
+twee versies regel voor regel vergelijken
+openbare forks van een paste
+de versleutelde versie met deze envelop-id (vastgezette links)
+een openbare of niet-vermelde verzameling, 50 items per pagina
+de trending-momentopname
+dagelijkse openbare statistieken
+één versie als
+elk veld is verplicht; onbekende velden worden geweigerd. pow mag null zijn.
+velden
+string, maximaal 120 tekens nadat besturings- en bidi-tekens zijn verwijderd; leeg wordt getoond als zonder titel
+string, 1 byte tot 2 MiB zonder nul; byte voor byte opgeslagen
+een id uit of auto om hem te herkennen; text bij versleuteling
+never, (30 dagen) of
+public, unlisted of private (vereist een sleutel)
+boolean; de paste wordt vernietigd bij de eerste lezing via
+null of 6 tot 128 tekens; lezers hebben het nodig om te ontgrendelen
+boolean; content moet dan een end-to-end envelop in formaat zijn
+boolean; altijd false bij na lezen vernietigen
+null, of voor anoniem plaatsen
+null of 1 tot 1000; de paste is weg na zoveel keer lezen via niet met
+null of de fork is nooit zichtbaarder dan zijn bron
+null; alles wat de versleuteling nodig heeft, zit in de envelop
+proof of work
+snelheidslimieten
+elk api-antwoord vermeldt welke limiet gold en hoeveel er nog over is. een bevat ook retry-after in seconden.
+fouten
+fouten zijn json met een vaste code. message is een korte engelse zin; fields somt bij validatiefouten de veldcodes op.
+end-to-end-versleuteling
+versleutelde pastes worden door de client versleuteld; de server bewaart en levert alleen de envelop (formaat in blokken van 64 kib, een sleutelcommitment, optionele de sleutel reist alleen in het deel van de link, een wachtzin nooit. versies en reacties van een versleutelde paste worden ook versleuteld.
+weergavelimieten
+doxland is ook een opdrachtregelclient. hij plaatst, bewerkt en leest pastes, lost de proof of work voor je op en versleutelt in hetzelfde formaat als de browser.
+bouwen
+de client is één go-binary in de map cli van de broncode.
+gebruik
+opdrachten
+opdracht
+variabele
+betekenis
+maakt een paste van standaardinvoer of van elk bestand ("-" is standaardinvoer)
+een paste tonen of, met --rev, één versie; ontsleutelt als de url de sleutel bevat
+verwijdert een paste met je api-sleutel of met het anonieme verwijdertoken
+toont je pastes (met een api-sleutel) of het openbare archief
+toont de syntax-id’s
+toont of wijzigt de configuratie; de api-sleutel wordt nooit getoond en nooit uit argumenten gehaald
+toont de versie of de volledige hulp
+een nieuwe versie opslaan uit een bestand of standaardinvoer; versleutelde pastes worden opnieuw versleuteld met de sleutel uit de url
+de versies van een paste tonen
+twee versies vergelijken; kleur alleen in een terminal en nooit met
+je eigen kopie van een paste of van één versie maken
+de trending pastes tonen
+de openbare statistieken tonen
+een qr-code van een link in de terminal tekenen; de link verlaat je computer nooit
+de scripts die een instantie serveert vergelijken met je eigen reproduceerbare build
+vlaggen van paste
+titel (standaard: de bestandsnaam)
+syntaxis-id uit doxland langs, of auto (standaard: op basis van de bestandsextensie, anders text)
+never, of (standaard never)
+public, unlisted of private (private vereist een api-sleutel)
+vernietigt de paste nadat hij één keer is gelezen
+schakelt reacties uit
+beveiligt met een wachtwoord op de server, gevraagd in de terminal
+leest dat wachtwoord uit de eerste regel van standaardinvoer
+versleutelt end-to-end; de sleutel staat alleen in de getoonde url
+vraagt ook een wachtzin, in de terminal (impliceert --encrypt)
+leest die wachtzin uit de eerste regel van standaardinvoer (impliceert --encrypt)
+slaat de proof of work over voor anonieme pastes (er gelden strengere limieten)
+N weergaven toestaan (1 tot 1000), daarna is de paste weg
+omgeving
+de doxland-instantie (standaard
+api-sleutel; pastes zijn dan van je account en privépastes worden mogelijk
+verwijdertoken voor doxland delete
+voorbeelden
+exitcodes
+gebruiksfout
+niet gevonden of verdwenen
+niet geautoriseerd of verboden
+snelheidslimiet bereikt
+geweigerd door de server
+server of netwerk niet beschikbaar
+ontsleutelen mislukt of sleutel ontbreekt
+opmerkingen
+opties voor bewerken en forken
+nieuwe titel
+nieuwe syntaxis-id, of auto
+nieuwe zichtbaarheid; een fork is nooit zichtbaarder dan zijn bron
+nieuwe vervaltijd vanaf nu, of keep
+bericht van één regel voor de geschiedenis (niet voor versleutelde pastes)
+de versie om te lezen of te forken
+gebruiksvoorwaarden
+doxland is een plek voor tekst: code, logs, notities, configs. door iets te plaatsen ga je akkoord met deze voorwaarden. ze zijn met opzet kort.
+verboden inhoud
+verzamelingen, forks en insluitingen
+jouw inhoud
+geen garantie
+doxland bewaart zo weinig mogelijk. er zijn geen analytics, geen scripts van derden, geen lettertypen of afbeeldingen van andere sites en geen advertenties.
+wat wordt bewaard
+ip-adressen
+cookies
+versleutelde pastes
+voor misbruikmeldingen, verwijderverzoeken en juridische kennisgevingen schrijf je naar:
+misbruik en verwijdering:
+op deze instantie is geen contactadres ingesteld. gebruik in plaats daarvan bij de paste.
+wat je meestuurt
+wat je kunt verwachten
+de snelste manier om één paste, reactie of verzameling te melden is de link
+versleutelde paste
+deze paste is end-to-end versleuteld. hij opent in je browser met de sleutel uit de link.
+deze paste is end-to-end versleuteld en vereist de sleutel uit de link en een wachtzin.
+deze paste is end-to-end versleuteld met een wachtzin.
+voor het lezen van een versleutelde paste is javascript nodig. de server kan hem niet voor je ontsleutelen.
+de wachtzin wordt alleen in je browser gecontroleerd.
+link kopiëren
+sleutel verbergen
+de link bevat de sleutel: iedereen aan wie je hem geeft, kan deze paste lezen. haalt hem uit de adresbalk en de geschiedenis van dit tabblad.
+deze client controleren
+controleer of de code die in je browser versleutelt de gepubliceerde build is.
+paste met weergavelimiet
+deze paste kan nog keer worden geopend. openen verbruikt er één.
+elke keer openen telt, wie het ook doet. na de laatste is de paste voorgoed weg. kopieer wat je nodig hebt voordat je de pagina verlaat.
+openen (verbruikt één weergave)
+jij bent de auteur: als auteur openen verbruikt geen weergave.
+jij bent de auteur: jouw lezen verbruikt geen weergave.
+nog weergave over. deze pagina binnen s opnieuw laden verbruikt er geen.
+nog weergaven over. deze pagina binnen s opnieuw laden verbruikt er geen.
+dat was de laatste weergave. deze pagina kan nog seconden opnieuw worden geladen; daarna is de paste weg.
+elke bewerking bewaart de vorige versie. verwijderde versies zijn voorgoed gewist.
+elke bewerking bewaart de vorige versie. verwijder een versie om haar inhoud, titel en bericht voorgoed te wissen, bijvoorbeeld als je per ongeluk een geheim hebt geplakt.
+bericht
+bekijken
+versie definitief verwijderen? inhoud, titel en bericht worden gewist.
+bevestig dat de versie moet worden verwijderd.
+die versie kan niet worden verwijderd: het is de huidige of hij is al verwijderd.
+versie verwijderd.
+verwijderd door de moderators
+versie van
+vergelijken met huidige
+deze versie forken
+bericht:
+wijzigingen van versie naar versie
+diff versie naar
++:count regel
++:count regels
+-:count regel
+-:count regels
+ongewijzigd
+de twee versies hebben dezelfde inhoud. alleen de titel of de instellingen zijn veranderd.
+deze versies verschillen te veel voor een vergelijking per regel. elke gewijzigde regel wordt als verwijderd en toegevoegd getoond.
+de vergelijking is langer dan 5000 regels en is afgekapt. de aantallen hierboven gelden voor alles.
+verwijderde regels zijn rood, toegevoegde groen, gewijzigde woorden onderstreept. markeert onzichtbare en richtingstekens.
+deze paste is end-to-end versleuteld, dus beide versies worden in je browser vergeleken.
+voor het vergelijken van versleutelde versies is javascript nodig.
+paste bewerken
+nog versie mogelijk
+nog versies mogelijk
+huidige behouden
+optioneel, één regel, hoogstens 200 tekens. zichtbaar in de geschiedenis.
+opslaan maakt een nieuwe versie; de vorige blijft in de geschiedenis. het wachtwoord, de reacties, na lezen vernietigen en de weergavelimiet kunnen niet veranderen.
+versie opslaan
+versie opgeslagen.
+deze paste is gewijzigd terwijl je bewerkte; hij staat nu op versie je tekst staat hieronder nog. toont wat er veranderd is. opnieuw opslaan vervangt de huidige versie.
+bekijk de wijzigingen
+de huidige versie wordt in je browser ontsleuteld voordat je hem kunt bewerken.
+voor het bewerken van een versleutelde paste is javascript nodig.
+versleutelde pastes hebben geen bewerkingsberichten: een bericht zou de server vertellen wat er veranderd is.
+de versie is niet opgeslagen. verbeter de gemarkeerde velden hieronder.
+de paste is intussen gewijzigd.
+deze paste kan niet meer worden bewerkt.
+deze paste heeft 100 versies, het maximum. fork hem om verder te gaan.
+te veel bewerkingen. probeer het over s opnieuw. je tekst staat hieronder nog.
+de versie is niet geaccepteerd.
+je forkt versie de nieuwe paste is van jou en begint als kopie.
+fork annuleren
+de bron wordt in je browser ontsleuteld en de fork opnieuw versleuteld met een nieuwe sleutel.
+alleen openbaar vermelde forks worden getoond, plus je eigen.
+geen forks.
+het adres hierboven bevat geen sleutel. deel de volledige link vanaf de pastepagina, of de code hieronder, die in je browser uit de sleutel wordt gemaakt.
+insluiten
+plak dit in een webpagina om de paste in een kader te tonen. het kader toont de eerste 1000 regels en voert geen script uit.
+insluitcode kopiëren
+qr-code
+scan met de camera van een telefoon. beide codes bevatten dezelfde link.
+bloktekens
+gewone ascii
+svg downloaden
+de code van een versleutelde paste wordt in je browser gemaakt uit de sleutel in je link.
+zonder javascript kan de code niet worden getekend, omdat de sleutel de server nooit bereikt.
+de code bevat de sleutel: iedereen die hem scant, kan de paste lezen.
+je verzamelingen
+zit er al in
+meer verzamelingen
+nieuwe verzameling met deze paste
+aanmaken en toevoegen
+je hebt 100 verzamelingen, het maximum.
+notitie (optioneel)
+notitie voor deze paste in
+toegevoegd aan de verzameling.
+deze paste zit al in die verzameling.
+je kunt alleen aan je eigen verzamelingen toevoegen.
+kies een verzameling.
+je hebt bladwijzers, het maximum. verwijder er eerst een.
+toegevoegd aan de bladwijzers.
+bladwijzer verwijderd.
+atom-feed van
+deze verzameling is verborgen door de moderators. alleen jij en het team kunnen hem zien.
+niet meer beschikbaar
+deze verzameling is leeg.
+verzamelingen van
+openbare verzamelingen tonen anderen alleen openbare pastes; niet-vermelde tonen mensen met de link ook je eigen niet-vermelde pastes; privéverzamelingen zie alleen jij.
+omhoog
+omlaag
+verplaatsen
+item omhoog verplaatsen
+item omlaag verplaatsen
+nieuwe positie voor item
+deze paste uit de verzameling halen? de paste zelf blijft onaangeroerd.
+elke 5 minuten bijgewerkt; laatst bijgewerkt
+nog niet berekend.
+er is nu niets trending.
+openbare pastes met de meeste verschillende lezers van de afgelopen dagen, waarbij recentere weergaven zwaarder tellen. auteurs, het team en de maker tellen niet mee, en pastes met open meldingen of scannermarkeringen vallen af.
+hoeveel doxland wordt gebruikt, eens per dag geteld. niets hier gaat over een persoon: er zijn geen cijfers per gebruiker, per adres of per paste.
+berekend
+nieuwe pastes per dag, laatste 30 dagen
+elke paste die die dag is gemaakt, openbaar of niet.
+nog geen dagcijfers.
+meestgebruikte syntaxissen, laatste 30 dagen
+alleen openbare, onversleutelde pastes; platte tekst valt af.
+nog geen syntaxiscijfers.
+totalen
+openbare pastes
+pastes, laatste 24 u
+pastes, laatste 30 dagen
+openbare verzamelingen
+de cijfers zijn dagtotalen en worden 400 dagen bewaard.
+bezwaar maken
+je kunt de moderators vragen deze beslissing te herzien.
+de moderators hebben deze paste verborgen. jij kunt hem nog steeds zien.
+de moderators hebben deze paste verwijderd. hij wordt 30 dagen na de beslissing definitief gewist, tenzij een bezwaar wordt toegekend.
+leg de moderators uit waarom de beslissing zou moeten veranderen. ze zien je bezwaar naast de meldingen en markeringen die ertoe leidden.
+tegen elke beslissing kun je één keer bezwaar maken.
+alleen jij en het team zien het bezwaar en de uitkomst.
+tot tekens.
+bezwaar indienen
+tegen deze beslissing kan geen bezwaar meer worden gemaakt.
+mijn bezwaren
+notitie van de moderators:
+je bezwaar van wacht op een moderator.
+je bezwaar is toegekend.
+je bezwaar is afgewezen.
+je bezwaar is gesloten omdat de paste is gewijzigd.
+bezwaar ingediend. een moderator kijkt ernaar.
+je hebt al bezwaar gemaakt tegen deze beslissing.
+schrijf tot tekens.
+schrijf tot tekens platte tekst.
+de code die pastes versleutelt, draait in je browser, en de server levert hem. deze pagina toont elk script en elke stylesheet van deze build met de hash, zodat je kunt controleren of je kreeg wat er is gepubliceerd.
+deze instantie heeft geen buildmanifest, dus er valt niets te controleren.
+commit
+gebouwd
+digest
+komt overeen met de lijst
+komt niet overeen met de lijst
+elk bestand wordt in je browser gecontroleerd...
+de controle draait in je browser en vereist javascript. de hashes kun je ook met de hand vergelijken.
+bestanden
+resultaat
+niet gecontroleerd
+de integriteitswaarden waarmee deze pagina zelf is geladen:
+de build reproduceren
+check de commit uit, bouw de client en vergelijk de hashes:
+of laat de opdrachtregelclient een instantie vergelijken met je eigen build:
+een gecompromitteerde server kan ook deze pagina wijzigen. vergelijk de digest met die bij de release is gepubliceerd, buiten deze site.
+is verplicht.
+is te lang.
+is te kort.
+is ongeldig.
+moet geldige zijn.
+mag geen nul-tekens bevatten.
+kies een syntaxis uit de lijst.
+kies een looptijd uit de lijst.
+privépastes vereisen een account. log in, of kies niet vermeld.
+de versleutelde inhoud is beschadigd. laad de pagina opnieuw en probeer het nog eens.
+versleutelde pastes gebruiken altijd platte tekst.
+dit formulier is verlopen of al verzonden. controleer de tekst en verstuur hem opnieuw.
+de eerste inzending van dit formulier wordt nog opgeslagen. wacht even en bekijk je pastes voordat je het opnieuw probeert.
+vink eerst het bevestigingsvakje aan.
+een weergavelimiet kan niet worden gecombineerd met na lezen vernietigen.
+een fork kan niet zichtbaarder zijn dan de paste waar hij van komt.
+een fork van een versleutelde paste moet ook versleuteld zijn.
+heeft zijn limiet bereikt.
+er is niets veranderd.
+deze paste kan niet worden bewerkt.
+deze paste kan niet worden geforkt.
+er is geen beslissing om bezwaar tegen te maken.
+je hebt al 10 toegangssleutels. verwijder er eerst een.
+met deze toegangssleutel kun je niet zonder wachtwoord inloggen. voeg hem toe zonder die optie, of gebruik een andere.
+deze toegangssleutel is geblokkeerd omdat zijn teller terugsprong. verwijder hem en voeg hem opnieuw toe.
+dit versleutelingsformaat wordt niet meer geaccepteerd. laad de pagina opnieuw; je browser versleutelt dan met het huidige.
+de versleutelde versie sluit niet aan op de huidige. laad de pagina opnieuw en bewerk opnieuw.
+de paste is gewijzigd terwijl je schreef. laad de pagina opnieuw en plaats de reactie nogmaals.
+reacties op deze paste moeten in de browser worden versleuteld, en daarvoor is javascript nodig.
+de titel van een versleutelde paste wordt mee versleuteld.
+versleutelde pastes hebben geen bewerkingsbericht.
+je reactie is al geplaatst.
+deze versie is al opgeslagen.
+deze verzameling is al aangemaakt.
+dit bezwaar is al ingediend.

@@ -1,0 +1,13 @@
+Cześć, mam prosty skrypt, który co noc kopiuje zdjęcia z telefonu na
+dysk sieciowy. Działa, ale za każdym razem kopiuje wszystkie pliki
+od nowa, co trwa ponad godzinę.
+
+```bash
+#!/bin/bash
+for plik in /mnt/telefon/DCIM/*; do
+    cp "$plik" /mnt/nas/zdjecia/
+done
+```
+
+Jak najprościej kopiować tylko nowe pliki? Słyszałem o rsync, ale
+nie wiem, jakich opcji użyć, żeby niczego nie skasować.

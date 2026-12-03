@@ -1,0 +1,29 @@
+#import "NoteStore.h"
+
+@interface NoteStore ()
+@property (nonatomic, strong) NSMutableArray<NSString *> *notes;
+@end
+
+@implementation NoteStore
+
+- (instancetype)init {
+    self = [super init];
+    if (self) {
+        _notes = [NSMutableArray array];
+    }
+    return self;
+}
+
+- (void)addNote:(NSString *)text {
+    NSString *trimmed = [text stringByTrimmingCharactersInSet:
+                         [NSCharacterSet whitespaceAndNewlineCharacterSet]];
+    if (trimmed.length > 0) {
+        [self.notes addObject:trimmed];
+    }
+}
+
+- (NSArray<NSString *> *)allNotes {
+    return [self.notes copy];
+}
+
+@end

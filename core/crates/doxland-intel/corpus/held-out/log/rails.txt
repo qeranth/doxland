@@ -1,0 +1,6 @@
+I, [2026-10-30T11:02:13.441 #2210]  INFO -- : Started GET "/plots" for 203.0.113.77 at 2026-10-30 11:02:13 +0000
+I, [2026-10-30T11:02:13.446 #2210]  INFO -- : Processing by PlotsController#index as HTML
+D, [2026-10-30T11:02:13.452 #2210] DEBUG -- :   Plot Load (1.9ms)  SELECT "plots".* FROM "plots" ORDER BY "plots"."id" ASC
+I, [2026-10-30T11:02:13.470 #2210]  INFO -- :   Rendered plots/index.html.erb within layouts/application (Duration: 14.2ms)
+I, [2026-10-30T11:02:13.471 #2210]  INFO -- : Completed 200 OK in 25ms (Views: 15.8ms | ActiveRecord: 1.9ms)
+E, [2026-10-30T11:03:40.002 #2211] ERROR -- : ActionController::RoutingError (No route matches [GET] "/wp-login.php")

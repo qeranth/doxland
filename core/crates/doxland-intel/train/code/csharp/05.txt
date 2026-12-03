@@ -1,0 +1,17 @@
+public record Order(int Id, string Customer, decimal Amount);
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        var orders = new List<Order>
+        {
+            new Order(1, "north", 12.5m),
+            new Order(2, "south", 40m),
+        };
+        foreach (var group in orders.GroupBy(o => o.Customer))
+        {
+            Console.WriteLine($"{group.Key}: {group.Sum(o => o.Amount)}");
+        }
+    }
+}

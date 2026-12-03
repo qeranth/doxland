@@ -1,0 +1,9 @@
+-module(shapes).
+-export([area/1]).
+
+-record(rect, {w, h}).
+
+area({circle, R}) -> math:pi() * R * R;
+area(#rect{w = W, h = H}) -> W * H;
+area({square, S}) when S > 0 -> S * S;
+area(_) -> {error, unknown_shape}.

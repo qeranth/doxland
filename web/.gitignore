@@ -1,0 +1,14 @@
+/vendor
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/framework/phpstan
+/storage/framework/phpunit
+/.phpunit.cache
+.phpunit.result.cache
+.env
+.env.*
+!.env.example
+*.log

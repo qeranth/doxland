@@ -1,0 +1,11 @@
+import std.conv;
+import std.stdio;
+
+void main(string[] args)
+{
+    foreach (arg; args[1 .. $])
+    {
+        auto n = arg.to!int;
+        writeln(n * 2);
+    }
+}

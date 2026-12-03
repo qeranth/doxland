@@ -1,0 +1,28 @@
+2026/11/02 18:00:13.812  INFO  tls.obtain  handled request
+2026/11/02 18:00:15.594  INFO  tls.obtain  certificate obtained successfully
+2026/11/02 18:00:27.849  ERROR  http.handlers.reverse_proxy  handled request
+2026/11/02 18:00:39.806  WARN  http.log.access  handled request
+2026/11/02 18:00:41.141  WARN  http.log.access  handled request
+2026/11/02 18:00:48.312  INFO  http.handlers.reverse_proxy  certificate obtained successfully
+2026/11/02 18:00:50.680  ERROR  http.handlers.reverse_proxy  handled request
+2026/11/02 18:00:54.456  WARN  http.log.access  certificate obtained successfully
+2026/11/02 18:01:02.565  INFO  http.handlers.reverse_proxy  certificate obtained successfully
+2026/11/02 18:01:08.721  ERROR  http.handlers.reverse_proxy  dial tcp 127.0.0.1:9000: connection refused
+2026/11/02 18:01:19.888  INFO  tls.obtain  dial tcp 127.0.0.1:9000: connection refused
+2026/11/02 18:01:19.650  INFO  http.handlers.reverse_proxy  upstream unhealthy
+2026/11/02 18:01:25.942  ERROR  tls.obtain  upstream unhealthy
+2026/11/02 18:01:35.000  ERROR  http.handlers.reverse_proxy  dial tcp 127.0.0.1:9000: connection refused
+2026/11/02 18:01:44.533  INFO  http.handlers.reverse_proxy  handled request
+2026/11/02 18:01:48.577  WARN  http.log.access  certificate obtained successfully
+2026/11/02 18:01:59.646  WARN  http.log.access  upstream unhealthy
+2026/11/02 18:02:01.303  INFO  http.handlers.reverse_proxy  handled request
+2026/11/02 18:02:12.124  INFO  http.log.access  certificate obtained successfully
+2026/11/02 18:02:23.139  ERROR  http.log.access  dial tcp 127.0.0.1:9000: connection refused
+2026/11/02 18:02:35.359  INFO  http.log.access  upstream unhealthy
+2026/11/02 18:02:37.549  ERROR  http.log.access  dial tcp 127.0.0.1:9000: connection refused
+2026/11/02 18:02:45.214  ERROR  http.handlers.reverse_proxy  handled request
+2026/11/02 18:02:48.640  INFO  http.handlers.reverse_proxy  dial tcp 127.0.0.1:9000: connection refused
+2026/11/02 18:02:59.977  WARN  tls.obtain  dial tcp 127.0.0.1:9000: connection refused
+2026/11/02 18:03:03.892  WARN  http.handlers.reverse_proxy  certificate obtained successfully
+2026/11/02 18:03:07.864  INFO  http.handlers.reverse_proxy  handled request
+2026/11/02 18:03:15.177  INFO  tls.obtain  certificate obtained successfully

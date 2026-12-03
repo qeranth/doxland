@@ -1,0 +1,1 @@
+SELECT name, count(*) FROM visits GROUP BY name ORDER BY 2 DESC LIMIT 10;

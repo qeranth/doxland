@@ -1,0 +1,14 @@
+class Container f where
+  empty  :: f a
+  insert :: a -> f a -> f a
+  toL    :: f a -> [a]
+
+newtype Box a = Box [a]
+
+instance Container Box where
+  empty = Box []
+  insert x (Box xs) = Box (x : xs)
+  toL (Box xs) = xs
+
+fill :: Container f => [a] -> f a
+fill = foldr insert empty

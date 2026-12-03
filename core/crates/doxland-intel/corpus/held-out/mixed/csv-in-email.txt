@@ -1,0 +1,11 @@
+Here are the harvest numbers for the meeting, copied straight from the
+spreadsheet so the formatting may look odd:
+
+plot,crop,kg
+3,tomato,14.2
+7,bean,6.8
+14,potato,22.5
+15,courgette,9.1
+
+Plot 14 did really well this year. Let us ask them what they did with
+the soil.

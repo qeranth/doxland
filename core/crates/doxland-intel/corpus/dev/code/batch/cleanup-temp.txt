@@ -1,0 +1,9 @@
+@echo off
+echo Cleaning temporary files...
+del /q /f /s "%TEMP%\*.tmp" 2>nul
+for /d %%d in ("%TEMP%\build-*") do rmdir /s /q "%%d"
+if exist "%LOCALAPPDATA%\MyApp\cache" (
+    rmdir /s /q "%LOCALAPPDATA%\MyApp\cache"
+    echo Cache removed.
+)
+echo Done.

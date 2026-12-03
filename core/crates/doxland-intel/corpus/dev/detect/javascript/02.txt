@@ -1,0 +1,6 @@
+document.addEventListener('DOMContentLoaded', () => {
+  const button = document.querySelector('#save');
+  button.addEventListener('click', () => {
+    button.textContent = 'Saved';
+  });
+});

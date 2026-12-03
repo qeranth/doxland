@@ -1,0 +1,13 @@
+# Perguntas frequentes
+
+### Perdi o tíquete, e agora?
+
+Você paga a diária **máxima** no caixa automático.
+
+### Posso carregar meu carro elétrico?
+
+Sim, no piso 1. Veja na [página de status](https://example.org/estacionamento) quais carregadores estão livres.
+
+### Tem limite de altura?
+
+Dois metros. Veículos *mais altos* devem usar o estacionamento descoberto.

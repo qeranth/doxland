@@ -1,0 +1,10 @@
+let parse_int s = int_of_string_opt (String.trim s)
+
+let sum_valid lines =
+  lines
+  |> List.filter_map parse_int
+  |> List.fold_left ( + ) 0
+
+let () =
+  let input = [ "12"; " 7"; "x"; "30 " ] in
+  Printf.printf "%d\n" (sum_valid input)

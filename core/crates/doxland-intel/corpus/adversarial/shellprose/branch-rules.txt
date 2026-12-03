@@ -1,0 +1,1 @@
+Note for the new folks: we don't rebase shared branches. Pull with git pull --ff-only, make your changes on a feature branch, push it, open a merge request, and squash when merging. If you accidentally committed to main, don't panic: git reset --soft HEAD~1, stash, switch branches, pop. Ask in the channel if unsure.

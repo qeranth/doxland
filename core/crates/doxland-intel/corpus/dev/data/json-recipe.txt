@@ -1,0 +1,21 @@
+{
+  "title": "Tomato soup",
+  "serves": 4,
+  "ingredients": [
+    {
+      "item": "tomatoes",
+      "qty": 1,
+      "unit": "kg"
+    },
+    {
+      "item": "onion",
+      "qty": 1,
+      "unit": null
+    }
+  ],
+  "steps": [
+    "Chop",
+    "Simmer",
+    "Blend"
+  ]
+}

@@ -1,0 +1,10 @@
+def fib(n)
+  return n if n < 2
+  fib(n - 1) + fib(n - 2)
+end
+
+(1..10).each_slice(3) { |slice| p slice.map { |n| fib(n) } }
+words = %w[apple pear plum]
+words.each_with_index do |word, i|
+  puts "#{i}: #{word.upcase}" unless word.empty?
+end

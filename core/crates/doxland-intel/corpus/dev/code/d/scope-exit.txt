@@ -1,0 +1,15 @@
+import std.stdio;
+
+void process(string path)
+{
+    auto f = File(path, "r");
+    scope(exit) f.close();
+    scope(failure) stderr.writeln("failed while reading ", path);
+
+    foreach (line; f.byLine)
+    {
+        if (line.length > 0 && line[0] == '#')
+            continue;
+        writeln(line);
+    }
+}

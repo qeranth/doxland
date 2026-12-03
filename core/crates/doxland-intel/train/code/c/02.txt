@@ -1,0 +1,16 @@
+#include <stddef.h>
+
+size_t count_words(const char *text)
+{
+    size_t words = 0;
+    int inside = 0;
+    for (const char *p = text; *p != '\0'; ++p) {
+        if (*p == ' ' || *p == '\n' || *p == '\t') {
+            inside = 0;
+        } else if (!inside) {
+            inside = 1;
+            ++words;
+        }
+    }
+    return words;
+}

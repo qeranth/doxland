@@ -1,0 +1,31 @@
+/* سبک‌های اصلی صفحه — رنگ‌ها و فاصله‌ها */
+:root {
+  --rang-asli: #1f6feb;
+  --rang-zamine: #fafafa;
+  --fasele: 16px;
+}
+
+body {
+  margin: 0;
+  font-family: Tahoma, sans-serif;
+  background: var(--rang-zamine);
+  direction: rtl;
+}
+
+/* کارت‌های محصول */
+.kart {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: var(--fasele);
+  padding: var(--fasele);
+}
+
+.kart > article {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 12px;
+}
+
+.kart > article:hover {
+  border-color: var(--rang-asli);
+}

@@ -1,0 +1,6 @@
+local fruits = {"apple", "pear", "plum"}
+for i, fruit in ipairs(fruits) do
+  print(i, fruit)
+end
+table.insert(fruits, "fig")
+print(#fruits)

@@ -1,0 +1,14 @@
+-module(stats).
+-export([mean/1, median/1]).
+
+mean([]) -> undefined;
+mean(L) -> lists:sum(L) / length(L).
+
+median([]) -> undefined;
+median(L) ->
+    Sorted = lists:sort(L),
+    N = length(Sorted),
+    case N rem 2 of
+        1 -> lists:nth(N div 2 + 1, Sorted);
+        0 -> (lists:nth(N div 2, Sorted) + lists:nth(N div 2 + 1, Sorted)) / 2
+    end.

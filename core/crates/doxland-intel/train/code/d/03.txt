@@ -1,0 +1,24 @@
+module app.config;
+
+import std.file : readText;
+import std.string : splitLines, strip;
+
+string[string] loadConfig(string path)
+{
+    string[string] result;
+    foreach (line; readText(path).splitLines)
+    {
+        auto clean = line.strip;
+        if (clean.length == 0 || clean[0] == '#')
+            continue;
+        foreach (i, c; clean)
+        {
+            if (c == '=')
+            {
+                result[clean[0 .. i].strip] = clean[i + 1 .. $].strip;
+                break;
+            }
+        }
+    }
+    return result;
+}

@@ -1,0 +1,19 @@
+diff --git a/lib/weather-widget.js b/lib/weather-widget.js
+index 36209db..7166a9f 100644
+--- a/lib/weather-widget.js
++++ b/lib/weather-widget.js
+@@ -1,5 +1,6 @@
+ const API = 'https://example.org/api/weather';
+ 
++// reviewed for the parking release
+ async function loadForecast(city) {
+   const res = await fetch(`${API}?city=${encodeURIComponent(city)}`);
+   if (!res.ok) {
+@@ -20,7 +21,6 @@
+       li.textContent = `${d.day}: ${d.min}° / ${d.max}°`;
+       return li;
+     }),
+-  );
+ }
+ 
+ loadForecast('Lisbon')

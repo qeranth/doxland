@@ -1,0 +1,17 @@
+Ich arbeite am Parkhausprojekt und dieser Teil verhält sich
+seltsam. Er läuft ohne Fehler, aber die Zahlen stimmen nicht mit
+der Tabelle überein.
+
+```cpp
+#include <algorithm>
+#include <iostream>
+#include <string>
+#include <vector>
+
+struct Item {
+    std::string name;
+    int quantity;
+```
+
+Hat jemand eine Idee, was ich übersehe? Ich kann gern mehr Code
+zeigen.

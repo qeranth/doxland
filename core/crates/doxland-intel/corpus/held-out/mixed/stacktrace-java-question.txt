@@ -1,0 +1,20 @@
+Our CSV importer crashes on some files and not on others. The files
+look the same in a text editor. This is the method that fails:
+
+```java
+public Plot parse(String[] cols) {
+    String size = cols[2].trim();
+    String owner = cols.length > 3 ? cols[3] : null;
+    return new Plot(Integer.parseInt(cols[0]), Double.parseDouble(size), owner.toLowerCase());
+}
+```
+
+And the stack trace from the job log:
+
+2026-10-29 10:41:02.118 ERROR 4410 --- [main] o.e.importer.Job : import failed
+java.lang.NullPointerException: Cannot invoke "String.toLowerCase()" because "owner" is null
+	at org.example.importer.PlotParser.parse(PlotParser.java:31)
+	at org.example.importer.Job.run(Job.java:58)
+
+I guess some rows have only three columns. What is the cleanest way
+to handle that?

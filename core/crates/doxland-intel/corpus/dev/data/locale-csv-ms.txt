@@ -1,0 +1,8 @@
+item,qty
+"kerepek, kacang dan keropok",5
+"roti, keju dan sosej untuk sandwic",2
+"sebiji kek coklat yang besar",4
+"lilin berbentuk nombor",1
+"air sirap, air mineral dan banyak ais",3
+"tisu, cawan plastik dan pinggan kertas",5
+"belon pelbagai warna",2

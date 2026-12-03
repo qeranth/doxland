@@ -1,0 +1,14 @@
+\begin{table}[ht]
+  \centering
+  \begin{tabular}{lrr}
+    \hline
+    Month & Litres & Change \\
+    \hline
+    June  & 4\,200 & --- \\
+    July  & 6\,800 & +62\% \\
+    August & 5\,100 & -25\% \\
+    \hline
+  \end{tabular}
+  \caption{Monthly water use.}
+  \label{tab:water}
+\end{table}

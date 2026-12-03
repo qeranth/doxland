@@ -1,0 +1,29 @@
+using System;
+using System.Collections.Generic;
+
+// Простий конвертер валют з фіксованими курсами
+public static class Конвертер
+{
+    private static readonly Dictionary<string, decimal> Курси = new()
+    {
+        ["UAH"] = 1m,
+        ["EUR"] = 44.10m,
+        ["USD"] = 41.25m,
+    };
+
+    public static decimal Перевести(decimal сума, string з, string в)
+    {
+        if (!Курси.ContainsKey(з) || !Курси.ContainsKey(в))
+            throw new ArgumentException($"Невідома валюта: {з} або {в}");
+
+        // спочатку в гривні, потім у цільову валюту
+        var вГривнях = сума * Курси[з];
+        return Math.Round(вГривнях / Курси[в], 2);
+    }
+
+    public static void Main()
+    {
+        Console.WriteLine(Перевести(100m, "EUR", "USD"));
+        Console.WriteLine(Перевести(2500m, "UAH", "EUR"));
+    }
+}

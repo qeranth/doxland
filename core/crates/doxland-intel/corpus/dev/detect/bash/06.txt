@@ -1,0 +1,13 @@
+log() {
+  local level="$1"; shift
+  printf '%s [%s] %s\n' "$(date +%T)" "$level" "$*"
+}
+retry() {
+  local n=0
+  until "$@"; do
+    n=$((n + 1))
+    [ "$n" -ge 5 ] && return 1
+    sleep 2
+  done
+}
+retry curl -sf http://localhost:8080/health && log info "up"

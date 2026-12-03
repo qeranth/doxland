@@ -1,0 +1,15 @@
+import asyncio
+
+async def fetch(session, url):
+    async with session.get(url) as response:
+        return await response.text()
+
+async def main(urls):
+    async with aiohttp.ClientSession() as session:
+        pages = await asyncio.gather(*(fetch(session, u) for u in urls))
+    return [len(p) for p in pages]
+
+try:
+    sizes = asyncio.run(main(["https://example.org"]))
+except Exception as error:
+    print("failed:", error)

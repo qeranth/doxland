@@ -1,0 +1,23 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath}
+\usepackage{graphicx}
+
+\title{Water Usage in the Community Garden}
+\author{Garden Committee}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\section{Introduction}
+This report summarises the water usage of the garden during the summer season.
+
+\section{Method}
+We read the meter every Monday and computed the weekly use as
+\begin{equation}
+  w_k = m_k - m_{k-1},
+\end{equation}
+where $m_k$ is the reading in week $k$.
+
+\end{document}

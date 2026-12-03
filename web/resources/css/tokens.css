@@ -1,0 +1,314 @@
+@font-face {
+    font-family: "Doxland Mono Fallback";
+    font-weight: 400;
+    src: local("Liberation Mono"), local("LiberationMono"), local("Cousine"), local("Droid Sans Mono"), local("DroidSansMono"), local("Noto Sans Mono"), local("NotoSansMono-Regular");
+    size-adjust: 100%;
+    ascent-override: 83.25%;
+    descent-override: 30.03%;
+    line-gap-override: 0%;
+}
+
+@font-face {
+    font-family: "Doxland Mono Fallback";
+    font-weight: 700;
+    src: local("Liberation Mono Bold"), local("LiberationMono-Bold"), local("Cousine Bold"), local("Cousine-Bold"), local("Noto Sans Mono Bold"), local("NotoSansMono-Bold");
+    size-adjust: 100%;
+    ascent-override: 83.25%;
+    descent-override: 30.03%;
+    line-gap-override: 0%;
+}
+
+@font-face {
+    font-family: "Doxland Mono Fallback Wide";
+    font-weight: 400;
+    src: local("DejaVu Sans Mono"), local("DejaVuSansMono"), local("Menlo"), local("Menlo-Regular"), local("Bitstream Vera Sans Mono");
+}
+
+@font-face {
+    font-family: "Doxland Mono Fallback Wide";
+    font-weight: 700;
+    src: local("DejaVu Sans Mono Bold"), local("DejaVuSansMono-Bold"), local("Menlo Bold"), local("Menlo-Bold"), local("Bitstream Vera Sans Mono Bold");
+}
+
+@font-face {
+    font-family: "Doxland Mono Fallback Wide";
+    font-weight: 400;
+    src: local("DejaVu Sans Mono"), local("DejaVuSansMono"), local("Menlo"), local("Menlo-Regular"), local("Bitstream Vera Sans Mono");
+    size-adjust: 99.68%;
+    ascent-override: 83.52%;
+    descent-override: 30.13%;
+    line-gap-override: 0%;
+    unicode-range: U+0000-024F, U+0259, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0370-03FF, U+0400-052F, U+1C80-1C8F, U+1E00-1FFF, U+2000-206F, U+20A0-20C0, U+2116, U+2122, U+2190-21FF, U+2212, U+2215, U+2500-259F, U+2C60-2C7F, U+2DE0-2DFF, U+A640-A69F, U+A720-A7FF, U+FEFF, U+FFFD;
+}
+
+@font-face {
+    font-family: "Doxland Mono Fallback Wide";
+    font-weight: 700;
+    src: local("DejaVu Sans Mono Bold"), local("DejaVuSansMono-Bold"), local("Menlo Bold"), local("Menlo-Bold"), local("Bitstream Vera Sans Mono Bold");
+    size-adjust: 99.68%;
+    ascent-override: 83.52%;
+    descent-override: 30.13%;
+    line-gap-override: 0%;
+    unicode-range: U+0000-024F, U+0259, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0370-03FF, U+0400-052F, U+1C80-1C8F, U+1E00-1FFF, U+2000-206F, U+20A0-20C0, U+2116, U+2122, U+2190-21FF, U+2212, U+2215, U+2500-259F, U+2C60-2C7F, U+2DE0-2DFF, U+A640-A69F, U+A720-A7FF, U+FEFF, U+FFFD;
+}
+
+:root {
+    color-scheme: dark;
+    --doxland-space-1: 4px;
+    --doxland-space-2: 8px;
+    --doxland-space-3: 12px;
+    --doxland-space-4: 16px;
+    --doxland-space-5: 24px;
+    --doxland-space-6: 32px;
+    --doxland-space-7: 48px;
+    --doxland-measure: 88ch;
+    --doxland-read: 80ch;
+    --doxland-form: 60ch;
+    --doxland-prose-leading: 1.6;
+    --doxland-radius: 2px;
+    --doxland-ease: 120ms ease-out;
+    --doxland-nav-ease: cubic-bezier(0.22, 1, 0.36, 1);
+    --doxland-fade-ease: cubic-bezier(0, 0, 0.2, 1);
+    --doxland-out: 100ms;
+    --doxland-in: 200ms;
+    --doxland-shift: 6px;
+    --doxland-reduced: 120ms;
+    --doxland-morph: 220ms;
+    --doxland-morph-out: 180ms;
+    --doxland-pop-in: 160ms;
+    --doxland-pop-out: 120ms;
+    --doxland-stagger: 30ms;
+    --doxland-zoom: 300ms;
+    --doxland-press: 90ms;
+    --doxland-sheet: 260ms;
+    --doxland-flash: 420ms;
+    --doxland-label: 16ch;
+    --doxland-target-min: 24px;
+    --doxland-touch: 44px;
+    --doxland-hatch: repeating-linear-gradient(135deg, transparent 0 6px, var(--doxland-border) 6px 7px);
+    --doxland-fs-small: 12px;
+    --doxland-fs-body: 14px;
+    --doxland-fs-content: 15px;
+    --doxland-fs-title: 17px;
+    --doxland-fs-banner: 13px;
+    --doxland-font: "Doxland Mono", "Doxland Mono Fallback", "Doxland Mono Fallback Wide", "Noto Sans Mono CJK SC", "Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", "Noto Naskh Arabic", "Noto Sans Arabic", Tahoma, "Noto Sans Devanagari", "Nirmala UI", "Noto Sans Bengali", Vrinda, "Noto Sans Thai", "Leelawadee UI", "Noto Sans Mono CJK KR", "Noto Sans CJK KR", "Malgun Gothic", "Apple SD Gothic Neo", monospace;
+    --doxland-font-ja: "Doxland Mono", "Doxland Mono Fallback", "Doxland Mono Fallback Wide", "Noto Sans Mono CJK JP", "Noto Sans CJK JP", "MS Gothic", "Hiragino Sans", monospace;
+    --doxland-nm-ember: #ff8a66;
+    --doxland-nm-amber: #ffb84d;
+    --doxland-nm-mint: #62e0b4;
+    --doxland-nm-sky: #6cc8ff;
+    --doxland-nm-iris: #b9a0ff;
+    --doxland-nm-rose: #ff8ebb;
+    --doxland-nm-lemon: #f2e266;
+    --doxland-nm-lime: #a8e061;
+    --doxland-nm-cobalt: #94aaff;
+    --doxland-nm-orchid: #e491ff;
+    --doxland-nm-sand: #e6cc9e;
+    --doxland-nm-frost: #bdf1ff;
+    --doxland-font-ko: "Doxland Mono", "Doxland Mono Fallback", "Doxland Mono Fallback Wide", "Noto Sans Mono CJK KR", "Noto Sans CJK KR", "Malgun Gothic", "Apple SD Gothic Neo", monospace;
+}
+
+:root,
+:root[data-theme="classic"] {
+    --doxland-bg: #000000;
+    --doxland-text: #c0c0c0;
+    --doxland-title: #ffffff;
+    --doxland-meta: #8a8a85;
+    --doxland-accent: #9cb4cf;
+    --doxland-border: #262626;
+    --doxland-border-strong: #5e5e5e;
+    --doxland-head-bg: #0d0d0d;
+    --doxland-zebra: #070707;
+    --doxland-hover: #141414;
+    --doxland-target: #111111;
+    --doxland-gutter: #767676;
+    --doxland-danger: #cc4848;
+    --doxland-success: #4a9a4a;
+    --doxland-danger-rule: #4a1f1f;
+    --doxland-success-rule: #1f3d1f;
+    --doxland-row-rule: #1a1a1a;
+    --doxland-rank-rich: #c8a45c;
+    --doxland-rank-elite: #b48ead;
+    --doxland-code-1: #e6e6e6;
+    --doxland-code-2: #9fb98a;
+    --doxland-code-3: #c9a96e;
+    --doxland-code-4: #7a7a7a;
+    --doxland-code-5: #a9b8c9;
+    --doxland-code-6: #8a8a8a;
+    --doxland-code-7: #c98f6e;
+    --doxland-code-8: #b3a4c4;
+    --doxland-code-9: #8fa8a0;
+    --doxland-glow: none;
+    --doxland-scanlines: none;
+}
+
+:root[data-theme="green"] {
+    --doxland-bg: #020c05;
+    --doxland-text: #4ee07c;
+    --doxland-title: #b6ffcf;
+    --doxland-meta: #3a9e5a;
+    --doxland-accent: #8cf5b0;
+    --doxland-border: #0f3a1c;
+    --doxland-border-strong: #2f7a48;
+    --doxland-head-bg: #031608;
+    --doxland-zebra: #031106;
+    --doxland-hover: #06200c;
+    --doxland-target: #0a2e14;
+    --doxland-gutter: #2f8a4e;
+    --doxland-danger: #ff7a6b;
+    --doxland-success: #b6ffcf;
+    --doxland-danger-rule: #4a1f1a;
+    --doxland-success-rule: #1f5a33;
+    --doxland-row-rule: #06190b;
+    --doxland-rank-rich: #e8f08a;
+    --doxland-rank-elite: #d9b8ff;
+    --doxland-code-1: #b6ffcf;
+    --doxland-code-2: #8cf5b0;
+    --doxland-code-3: #c6ff8a;
+    --doxland-code-4: #3a9e5a;
+    --doxland-code-5: #e0ffe8;
+    --doxland-code-6: #4ee07c;
+    --doxland-code-7: #d4ffa8;
+    --doxland-code-8: #a6ffe0;
+    --doxland-code-9: #6fe89a;
+    --doxland-glow: 0 0 2px rgb(78 224 124 / 0.45);
+    --doxland-scanlines: repeating-linear-gradient(to bottom, transparent 0 2px, rgb(0 0 0 / 0.12) 2px 3px);
+}
+
+:root[data-theme="amber"] {
+    --doxland-bg: #0c0700;
+    --doxland-text: #ffb000;
+    --doxland-title: #ffd27a;
+    --doxland-meta: #c27e00;
+    --doxland-accent: #ffc94d;
+    --doxland-border: #3a2400;
+    --doxland-border-strong: #9a6600;
+    --doxland-head-bg: #160d00;
+    --doxland-zebra: #100900;
+    --doxland-hover: #1f1300;
+    --doxland-target: #2a1a00;
+    --doxland-gutter: #a86d00;
+    --doxland-danger: #ff6a4d;
+    --doxland-success: #ffe0a0;
+    --doxland-danger-rule: #4a1a10;
+    --doxland-success-rule: #5a4410;
+    --doxland-row-rule: #140c00;
+    --doxland-rank-rich: #ffe9b0;
+    --doxland-rank-elite: #ff9ec4;
+    --doxland-code-1: #ffd27a;
+    --doxland-code-2: #ffe0a0;
+    --doxland-code-3: #ffc94d;
+    --doxland-code-4: #c27e00;
+    --doxland-code-5: #fff0cc;
+    --doxland-code-6: #ffb000;
+    --doxland-code-7: #ffbf80;
+    --doxland-code-8: #ffe6b8;
+    --doxland-code-9: #e8a030;
+    --doxland-glow: 0 0 2px rgb(255 176 0 / 0.45);
+    --doxland-scanlines: repeating-linear-gradient(to bottom, transparent 0 2px, rgb(0 0 0 / 0.12) 2px 3px);
+}
+
+:root[data-theme="ice"] {
+    --doxland-bg: #00080d;
+    --doxland-text: #5fd7ff;
+    --doxland-title: #c4f1ff;
+    --doxland-meta: #3b97b5;
+    --doxland-accent: #9ee8ff;
+    --doxland-border: #0b2a36;
+    --doxland-border-strong: #2a7590;
+    --doxland-head-bg: #011219;
+    --doxland-zebra: #000d14;
+    --doxland-hover: #03202b;
+    --doxland-target: #06303f;
+    --doxland-gutter: #2f86a3;
+    --doxland-danger: #ff7a85;
+    --doxland-success: #9ef0c4;
+    --doxland-danger-rule: #4a1a20;
+    --doxland-success-rule: #1f4a3a;
+    --doxland-row-rule: #02141c;
+    --doxland-rank-rich: #ffe28a;
+    --doxland-rank-elite: #e0b8ff;
+    --doxland-code-1: #c4f1ff;
+    --doxland-code-2: #9ee8ff;
+    --doxland-code-3: #b8ffe9;
+    --doxland-code-4: #3b97b5;
+    --doxland-code-5: #e6faff;
+    --doxland-code-6: #5fd7ff;
+    --doxland-code-7: #a8f0ff;
+    --doxland-code-8: #d6eeff;
+    --doxland-code-9: #7fcde6;
+    --doxland-glow: 0 0 2px rgb(95 215 255 / 0.45);
+    --doxland-scanlines: repeating-linear-gradient(to bottom, transparent 0 2px, rgb(0 0 0 / 0.12) 2px 3px);
+}
+
+:root[data-theme="white"] {
+    --doxland-bg: #050505;
+    --doxland-text: #e6e6e6;
+    --doxland-title: #ffffff;
+    --doxland-meta: #9a9a9a;
+    --doxland-accent: #cfd8e3;
+    --doxland-border: #2a2a2a;
+    --doxland-border-strong: #6a6a6a;
+    --doxland-head-bg: #101010;
+    --doxland-zebra: #0a0a0a;
+    --doxland-hover: #181818;
+    --doxland-target: #1c1c1c;
+    --doxland-gutter: #808080;
+    --doxland-danger: #ff6b6b;
+    --doxland-success: #9fd89f;
+    --doxland-danger-rule: #4a1f1f;
+    --doxland-success-rule: #1f3d1f;
+    --doxland-row-rule: #1a1a1a;
+    --doxland-rank-rich: #d8b56a;
+    --doxland-rank-elite: #c4a0c0;
+    --doxland-code-1: #ffffff;
+    --doxland-code-2: #cfd8e3;
+    --doxland-code-3: #e0e0c8;
+    --doxland-code-4: #9a9a9a;
+    --doxland-code-5: #f0f0f0;
+    --doxland-code-6: #c8c8c8;
+    --doxland-code-7: #e8d4c4;
+    --doxland-code-8: #dcd4ec;
+    --doxland-code-9: #b8ccc4;
+    --doxland-glow: 0 0 2px rgb(230 230 230 / 0.35);
+    --doxland-scanlines: repeating-linear-gradient(to bottom, transparent 0 2px, rgb(0 0 0 / 0.12) 2px 3px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition: none;
+        animation: none;
+    }
+
+    :root,
+    :root[data-theme] {
+        --doxland-glow: none;
+        --doxland-scanlines: none;
+    }
+}
+
+@media (prefers-contrast: more) {
+    :root,
+    :root[data-theme] {
+        --doxland-glow: none;
+        --doxland-scanlines: none;
+    }
+}
+
+@media (forced-colors: active) {
+    :root,
+    :root[data-theme] {
+        --doxland-glow: none;
+        --doxland-scanlines: none;
+    }
+}
+
+@media print {
+    :root,
+    :root[data-theme] {
+        --doxland-glow: none;
+        --doxland-scanlines: none;
+    }
+}

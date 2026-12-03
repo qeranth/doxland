@@ -1,0 +1,7 @@
+@echo off
+set SRC=%USERPROFILE%\Documents
+set DST=D:\Backup\%DATE:~-4%
+if not exist "%DST%" mkdir "%DST%"
+xcopy "%SRC%" "%DST%" /E /I /Y > nul
+echo Backup complete.
+pause

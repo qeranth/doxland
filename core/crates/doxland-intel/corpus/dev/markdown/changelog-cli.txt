@@ -1,0 +1,11 @@
+# Changelog
+
+## 2.0.0
+
+- **Breaking:** the `--level` flag takes a name instead of a number
+- New `watch` command
+
+## 1.9.2
+
+- Fix crash on empty responses
+- Better error message when offline

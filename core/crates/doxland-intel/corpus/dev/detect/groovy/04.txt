@@ -1,0 +1,5 @@
+def twice = { x -> x * 2 }
+def compose = { f, g -> { x -> f(g(x)) } }
+def quad = compose(twice, twice)
+assert quad(3) == 12
+println quad(5)

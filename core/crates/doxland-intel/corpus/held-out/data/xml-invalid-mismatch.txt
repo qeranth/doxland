@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<settings>
+  <theme>dark</theme>
+  <language>tr</langauge>
+  <autosave interval="30"/>
+</settings>

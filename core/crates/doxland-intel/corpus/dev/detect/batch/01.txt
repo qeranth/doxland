@@ -1,0 +1,12 @@
+@echo off
+setlocal
+set CONFIG=Release
+if not "%1"=="" set CONFIG=%1
+echo Building %CONFIG%...
+msbuild app.sln /p:Configuration=%CONFIG%
+if errorlevel 1 goto failed
+echo Done.
+goto :eof
+:failed
+echo Build failed.
+exit /b 1

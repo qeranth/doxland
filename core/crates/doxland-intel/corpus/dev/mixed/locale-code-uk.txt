@@ -1,0 +1,14 @@
+Працюю над проєктом паркування, і ця частина поводиться дивно.
+Помилок немає, але числа не збігаються з таблицею.
+
+```ruby
+class ParkingGarage
+  Car = Struct.new(:plate, :entered_at)
+
+  def initialize(levels:, slots_per_level:)
+    @capacity = levels * slots_per_level
+    @cars = {}
+  end
+```
+
+Є ідеї, що я пропускаю? Можу показати більше коду, якщо треба.

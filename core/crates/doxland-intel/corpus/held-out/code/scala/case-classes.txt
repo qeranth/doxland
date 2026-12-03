@@ -1,0 +1,14 @@
+sealed trait Payment
+case class Card(last4: String, amount: BigDecimal) extends Payment
+case class Cash(amount: BigDecimal) extends Payment
+case class Voucher(code: String) extends Payment
+
+def describe(p: Payment): String = p match {
+  case Card(last4, amount) if amount > 100 => s"large card payment ending $last4"
+  case Card(_, amount)                     => s"card payment of $amount"
+  case Cash(amount)                        => s"cash $amount"
+  case Voucher(code)                       => s"voucher $code"
+}
+
+val payments = List(Cash(12), Card("0000", 250), Voucher("SPRING"))
+payments.map(describe).foreach(println)

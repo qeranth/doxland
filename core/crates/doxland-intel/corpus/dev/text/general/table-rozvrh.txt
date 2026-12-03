@@ -1,0 +1,9 @@
+Rozvrh hodin, 6. třída
+
+hodina   pondělí      úterý        středa
+1        čeština      matematika   angličtina
+2        matematika   dějepis      čeština
+3        tělocvik     přírodopis   výtvarná
+4        angličtina   čeština      hudební
+
+Ve středu odpoledne je kroužek robotiky v učebně informatiky.

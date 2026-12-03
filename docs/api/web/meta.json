@@ -1,0 +1,426 @@
+{
+  "components": {
+    "headers": {
+      "WebCacheMinute": {
+        "description": "Reusable by this browser for 60 seconds, never by a shared cache (the answer varies by language and cookie).",
+        "schema": {
+          "const": "max-age=60, private",
+          "type": "string"
+        }
+      },
+      "WebCacheNoStore": {
+        "description": "Not stored by any cache.",
+        "schema": {
+          "const": "no-store, private",
+          "type": "string"
+        }
+      },
+      "WebCachePrivate": {
+        "description": "A private answer with a validator; revalidate before reuse.",
+        "schema": {
+          "const": "no-cache, private",
+          "type": "string"
+        }
+      },
+      "WebCacheSecret": {
+        "description": "Secret answers are never stored or transformed.",
+        "schema": {
+          "const": "no-store, no-transform, private",
+          "type": "string"
+        }
+      }
+    },
+    "schemas": {
+      "WebConfig": {
+        "additionalProperties": false,
+        "properties": {
+          "default_locale": {
+            "pattern": "^[a-z]{2,3}(-[A-Za-z]{2,4})?$",
+            "type": "string"
+          },
+          "limits": {
+            "$ref": "#/components/schemas/WebLimits"
+          },
+          "locales": {
+            "items": {
+              "$ref": "#/components/schemas/WebLocale"
+            },
+            "maxItems": 64,
+            "type": "array"
+          },
+          "pow_scopes": {
+            "items": {
+              "enum": [
+                "paste",
+                "report",
+                "register"
+              ],
+              "type": "string",
+              "x-doxland-extensible": true
+            },
+            "maxItems": 8,
+            "type": "array"
+          },
+          "switches": {
+            "additionalProperties": false,
+            "properties": {
+              "events": {
+                "type": "boolean"
+              },
+              "messages": {
+                "type": "boolean"
+              },
+              "public_photos": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "events",
+              "messages",
+              "public_photos"
+            ],
+            "type": "object"
+          },
+          "version": {
+            "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$",
+            "type": "string"
+          }
+        },
+        "required": [
+          "default_locale",
+          "limits",
+          "locales",
+          "pow_scopes",
+          "switches",
+          "version"
+        ],
+        "type": "object"
+      },
+      "WebLimits": {
+        "additionalProperties": false,
+        "properties": {
+          "photos_per_message": {
+            "minimum": 1,
+            "type": "integer"
+          },
+          "photos_per_paste": {
+            "minimum": 1,
+            "type": "integer"
+          },
+          "tiers": {
+            "oneOf": [
+              {
+                "items": {
+                  "$ref": "#/components/schemas/WebTier"
+                },
+                "maxItems": 8,
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "upload_bytes": {
+            "additionalProperties": false,
+            "properties": {
+              "e2e": {
+                "minimum": 1,
+                "type": "integer"
+              },
+              "public": {
+                "minimum": 1,
+                "type": "integer"
+              }
+            },
+            "required": [
+              "e2e",
+              "public"
+            ],
+            "type": "object"
+          }
+        },
+        "required": [
+          "photos_per_message",
+          "photos_per_paste",
+          "tiers",
+          "upload_bytes"
+        ],
+        "type": "object"
+      },
+      "WebLocale": {
+        "additionalProperties": false,
+        "properties": {
+          "code": {
+            "pattern": "^[a-z]{2,3}(-[A-Za-z]{2,4})?$",
+            "type": "string"
+          },
+          "dir": {
+            "enum": [
+              "ltr",
+              "rtl"
+            ],
+            "type": "string"
+          },
+          "native": {
+            "maxLength": 64,
+            "type": "string"
+          }
+        },
+        "required": [
+          "code",
+          "dir",
+          "native"
+        ],
+        "type": "object"
+      },
+      "WebTier": {
+        "additionalProperties": false,
+        "properties": {
+          "bio_chars": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "collection_items": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "collections": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "content_bytes": {
+            "minimum": 1,
+            "type": "integer"
+          },
+          "default_expiry": {
+            "pattern": "^(never|[0-9]{1,3}[mhdwMy])$",
+            "type": "string"
+          },
+          "expiries": {
+            "items": {
+              "pattern": "^(never|[0-9]{1,3}[mhdwMy])$",
+              "type": "string"
+            },
+            "maxItems": 16,
+            "type": "array"
+          },
+          "pins": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "pow": {
+            "type": "boolean"
+          },
+          "revisions": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "tier": {
+            "enum": [
+              "guest",
+              "user",
+              "rich",
+              "elite"
+            ],
+            "type": "string",
+            "x-doxland-extensible": true
+          }
+        },
+        "required": [
+          "bio_chars",
+          "collection_items",
+          "collections",
+          "content_bytes",
+          "default_expiry",
+          "expiries",
+          "pins",
+          "pow",
+          "revisions",
+          "tier"
+        ],
+        "type": "object"
+      }
+    }
+  },
+  "paths": {
+    "/api/v1/config": {
+      "get": {
+        "operationId": "getConfig",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/IfNoneMatch"
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/WebConfig"
+                }
+              }
+            },
+            "description": "The configuration.",
+            "headers": {
+              "Cache-Control": {
+                "$ref": "#/components/headers/WebCacheMinute"
+              },
+              "ETag": {
+                "$ref": "#/components/headers/ETag"
+              },
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "304": {
+            "description": "The cached configuration is current.",
+            "headers": {
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            }
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            },
+            "description": "The request is malformed or carries an Authorization header.",
+            "headers": {
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            },
+            "x-doxland-codes": [
+              "bad_request",
+              "credentials_conflict"
+            ]
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            },
+            "description": "The session API is switched off, or the resource does not exist.",
+            "headers": {
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            },
+            "x-doxland-codes": [
+              "not_found"
+            ]
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            },
+            "description": "Too many requests in this rate class.",
+            "headers": {
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            },
+            "x-doxland-codes": [
+              "rate_limited"
+            ]
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            },
+            "description": "A dependency is unavailable; retry after Retry-After.",
+            "headers": {
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimit-Policy"
+              },
+              "X-Request-Id": {
+                "$ref": "#/components/headers/X-Request-Id"
+              }
+            },
+            "x-doxland-codes": [
+              "service_unavailable"
+            ]
+          }
+        },
+        "security": [
+          {},
+          {
+            "session": []
+          }
+        ],
+        "summary": "Site configuration: locales, switches, limits per tier and proof-of-work scopes.",
+        "tags": [
+          "meta"
+        ],
+        "x-doxland-auth": [
+          "anon",
+          "session"
+        ],
+        "x-doxland-cache": "etag",
+        "x-doxland-events": [],
+        "x-doxland-idempotent": false,
+        "x-doxland-owner": "web",
+        "x-doxland-rate-class": "web_read",
+        "x-doxland-secret": false,
+        "x-doxland-since": "1.1.0",
+        "x-doxland-step-up": "none"
+      }
+    }
+  },
+  "tags": [
+    {
+      "description": "Site metadata.",
+      "name": "meta"
+    }
+  ]
+}

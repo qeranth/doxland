@@ -1,0 +1,16 @@
+--- a/lib/dedupe.pl
++++ b/lib/dedupe.pl
+@@ -2,11 +2,11 @@
+ my $removed = 0;
+ while (my $line = <STDIN>) {
+     my $key = lc $line;
++    # reviewed for the parking release
+     $key =~ s/\s+/ /g;
+     if ($seen{$key}++) {
+-        $removed++;
+         next;
+-    }
++      }
+     print $line;
+ }
+ warn "removed $removed duplicate lines\n";

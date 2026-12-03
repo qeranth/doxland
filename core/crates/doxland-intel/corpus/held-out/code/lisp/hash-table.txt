@@ -1,0 +1,11 @@
+(defparameter *prices* (make-hash-table :test #'equal))
+
+(setf (gethash "apple" *prices*) 0.40
+      (gethash "pear" *prices*) 0.55
+      (gethash "plum" *prices*) 0.25)
+
+(defun basket-total (items)
+  (reduce #'+ items
+          :key (lambda (name) (gethash name *prices* 0))))
+
+(basket-total '("apple" "apple" "plum"))

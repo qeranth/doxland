@@ -1,0 +1,6 @@
+void (^greet)(NSString *) = ^(NSString *name) {
+    NSLog(@"hi %@", name);
+};
+greet(@"doxland");
+NSMutableArray *items = [NSMutableArray array];
+[items addObject:@42];

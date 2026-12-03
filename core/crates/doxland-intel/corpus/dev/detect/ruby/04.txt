@@ -1,0 +1,5 @@
+names = %w[ada grace linus]
+upper = names.map(&:upcase)
+long = names.select { |n| n.length > 3 }
+puts upper.inspect
+puts long.join(', ')

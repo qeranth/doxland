@@ -1,0 +1,3 @@
+The	meeting	notes	got	pasted	from	the	spreadsheet,	so	every	space	turned	into	a	tab.
+Nobody	noticed	until	the	printer	produced	four	pages	of	strange	gaps.
+Next	time	we	will	copy	the	text	from	the	document	instead,	not	from	the	cells.

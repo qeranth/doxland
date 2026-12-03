@@ -1,0 +1,10 @@
+defaults: &defaults
+  retries: 3
+  timeout: 10s
+  log_level: info
+production:
+  <<: *defaults
+  log_level: warn
+staging:
+  <<: *defaults
+  retries: 1

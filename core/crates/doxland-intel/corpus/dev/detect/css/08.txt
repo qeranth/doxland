@@ -1,0 +1,10 @@
+@font-face {
+  font-family: "Mono";
+  src: url("/fonts/mono.woff2") format("woff2");
+  font-weight: 400;
+}
+
+code, pre {
+  font-family: "Mono", monospace;
+  font-size: 0.9rem;
+}

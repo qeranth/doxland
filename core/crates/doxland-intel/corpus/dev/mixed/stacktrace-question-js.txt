@@ -1,0 +1,22 @@
+The kiosk crashes when the network drops for a moment. I can
+reproduce it by switching the Wi-Fi off while the page
+refreshes. This is the code that runs every minute:
+
+```js
+async function refresh() {
+  const res = await fetch('/api/levels');
+  const levels = await res.json();
+  render(levels.map((l) => `${l.name}: ${l.free}`));
+}
+setInterval(refresh, 60000);
+```
+
+And this is what the console shows right before the screen goes
+blank:
+
+2026-11-02T09:14:02.511Z ERROR TypeError: Failed to fetch
+2026-11-02T09:14:02.512Z ERROR     at refresh (kiosk.js:2:21)
+2026-11-02T09:15:02.530Z ERROR Uncaught (in promise) TypeError: levels.map is not a function
+
+I guess I need a try and catch, but what should the kiosk show
+while it is offline?

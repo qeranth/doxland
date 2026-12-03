@@ -1,0 +1,20 @@
+# Basit stok takibi: ürün adını ve adedini tutar
+stok = {}
+
+
+def ekle(urun, adet=1):
+    # Ürün yoksa sıfırdan başlat
+    stok[urun] = stok.get(urun, 0) + adet
+
+
+def cikar(urun, adet=1):
+    mevcut = stok.get(urun, 0)
+    if adet > mevcut:
+        raise ValueError(f"{urun} için yeterli stok yok")
+    stok[urun] = mevcut - adet
+
+
+ekle("kalem", 10)
+ekle("defter", 4)
+cikar("kalem", 3)
+print(stok)

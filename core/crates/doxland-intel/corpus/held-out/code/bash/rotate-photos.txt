@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+src="${1:-$HOME/Pictures/import}"
+dest="${2:-$HOME/Pictures/archive}"
+
+if [[ ! -d "$src" ]]; then
+    echo "source directory not found: $src" >&2
+    exit 1
+fi
+
+count=0
+while IFS= read -r -d '' file; do
+    year=$(date -r "$file" +%Y)
+    month=$(date -r "$file" +%m)
+    mkdir -p "$dest/$year/$month"
+    mv -n "$file" "$dest/$year/$month/"
+    count=$((count + 1))
+done < <(find "$src" -type f \( -iname '*.jpg' -o -iname '*.png' \) -print0)
+
+echo "moved $count files into $dest"

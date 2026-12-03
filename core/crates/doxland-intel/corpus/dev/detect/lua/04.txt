@@ -1,0 +1,9 @@
+local config = {
+  width = 800,
+  height = 600,
+  title = "game",
+}
+
+for k, v in pairs(config) do
+  print(k .. " = " .. tostring(v))
+end

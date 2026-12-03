@@ -1,0 +1,5 @@
+Notes from the git workshop for beginners
+
+The speaker said to commit early and often, but to write messages that a stranger could understand a year later. She showed how to branch off before trying something risky, and how to go back with a revert instead of rewriting history that others already pulled.
+
+Several people asked about merge conflicts. Her advice was to pull often, keep changes small, and talk to the person who touched the same file, because most conflicts are really conversations that did not happen.

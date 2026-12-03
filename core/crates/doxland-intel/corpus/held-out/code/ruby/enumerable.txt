@@ -1,0 +1,12 @@
+orders = [
+  { id: 1, city: 'north', total: 40 },
+  { id: 2, city: 'south', total: 15 },
+  { id: 3, city: 'north', total: 22 }
+]
+
+by_city = orders.group_by { |o| o[:city] }
+                .transform_values { |list| list.sum { |o| o[:total] } }
+
+big, small = orders.partition { |o| o[:total] > 20 }
+puts by_city.inspect
+puts "big orders: #{big.map { |o| o[:id] }.join(', ')}"

@@ -1,0 +1,1412 @@
+cuenta
+acciones
+secciones de la cuenta
+perfil
+mis pastes
+claves de api
+sesiones
+doble factor
+contraseña
+eliminar cuenta
+colecciones
+marcadores
+apelaciones
+llaves de acceso
+entrar
+usuario
+¿sin cuenta?
+registrarse
+credenciales no válidas
+demasiados intentos. inténtalo de nuevo en min.
+esta cuenta está bloqueada.
+el inicio de sesión tardó demasiado. empieza de nuevo.
+demasiados códigos incorrectos. empieza de nuevo.
+código no válido
+código de doble factor
+introduce el código de 6 dígitos de tu app de autenticación o uno de tus códigos de recuperación.
+este paso sigue abierto 5 minutos después de aceptarse tu contraseña.
+código
+los códigos de recuperación tienen la forma xxxx-xxxx-xxxx y sirven una vez.
+verificar
+empezar de nuevo
+introduce uno de tus códigos de recuperación o usa una llave de acceso más abajo.
+o, sin contraseña:
+iniciar sesión con llave de acceso
+aquí solo funcionan las llaves de acceso a las que permitiste iniciar sesión sin contraseña. tu dispositivo pide su propio bloqueo (huella, cara o pin).
+de 3 a 24 caracteres: a-z, 0-9 y no se puede cambiar después.
+de 10 a 128 caracteres. las contraseñas comunes se rechazan.
+repetir
+no se necesita ni se guarda ningún correo. no hay forma de restablecer la contraseña, así que guárdala bien.
+crear cuenta
+¿ya tienes cuenta?
+la prueba de trabajo no fue aceptada. envía el formulario de nuevo.
+demasiados registros desde tu red. inténtalo de nuevo en min.
+cuenta creada. has iniciado sesión.
+los nombres de usuario tienen de 3 a 24 caracteres de a-z, 0-9 y
+ese nombre de usuario está reservado.
+ese nombre de usuario ya está en uso.
+la contraseña debe tener al menos 10 caracteres.
+la contraseña debe tener como máximo 128 caracteres.
+la contraseña contiene caracteres no permitidos.
+la contraseña no puede ser tu nombre de usuario.
+esa contraseña es demasiado común.
+las contraseñas no coinciden.
+la nueva contraseña debe ser distinta de la actual.
+elige un idioma de la lista.
+tu sesión terminó. vuelve a entrar.
+las cuentas del equipo necesitan autenticación de doble factor antes de usar el panel de administración.
+vuelve a entrar con el código de tu app de autenticación para usar el panel de administración.
+creada
+último acceso
+idioma
+el idioma de todas las páginas mientras tengas la sesión iniciada, en cualquier dispositivo.
+página pública
+guardar
+gestionar
+preferencias guardadas.
+moderador
+confirma tu contraseña
+esta acción necesita tu contraseña otra vez. queda confirmada durante 15 minutos.
+confirmar
+cancelar
+contraseña incorrecta.
+o confirma con una llave de acceso:
+confirmar con llave de acceso
+cambiar contraseña
+tras el cambio se cierran todas las demás sesiones.
+nueva contraseña
+contraseña cambiada. se cerraron las demás sesiones.
+demasiados cambios de contraseña. inténtalo de nuevo en min.
+autenticación de doble factor
+desactivada
+configuración iniciada, sin confirmar
+activada
+estado
+la autenticación de doble factor pide, después de tu contraseña, un código de una app de autenticación (totp, rfc 6238).
+tu rol exige autenticación de doble factor.
+configurar
+confirma tu contraseña si la escribiste hace más de 15 minutos.
+escanea el código qr con una app de autenticación o escribe la clave a mano.
+introduce el código de 6 dígitos que muestra la app para activar el doble factor.
+configurar doble factor
+escanea este código con tu app de autenticación.
+código qr para tu app de autenticación
+o escribe esta clave a mano:
+basado en tiempo, 6 dígitos, 30 segundos.
+confirma tu contraseña para ver de nuevo la clave de configuración.
+confirmar contraseña
+los 6 dígitos que muestra ahora tu app.
+cancelar configuración
+la clave sin confirmar se elimina.
+¿cancelar la configuración y eliminar la clave sin confirmar?
+la autenticación de doble factor está activada. se cerraron las demás sesiones.
+la autenticación de doble factor está desactivada.
+desactivar
+desactivar doble factor
+sin un segundo factor, solo tu contraseña protege la cuenta.
+introduce un código actual o un código de recuperación para desactivar el doble factor.
+¿desactivar la autenticación de doble factor?
+las cuentas del equipo no pueden desactivar la autenticación de doble factor.
+la autenticación de doble factor ya está activada.
+la autenticación de doble factor no está activada.
+código no válido.
+demasiados códigos probados. inténtalo de nuevo en min.
+códigos de recuperación
+tus nuevos códigos de recuperación
+queda código de recuperación sin usar.
+quedan de códigos de recuperación sin usar.
+quedan códigos de recuperación sin usar.
+código, cada uno sirve una vez.
+de códigos, cada uno sirve una vez.
+códigos, cada uno sirve una vez.
+cada código te permite entrar una vez cuando no puedes usar la app.
+guarda estos códigos ahora. solo se muestran esta vez.
+nuevos códigos de recuperación
+¿sustituir todos los códigos de recuperación? los antiguos dejarán de funcionar.
+introduce un código actual o un código de recuperación para crear nuevos códigos de recuperación.
+nuevos códigos de recuperación creados. los antiguos ya no funcionan.
+copiar
+las llaves de acceso también sirven como segundo factor, junto a la app de autenticación o en su lugar.
+la app de autenticación es el único segundo factor de esta cuenta del equipo, así que no se puede desactivar. añade primero una llave de acceso.
+dispositivos con sesión iniciada en tu cuenta. las sesiones terminan a las 12 horas o tras 2 horas sin uso.
+inicio
+última actividad
+navegador
+desconocido
+esta sesión
+cerrar sesión
+¿cerrar la sesión de
+cerrar todas las demás sesiones
+¿cerrar todas las demás sesiones?
+cerrar sesión en todas partes
+¿cerrar todas las sesiones, incluida esta?
+úsalo si perdiste un dispositivo o alguien más podría conocer tu contraseña.
+sesión cerrada.
+otras sesiones cerradas:
+todas las sesiones cerradas.
+esa sesión no existe o ya terminó.
+no hay sesiones.
+las claves permiten que la api y la cli actúen en tu nombre. nunca obtienen poderes de moderador. puede haber como máximo 10 claves activas.
+nombre
+una etiqueta para ti, por ejemplo la máquina que la usa.
+nueva clave
+último uso
+crear clave
+copia la clave ahora. solo se muestra esta vez.
+revocar
+¿revocar la clave «:name»? los programas que la usan dejarán de funcionar.
+clave revocada.
+no hay claves activas.
+los nombres tienen de 1 a 64 caracteres en una sola línea.
+ya tienes 10 claves activas. revoca una primero.
+demasiadas claves creadas. inténtalo de nuevo en min.
+esa clave no existe o ya fue revocada.
+envíala en esta cabecera:
+el doble factor está activado: introduce un código actual o un código de recuperación para crear una clave.
+todos los pastes que creaste, incluidos los no listados, privados y ocultos.
+todavía no tienes pastes.
+nuevo paste
+eliminar para siempre
+eliminar tu cuenta elimina todos los pastes que creaste, tus comentarios, colecciones y marcadores, revoca tus claves de api y cierra tu sesión. tu nombre de usuario no se podrá volver a usar. no se puede deshacer.
+escribe tu nombre de usuario
+escribe exactamente para confirmar.
+entiendo que esto no se puede deshacer
+eliminar mi cuenta
+¿eliminar tu cuenta y todos tus pastes?
+escribe tu nombre de usuario y marca la casilla para confirmar.
+pastes eliminados hasta ahora: envía de nuevo en min para continuar.
+algunos pastes no se pudieron eliminar. contacta con el sitio antes de eliminar la cuenta.
+tu cuenta y tus pastes se eliminaron.
+las cuentas del equipo no se pueden eliminar. pide primero a un admin que cambie tu rol.
+esta cuenta tiene historial de moderación y no se puede eliminar. contacta con el sitio.
+los comentarios que escribiste en otros pastes también se eliminan.
+tus colecciones, marcadores, llaves de acceso y apelaciones abiertas se van con la cuenta.
+los pastes que retiraron los moderadores se quedan hasta su purga, como prueba.
+con muchos pastes, la eliminación se hace por lotes; si se detiene antes, vuelve a enviar el formulario para continuar.
+o usa una llave de acceso:
+usar llave de acceso
+cualquier llave de acceso de esta cuenta sirve como segundo factor.
+usar una llave de acceso en su lugar
+agrupa pastes por tema y comparte el grupo con su enlace. como máximo 100 colecciones de 500 pastes cada una.
+nueva colección
+todavía no tienes colecciones.
+las colecciones no deben reunir pastes ni información sobre una persona. cualquiera puede denunciar una colección.
+título
+descripción
+visibilidad
+opcional, hasta 1000 caracteres.
+crear colección
+todas las colecciones
+pastes
+añadir un paste
+un id de paste o su dirección completa. puedes añadir tus propios pastes y los pastes públicos de otros.
+opcional, una línea, como máximo 200 caracteres.
+añadir
+ajustes
+eliminar colección
+se eliminan la colección y su lista; los pastes no se tocan.
+quiero eliminar esta colección
+¿eliminar la colección «:title»?
+al eliminar se vuelve a pedir tu contraseña si la introdujiste hace más de 15 minutos.
+colección creada.
+colección guardada.
+colección eliminada.
+paste añadido.
+paste movido.
+paste quitado de la colección.
+marca la casilla para confirmar.
+solo puedes cambiar tus propias colecciones.
+esa colección no existe.
+ningún paste legible tiene ese id.
+introduce un id de paste de 12 caracteres o la dirección de un paste.
+el límite es de colecciones de pastes cada una.
+los títulos tienen de 1 a caracteres en una línea.
+las descripciones tienen como máximo caracteres de texto plano.
+las notas tienen como máximo caracteres en una línea.
+las posiciones son números enteros del 1 al
+elige una visibilidad de la lista.
+los pastes que guardaste en marcadores. solo tú ves esta lista. como máximo 1000.
+sintaxis
+guardado
+ya no está disponible para ti
+quitar
+todavía no hay marcadores. usa en un paste.
+tus apelaciones contra decisiones de moderación y su resultado.
+decisión
+enviada
+resultado
+oculto
+retirado
+en espera
+aceptada
+rechazada
+cerrada
+esperando a un moderador
+no hay apelaciones.
+un paste tuyo oculto o retirado muestra en tu lista de pastes. cada decisión se puede apelar una vez.
+una llave de acceso es un par de claves que guarda tu dispositivo o tu gestor de contraseñas. doxland solo almacena la mitad pública. las llaves de acceso sirven como segundo factor, para confirmar tu contraseña y, si lo permites, para iniciar sesión sin contraseña.
+las llaves de acceso no están disponibles en esta instancia: su dirección es una simple dirección ip, y las llaves de acceso no la aceptan.
+añadir una llave de acceso requiere javascript.
+todavía no hay llaves de acceso.
+tienes llaves de acceso, el máximo posible. elimina una primero.
+añadido
+inicio de sesión
+sincronizada
+ligada al dispositivo
+sin contraseña
+solo segundo factor
+permitir iniciar sesión sin contraseña
+esta llave de acceso no puede iniciar sesión sin contraseña.
+suspendida
+suspendida porque su contador retrocedió, lo que ocurre cuando se copia una clave. solo se puede eliminar.
+renombrar
+nuevo nombre para
+eliminar
+¿eliminar la llave de acceso «:name»?
+código para eliminar
+para eliminar hace falta un código actual del autenticador o de recuperación, u otra llave de acceso. las cuentas del equipo conservan al menos un segundo factor.
+añadir una llave de acceso
+añadir llave de acceso
+un nombre para ti, por ejemplo el dispositivo o el gestor de contraseñas.
+permitir iniciar sesión con esta llave de acceso sin contraseña
+requiere una llave de acceso que tu dispositivo pueda encontrar por sí mismo.
+la doble autenticación está activada: introduce un código actual o de recuperación, o confirma con una llave de acceso existente.
+la autenticación de doble factor ya está activada. guarda estos códigos de recuperación; solo se muestran esta vez.
+como máximo 10 llaves de acceso. añadir y eliminar una llave de acceso vuelve a pedir tu contraseña si la introdujiste hace más de 15 minutos.
+no se pudo verificar la llave de acceso. inténtalo de nuevo.
+el último segundo factor de una cuenta del equipo no se puede eliminar.
+confirma que quieres eliminar la llave de acceso.
+llave de acceso eliminada.
+los nombres tienen de 1 a caracteres en una línea.
+llave de acceso añadida.
+llave de acceso renombrada.
+las cuentas del equipo conservan al menos un segundo factor. añade otro primero.
+demasiadas llaves de acceso añadidas. inténtalo de nuevo en una hora.
+secciones de administración
+denuncias
+avisos
+usuarios
+bloqueos
+baneos
+tareas
+auditoría
+filtrar
+motivo
+una línea, como máximo 500 caracteres. queda en el registro de auditoría.
+opcional, una línea, como máximo 500 caracteres. se guarda con la decisión.
+confirmo esta acción
+anónimo
+el paste ya no existe.
+las acciones de administración marcadas con * piden tu contraseña otra vez si la escribiste hace más de 15 minutos.
+cada barra se escala al valor más alto de su grupo.
+contenido
+moderación
+cuentas
+servicios
+pastes activos
+pastes públicos, últimas 24 h
+pastes ocultos
+pastes retirados
+denuncias abiertas
+avisos del escáner abiertos
+baneos activos
+hashes bloqueados
+equipo
+baneadas
+registradas, últimas 24 h
+escáner
+activo
+los pastes nuevos se revisan en busca de filtraciones, enlaces, spam y datos personales.
+los pastes nuevos no se revisan hasta que vuelva el escáner; no se pierde nada.
+apelaciones abiertas
+colecciones ocultas
+denuncia
+volver a las denuncias abiertas
+volver a las denuncias resueltas
+volver a las denuncias descartadas
+abierta
+resuelta
+descartada
+malware
+phishing
+datos personales
+derechos de autor
+contenido ilegal
+prioridad alta
+prioridad media
+prioridad baja
+prioridad según el motivo: contenido ilegal, datos personales, malware y phishing; acoso y derechos de autor; spam y otro.
+comentario
+detalles
+denunciante
+colección
+el paste
+un comentario
+anónimo (hash de ip)
+resuelve cuando se tomó una medida, descarta cuando no hacía falta ninguna. modera antes el paste si tiene que cambiar.
+resolver
+descartar
+denuncia resuelta.
+denuncia descartada.
+no hay denuncias.
+la colección
+clave adjunta
+el denunciante adjuntó una clave que abre exactamente la revisión o el comentario denunciado. se borra al cerrar la denuncia.
+contenido cifrado
+el contenido denunciado está cifrado de extremo a extremo. solo se descifra en tu navegador con la clave adjunta cuando lo pides; la consulta queda en el registro de auditoría.
+descifrar para revisar
+descifrar requiere javascript.
+avisos del escáner
+volver a los avisos abiertos
+volver a los avisos confirmados
+volver a los avisos descartados
+abierto
+confirmado
+descartado
+filtración de secretos
+enlace malicioso
+contenido bloqueado
+crítica
+el indicador va de baja a crítica.
+gravedad
+detector
+resumen
+detectado
+cerrado
+hash del contenido
+revisiones
+evidencias (censuradas por el escáner)
+de veces
+no hay evidencias registradas.
+confirma cuando el aviso acertó, descarta cuando no. un aviso nunca cambia el paste por sí solo.
+aviso confirmado.
+aviso descartado.
+no hay avisos.
+los avisos son pistas para la revisión humana. el escáner nunca cambia un paste.
+el contenido marcado está en estas revisiones; elimina las anteriores en la página del paste para borrarlo del historial.
+eliminado
+caducado
+quemado tras leerse
+eliminado por su autor
+eliminado con su token de borrado
+purgado por un admin
+alcanzó su límite de vistas
+tamaño
+creado
+metadatos
+vistas
+comentarios
+caduca
+estado cambiado
+fijado
+propiedades
+hash de ip del creador
+revisión
+editado
+bifurcado de
+límite de vistas
+de líneas
+líneas
+cifrado de extremo a extremo
+quemar tras leer
+sin comentarios
+ninguna
+quemar
+sin coment.
+conservado (se puede banear al creador)
+ya no se conserva
+vista previa
+texto plano escapado, primeras 200 líneas. ver aquí un paste que se quema tras leerse no lo quema y queda auditado.
+vista previa recortada.
+cifrado de extremo a extremo: el servidor no puede mostrar el contenido.
+sin contenido: el paste está eliminado.
+denuncias sobre este paste
+avisos del escáner sobre este paste
+no hay comentarios.
+moderar
+ocultar conserva el paste para su autor; retirar lo quita para todos y lo purga a los 30 días; restaurar deshace cualquiera de los dos.
+el paste está eliminado; no queda nada que moderar.
+ocultar
+retirar
+restaurar
+desfijar
+acciones de admin
+purgar destruye el contenido ahora. bloquear añade sus hashes exacto y normalizado a la lista de bloqueo. banear al creador banea el hash de ip que lo creó.
+purgar *
+bloquear hashes *
+banear al creador *
+banear durante
+solo lo usa banear al creador.
+semana
+sin caducidad
+¿ocultar el paste a todos menos a su autor?
+¿retirar el paste para todos? se purga a los 30 días.
+¿restaurar el paste
+¿purgar el paste ahora? no se puede deshacer.
+¿añadir los hashes del contenido del paste a la lista de bloqueo?
+¿banear el hash de ip que creó el paste
+motivo para moderar el comentario de
+¿ocultar este comentario de
+¿restaurar este comentario de
+¿eliminar este comentario de no se puede deshacer.
+no hay pastes.
+quedan de vistas
+apelación
+buscar
+prefijo del usuario
+a-z, 0-9 y comparado desde el inicio del nombre.
+busca con 1 a 24 caracteres de a-z, 0-9 y
+que empiezan por «:query»
+se muestran como máximo 50 coincidencias.
+todos los usuarios
+ningún nombre de usuario empieza así.
+activa
+baneada
+contraseña cambiada
+sesiones activas
+baneada por
+motivo del baneo
+intentos de inicio de sesión, últimos 30 días
+no hay intentos de inicio de sesión registrados.
+sesión iniciada
+contraseña incorrecta
+rechazado (baneo)
+limitado
+se pidió un código
+código incorrecto
+código aceptado
+inició sesión con llave de acceso
+llave de acceso rechazada
+llave de acceso suspendida
+llave de acceso aceptada como segundo factor
+pastes recientes
+banear *
+levantar baneo *
+un baneo cierra todas las sesiones del usuario, revoca sus claves de api y le impide escribir nada.
+levantar el baneo permite al usuario entrar y escribir de nuevo; las claves de api revocadas siguen revocadas.
+¿banear a y cerrar todas sus sesiones?
+¿levantar el baneo de
+cambiar rol *
+un cambio de rol cierra todas las sesiones del usuario. los roles del equipo necesitan autenticación de doble factor antes de usar el panel de administración.
+¿cambiar el rol de y cerrar todas sus sesiones?
+esta es tu propia cuenta; no se pueden cambiar el rol ni el baneo.
+no puedes cambiar tu propio rol ni banearte.
+ese usuario ya está baneado.
+usuario baneado y con todas sus sesiones cerradas.
+baneo levantado.
+el usuario ya tiene ese rol.
+rol cambiado. se cerraron todas las sesiones del usuario.
+no hay usuarios.
+lista de bloqueo
+se rechazan los pastes nuevos cuyo hash exacto del contenido está en la lista. las coincidencias normalizadas se marcan para revisión.
+paste de origen
+exacto
+normalizado
+añadir entrada
+exacto rechaza los mismos bytes; normalizado marca las copias que solo difieren en mayúsculas o espacios.
+caracteres hex
+añadir a la lista de bloqueo *
+¿añadir este hash a la lista de bloqueo?
+quitar *
+motivo para quitar
+¿quitar de la lista de bloqueo?
+elige un tipo, escribe un hash hex de 64 caracteres, da un motivo y confirma.
+entrada añadida.
+ese hash ya está en la lista de bloqueo.
+entrada quitada.
+esa entrada ya no existe.
+la lista de bloqueo está vacía.
+los baneos de usuario bloquean una cuenta; los de hash de ip bloquean la red de la que vino un paste. los baneos caducados terminan solos.
+sujeto
+hash de ip
+levantar *
+motivo para levantar el baneo de
+ese baneo no está activo.
+no hay baneos activos.
+muertas
+en cola
+en curso
+tareas que fallaron en todos los intentos. reintenta una después de corregir la causa; empieza de nuevo con intentos nuevos.
+tareas que esperan su hora de ejecución, incluidos los reintentos con espera creciente.
+tareas sobre las que un proceso de core tiene ahora un arrendamiento.
+intentos
+último error
+ejecutar a las
+el proceso que la ejecutaba se detuvo antes de terminar.
+no se pudo contactar con valkey; el trabajo se ejecuta de nuevo cuando vuelva.
+no se pudo contactar con la base de datos o rechazó el trabajo.
+falló un paso de retención; no se borró nada posterior a ese paso.
+falló el borrado del contenido sin referencias; los archivos se quedan hasta la próxima ejecución.
+esta versión del core no conoce este tipo de trabajo; lo encoló otra versión.
+falló el cálculo de la instantánea de tendencias; se mantiene la anterior.
+falló el resumen de las estadísticas diarias; las cifras pueden ir un día atrasadas.
+reintentar *
+¿reintentar la tarea (:kind)?
+tarea puesta de nuevo en cola.
+solo se pueden reintentar las tareas muertas.
+esa tarea ya no existe.
+no hay tareas muertas.
+no hay tareas en cola.
+no hay tareas en curso.
+registro de auditoría
+panel de admin
+moderación de core
+cada acción de administración hecha en este panel. de solo añadido; cada entrada incluye el hash de la anterior.
+cada cambio de moderación que registra core, en la misma transacción que el cambio.
+acción
+objetivo
+estado de la cadena
+esta página
+cadena del panel de admin
+cadena de core
+comprobación completa
+no hay enlaces que comprobar en esta página.
+enlace con la entrada anterior coincide.
+los de enlaces con las entradas anteriores coinciden.
+los enlaces con las entradas anteriores coinciden.
+el enlace con la entrada anterior no coincide en el
+no se ha ejecutado en esta sesión. recalcula cada hash de ambas cadenas.
+verificar ambas cadenas
+recalcula cada hash; la propia comprobación queda registrada.
+ejecuta la comprobación completa de ambas cadenas desde el registro del panel de admin.
+ambas cadenas de auditoría verificadas.
+una cadena de auditoría no superó la verificación.
+intacta
+primera entrada errónea en el
+no se pudo leer una entrada
+entrada comprobada
+de entradas comprobadas
+entradas comprobadas
+esta entrada no enlaza con la de abajo
+más recientes
+anteriores
+no hay entradas.
+paste oculto.
+paste retirado.
+paste restaurado.
+paste purgado.
+paste fijado.
+paste desfijado.
+hashes del contenido añadidos a la lista de bloqueo.
+revisión eliminada del historial.
+creador baneado.
+comentario oculto.
+comentario restaurado.
+comentario eliminado.
+da un motivo (de 1 a 500 caracteres, una línea) y marca la casilla de confirmación.
+elige un rol y marca la casilla de confirmación.
+las notas tienen como máximo 500 caracteres en una sola línea.
+ese elemento ya estaba cerrado.
+ese comentario ya no existe o no puede cambiar de esa forma.
+el paste no puede cambiar de esa forma desde su estado actual.
+solo se pueden fijar pastes públicos activos.
+se pueden fijar como máximo 10 pastes.
+el hash de ip del creador ya no se conserva para este paste.
+eso ya existe.
+la acción entra en conflicto con el estado actual.
+guardada
+cambios
+actual
+eliminada por el autor
+eliminada por el equipo
+eliminar revisión
+motivo para eliminar la revisión
+¿eliminar para siempre la revisión del paste se borran su contenido, título y mensaje.
+eliminar una revisión borra su contenido, título y mensaje; su número y sus fechas se quedan en el historial. la revisión actual no se puede eliminar.
+no hay revisiones.
+los autores piden que se revise una decisión de moderación. aceptar restaura el paste; rechazar requiere una nota, que el autor ve.
+volver a las apelaciones abiertas
+volver a las apelaciones aceptadas
+volver a las apelaciones rechazadas
+volver a las apelaciones cerradas
+decidida
+abrir el paste para su vista previa
+aceptar restaura el paste para todos; rechazar mantiene la decisión. el autor ve el resultado y la nota, nunca tu nombre.
+obligatoria al rechazar, opcional al aceptar, como máximo 1000 caracteres. el autor la ve.
+aceptar
+rechazar
+¿aceptar la apelación y restaurar el paste
+¿rechazar la apelación del paste
+apelación aceptada; el paste está restaurado.
+apelación rechazada.
+elige aceptar o rechazar, escribe una nota al rechazar y marca la casilla de confirmación.
+no hay apelaciones abiertas.
+no hay apelaciones aceptadas.
+no hay apelaciones rechazadas.
+no hay apelaciones cerradas.
+notas de moderación
+solo el equipo ve las notas. se guardan con el paste, la cuenta o la colección.
+no hay notas.
+nueva nota
+hasta 2000 caracteres; queda en el registro de auditoría sin su texto.
+añadir nota
+motivo para eliminar la nota de
+¿eliminar esta nota de
+nota añadida.
+nota eliminada.
+las notas tienen de 1 a caracteres de texto plano.
+esa nota ya no existe.
+no hay nada con ese id a lo que añadir una nota.
+las colecciones se pueden denunciar como los pastes. oculta una para quitarla de la vista de todos menos su dueño, o elimínala para siempre.
+oculta
+actualizada
+pastes de la colección
+denuncias sobre esta colección
+ocultar mantiene la colección para su dueño; eliminar la borra para siempre junto con su lista; restaurar deshace una ocultación. los pastes nunca se tocan.
+eliminar vuelve a pedir tu contraseña si la introdujiste hace más de 15 minutos.
+¿ocultar la colección a todos menos a su dueño?
+¿restaurar la colección
+¿eliminar para siempre la colección
+colección ocultada.
+colección restaurada.
+la colección ya no existe.
+no hay colecciones.
+acción masiva
+elige una acción
+seleccionar
+marca filas, elige una acción y previsualízala. no cambia nada hasta que confirmes en la página siguiente. como máximo 100 a la vez.
+ocultar pastes
+retirar pastes
+restaurar pastes
+purgar pastes *
+ocultar comentarios
+resolver denuncias
+descartar denuncias
+confirmar avisos
+descartar avisos
+objetivos
+id de la acción masiva
+cambiarían, se omitirían
+cambiados, omitidos
+resultados
+esto es una vista previa: todavía no ha cambiado nada.
+hecho: cambiados. cada cambio está en el registro de auditoría con este id de acción masiva.
+cambiado
+cambiaría
+omitido
+no puede cambiar así desde su estado actual.
+no existe.
+ya no está.
+tu rol no puede hacer esto.
+no quedaba tiempo; vuelve a previsualizar para el resto.
+aplicar
+aplica la acción una vez a los objetivos marcados como «cambiaría».
+¿aplicar a objetivos?
+no cambiaría nada.
+esta vista previa se puede aplicar hasta el
+acción masiva hecha: cambiados, omitidos.
+elige una acción.
+marca de 1 a filas.
+da un motivo (de 1 a 500 caracteres, una línea).
+marca la casilla de confirmación.
+solo los administradores pueden purgar, después de confirmar su contraseña.
+demasiadas acciones de moderación. inténtalo de nuevo en un minuto.
+demasiadas vistas previas. inténtalo de nuevo en min.
+esta vista previa ya se aplicó o caducó.
+prueba de trabajo: resolviendo...
+prueba de trabajo: resolviendo... el formulario se enviará al terminar
+prueba de trabajo: obteniendo un nuevo desafío...
+prueba de trabajo: lista
+prueba de trabajo: detenida, el formulario se envía sin ella (se aplican límites más estrictos)
+prueba de trabajo: no disponible, el formulario se envía sin ella (se aplican límites más estrictos)
+detener ]
+reiniciar ]
+de bytes
+· · supera el límite de bytes
+cifrando en tu navegador...
+cifrado en tu navegador; enviando...
+los pastes cifrados están limitados a bytes de texto
+este paste no se puede descifrar: la clave o la frase de paso es incorrecta, o los datos se modificaron
+el cifrado falló, no se envió nada
+este paste está cifrado de extremo a extremo y el enlace no tiene clave; pide al autor el enlace completo
+este enlace está incompleto: un paste protegido solo con frase de paso necesita el enlace completo con y la frase de paso
+la parte de la clave del enlace está mal formada
+este paste está protegido con una frase de paso; introdúcela para descifrarlo
+este dispositivo no pudo aportar la memoria que necesita la protección por frase de paso
+la caducidad que puso el autor a este paste ya pasó, así que no se muestra
+este navegador no puede cifrar de extremo a extremo con seguridad aquí (necesita webcrypto, web workers y webassembly en una conexión segura)
+no se pudo preparar el cifrado con esta entrada
+el texto no se puede cifrar: debe ser texto válido sin caracteres NUL y de bytes como máximo
+el título no se puede cifrar: 120 caracteres como máximo, sin caracteres de control ni de dirección
+esta sintaxis no se puede cifrar con el paste
+esta caducidad no se puede cifrar con el paste
+el comentario necesita de 1 a 2000 caracteres, sin caracteres de control ni de dirección
+la frase de paso debe tener de 1 a bytes
+un paste protegido solo con frase de paso necesita una frase de paso de al menos caracteres
+esta robustez de frase de paso no está disponible
+reforzando la frase de paso (:memory MiB, pasadas); puede tardar un rato...
+comprobando la clave...
+descifrando... de
+cifrando... de
+comprobando el resultado cifrado...
+descifrando comentarios... de
+comprobando la cadena de revisiones... de
+cancelar ]
+reintentar ]
+descifrar ]
+detenido; no se descifró nada
+detenido; no se envió nada
+sin título
+sintaxis:
+caducidad del autor: UTC
+sellado como quemar tras leer
+revisión cifrada
+el autor selló este paste como quemar tras leer, pero el servidor lo muestra como un paste normal
+este enlace fija la revisión así que se muestra esa revisión
+enlace a esta revisión ]
+la clave se quitó de la barra de direcciones; sigue copiando el enlace completo, y al recargar hará falta el enlace de nuevo
+la frase de paso nunca forma parte del enlace: compártela por separado
+introduce una frase de paso para esta protección
+las frases de paso no coinciden
+estándar: MiB, pasadas
+robusta: MiB, pasadas
+máxima: MiB, pasadas (puede fallar en móviles)
+frase de paso
+el formulario volvió con tu texto cifrado; descifrándolo en el editor...
+el formulario volvió; tu texto se descifró de nuevo en el editor
+el formulario volvió con texto cifrado, pero la barra de direcciones ya no tiene su clave
+este comentario no se puede descifrar
+este comentario pertenece a una revisión que no se pudo verificar
+cifrando tu comentario en tu navegador...
+hay que descifrar el paste antes de poder comentar
+preparando la clave de revisión en tu navegador...
+la clave de revisión está adjunta: los moderadores podrán leer exactamente esta revisión
+la clave de revisión está adjunta: los moderadores podrán leer exactamente este comentario
+introduce la frase de paso para adjuntar la clave de revisión
+la clave de revisión aún no está lista; desmarca la casilla para denunciar sin ella
+no hay ninguna clave de revisión adjunta
+descifrando la revisión actual en tu navegador...
+cifrando la nueva revisión con la misma clave...
+descifrado; tus cambios se cifran con la misma clave al guardar
+hay que descifrar el paste antes de poder editarlo
+descifrando el original en tu navegador...
+el original se descifró en el editor; la bifurcación recibe una clave nueva y su propio enlace
+descifrando en tu navegador...
+descifrado en tu navegador; la clave nunca salió de él
+se muestran las primeras de líneas; copiar o la cli te dan el texto completo
+descifrando ambas revisiones y comparándolas en tu navegador...
+no se pudo hacer la comparación
+línea añadida
+de líneas añadidas
+líneas añadidas
+línea eliminada
+de líneas eliminadas
+líneas eliminadas
+línea sin cambios
+de líneas sin cambios
+líneas sin cambios
+ambas revisiones tienen el mismo texto
+el cambio es demasiado grande para una comparación línea a línea, así que todo el texto se muestra como reemplazado
+la comparación se corta después de 5000 líneas
+- marca las líneas eliminadas y + las añadidas; las palabras cambiadas van subrayadas
+el código de un paste cifrado necesita la clave del enlace, así que se genera aquí, en tu navegador
+generado en tu navegador a partir del enlace; no se envió nada
+descargar svg ]
+no se pudo generar el código para este enlace
+tu navegador te pedirá tu llave de acceso
+esperando tu llave de acceso...
+llave de acceso confirmada; enviando...
+llave de acceso confirmada; ya puedes enviar el formulario
+la solicitud de llave de acceso se canceló o caducó; inténtalo de nuevo
+este navegador no puede usar llaves de acceso aquí
+esta página es demasiado antigua para una llave de acceso; recárgala e inténtalo de nuevo
+no se pudo usar la llave de acceso; inténtalo de nuevo
+descifrando con la clave de revisión del denunciante...
+descifrado en tu navegador con la clave de revisión del denunciante
+la clave de revisión no abre este contenido
+descargando cada archivo y comparando sus hashes...
+no coincide ]
+inaccesible ]
+(sin integridad)
+cada archivo coincide con los hashes publicados, y cada script y hoja de estilos de esta página está fijado por ellos
+falló comprobación; no confíes en este cliente
+fallaron de comprobaciones; no confíes en este cliente
+fallaron comprobaciones; no confíes en este cliente
+el resumen no coincide con los archivos listados; no confíes en este cliente
+la lista de archivos de esta página está mal formada
+este navegador no puede calcular hashes aquí (necesita webcrypto en una conexión segura)
+copiar ]
+copiado ]
+pulsa ctrl+c para copiar
+se restauró tu borrador sin enviar
+descartar ]
+queda carácter
+quedan de caracteres
+quedan caracteres
+carácter por encima del límite
+de caracteres por encima del límite
+caracteres por encima del límite
+las contraseñas no coinciden
+la contraseña necesita al menos caracteres
+la contraseña supera los caracteres
+la contraseña contiene caracteres de control
+la contraseña no puede ser tu nombre de usuario
+saltar al contenido
+texto plano. sin adornos.
+principal
+archivo
+tendencias
+de pastes
+términos
+privacidad
+contacto
+estadísticas
+páginas
+primera página
+página siguiente
+página anterior
+coment.
+lectores
+aquí no hay nada todavía.
+elige el idioma de la interfaz. los pastes, títulos y comentarios nunca se traducen.
+idioma actual:
+prueba de trabajo: necesita javascript, el formulario se envía sin ella (se aplican límites más estrictos)
+volver al inicio
+solicitud incorrecta
+no se pudo entender la solicitud.
+prohibido
+no tienes permiso para hacer eso.
+no encontrado
+no hay nada en esta dirección. puede que nunca haya existido o que no sea visible para ti.
+método no permitido
+esta dirección no acepta ese tipo de solicitud.
+conflicto
+esa acción no es posible en el estado actual.
+ya no existe
+este paste ya no existe.
+demasiado grande
+la solicitud supera el tamaño permitido.
+página caducada
+el formulario caducó o no vino de este sitio. vuelve atrás, recarga la página e inténtalo de nuevo.
+no válido
+la solicitud no era válida.
+más despacio
+demasiadas solicitudes. inténtalo de nuevo en s.
+bloqueado
+los moderadores han bloqueado este contenido.
+error del servidor
+algo se rompió de nuestro lado. el error quedó registrado.
+no disponible
+el servicio no está disponible ahora mismo. inténtalo de nuevo en un minuto.
+error de solicitud
+no se pudo completar la solicitud.
+este paste ha caducado.
+este paste se quemó después de leerse.
+su autor eliminó este paste.
+los moderadores retiraron este paste.
+este paste se abrió tantas veces como su autor permitió.
+esta revisión se eliminó del historial.
+tu acceso a doxland ha sido suspendido.
+no puedes eliminar este paste.
+no puedes denunciar tu propio paste.
+los pastes cifrados no se pueden descargar del servidor; descífralos en el navegador o con la cli.
+los pastes que se queman tras leerse no se pueden descargar; solo se pueden leer una vez.
+primero desbloquea este paste con su contraseña.
+los comentarios están cerrados en este paste.
+este paste ya no se puede editar: no está activo, caduca o se quema, o ya tiene 100 revisiones.
+este paste no se puede bifurcar: los pastes de quemar tras leer, con límite de vistas y bloqueados se quedan con su autor.
+los pastes de quemar tras leer y con límite de vistas no se pueden bifurcar.
+estas revisiones no se pueden comparar en el servidor.
+este paste no se puede añadir a una colección.
+este paste no tiene ninguna decisión de moderación que apelar.
+ya se presentó una apelación contra esta decisión.
+el paste cambió mientras tanto. recárgalo y edita la revisión actual.
+no cambió nada, así que no se guardó ninguna revisión.
+se alcanzó un límite. quita algo primero.
+este paste solo se puede abrir un número limitado de veces. ábrelo desde su página.
+este paste se destruye al leerlo. ábrelo desde su página.
+el servidor está ocupado con otras comparaciones. inténtalo de nuevo en un momento.
+la solicitud tardó demasiado y se detuvo. inténtalo de nuevo.
+si este paste era tuyo, puedes apelar la decisión desde tu lista de pastes.
+mis pastes y apelaciones
+doxland: pastes recientes
+los pastes públicos más nuevos
+doxland: pastes de
+los pastes públicos más nuevos de
+doxland:
+una colección de
+no hay ningún feed en esta dirección.
+el feed no está disponible ahora. inténtalo de nuevo en un minuto.
+ver en doxland
+aquí solo se muestra la primera línea.
+aquí solo se muestran las primeras de líneas.
+aquí solo se muestran las primeras líneas.
+este paste no existe o no se puede insertar.
+demasiadas solicitudes. inténtalo de nuevo en un minuto.
+doxland no está disponible ahora.
+texto plano
+público
+no listado
+privado
+minutos
+de vistas
+no caduca
+bifurcado de rev.
+bifurcado de un paste que no está disponible
+queda vista
+quedan vistas
+fijados
+todavía no hay pastes públicos. sé el primero.
+más en el archivo
+en tendencia ahora
+el archivo está vacío.
+consulta
+busca en los títulos y el texto de los pastes públicos. los pastes no listados, privados, con contraseña, que se queman tras leerse y cifrados nunca aparecen. de 2 a 100 caracteres.
+buscar:
+ningún paste público coincide.
+no hay coincidencias exactas de palabras. se muestran títulos parecidos.
+se unió el
+pastes públicos de
+no hay pastes públicos.
+pega tu texto aquí
+(opcional)
+crear paste
+los pastes anónimos reciben un token de borrado de un solo uso. entra para gestionar tus pastes y publicar pastes privados.
+el texto, el título y los ajustes se cifran en tu navegador antes de enviarse. el servidor solo guarda el sobre cifrado y nunca puede leerlo. quien tenga el enlace completo puede leer el paste, salvo que también haga falta una frase de paso.
+cifrar en el navegador (necesita javascript)
+(opcional, solo con cifrado)
+caducidad
+permitir comentarios
+cifrado
+cifrar en el navegador
+detectar automáticamente
+bifurcación
+el paste no se creó. corrige los campos marcados abajo.
+la prueba de trabajo no fue aceptada. se ha renovado; envía de nuevo.
+demasiados pastes desde tu dirección. inténtalo de nuevo en s. tu texto se conserva abajo.
+este contenido está en la lista de bloqueo y no se puede publicar.
+el motor de pastes no está disponible. tu texto se conserva abajo; inténtalo de nuevo en un minuto.
+el paste no fue aceptado.
+el paste del que partiste ya no se puede bifurcar.
+de 1 a 1000 vistas; después, el paste desaparece.
+protección
+clave en el enlace
+clave en el enlace y frase de paso
+solo frase de paso
+quien tenga el enlace completo puede leer el paste.
+el enlace solo no basta: comparte la frase de paso por otra vía.
+el enlace no lleva clave. usa al menos 12 caracteres; cualquiera con el enlace puede intentar adivinar una frase de paso débil.
+nunca se envía ni se guarda. una frase de paso perdida no se puede recuperar.
+robustez
+estándar
+robusta (más lenta)
+máxima (mucho más lenta, necesita más memoria)
+lo difícil que es adivinar la frase de paso por fuerza bruta. los ajustes más robustos tardan más en abrirse en cada dispositivo.
+quitar la clave de la barra de direcciones después de crear
+este paste ha sido destruido. esta es la única vez que se muestra; recargar no lo traerá de vuelta.
+los moderadores ocultaron este paste. solo tú y el equipo pueden verlo.
+los moderadores retiraron este paste (vista del equipo).
+este paste está cifrado de extremo a extremo. solo se puede leer con javascript y el enlace completo, incluida la parte después de
+descifrar
+se muestra la primera de línea. usa o para el paste completo.
+se muestran las primeras de de líneas. usa o para el paste completo.
+se muestran las primeras de líneas. usa o para el paste completo.
+descargar
+denunciar
+bifurcar
+historial
+compartir
+marcador
+quitar marcador
+añadir a colección
+editar
+comentarios (:count)
+¿eliminar este comentario?
+todavía no hay comentarios.
+añadir comentario
+(entra para comentar)
+comentario añadido.
+comentarios sobre
+volver al paste
+comentario cifrado]
+tu comentario se cifra en tu navegador con la clave de este paste. solo quien tenga el enlace puede leerlo.
+comentar en un paste cifrado requiere javascript.
+contraseña necesaria
+este paste está protegido con una contraseña.
+desbloquear
+este paste se destruirá cuando lo leas.
+se puede leer exactamente una vez. cuando continúes, nadie, ni siquiera tú, podrá abrirlo de nuevo. copia lo que necesites antes de salir de la página.
+leer y destruir
+ahora no
+este paste está destruido. esta página se puede recargar durante segundos más; después, nadie podrá volver a abrirlo.
+token de borrado
+paste creado.
+guarda este token de borrado ahora. solo se muestra una vez y no se puede recuperar.
+copiar token
+para eliminar el paste más tarde, abre esta dirección e introduce el token:
+el token de borrado de este paste ya se mostró. no se puede mostrar de nuevo.
+dirección del paste:
+ver paste
+eliminar paste
+introduce el token de borrado que recibiste al crear el paste.
+este paste es tuyo. eliminarlo no se puede deshacer.
+¿eliminar este paste? no se puede deshacer.
+paste eliminado.
+denunciar paste
+denunciar comentario
+elige un motivo
+datos personales de otros
+las denuncias llegan a moderadores humanos. di qué está mal y dónde; no repitas datos personales del paste.
+enviar denuncia
+denuncia enviada. gracias; un moderador la revisará.
+ya denunciaste esto. un moderador lo revisará.
+dejar que los moderadores lean esta revisión
+dejar que los moderadores lean este comentario
+los moderadores no pueden leer pastes cifrados. al marcar esto se adjuntan claves que abren exactamente esta revisión, solo para los moderadores. nunca incluyen tu enlace ni una frase de paso, y se eliminan al cerrar la denuncia.
+los moderadores no pueden leer comentarios cifrados. al marcar esto se adjunta una clave que abre los comentarios de este paste, solo para los moderadores. se elimina al cerrar la denuncia.
+este paste está cifrado. los moderadores solo pueden leerlo si adjuntas la clave, lo que requiere javascript y el enlace completo.
+denunciar colección
+colección:
+las denuncias llegan a moderadores humanos. las colecciones no deben reunir información sobre personas. di qué está mal; no repitas datos personales.
+demasiados intentos. inténtalo de nuevo en s.
+ese token de borrado no es válido para este paste.
+escribe algo primero.
+los comentarios pueden tener como máximo caracteres.
+el comentario no fue aceptado.
+no se aceptó el comentario cifrado; recarga la página e inténtalo de nuevo.
+este paste alcanzó su límite de comentarios.
+los comentarios de este paste deben cifrarse en tu navegador; activa javascript y recarga la página.
+el paste cambió mientras escribías; recarga la página y envía el comentario de nuevo.
+elige un motivo.
+los detalles deben ser texto plano.
+los detalles pueden tener como máximo caracteres.
+la denuncia no fue aceptada.
+busca entre 2 y 100 caracteres.
+la clave adjunta no corresponde a este paste. recarga la página e inténtalo de nuevo, o envía la denuncia sin ella.
+doxland tiene una pequeña api json para scripts y la cli. todo lo que el sitio hace con los pastes también lo puede hacer la api, salvo la moderación.
+url base:
+documento openapi
+endpoints
+método
+qué hace
+códigos
+clave opcional
+clave del dueño o token de borrado
+clave del dueño
+comprobación de vida
+ids y nombres de sintaxis
+un desafío de prueba de trabajo para pastes anónimos, denuncias y registros
+crear un paste
+metadatos y contenido de un paste; cuenta una vista (los pastes con límite de vistas necesitan
+leer un paste protegido con contraseña
+leer un paste de quemar tras leer o con límite de vistas; consume una vista y devuelve un permiso de 60 s para volver a leerlo
+eliminar un paste (cabecera X-Delete-Token para pastes anónimos)
+el archivo público, los más nuevos primero
+todos los pastes del dueño de la clave
+esta api como documento openapi
+los bytes guardados como
+el historial de revisiones, la más reciente primero
+una revisión con su contenido
+guardar una revisión nueva obligatorio)
+borrar para siempre una revisión anterior
+comparar dos revisiones línea a línea
+bifurcaciones públicas de un paste
+la revisión cifrada con este id de sobre (enlaces fijados)
+una colección pública o no listada, 50 elementos por página
+la instantánea de tendencias
+estadísticas públicas diarias
+una revisión como
+todos los miembros son obligatorios; los miembros desconocidos se rechazan. pow puede ser null.
+campos
+string, hasta 120 caracteres tras quitar los caracteres de control y bidi; vacío se muestra como sin título
+string, de 1 byte a 2 MiB de sin nul; se guarda byte a byte
+un id de o auto para detectarlo; text si está cifrado
+never, (30 días) o
+public, unlisted o private (necesita una clave)
+boolean; el paste se destruye en su primera lectura a través de
+null o de 6 a 128 caracteres; los lectores la necesitan para desbloquear
+booleano; content debe ser entonces un sobre de extremo a extremo de formato
+boolean; siempre false si se quema tras leerse
+null, o para publicar de forma anónima
+null o de 1 a 1000; el paste desaparece tras ese número de lecturas por no con
+null o la bifurcación nunca es más visible que el original
+null; todo lo que necesita el cifrado está dentro del sobre
+prueba de trabajo
+límites de uso
+cada respuesta de la api indica qué límite se aplicó y cuánto queda. una respuesta 429 añade retry-after en segundos.
+errores
+los errores son json con un code estable. message es una frase corta en inglés; fields lista los códigos de campo en los errores de validación.
+los pastes cifrados los cifra el cliente; el servidor solo guarda y devuelve el sobre (formato en bloques de 64 kib, un compromiso de clave, frase de paso opcional). la clave viaja solo en la parte del enlace; una frase de paso, nunca. las revisiones y los comentarios de un paste cifrado también se cifran.
+edición
+límites de vistas
+doxland también es un cliente de línea de comandos. publica, edita y lee pastes, resuelve la prueba de trabajo por ti y cifra en el mismo formato que el navegador.
+compilar
+el cliente es un único binario de go en el directorio cli del código fuente.
+comandos
+comando
+opción
+variable
+significado
+crear un paste desde la entrada estándar o desde cada archivo ("-" es la entrada estándar)
+mostrar un paste o, con --rev, una revisión; descifra si la url lleva la clave
+eliminar un paste con tu clave de api o con su token de borrado anónimo
+listar tus pastes (con una clave de api) o el archivo público
+listar los ids de sintaxis
+ver o cambiar la configuración; la clave de api nunca se muestra ni se toma de los argumentos
+mostrar la versión o la ayuda completa
+guardar una revisión nueva desde un archivo o la entrada estándar; los pastes cifrados se vuelven a cifrar con la clave de la url
+listar las revisiones de un paste
+comparar dos revisiones; color solo en una terminal y nunca con
+crear tu propia copia de un paste o de una revisión
+mostrar los pastes en tendencia
+mostrar las estadísticas públicas
+dibujar en la terminal el código qr de un enlace; el enlace nunca sale de tu máquina
+comparar los scripts que sirve una instancia con tu propio build reproducible
+opciones de paste
+título (por defecto: el nombre del archivo)
+id de sintaxis de doxland langs, o auto (por defecto: según la extensión del archivo; si no, text)
+never, o (por defecto never)
+public, unlisted o private (private necesita una clave de api)
+destruir el paste después de leerlo una vez
+desactivar los comentarios
+proteger con una contraseña del servidor, que se pide en la terminal
+leer esa contraseña de la primera línea de la entrada estándar
+cifrar de extremo a extremo; la clave solo está en la url mostrada
+pedir además una frase de paso en la terminal (implica --encrypt)
+leer esa frase de paso de la primera línea de la entrada estándar (implica --encrypt)
+omitir la prueba de trabajo en los pastes anónimos (se aplican límites más estrictos)
+permitir N vistas (de 1 a 1000); después, el paste desaparece
+entorno
+la instancia de doxland (por defecto
+clave de api; los pastes pasan a ser de tu cuenta y los pastes privados son posibles
+token de borrado para doxland delete
+ejemplos
+códigos de salida
+error de uso
+no encontrado o ya no existe
+no autorizado o prohibido
+límite de uso alcanzado
+rechazado por el servidor
+servidor o red no disponible
+el descifrado falló o falta la clave
+opciones de edición y bifurcación
+título nuevo
+id de sintaxis nuevo, o auto
+visibilidad nueva; una bifurcación nunca es más visible que el original
+caducidad nueva contada desde ahora, o keep
+mensaje de una línea para el historial (no para pastes cifrados)
+la revisión que leer o bifurcar
+términos del servicio
+doxland es un lugar para texto: código, logs, notas, configuraciones. al publicar aceptas estos términos. son breves a propósito.
+contenido prohibido
+colecciones, bifurcaciones e inserciones
+tu contenido
+sin garantía
+doxland guarda lo mínimo posible. no hay analíticas, ni scripts de terceros, ni fuentes o imágenes de otros sitios, ni publicidad.
+qué se guarda
+direcciones ip
+cookies
+pastes cifrados
+para denuncias de abuso, solicitudes de retirada y avisos legales, escribe a:
+abusos y retiradas:
+esta instancia no tiene configurada una dirección de contacto. usa en el paste.
+qué incluir
+qué esperar
+la forma más rápida de denunciar un paste, un comentario o una colección es su enlace
+paste cifrado
+este paste está cifrado de extremo a extremo. se abre en tu navegador con la clave del enlace.
+este paste está cifrado de extremo a extremo y necesita la clave del enlace y una frase de paso.
+este paste está cifrado de extremo a extremo con una frase de paso.
+leer un paste cifrado requiere javascript. el servidor no puede descifrarlo por ti.
+la frase de paso solo se comprueba en tu navegador.
+copiar enlace
+ocultar clave
+el enlace contiene la clave: cualquiera a quien se lo des puede leer este paste. la quita de la barra de direcciones y del historial de esta pestaña.
+verificar este cliente
+comprueba que el código que cifra en tu navegador es el build publicado.
+paste con límite de vistas
+este paste se puede abrir vez más. abrirlo gasta una.
+este paste se puede abrir de veces más. abrirlo gasta una.
+este paste se puede abrir veces más. abrirlo gasta una.
+cada apertura cuenta, la haga quien la haga. después de la última, el paste desaparece para siempre. copia lo que necesites antes de salir de la página.
+abrir (gasta una vista)
+eres el autor: abrirlo como autor no gasta ninguna vista.
+eres el autor: leerlo no gasta ninguna vista.
+queda vista. recargar esta página en s no gasta otra.
+quedan de vistas. recargar esta página en s no gasta otra.
+quedan vistas. recargar esta página en s no gasta otra.
+esa fue la última vista. esta página se puede recargar durante segundos más; después, el paste desaparece.
+de revisiones
+cada edición conserva la revisión anterior. las revisiones eliminadas se borran para siempre.
+cada edición conserva la revisión anterior. elimina una revisión para borrar para siempre su contenido, título y mensaje, por ejemplo si pegaste un secreto por error.
+mensaje
+creación
+¿eliminar para siempre la revisión se borran su contenido, título y mensaje.
+confirma que quieres eliminar la revisión.
+esa revisión no se puede eliminar: es la actual o ya está eliminada.
+revisión eliminada.
+eliminada por los moderadores
+revisión de
+comparar con la actual
+bifurcar esta revisión
+mensaje:
+cambios de la rev. a la rev.
+diff rev. a
++:count línea
++:count de líneas
++:count líneas
+-:count línea
+-:count de líneas
+-:count líneas
+sin cambios
+las dos revisiones tienen el mismo contenido. solo cambiaron el título o los ajustes.
+estas revisiones difieren demasiado para una comparación línea a línea. cada línea cambiada se muestra como eliminada y añadida.
+la comparación supera las 5000 líneas y se cortó. los recuentos de arriba cubren todo.
+las líneas eliminadas van en rojo, las añadidas en verde y las palabras cambiadas subrayadas. marca caracteres invisibles y de dirección.
+este paste está cifrado de extremo a extremo, así que ambas revisiones se comparan en tu navegador.
+comparar revisiones cifradas requiere javascript.
+editar paste
+revisión más posible
+de revisiones más posibles
+revisiones más posibles
+mantener actual
+opcional, una línea, como máximo 200 caracteres. se muestra en el historial.
+guardar crea una revisión nueva; la anterior se queda en el historial. la contraseña, los comentarios, quemar tras leer y el límite de vistas no pueden cambiar.
+guardar revisión
+revisión guardada.
+este paste cambió mientras lo editabas; ahora está en la revisión tu texto se conserva abajo. muestra qué cambió. guardar de nuevo sustituye la revisión actual.
+ver los cambios
+la revisión actual se descifra en tu navegador antes de que puedas editarla.
+editar un paste cifrado requiere javascript.
+los pastes cifrados no tienen mensajes de edición: un mensaje le diría al servidor qué cambió.
+no se guardó la revisión. corrige los campos marcados abajo.
+el paste cambió mientras tanto.
+este paste ya no se puede editar.
+este paste tiene 100 revisiones, el máximo posible. bifúrcalo para continuar.
+demasiadas ediciones. inténtalo de nuevo en s. tu texto se conserva abajo.
+no se aceptó la revisión.
+bifurcando rev. el paste nuevo es tuyo y empieza como una copia.
+cancelar bifurcación
+el original se descifra en tu navegador y la bifurcación se vuelve a cifrar con una clave nueva.
+bifurcaciones
+solo se muestran las bifurcaciones listadas públicamente, además de las tuyas.
+no hay bifurcaciones.
+enlace
+la dirección de arriba no lleva clave. comparte el enlace completo desde la página del paste, o el código de abajo, que se genera en tu navegador a partir de la clave.
+insertar
+pega esto en una página web para mostrar el paste en un marco. el marco muestra las primeras 1000 líneas y no ejecuta ningún script.
+copiar código de inserción
+código qr
+escanéalo con la cámara de un móvil. ambos códigos contienen el mismo enlace.
+caracteres de bloque
+ascii simple
+descargar svg
+el código de un paste cifrado se genera en tu navegador a partir de la clave de tu enlace.
+sin javascript no se puede dibujar el código, porque la clave nunca llega al servidor.
+el código contiene la clave: cualquiera que lo escanee puede leer el paste.
+tus colecciones
+ya está
+más colecciones
+nueva colección con este paste
+crear y añadir
+tienes 100 colecciones, el máximo posible.
+nota (opcional)
+nota para este paste en
+añadido a la colección.
+este paste ya está en esa colección.
+solo puedes añadir a tus propias colecciones.
+elige una colección.
+tienes marcadores, el máximo posible. quita uno primero.
+añadido a marcadores.
+marcador quitado.
+elementos
+feed atom de
+esta colección está oculta por los moderadores. solo tú y el equipo pueden verla.
+ya no está disponible
+esta colección está vacía.
+colecciones de
+las colecciones públicas solo muestran pastes públicos a los demás; las no listadas también muestran tus propios pastes no listados a quien tenga el enlace; las privadas solo las ves tú.
+subir el elemento
+bajar el elemento
+nueva posición del elemento
+¿quitar este paste de la colección? el paste en sí no se toca.
+se actualiza cada 5 minutos; última actualización
+todavía no se ha calculado.
+ahora mismo no hay nada en tendencia.
+pastes públicos con más lectores distintos en los últimos días, donde las vistas más recientes cuentan más. los autores, el equipo y el creador no cuentan, y se excluyen los pastes con denuncias o avisos del escáner abiertos.
+cuánto se usa doxland, contado una vez al día. nada aquí trata sobre una persona: no hay cifras por usuario, por dirección ni por paste.
+calculado
+pastes nuevos por día, últimos 30 días
+cada paste creado ese día, público o no.
+todavía no hay cifras diarias.
+sintaxis más usadas, últimos 30 días
+solo pastes públicos sin cifrar; se excluye el texto plano.
+todavía no hay cifras de sintaxis.
+totales
+pastes públicos
+pastes, últimas 24 h
+pastes, últimos 30 días
+colecciones públicas
+las cifras son totales diarios y se guardan 400 días.
+apelar
+puedes pedir a los moderadores que revisen esta decisión.
+los moderadores ocultaron este paste. tú todavía puedes verlo.
+los moderadores retiraron este paste. se purga 30 días después de la decisión, salvo que se acepte una apelación.
+explica a los moderadores por qué debería cambiar la decisión. verán tu apelación junto a las denuncias y los avisos que llevaron a ella.
+puedes apelar cada decisión una vez.
+solo tú y el equipo ven la apelación y su resultado.
+de a caracteres.
+presentar apelación
+esta decisión ya no se puede apelar.
+mis apelaciones
+nota de los moderadores:
+tu apelación del espera a un moderador.
+tu apelación se aceptó el
+tu apelación se rechazó el
+tu apelación se cerró el porque el paste cambió.
+apelación presentada. un moderador la revisará.
+ya apelaste esta decisión.
+escribe de a caracteres.
+escribe de a caracteres de texto plano.
+el código que cifra los pastes se ejecuta en tu navegador, y lo entrega el servidor. esta página lista cada script y hoja de estilos de este build con su hash, para que puedas comprobar que lo que recibiste es lo que se publicó.
+esta instancia no tiene manifiesto de build, así que no se puede comprobar nada.
+versión
+commit
+compilado
+coincide con la lista
+no coincide con la lista
+comprobando cada archivo en tu navegador...
+la comprobación se hace en tu navegador y requiere javascript. los hashes se pueden comparar a mano igualmente.
+archivos
+sin comprobar
+los valores de integridad con los que se cargó esta misma página:
+reproducir el build
+haz checkout del commit, compila el cliente y compara los hashes:
+o deja que el cliente de línea de comandos compare una instancia con tu propio build:
+un servidor comprometido también podría cambiar esta página. compara el resumen con el que se publicó con la versión, fuera de este sitio.
+es obligatorio.
+es demasiado largo.
+es demasiado corto.
+no es válido.
+debe ser texto válido.
+no debe contener caracteres nul.
+elige una sintaxis de la lista.
+elige una caducidad de la lista.
+los pastes privados necesitan una cuenta. entra o elige no listado.
+el contenido cifrado está dañado. recarga la página e inténtalo de nuevo.
+los pastes cifrados siempre usan texto plano.
+este formulario caducó o ya se envió. revisa el texto y envíalo de nuevo.
+el primer envío de este formulario todavía se está guardando. espera un momento y revisa tus pastes antes de volver a intentarlo.
+marca primero la casilla de confirmación.
+un límite de vistas no se puede combinar con quemar tras leer.
+una bifurcación no puede ser más visible que el paste del que viene.
+la bifurcación de un paste cifrado también debe estar cifrada.
+alcanzó su límite.
+no cambió nada.
+este paste no se puede editar.
+este paste no se puede bifurcar.
+esta decisión ya se apeló.
+no hay ninguna decisión que apelar.
+ya tienes 10 llaves de acceso. elimina una primero.
+esta llave de acceso no puede iniciar sesión sin contraseña. añádela sin esa opción o usa otra.
+esta llave de acceso está suspendida porque su contador retrocedió. elimínala y vuelve a añadirla.
+este formato de cifrado ya no se acepta. recarga la página; tu navegador cifra con el actual.
+la revisión cifrada no sigue a la actual. recarga la página y vuelve a editar.
+el paste cambió mientras escribías. recarga la página y publica el comentario de nuevo.
+los comentarios de este paste deben cifrarse en el navegador, lo que requiere javascript.
+el título de un paste cifrado se cifra con él.
+los pastes cifrados no llevan mensaje de edición.
+tu comentario ya se publicó.
+esta revisión ya se guardó.
+esta colección ya se creó.
+esta apelación ya se presentó.

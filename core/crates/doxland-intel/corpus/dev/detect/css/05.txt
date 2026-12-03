@@ -1,0 +1,14 @@
+:root {
+  --fg: #e0e0e0;
+  --bg: #101010;
+  --accent: #4af;
+}
+
+h1, h2, h3 {
+  color: var(--accent);
+  line-height: 1.2;
+}
+
+p {
+  color: var(--fg);
+}

@@ -1,0 +1,18 @@
+type Store struct {
+	mu    sync.Mutex
+	items map[string]int
+}
+
+func NewStore() *Store {
+	return &Store{items: make(map[string]int)}
+}
+
+func (s *Store) Add(name string, qty int) error {
+	if qty <= 0 {
+		return fmt.Errorf("invalid quantity %d", qty)
+	}
+	s.mu.Lock()
+	defer s.mu.Unlock()
+	s.items[name] += qty
+	return nil
+}

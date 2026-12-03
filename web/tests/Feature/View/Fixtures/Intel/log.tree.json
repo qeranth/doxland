@@ -1,0 +1,143 @@
+[
+    "div",
+    {
+        "class": "doc",
+        "data-kind": "log",
+        "data-user-content": "",
+        "data-view": "auto",
+        "dir": "ltr",
+        "id": "doc"
+    },
+    [
+        "figure",
+        {
+            "class": "b-log"
+        },
+        [
+            "figcaption",
+            {
+                "class": "b-head"
+            },
+            [
+                "span",
+                {
+                    "class": "b-label"
+                },
+                "log"
+            ],
+            [
+                "span",
+                {
+                    "class": "b-meta"
+                },
+                " · 4 lines · 1 error · 1 warning"
+            ],
+            " ",
+            [
+                "button",
+                {
+                    "class": "linkish b-copy",
+                    "data-copy-lines": "1-4",
+                    "hidden": "",
+                    "type": "button"
+                },
+                "[ copy ]"
+            ]
+        ],
+        [
+            "pre",
+            {
+                "class": "b-body",
+                "dir": "ltr"
+            },
+            [
+                "span",
+                {
+                    "class": "ln-t",
+                    "id": "L1"
+                },
+                "192.0.2.10 - - [",
+                [
+                    "span",
+                    {
+                        "class": "lg-ts"
+                    },
+                    "02/Nov/2026:09:14:01 +0000"
+                ],
+                "] \"GET / HTTP/1.1\" 200 512"
+            ],
+            "\n",
+            [
+                "span",
+                {
+                    "class": "ln-t",
+                    "id": "L2"
+                },
+                [
+                    "span",
+                    {
+                        "class": "lg-ts"
+                    },
+                    "2026-11-02 09:14:02"
+                ],
+                " ",
+                [
+                    "span",
+                    {
+                        "class": "lg-lv lv-warn"
+                    },
+                    "WARN"
+                ],
+                " disk at 91%"
+            ],
+            "\n",
+            [
+                "span",
+                {
+                    "class": "ln-t",
+                    "id": "L3"
+                },
+                [
+                    "span",
+                    {
+                        "class": "lg-ts"
+                    },
+                    "2026-11-02 09:14:03"
+                ],
+                " ",
+                [
+                    "span",
+                    {
+                        "class": "lg-lv lv-fatal"
+                    },
+                    "FATAL"
+                ],
+                " out of memory"
+            ],
+            "\n",
+            [
+                "span",
+                {
+                    "class": "ln-t",
+                    "id": "L4"
+                },
+                [
+                    "span",
+                    {
+                        "class": "lg-ts"
+                    },
+                    "2026-11-02 09:14:04"
+                ],
+                " ",
+                [
+                    "span",
+                    {
+                        "class": "lg-lv lv-debug"
+                    },
+                    "DEBUG"
+                ],
+                " retry 1"
+            ]
+        ]
+    ]
+]

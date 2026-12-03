@@ -1,0 +1,20 @@
+# Backing up the garden pi
+
+The pi keeps the watering schedule and the sensor history. If the SD card dies we lose both, so we keep a nightly backup on the NAS.
+
+## What is backed up
+
+- `/etc/watering/` with the schedule
+- `/var/lib/sensors/` with the readings
+- the crontab of the `pi` user
+
+## Restoring
+
+Flash a fresh image, then copy the files back and enable the timer:
+
+```sh
+rsync -a nas:/backups/garden-pi/ /
+sudo systemctl enable --now watering.timer
+```
+
+> Test the restore once a year. A backup you have never restored is only a hope.

@@ -1,0 +1,14 @@
+大家好，我写了一个读取传感器数据的小程序，但是每次运行一段时间以后内存就越来越大，最后程序会被系统杀掉。下面是主要的循环部分：
+
+```python
+readings = []
+while True:
+    value = sensor.read()
+    readings.append(value)
+    print(sum(readings) / len(readings))
+    time.sleep(1)
+```
+
+我只需要最近一个小时的平均值，请问应该怎么修改比较好？
+
+另外，传感器偶尔会返回空值，这种情况也需要跳过。谢谢大家！

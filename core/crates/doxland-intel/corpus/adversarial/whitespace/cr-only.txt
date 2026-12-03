@@ -1,0 +1,1 @@
+This file was saved on a very old computer.Every line ends with a carriage return only.Most modern editors still open it, but some tools see one enormous line.The text itself is just a short note about the garden: plant the bulbs before the first frost.

@@ -1,0 +1,11 @@
+Weekend timetable, line 14 (from the station towards the harbour)
+
+stop             first  every   last
+---------------  -----  ------  -----
+Central Station  06:10  20 min  23:40
+Market Square    06:14  20 min  23:44
+Old Bridge       06:19  20 min  23:49
+Hospital         06:25  30 min  23:55
+Harbour          06:31  30 min  00:01
+
+On public holidays the Sunday timetable applies. The last bus waits for the late train if it is less than five minutes late.

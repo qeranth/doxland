@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="vendor/phpunit/phpunit/phpunit.xsd"
+         bootstrap="vendor/autoload.php"
+         colors="true"
+         cacheDirectory="storage/framework/phpunit"
+         failOnRisky="true"
+         failOnWarning="true"
+         failOnDeprecation="true"
+         beStrictAboutOutputDuringTests="true"
+         executionOrder="random"
+>
+    <testsuites>
+        <testsuite name="Unit">
+            <directory>tests/Unit</directory>
+        </testsuite>
+        <testsuite name="Feature">
+            <directory>tests/Feature</directory>
+        </testsuite>
+    </testsuites>
+    <source>
+        <include>
+            <directory>app</directory>
+        </include>
+    </source>
+    <php>
+        <ini name="memory_limit" value="1024M"/>
+        <env name="APP_ENV" value="testing" force="true"/>
+        <env name="APP_DEBUG" value="false" force="true"/>
+        <env name="APP_URL" value="http://127.0.0.1" force="true"/>
+        <server name="APP_URL" value="http://127.0.0.1" force="true"/>
+        <env name="APP_MAINTENANCE_DRIVER" value="file" force="true"/>
+        <env name="ARGON_MEMORY" value="1024" force="true"/>
+        <env name="ARGON_TIME" value="1" force="true"/>
+        <env name="DOXLAND_TRACE_SAMPLE_RATIO" value="0" force="true"/>
+        <env name="DOXLAND_OTLP_ENDPOINT" value="" force="true"/>
+        <env name="CACHE_STORE" value="array" force="true"/>
+        <env name="SESSION_DRIVER" value="array" force="true"/>
+        <env name="SESSION_SECURE_COOKIE" value="false" force="true"/>
+        <env name="QUEUE_CONNECTION" value="sync" force="true"/>
+        <env name="DB_DATABASE" value="doxland_web_test" force="true"/>
+        <env name="DOXLAND_DB_PERSISTENT" value="off" force="true"/>
+        <env name="REDIS_DB" value="2" force="true"/>
+        <env name="REDIS_CACHE_DB" value="2" force="true"/>
+        <env name="DOXLAND_CORE_INTERNAL_URL" value="http://127.0.0.1:21091" force="true"/>
+        <env name="LOG_CHANNEL" value="discard" force="true"/>
+        <server name="LOG_CHANNEL" value="discard" force="true"/>
+    </php>
+</phpunit>

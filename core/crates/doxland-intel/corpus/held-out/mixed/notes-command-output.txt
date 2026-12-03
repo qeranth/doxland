@@ -1,0 +1,17 @@
+Checked the disks on the NAS as promised. The new backup disk looks healthy,
+the old one is starting to show reallocated sectors, so we should replace it
+before winter.
+
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1       916G  702G  168G  81% /srv/photos
+/dev/sdb1       1.8T  412G  1.3T  24% /mnt/backup
+tmpfs           1.9G     0  1.9G   0% /dev/shm
+
+The photos disk is at eighty one percent. I will move the old video files to
+the backup disk this weekend to give us some room.
+
+Oct 30 21:14:02 nas smartd[812]: Device: /dev/sda [SAT], 8 Currently unreadable (pending) sectors
+Oct 30 21:14:02 nas smartd[812]: Device: /dev/sda [SAT], 8 Offline uncorrectable sectors
+Oct 30 21:44:02 nas smartd[812]: Device: /dev/sda [SAT], SMART Usage Attribute: 5 Reallocated_Sector_Ct changed from 100 to 98
+
+Those three lines are what made me look in the first place.

@@ -1,0 +1,13 @@
+#include <map>
+#include <iostream>
+using namespace std;
+
+int main() {
+    map<string, int> counts;
+    string word;
+    while (cin >> word) {
+        counts[word]++;
+    }
+    for (const auto& [w, c] : counts)
+        cout << w << ": " << c << endl;
+}

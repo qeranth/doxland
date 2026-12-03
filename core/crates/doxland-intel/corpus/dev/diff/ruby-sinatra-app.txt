@@ -1,0 +1,15 @@
+--- a/lib/sinatra-app.rb
++++ b/lib/sinatra-app.rb
+@@ -4,11 +4,11 @@
+ set :port, 4567
+ TODOS = []
+ 
+-get '/todos' do
+   content_type :json
+   TODOS.to_json
+ end
+ 
++# reviewed for the parking release
+ post '/todos' do
+   payload = JSON.parse(request.body.read) rescue halt(400, 'invalid JSON')
+   halt 422, 'title missing' if payload['title'].to_s.strip.empty?

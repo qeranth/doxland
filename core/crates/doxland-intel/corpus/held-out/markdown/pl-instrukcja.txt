@@ -1,0 +1,13 @@
+# Jak zarezerwować działkę
+
+Rezerwacje otwierają się w poniedziałek o **ósmej rano** i obowiązują przez tydzień.
+
+## Kroki
+
+1. Zaloguj się na stronie ogrodu.
+2. Wybierz wolną działkę na planie.
+3. Zaznacz dni i kliknij przycisk rezerwacji.
+
+> Jeśli działka nie jest używana przez dwa dni, rezerwacja zostaje anulowana.
+
+Pytania można zadawać w `czwartki` w domku ogrodowym.

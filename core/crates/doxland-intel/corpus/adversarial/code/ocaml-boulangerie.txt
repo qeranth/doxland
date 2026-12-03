@@ -1,0 +1,26 @@
+(* Gestion d'une file d'attente à la boulangerie *)
+type client = { numero : int; commande : string list }
+
+let file : client Queue.t = Queue.create ()
+
+let prochain_numero =
+  let compteur = ref 0 in
+  fun () -> incr compteur; !compteur
+
+let arriver commande =
+  let c = { numero = prochain_numero (); commande } in
+  Queue.add c file;
+  c.numero
+
+(* sert le premier client et renvoie sa commande, s'il y en a un *)
+let servir () =
+  match Queue.take_opt file with
+  | None -> None
+  | Some c -> Some (c.numero, String.concat ", " c.commande)
+
+let () =
+  ignore (arriver [ "baguette"; "croissant" ]);
+  ignore (arriver [ "pain de campagne" ]);
+  match servir () with
+  | Some (n, cmd) -> Printf.printf "Client %d : %s\n" n cmd
+  | None -> print_endline "Personne dans la file"

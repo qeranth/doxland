@@ -1,0 +1,4 @@
+I tried to install it again but the setup kept asking for sudo, so I gave up and rebooted.
+Then I ran the update from the menu, and after that the printer worked fine.
+If it breaks again, just restart the computer, open the settings and choose "reset network".
+The folder called backups is in my home directory; copy it to the usb stick before friday.

@@ -1,0 +1,17 @@
+@echo off
+setlocal
+set SRC=%~dp0dist
+set TARGET=\\fileserver\www\intranet
+
+if not exist "%SRC%\index.html" (
+    echo Build output missing, run the build first.
+    exit /b 1
+)
+
+xcopy "%SRC%" "%TARGET%" /E /I /Y /Q
+if errorlevel 1 (
+    echo Copy failed.
+    exit /b 1
+)
+echo Deployed to %TARGET%
+endlocal

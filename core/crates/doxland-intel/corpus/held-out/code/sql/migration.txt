@@ -1,0 +1,13 @@
+BEGIN;
+
+ALTER TABLE documents ADD COLUMN archived_at TIMESTAMPTZ;
+
+UPDATE documents
+SET archived_at = updated_at
+WHERE status = 'archived';
+
+CREATE INDEX CONCURRENTLY IF NOT EXISTS documents_archived_idx
+    ON documents (archived_at)
+    WHERE archived_at IS NOT NULL;
+
+COMMIT;

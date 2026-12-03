@@ -1,0 +1,9 @@
+def dir = new File('/var/log/app')
+dir.eachFileMatch(~/.*\.log\.\d+/) { file ->
+    def stamp = new Date(file.lastModified()).format('yyyyMMdd')
+    def target = new File(dir, "archive-${stamp}-${file.name}")
+    if (!target.exists()) {
+        file.renameTo(target)
+        println "renamed ${file.name}"
+    }
+}

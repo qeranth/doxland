@@ -1,0 +1,11 @@
+Deploy of version 1.3.0 is done. It took longer than planned because
+the migration that adds the charger table locked the stays table for
+almost a minute. Here is the relevant part of the output:
+
+2026-11-02 06:00:03 INFO  migrating 0014_chargers
+2026-11-02 06:00:58 WARN  lock wait on table stays: 55 s
+2026-11-02 06:01:01 INFO  migration done
+2026-11-02 06:01:04 INFO  restarted 3 api instances
+
+No requests failed, they just waited. Next time we should create the
+index concurrently and add the constraint in a second step.

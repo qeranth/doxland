@@ -1,0 +1,12 @@
+PYTHON ?= python3
+VENV := .venv
+
+$(VENV)/bin/activate: requirements.txt
+	$(PYTHON) -m venv $(VENV)
+	$(VENV)/bin/pip install -r requirements.txt
+	touch $@
+
+run: $(VENV)/bin/activate
+	$(VENV)/bin/python app.py
+
+.PHONY: run

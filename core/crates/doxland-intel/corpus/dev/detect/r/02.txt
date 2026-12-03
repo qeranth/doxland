@@ -1,0 +1,5 @@
+x <- rnorm(100, mean = 10, sd = 2)
+cat("mean:", mean(x), "\n")
+cat("sd:", sd(x), "\n")
+hist(x, breaks = 20)
+abline(v = mean(x), col = "red")

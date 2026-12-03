@@ -1,0 +1,5 @@
+ada: are you coming to the talk tonight?
+linus: maybe, what time does it start?
+ada: seven, at the library
+linus: ok, I will try to be there
+ada: great, see you

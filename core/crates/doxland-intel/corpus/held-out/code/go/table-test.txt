@@ -1,0 +1,22 @@
+package config
+
+import "testing"
+
+func TestParseDuration(t *testing.T) {
+	cases := []struct {
+		in   string
+		want int
+		ok   bool
+	}{
+		{"10s", 10, true},
+		{"2m", 120, true},
+		{"", 0, false},
+		{"-5s", 0, false},
+	}
+	for _, c := range cases {
+		got, err := parseSeconds(c.in)
+		if (err == nil) != c.ok || got != c.want {
+			t.Errorf("parseSeconds(%q) = %d, %v", c.in, got, err)
+		}
+	}
+}

@@ -1,0 +1,6 @@
+main :: IO ()
+main = do
+  contents <- getContents
+  let ls = lines contents
+  putStrLn $ "lines: " ++ show (length ls)
+  mapM_ putStrLn (filter (not . null) ls)

@@ -1,0 +1,19 @@
+package main
+
+import (
+	"flag"
+	"fmt"
+	"os"
+)
+
+func main() {
+	n := flag.Int("n", 1, "repeat count")
+	flag.Parse()
+	if *n < 1 {
+		fmt.Fprintln(os.Stderr, "n must be positive")
+		os.Exit(2)
+	}
+	for i := 0; i < *n; i++ {
+		fmt.Println(flag.Arg(0))
+	}
+}

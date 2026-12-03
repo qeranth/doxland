@@ -1,0 +1,8 @@
+require 'json'
+
+data = JSON.parse(File.read('orders.json'))
+totals = data.group_by { |o| o['customer'] }
+             .transform_values { |orders| orders.sum { |o| o['amount'] } }
+totals.sort_by { |_, amount| -amount }.first(3).each do |customer, amount|
+  printf("%-10s %8.2f\n", customer, amount)
+end

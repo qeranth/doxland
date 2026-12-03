@@ -1,0 +1,12 @@
+The member import drops some rows without any error message. I narrowed
+it down to rows where the plot field contains a comma inside quotes.
+Here is a short file that shows the problem:
+
+plot,crop,note
+14,tomato,"staked, needs water"
+15,bean,fine
+16,potato,"slugs, again"
+
+Only row 15 arrives in the database. My guess is that the importer
+splits on commas by hand instead of using a real CSV parser that
+understands quoting.

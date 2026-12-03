@@ -1,0 +1,7 @@
+library(dplyr)
+
+result <- mtcars %>%
+  filter(cyl == 4) %>%
+  group_by(gear) %>%
+  summarise(avg_mpg = mean(mpg))
+print(result)

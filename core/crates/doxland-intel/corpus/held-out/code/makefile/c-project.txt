@@ -1,0 +1,25 @@
+CC      ?= cc
+CFLAGS  ?= -O2 -Wall -Wextra -std=c11
+LDFLAGS ?=
+SRC     := $(wildcard src/*.c)
+OBJ     := $(SRC:src/%.c=build/%.o)
+BIN     := build/tool
+
+.PHONY: all clean test
+
+all: $(BIN)
+
+$(BIN): $(OBJ)
+	$(CC) $(LDFLAGS) -o $@ $^
+
+build/%.o: src/%.c | build
+	$(CC) $(CFLAGS) -c -o $@ $<
+
+build:
+	mkdir -p build
+
+test: $(BIN)
+	./tests/run.sh $(BIN)
+
+clean:
+	rm -rf build

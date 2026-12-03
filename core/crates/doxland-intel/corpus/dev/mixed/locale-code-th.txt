@@ -1,0 +1,11 @@
+ผมกำลังทำโปรเจกต์ที่จอดรถ และส่วนนี้ทำงานแปลก ๆ ไม่มีข้อผิดพลาดขึ้นเลย แต่ตัวเลขไม่ตรงกับในสเปรดชีต
+
+```python
+from dataclasses import dataclass
+from datetime import datetime, timedelta
+from math import ceil
+
+FREE_MINUTES = 15
+```
+
+มีใครพอรู้ไหมครับว่าผมพลาดตรงไหน ถ้าต้องการผมส่งโค้ดส่วนอื่นให้ดูได้ครับ

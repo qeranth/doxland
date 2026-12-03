@@ -1,0 +1,13 @@
+Hoi, het formulier voor een parkeervergunning accepteert ook datums
+in het verleden. De validatie lijkt mij goed, maar blijkbaar mis ik
+iets.
+
+```php
+$data = $request->validate([
+    'kenteken' => ['required', 'string'],
+    'vanaf' => ['required', 'date'],
+]);
+```
+
+Moet ik een extra regel toevoegen om oude datums te weigeren? Alvast
+bedankt.

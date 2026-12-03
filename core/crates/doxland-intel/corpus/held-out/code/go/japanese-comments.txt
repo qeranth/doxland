@@ -1,0 +1,26 @@
+package main
+
+import (
+	"encoding/json"
+	"os"
+)
+
+// 設定ファイルの内容
+type Config struct {
+	Addr    string `json:"addr"`
+	Workers int    `json:"workers"`
+}
+
+// ファイルから設定を読み込む。存在しない場合は既定値を返す
+func loadConfig(path string) (Config, error) {
+	cfg := Config{Addr: ":8080", Workers: 4}
+	data, err := os.ReadFile(path)
+	if os.IsNotExist(err) {
+		return cfg, nil
+	}
+	if err != nil {
+		return cfg, err
+	}
+	err = json.Unmarshal(data, &cfg)
+	return cfg, err
+}

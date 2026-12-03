@@ -1,0 +1,1 @@
+The database course was better than I expected. The teacher spent most of the first evening explaining why tables should describe one thing each, and only at the end did we write a single query, very slowly, all together.

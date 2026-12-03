@@ -1,0 +1,28 @@
+const API = 'https://example.org/api/weather';
+
+async function loadForecast(city) {
+  const res = await fetch(`${API}?city=${encodeURIComponent(city)}`);
+  if (!res.ok) {
+    throw new Error(`forecast failed: ${res.status}`);
+  }
+  const data = await res.json();
+  return data.days.map((d) => ({
+    day: new Date(d.date).toLocaleDateString(undefined, { weekday: 'short' }),
+    max: Math.round(d.max),
+    min: Math.round(d.min),
+  }));
+}
+
+function render(list, days) {
+  list.replaceChildren(
+    ...days.map((d) => {
+      const li = document.createElement('li');
+      li.textContent = `${d.day}: ${d.min}° / ${d.max}°`;
+      return li;
+    }),
+  );
+}
+
+loadForecast('Lisbon')
+  .then((days) => render(document.querySelector('#forecast'), days))
+  .catch((err) => console.error(err));

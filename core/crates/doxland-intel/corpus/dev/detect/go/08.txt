@@ -1,0 +1,7 @@
+func wordCount(text string) map[string]int {
+	counts := make(map[string]int)
+	for _, w := range strings.Fields(text) {
+		counts[strings.ToLower(w)]++
+	}
+	return counts
+}

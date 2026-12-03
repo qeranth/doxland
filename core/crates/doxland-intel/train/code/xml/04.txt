@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<configuration>
+  <appSettings>
+    <add key="mode" value="production"/>
+    <add key="retries" value="3"/>
+  </appSettings>
+  <!-- logging is configured elsewhere -->
+  <connectionStrings>
+    <add name="main" connectionString="Server=db;Database=app"/>
+  </connectionStrings>
+</configuration>

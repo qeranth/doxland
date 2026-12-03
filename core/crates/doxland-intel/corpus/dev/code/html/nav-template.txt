@@ -1,0 +1,16 @@
+<nav aria-label="Main">
+  <ul>
+    <li><a href="/" aria-current="page">Home</a></li>
+    <li><a href="/walks">Walks</a></li>
+    <li><a href="/maps">Maps</a></li>
+    <li>
+      <details>
+        <summary>More</summary>
+        <ul>
+          <li><a href="/about">About</a></li>
+          <li><a href="/help">Help</a></li>
+        </ul>
+      </details>
+    </li>
+  </ul>
+</nav>

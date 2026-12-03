@@ -1,0 +1,15 @@
+type
+  TDay = (Mon, Tue, Wed, Thu, Fri);
+  TPlan = array[TDay] of string;
+
+var
+  plan: TPlan;
+  day: TDay;
+
+begin
+  plan[Mon] := 'water';
+  plan[Tue] := 'weed';
+  for day := Low(TDay) to High(TDay) do
+    if plan[day] <> '' then
+      WriteLn(Ord(day), ': ', plan[day]);
+end.

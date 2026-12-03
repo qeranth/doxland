@@ -1,0 +1,1331 @@
+tài khoản
+thao tác
+các mục tài khoản
+hồ sơ
+bản dán của tôi
+khóa api
+xác minh 2 bước
+mật khẩu
+xóa tài khoản
+bộ sưu tập
+dấu trang
+kháng nghị
+khóa truy cập
+đăng nhập
+tên người dùng
+chưa có tài khoản?
+đăng ký
+thông tin đăng nhập không đúng
+quá nhiều lần thử. thử lại sau phút.
+tài khoản này đã bị cấm.
+đăng nhập mất quá lâu. hãy bắt đầu lại.
+nhập sai mã quá nhiều lần. hãy bắt đầu lại.
+mã không hợp lệ
+mã xác minh 2 bước
+nhập mã 6 chữ số từ ứng dụng xác thực, hoặc một trong các mã dự phòng của bạn.
+bước này mở trong 5 phút sau khi mật khẩu của bạn được chấp nhận.
+mã dự phòng có dạng xxxx-xxxx-xxxx và chỉ dùng được một lần.
+xác minh
+bắt đầu lại
+nhập một mã dự phòng, hoặc dùng khóa truy cập bên dưới.
+hoặc không cần mật khẩu:
+đăng nhập bằng khóa truy cập
+chỉ khóa truy cập bạn đã cho phép đăng nhập không cần mật khẩu mới dùng được ở đây. thiết bị sẽ hỏi cách mở khóa của riêng nó (vân tay, khuôn mặt hoặc pin).
+đến 24 ký tự: a-z, 0-9 và không thể đổi về sau.
+đến 128 ký tự. mật khẩu phổ biến sẽ bị từ chối.
+nhập lại
+không cần và không lưu địa chỉ email. không có chức năng đặt lại mật khẩu, nên hãy giữ mật khẩu cẩn thận.
+tạo tài khoản
+đã có tài khoản?
+bằng chứng công việc không được chấp nhận. hãy gửi lại biểu mẫu.
+quá nhiều lượt đăng ký từ mạng của bạn. thử lại sau phút.
+đã tạo tài khoản. bạn đã đăng nhập.
+tên người dùng gồm 3 đến 24 ký tự a-z, 0-9 và
+tên người dùng đó được dành riêng.
+tên người dùng đó đã có người dùng.
+mật khẩu phải có ít nhất 10 ký tự.
+mật khẩu chỉ được tối đa 128 ký tự.
+mật khẩu chứa ký tự không được phép.
+mật khẩu không được trùng tên người dùng.
+mật khẩu đó quá phổ biến.
+mật khẩu không khớp.
+mật khẩu mới phải khác mật khẩu hiện tại.
+hãy chọn một ngôn ngữ trong danh sách.
+phiên của bạn đã kết thúc. hãy đăng nhập lại.
+tài khoản quản trị cần bật xác minh 2 bước trước khi dùng bảng quản trị.
+hãy đăng nhập lại bằng mã từ ứng dụng xác thực để dùng bảng quản trị.
+vai trò
+ngày tạo
+đăng nhập lần cuối
+chưa bao giờ
+ngôn ngữ
+ngôn ngữ của mọi trang khi bạn đăng nhập, trên mọi thiết bị.
+trang công khai
+quản lý
+đã lưu tùy chọn.
+người dùng
+người kiểm duyệt
+quản trị viên
+xác nhận mật khẩu
+thao tác này cần nhập lại mật khẩu. xác nhận có hiệu lực trong 15 phút.
+xác nhận
+sai mật khẩu.
+hoặc xác nhận bằng khóa truy cập:
+xác nhận bằng khóa truy cập
+đổi mật khẩu
+mọi phiên khác sẽ bị đăng xuất sau khi đổi.
+mật khẩu mới
+đã đổi mật khẩu. các phiên khác đã bị đăng xuất.
+đổi mật khẩu quá nhiều lần. thử lại sau phút.
+đã bắt đầu thiết lập, chưa xác nhận
+trạng thái
+xác minh 2 bước yêu cầu một mã từ ứng dụng xác thực (totp, rfc 6238) sau mật khẩu của bạn.
+vai trò của bạn bắt buộc xác minh 2 bước.
+thiết lập
+xác nhận mật khẩu nếu bạn nhập nó cách đây hơn 15 phút.
+quét mã qr bằng ứng dụng xác thực, hoặc gõ khóa bằng tay.
+nhập mã 6 chữ số ứng dụng hiển thị để bật xác minh 2 bước.
+thiết lập xác minh 2 bước
+quét mã này bằng ứng dụng xác thực của bạn.
+mã qr cho ứng dụng xác thực của bạn
+hoặc gõ khóa này bằng tay:
+theo thời gian, 6 chữ số, 30 giây.
+xác nhận mật khẩu để xem lại khóa thiết lập.
+chữ số ứng dụng đang hiển thị.
+hủy thiết lập
+khóa chưa xác nhận sẽ bị xóa.
+hủy thiết lập và xóa khóa chưa xác nhận?
+đã bật xác minh 2 bước. các phiên khác đã bị đăng xuất.
+đã tắt xác minh 2 bước.
+tắt xác minh 2 bước
+không có yếu tố thứ hai, chỉ còn mật khẩu bảo vệ tài khoản.
+nhập mã hiện tại hoặc một mã dự phòng để tắt xác minh 2 bước.
+tắt xác minh 2 bước?
+tài khoản quản trị không thể tắt xác minh 2 bước.
+xác minh 2 bước đã được bật.
+xác minh 2 bước chưa được bật.
+mã không hợp lệ.
+thử mã quá nhiều lần. thử lại sau phút.
+mã dự phòng
+mã dự phòng mới của bạn
+còn mã dự phòng chưa dùng.
+mã, mỗi mã dùng được một lần.
+mỗi mã giúp bạn đăng nhập một lần khi không dùng được ứng dụng.
+hãy lưu các mã này ngay. chúng chỉ hiển thị lần này.
+mã dự phòng mới
+thay toàn bộ mã dự phòng? các mã cũ sẽ ngừng hoạt động.
+nhập mã hiện tại hoặc một mã dự phòng để tạo mã dự phòng mới.
+đã tạo mã dự phòng mới. các mã cũ không còn dùng được.
+sao chép
+khóa truy cập cũng dùng được làm yếu tố thứ hai, cùng với hoặc thay cho ứng dụng xác thực.
+ứng dụng xác thực là yếu tố thứ hai duy nhất của tài khoản ban quản trị này nên không thể tắt. hãy thêm khóa truy cập trước.
+các thiết bị đang đăng nhập vào tài khoản của bạn. phiên kết thúc sau 12 giờ hoặc sau 2 giờ không dùng.
+bắt đầu
+hoạt động cuối
+trình duyệt
+không rõ
+phiên này
+đăng xuất
+đăng xuất phiên
+đăng xuất mọi phiên khác
+đăng xuất mọi phiên khác?
+đăng xuất khỏi mọi nơi
+đăng xuất mọi phiên, kể cả phiên này?
+dùng khi mất thiết bị hoặc khi người khác có thể biết mật khẩu của bạn.
+đã đăng xuất phiên.
+số phiên khác đã đăng xuất:
+đã đăng xuất mọi phiên.
+phiên đó không tồn tại hoặc đã kết thúc.
+không có phiên nào.
+khóa cho phép api và cli thay mặt bạn hành động. chúng không bao giờ có quyền kiểm duyệt. tối đa 10 khóa được hoạt động.
+một nhãn cho bạn, ví dụ máy sẽ dùng khóa này.
+khóa mới
+dùng lần cuối
+tạo khóa
+hãy sao chép khóa ngay. nó chỉ hiển thị lần này.
+thu hồi
+thu hồi khóa “:name”? các chương trình đang dùng nó sẽ ngừng hoạt động.
+đã thu hồi khóa.
+không có khóa nào đang hoạt động.
+tên gồm 1 đến 64 ký tự trên một dòng.
+bạn đã có 10 khóa hoạt động. hãy thu hồi một khóa trước.
+tạo quá nhiều khóa. thử lại sau phút.
+khóa đó không tồn tại hoặc đã bị thu hồi.
+gửi khóa trong header này:
+xác minh 2 bước đang bật: nhập mã hiện tại hoặc một mã dự phòng để tạo khóa.
+mọi bản dán bạn đã tạo, kể cả bản không công khai, riêng tư và bị ẩn.
+bạn chưa có bản dán nào.
+bản dán mới
+xóa vĩnh viễn
+xóa tài khoản sẽ xóa mọi bản dán bạn đã tạo, bình luận, bộ sưu tập và dấu trang của bạn, thu hồi khóa api và đăng xuất bạn. tên người dùng của bạn sẽ không bao giờ dùng lại được. không thể hoàn tác.
+nhập tên người dùng của bạn
+nhập chính xác để xác nhận.
+tôi hiểu việc này không thể hoàn tác
+xóa tài khoản của tôi
+xóa tài khoản và mọi bản dán của bạn?
+nhập tên người dùng và đánh dấu ô để xác nhận.
+số bản dán đã xóa đến nay: gửi lại sau phút để tiếp tục.
+một số bản dán không xóa được. hãy liên hệ trang web trước khi xóa tài khoản.
+tài khoản và các bản dán của bạn đã bị xóa.
+không thể xóa tài khoản quản trị. hãy nhờ một quản trị viên đổi vai trò của bạn trước.
+tài khoản này có lịch sử kiểm duyệt nên không thể xóa. hãy liên hệ trang web.
+các bình luận bạn viết trên bản dán khác cũng bị xóa.
+bộ sưu tập, dấu trang, khóa truy cập và các kháng nghị đang mở sẽ mất cùng tài khoản.
+bản dán bị người kiểm duyệt gỡ vẫn được giữ làm bằng chứng cho đến khi bị xóa vĩnh viễn.
+nếu có nhiều bản dán, việc xóa chạy theo từng đợt; nếu dừng sớm, hãy gửi lại biểu mẫu để tiếp tục.
+hoặc dùng khóa truy cập:
+dùng khóa truy cập
+bất kỳ khóa truy cập nào của tài khoản này cũng dùng được làm yếu tố thứ hai.
+dùng khóa truy cập thay thế
+nhóm bản dán theo chủ đề và chia sẻ nhóm bằng liên kết. tối đa 100 bộ sưu tập, mỗi bộ 500 bản dán.
+bộ sưu tập mới
+bạn chưa có bộ sưu tập nào.
+bộ sưu tập không được gom bản dán hay thông tin về một người. ai cũng có thể báo cáo một bộ sưu tập.
+tiêu đề
+mô tả
+hiển thị
+bản dán
+ghi chú
+không bắt buộc, tối đa 1000 ký tự.
+tạo bộ sưu tập
+tất cả bộ sưu tập
+thêm bản dán
+id bản dán hoặc địa chỉ đầy đủ. có thể thêm bản dán của bạn và bản dán công khai của người khác.
+không bắt buộc, một dòng, tối đa 200 ký tự.
+cài đặt
+xóa bộ sưu tập
+bộ sưu tập và danh sách của nó bị xóa; các bản dán không bị đụng đến.
+tôi muốn xóa bộ sưu tập này
+xóa bộ sưu tập “:title”?
+nếu bạn nhập mật khẩu hơn 15 phút trước, việc xóa sẽ hỏi lại mật khẩu.
+đã tạo bộ sưu tập.
+đã lưu bộ sưu tập.
+đã xóa bộ sưu tập.
+đã thêm bản dán.
+đã chuyển bản dán.
+đã gỡ bản dán khỏi bộ sưu tập.
+đánh dấu ô để xác nhận.
+bạn chỉ có thể thay đổi bộ sưu tập của mình.
+bộ sưu tập đó không tồn tại.
+không có bản dán đọc được nào có id đó.
+nhập id bản dán 12 ký tự hoặc địa chỉ của một bản dán.
+giới hạn là bộ sưu tập, mỗi bộ bản dán.
+tiêu đề dài 1 đến ký tự trên một dòng.
+mô tả là văn bản thường tối đa ký tự.
+ghi chú tối đa ký tự trên một dòng.
+vị trí là số nguyên từ 1 đến
+chọn chế độ hiển thị trong danh sách.
+các bản dán bạn đã đánh dấu. chỉ bạn thấy danh sách này. tối đa 1000.
+tác giả
+cú pháp
+đã lưu
+bạn không còn truy cập được
+chưa có dấu trang nào. dùng trên một bản dán.
+các kháng nghị của bạn đối với quyết định kiểm duyệt và kết quả.
+quyết định
+ngày gửi
+kết quả
+bị ẩn
+bị gỡ
+đang chờ
+được chấp nhận
+bị bác
+đã đóng
+đang chờ người kiểm duyệt
+không có kháng nghị.
+bản dán của bạn bị ẩn hoặc bị gỡ sẽ hiện trong danh sách bản dán. mỗi quyết định chỉ được kháng nghị một lần.
+khóa truy cập là một cặp khóa do thiết bị hoặc trình quản lý mật khẩu của bạn giữ. doxland chỉ lưu nửa công khai. khóa truy cập dùng làm yếu tố thứ hai, để xác nhận mật khẩu và, nếu bạn cho phép, để đăng nhập không cần mật khẩu.
+khóa truy cập không khả dụng trên phiên bản này: địa chỉ của nó là một địa chỉ ip trần, mà khóa truy cập không chấp nhận.
+thêm khóa truy cập cần javascript.
+chưa có khóa truy cập nào.
+bạn có khóa truy cập, mức tối đa. hãy xóa bớt một khóa trước.
+ngày thêm
+đồng bộ
+gắn với thiết bị
+không cần mật khẩu
+chỉ yếu tố thứ hai
+cho phép đăng nhập không cần mật khẩu
+khóa truy cập này không thể đăng nhập không cần mật khẩu.
+tạm ngưng
+bị tạm ngưng vì bộ đếm chạy lùi, điều xảy ra khi khóa bị sao chép. chỉ có thể xóa.
+đổi tên
+tên mới cho
+xóa khóa truy cập “:name”?
+mã để xóa
+để xóa cần mã xác thực hoặc mã dự phòng hiện tại, hoặc một khóa truy cập khác. tài khoản ban quản trị luôn giữ ít nhất một yếu tố thứ hai.
+thêm khóa truy cập
+một cái tên cho bạn, ví dụ thiết bị hoặc trình quản lý mật khẩu.
+cho phép đăng nhập bằng khóa truy cập này không cần mật khẩu
+cần khóa truy cập mà thiết bị tự tìm được.
+xác minh 2 bước đang bật: nhập mã hiện tại hoặc mã dự phòng, hoặc xác nhận bằng một khóa truy cập có sẵn.
+xác minh 2 bước đã bật. hãy lưu các mã dự phòng này; chúng chỉ hiện lần này.
+tối đa 10 khóa truy cập. nếu bạn nhập mật khẩu hơn 15 phút trước, thêm và xóa khóa truy cập sẽ hỏi lại mật khẩu.
+không thể xác minh khóa truy cập. hãy thử lại.
+không thể xóa yếu tố thứ hai cuối cùng của tài khoản ban quản trị.
+hãy xác nhận rằng khóa truy cập cần được xóa.
+đã xóa khóa truy cập.
+tên dài 1 đến ký tự trên một dòng.
+đã thêm khóa truy cập.
+đã đổi tên khóa truy cập.
+tài khoản ban quản trị luôn giữ ít nhất một yếu tố thứ hai. hãy thêm yếu tố khác trước.
+thêm quá nhiều khóa truy cập. hãy thử lại sau một giờ.
+quản trị
+các mục quản trị
+tổng quan
+báo cáo
+danh sách chặn
+lệnh cấm
+tác vụ
+kiểm tra
+tất cả
+lý do
+một dòng, tối đa 500 ký tự. được lưu trong nhật ký kiểm tra.
+không bắt buộc, một dòng, tối đa 500 ký tự. được lưu cùng quyết định.
+tôi xác nhận thao tác này
+ẩn danh
+bản dán không còn tồn tại.
+các thao tác quản trị có dấu * sẽ hỏi lại mật khẩu nếu bạn nhập nó cách đây hơn 15 phút.
+mỗi thanh được chia tỷ lệ theo giá trị lớn nhất trong nhóm của nó.
+nội dung
+hàng đợi
+kiểm duyệt
+dịch vụ
+bản dán hoạt động
+bản dán công khai, 24 giờ qua
+bản dán bị ẩn
+bản dán bị gỡ
+báo cáo đang mở
+cờ của trình quét đang mở
+lệnh cấm hiệu lực
+mã băm bị chặn
+ban quản trị
+bị cấm
+đăng ký, 24 giờ qua
+trình quét
+đang chạy
+bản dán mới được kiểm tra rò rỉ, liên kết, thư rác và dữ liệu cá nhân.
+bản dán mới chưa được kiểm tra cho đến khi trình quét chạy lại; không mất gì cả.
+kháng nghị đang mở
+bộ sưu tập bị ẩn
+quay lại báo cáo đang mở
+quay lại báo cáo đã xử lý
+quay lại báo cáo đã bác bỏ
+đang mở
+đã xử lý
+đã bác bỏ
+thư rác
+phần mềm độc hại
+lừa đảo
+dữ liệu cá nhân
+bản quyền
+quấy rối
+nội dung bất hợp pháp
+ưu tiên cao
+ưu tiên vừa
+ưu tiên thấp
+ưu tiên theo lý do: nội dung bất hợp pháp, dữ liệu cá nhân, phần mềm độc hại và lừa đảo; quấy rối và bản quyền; thư rác và khác.
+bình luận
+chi tiết
+người báo cáo
+ngày đóng
+cả bản dán
+một bình luận
+ẩn danh (mã băm ip)
+chọn xử lý khi đã có hành động, bác bỏ khi không cần làm gì. nếu bản dán phải thay đổi, hãy kiểm duyệt nó trước.
+xử lý
+bác bỏ
+đã xử lý báo cáo.
+đã bác bỏ báo cáo.
+không có báo cáo.
+có khóa đính kèm
+người báo cáo đã đính kèm một khóa chỉ mở đúng phiên bản hoặc bình luận bị báo cáo. khóa bị xóa khi báo cáo được đóng.
+nội dung đã mã hóa
+nội dung bị báo cáo được mã hóa đầu cuối. nó chỉ được giải mã trong trình duyệt của bạn bằng khóa đính kèm khi bạn yêu cầu; việc xem được ghi vào nhật ký kiểm tra.
+giải mã để xem xét
+giải mã cần javascript.
+cờ của trình quét
+quay lại cờ đang mở
+quay lại cờ đã xác nhận
+quay lại cờ đã bác bỏ
+đã xác nhận
+rò rỉ bí mật
+liên kết độc hại
+nội dung bị chặn
+nghiêm trọng
+thang đo đi từ thấp đến nghiêm trọng.
+mức độ
+bộ phát hiện
+tóm tắt
+phát hiện
+mã băm nội dung
+phiên bản
+bằng chứng (đã được trình quét che bớt)
+không có bằng chứng được ghi lại.
+xác nhận khi gợi ý đúng, bác bỏ khi sai. cờ không bao giờ tự thay đổi bản dán.
+đã xác nhận cờ.
+đã bác bỏ cờ.
+không có cờ.
+cờ là gợi ý để con người xem xét. trình quét không bao giờ thay đổi bản dán.
+nội dung bị gắn cờ nằm trong các phiên bản này; hãy gỡ các phiên bản cũ hơn trên trang bản dán để xóa nó khỏi lịch sử.
+hoạt động
+đã xóa
+đã hết hạn
+tự hủy sau khi đọc
+bị tác giả xóa
+bị xóa bằng mã xóa
+bị quản trị viên xóa vĩnh viễn
+đã hết lượt xem
+kích thước
+siêu dữ liệu
+lượt xem
+hết hạn
+đổi trạng thái
+đã ghim
+thuộc tính
+mã băm ip người tạo
+đã sửa
+fork từ
+giới hạn lượt xem
+mã hóa đầu cuối
+tắt bình luận
+không có
+đọc 1 lần
+không bình luận
+còn lưu (có thể cấm người tạo)
+không còn lưu
+xem trước
+văn bản thuần đã thoát ký tự, 200 dòng đầu. xem bản dán đọc 1 lần ở đây không làm nó tự hủy và được ghi vào nhật ký kiểm tra.
+bản xem trước đã bị cắt.
+mã hóa đầu cuối: máy chủ không thể hiển thị nội dung.
+không có nội dung: bản dán đã bị xóa.
+báo cáo về bản dán này
+cờ của trình quét trên bản dán này
+không có bình luận.
+ẩn giữ bản dán cho tác giả; gỡ sẽ gỡ nó với mọi người và xóa vĩnh viễn sau 30 ngày; khôi phục hoàn tác cả hai.
+bản dán đã bị xóa; không còn gì để kiểm duyệt.
+khôi phục
+bỏ ghim
+thao tác quản trị
+xóa vĩnh viễn hủy nội dung ngay lập tức. chặn thêm mã băm chính xác và đã chuẩn hóa vào danh sách chặn. cấm người tạo sẽ cấm mã băm ip đã tạo bản dán.
+xóa vĩnh viễn *
+chặn mã băm *
+cấm người tạo *
+cấm trong
+chỉ dùng cho cấm người tạo.
+vô thời hạn
+ẩn bản dán với mọi người trừ tác giả?
+gỡ bản dán với mọi người? nó sẽ bị xóa vĩnh viễn sau 30 ngày.
+khôi phục bản dán
+xóa vĩnh viễn bản dán ngay? không thể hoàn tác.
+thêm mã băm nội dung của bản dán vào danh sách chặn?
+cấm mã băm ip đã tạo bản dán
+lý do kiểm duyệt bình luận của
+ẩn bình luận này của
+khôi phục bình luận này của
+xóa bình luận này của không thể hoàn tác.
+không có bản dán.
+còn lượt xem
+tiền tố tên
+a-z, 0-9 và khớp từ đầu tên.
+tìm bằng 1 đến 24 ký tự a-z, 0-9 và
+bắt đầu bằng “:query”
+hiển thị tối đa 50 kết quả.
+mọi người dùng
+không có tên người dùng nào bắt đầu như vậy.
+tình trạng
+đăng nhập cuối
+phiên hoạt động
+bị cấm lúc
+bị cấm bởi
+lý do cấm
+lần thử đăng nhập, 30 ngày qua
+không có lần thử đăng nhập nào được ghi lại.
+đã đăng nhập
+sai mật khẩu
+bị từ chối (bị cấm)
+bị giới hạn
+đã hỏi mã
+sai mã
+mã được chấp nhận
+khóa truy cập bị từ chối
+khóa truy cập bị tạm ngưng
+khóa truy cập được chấp nhận làm yếu tố thứ hai
+bản dán gần đây
+gỡ lệnh cấm *
+lệnh cấm đăng xuất người dùng khỏi mọi nơi, thu hồi khóa api của họ và không cho họ viết gì nữa.
+gỡ lệnh cấm cho phép người dùng đăng nhập và viết lại; khóa api đã thu hồi vẫn bị thu hồi.
+cấm và đăng xuất họ khỏi mọi nơi?
+gỡ lệnh cấm cho
+đổi vai trò *
+đổi vai trò sẽ đăng xuất người dùng khỏi mọi nơi. vai trò quản trị cần xác minh 2 bước trước khi dùng bảng quản trị.
+đổi vai trò của và đăng xuất họ khỏi mọi nơi?
+đây là tài khoản của chính bạn; không thể đổi vai trò hay cấm.
+bạn không thể đổi vai trò của chính mình hay tự cấm mình.
+người dùng đó đã bị cấm.
+đã cấm người dùng và đăng xuất họ khỏi mọi nơi.
+đã gỡ lệnh cấm.
+người dùng đã có vai trò đó.
+đã đổi vai trò. người dùng đã bị đăng xuất khỏi mọi nơi.
+không có người dùng.
+bản dán mới có mã băm nội dung chính xác nằm trong danh sách sẽ bị từ chối. các kết quả khớp sau chuẩn hóa được gắn cờ để xem xét.
+mã băm
+bản dán nguồn
+chính xác
+đã chuẩn hóa
+thêm mục
+chính xác từ chối đúng các byte đó; đã chuẩn hóa gắn cờ các bản sao chỉ khác về chữ hoa thường hoặc khoảng trắng.
+ký tự thập lục phân
+thêm vào danh sách chặn *
+thêm mã băm này vào danh sách chặn?
+lý do gỡ
+gỡ khỏi danh sách chặn?
+chọn loại, nhập mã băm thập lục phân 64 ký tự, nêu lý do và xác nhận.
+đã thêm mục.
+mã băm đó đã có trong danh sách chặn.
+đã gỡ mục.
+mục đó không còn tồn tại.
+danh sách chặn trống.
+lệnh cấm người dùng chặn một tài khoản; lệnh cấm mã băm ip chặn mạng mà bản dán đến từ đó. lệnh cấm hết hạn tự chấm dứt.
+đối tượng
+mã băm ip
+lý do gỡ lệnh cấm cho
+lệnh cấm đó không còn hiệu lực.
+không có lệnh cấm nào hiệu lực.
+đã chết
+tác vụ đã thất bại ở mọi lần thử. hãy chạy lại một tác vụ sau khi khắc phục nguyên nhân; nó sẽ bắt đầu lại với lượt thử mới.
+tác vụ đang chờ đến giờ chạy, kể cả các lần thử lại có giãn cách.
+tác vụ mà một tiến trình core đang giữ quyền thực thi.
+lần thử
+lỗi gần nhất
+chạy lúc
+thất bại lúc
+tiến trình đang chạy nó đã dừng trước khi xong.
+không kết nối được valkey; tác vụ sẽ chạy lại khi nó hoạt động trở lại.
+không kết nối được cơ sở dữ liệu hoặc nó từ chối công việc.
+một bước lưu giữ thất bại; không có gì sau bước đó bị xóa.
+xóa nội dung không còn tham chiếu thất bại; các tệp vẫn còn đến lần chạy sau.
+phiên bản core này không biết loại tác vụ này; nó được một phiên bản khác đưa vào hàng đợi.
+tính ảnh chụp thịnh hành thất bại; ảnh chụp trước vẫn được giữ.
+tổng hợp thống kê hằng ngày thất bại; số liệu có thể chậm một ngày.
+chạy lại *
+chạy lại tác vụ (:kind)?
+tác vụ đã được đưa lại vào hàng đợi.
+chỉ có thể chạy lại tác vụ đã chết.
+tác vụ đó không còn tồn tại.
+không có tác vụ đã chết.
+không có tác vụ đang chờ.
+không có tác vụ đang chạy.
+nhật ký kiểm tra
+bảng quản trị
+kiểm duyệt ở core
+mọi thao tác quản trị thực hiện trong bảng này. chỉ ghi thêm; mỗi mục chứa mã băm của mục trước.
+mọi thay đổi kiểm duyệt do core ghi lại, trong cùng giao dịch với thay đổi đó.
+thời gian
+người làm
+trạng thái chuỗi
+trang này
+chuỗi của bảng quản trị
+chuỗi của core
+kiểm tra toàn bộ
+không có liên kết nào để kiểm tra trên trang này.
+mọi liên kết tới mục trước đều khớp (:count).
+liên kết tới mục trước không khớp tại stt
+chưa chạy trong phiên này. nó tính lại mọi mã băm của cả hai chuỗi.
+xác minh cả hai chuỗi
+tính lại mọi mã băm; bản thân lần kiểm tra cũng được ghi lại.
+hãy chạy kiểm tra toàn bộ cả hai chuỗi từ nhật ký của bảng quản trị.
+cả hai chuỗi kiểm tra đều hợp lệ.
+một chuỗi kiểm tra không vượt qua xác minh.
+bị đứt
+nguyên vẹn
+mục lỗi đầu tiên tại stt
+không đọc được một mục
+đã kiểm tra mục
+mục này không nối với mục bên dưới
+mới nhất
+cũ hơn
+không có mục nào.
+đã ẩn bản dán.
+đã gỡ bản dán.
+đã khôi phục bản dán.
+đã xóa vĩnh viễn bản dán.
+đã ghim bản dán.
+đã bỏ ghim bản dán.
+đã thêm mã băm nội dung vào danh sách chặn.
+đã gỡ phiên bản khỏi lịch sử.
+đã cấm người tạo.
+đã ẩn bình luận.
+đã khôi phục bình luận.
+đã xóa bình luận.
+nêu lý do (1 đến 500 ký tự, một dòng) và đánh dấu ô xác nhận.
+chọn vai trò và đánh dấu ô xác nhận.
+ghi chú tối đa 500 ký tự trên một dòng.
+mục đó đã được đóng.
+bình luận đó không còn tồn tại hoặc không thể thay đổi như vậy.
+bản dán không thể thay đổi như vậy từ trạng thái hiện tại.
+chỉ có thể ghim bản dán công khai đang hoạt động.
+chỉ có thể ghim tối đa 10 bản dán.
+mã băm ip của người tạo không còn được lưu cho bản dán này.
+việc đó đã được áp dụng.
+thao tác xung đột với trạng thái hiện tại.
+thay đổi
+hiện tại
+tác giả đã gỡ
+ban quản trị đã gỡ
+gỡ phiên bản
+lý do gỡ phiên bản
+gỡ vĩnh viễn phiên bản của bản dán nội dung, tiêu đề và thông điệp của nó sẽ bị xóa.
+gỡ một phiên bản sẽ xóa nội dung, tiêu đề và thông điệp; số thứ tự và thời gian vẫn ở trong lịch sử. không thể gỡ phiên bản hiện tại.
+không có phiên bản nào.
+tác giả yêu cầu xem xét lại một quyết định kiểm duyệt. chấp nhận sẽ khôi phục bản dán; bác bỏ cần một ghi chú mà tác giả sẽ thấy.
+quay lại kháng nghị đang mở
+quay lại kháng nghị được chấp nhận
+quay lại kháng nghị bị bác
+quay lại kháng nghị đã đóng
+ngày quyết định
+mở bản dán để xem trước
+chấp nhận sẽ khôi phục bản dán cho mọi người; bác bỏ giữ nguyên quyết định. tác giả thấy kết quả và ghi chú, không bao giờ thấy tên bạn.
+bắt buộc khi bác bỏ, không bắt buộc khi chấp nhận, tối đa 1000 ký tự. tác giả sẽ thấy.
+chấp nhận
+chấp nhận kháng nghị và khôi phục bản dán
+bác bỏ kháng nghị của bản dán
+đã chấp nhận kháng nghị; bản dán đã được khôi phục.
+đã bác bỏ kháng nghị.
+chọn chấp nhận hoặc bác bỏ, viết ghi chú khi bác bỏ và đánh dấu ô xác nhận.
+không có kháng nghị đang mở.
+không có kháng nghị được chấp nhận.
+không có kháng nghị bị bác.
+không có kháng nghị đã đóng.
+ghi chú của người kiểm duyệt
+chỉ ban quản trị thấy ghi chú. chúng được lưu cùng bản dán, tài khoản hoặc bộ sưu tập.
+không có ghi chú.
+ghi chú mới
+tối đa 2000 ký tự; được ghi vào nhật ký kiểm tra mà không kèm nội dung.
+thêm ghi chú
+lý do xóa ghi chú của
+xóa ghi chú này của
+đã thêm ghi chú.
+đã xóa ghi chú.
+ghi chú là văn bản thường từ 1 đến ký tự.
+ghi chú đó không còn tồn tại.
+không có gì mang id đó để gắn ghi chú.
+bộ sưu tập có thể bị báo cáo như bản dán. ẩn một bộ sưu tập để không ai thấy ngoài chủ sở hữu, hoặc gỡ vĩnh viễn.
+chủ sở hữu
+ngày cập nhật
+bản dán trong bộ sưu tập
+báo cáo về bộ sưu tập này
+ẩn giữ bộ sưu tập cho chủ sở hữu; gỡ sẽ xóa vĩnh viễn nó cùng danh sách; khôi phục hủy việc ẩn. các bản dán không bao giờ bị đụng đến.
+nếu bạn nhập mật khẩu hơn 15 phút trước, việc gỡ sẽ hỏi lại mật khẩu.
+ẩn bộ sưu tập với mọi người trừ chủ sở hữu?
+khôi phục bộ sưu tập
+gỡ vĩnh viễn bộ sưu tập
+đã ẩn bộ sưu tập.
+đã khôi phục bộ sưu tập.
+đã gỡ bộ sưu tập.
+bộ sưu tập không còn tồn tại.
+không có bộ sưu tập nào.
+thao tác hàng loạt
+chọn thao tác
+đánh dấu các dòng, chọn thao tác và xem trước. không có gì thay đổi trước khi bạn xác nhận ở trang sau. tối đa 100 mỗi lần.
+ẩn bản dán
+gỡ bản dán
+xóa vĩnh viễn bản dán *
+ẩn bình luận
+xử lý báo cáo
+bác bỏ báo cáo
+xác nhận cờ
+bác bỏ cờ
+mục tiêu
+id hàng loạt
+sẽ thay đổi, sẽ bị bỏ qua
+đã thay đổi, đã bỏ qua
+đây là bản xem trước: chưa có gì thay đổi.
+xong: đã thay đổi. mọi thay đổi đều có trong nhật ký kiểm tra kèm id hàng loạt này.
+đã thay đổi
+sẽ thay đổi
+bỏ qua
+không thể thay đổi như vậy từ trạng thái hiện tại.
+không tồn tại.
+đã không còn.
+vai trò của bạn không được làm việc này.
+đã hết thời gian; hãy xem trước lại cho phần còn lại.
+áp dụng
+áp dụng thao tác một lần cho mục tiêu được đánh dấu “sẽ thay đổi”.
+áp dụng cho mục tiêu?
+sẽ không có gì thay đổi.
+bản xem trước này có thể áp dụng đến
+thao tác hàng loạt xong: đã thay đổi, đã bỏ qua.
+hãy chọn một thao tác.
+đánh dấu từ 1 đến dòng.
+nêu lý do (1 đến 500 ký tự, một dòng).
+đánh dấu ô xác nhận.
+chỉ quản trị viên mới được xóa vĩnh viễn, sau khi xác nhận mật khẩu.
+quá nhiều thao tác kiểm duyệt. hãy thử lại sau một phút.
+quá nhiều lần xem trước. hãy thử lại sau phút.
+bản xem trước này đã được áp dụng hoặc đã hết hạn.
+bằng chứng công việc: đang giải...
+bằng chứng công việc: đang giải... biểu mẫu sẽ được gửi khi xong
+bằng chứng công việc: đang lấy thử thách mới...
+bằng chứng công việc: xong
+bằng chứng công việc: đã dừng, biểu mẫu được gửi mà không có nó (áp dụng giới hạn chặt hơn)
+bằng chứng công việc: không khả dụng, biểu mẫu được gửi mà không có nó (áp dụng giới hạn chặt hơn)
+dừng ]
+chạy lại ]
+· · vượt giới hạn byte
+đang mã hóa trong trình duyệt...
+đã mã hóa trong trình duyệt; đang gửi...
+bản dán mã hóa giới hạn ở byte văn bản
+không thể giải mã bản dán này: khóa hoặc cụm mật khẩu sai, hoặc dữ liệu đã bị thay đổi
+mã hóa thất bại, không có gì được gửi
+bản dán này được mã hóa đầu cuối và liên kết không có khóa; hãy xin tác giả liên kết đầy đủ
+liên kết này chưa đầy đủ: bản dán chỉ dùng cụm mật khẩu cần liên kết đầy đủ có và cụm mật khẩu
+phần khóa của liên kết bị sai định dạng
+bản dán này được bảo vệ bằng cụm mật khẩu; hãy nhập để giải mã
+thiết bị này không cấp được lượng bộ nhớ mà lớp bảo vệ cụm mật khẩu cần
+thời hạn tác giả đặt cho bản dán này đã qua nên nó không được hiển thị
+trình duyệt này không thể mã hóa đầu cuối an toàn ở đây (cần webcrypto, web worker và webassembly trên kết nối an toàn)
+không thể chuẩn bị mã hóa từ dữ liệu nhập này
+không thể mã hóa văn bản: phải là văn bản hợp lệ không có ký tự NUL và tối đa byte
+không thể mã hóa tiêu đề: tối đa 120 ký tự, không có ký tự điều khiển hay ký tự hướng
+cú pháp này không thể mã hóa cùng bản dán
+thời hạn này không thể mã hóa cùng bản dán
+bình luận cần từ 1 đến 2000 ký tự, không có ký tự điều khiển hay ký tự hướng
+cụm mật khẩu phải dài từ 1 đến byte
+bản dán chỉ dùng cụm mật khẩu cần cụm mật khẩu ít nhất ký tự
+mức độ mạnh này của cụm mật khẩu không khả dụng
+đang gia cố cụm mật khẩu (:memory MiB, lượt); có thể mất một lúc...
+đang kiểm tra khóa...
+đang giải mã...
+đang mã hóa...
+đang kiểm tra kết quả mã hóa...
+đang giải mã bình luận...
+đang kiểm tra chuỗi phiên bản...
+thử lại ]
+giải mã ]
+đã dừng; chưa giải mã gì
+đã dừng; chưa gửi gì
+không tiêu đề
+cú pháp:
+thời hạn của tác giả: UTC
+được niêm phong ở chế độ tự hủy sau khi đọc
+phiên bản đã mã hóa
+tác giả đã niêm phong bản dán này ở chế độ tự hủy sau khi đọc, nhưng máy chủ lại hiển thị nó như bản dán thường
+liên kết này ghim phiên bản nên phiên bản đó được hiển thị
+liên kết đến phiên bản này ]
+khóa đã được gỡ khỏi thanh địa chỉ; vẫn sao chép liên kết đầy đủ, nhưng khi tải lại sẽ cần liên kết lần nữa
+cụm mật khẩu không bao giờ nằm trong liên kết: hãy chia sẻ riêng
+hãy nhập cụm mật khẩu cho lớp bảo vệ này
+hai cụm mật khẩu không khớp
+tiêu chuẩn: MiB, lượt
+mạnh: MiB, lượt
+tối đa: MiB, lượt (có thể lỗi trên điện thoại)
+cụm mật khẩu
+biểu mẫu đã trả về cùng văn bản đã mã hóa của bạn; đang giải mã vào trình soạn thảo...
+biểu mẫu đã quay lại; văn bản của bạn đã được giải mã lại vào trình soạn thảo
+biểu mẫu đã trả về cùng văn bản đã mã hóa, nhưng thanh địa chỉ không còn khóa của nó
+không thể giải mã bình luận này
+bình luận này thuộc một phiên bản không xác minh được
+đang mã hóa bình luận của bạn trong trình duyệt...
+cần giải mã bản dán trước khi bình luận
+đang tạo khóa xem xét trong trình duyệt...
+đã đính kèm khóa xem xét: người kiểm duyệt chỉ đọc được đúng phiên bản này
+đã đính kèm khóa xem xét: người kiểm duyệt chỉ đọc được đúng bình luận này
+hãy nhập cụm mật khẩu để đính kèm khóa xem xét
+khóa xem xét chưa sẵn sàng; bỏ chọn ô để báo cáo mà không kèm khóa
+chưa đính kèm khóa xem xét
+đang giải mã phiên bản hiện tại trong trình duyệt...
+đang mã hóa phiên bản mới bằng cùng khóa...
+đã giải mã; khi lưu, thay đổi của bạn được mã hóa bằng cùng khóa
+cần giải mã bản dán trước khi sửa
+đang giải mã bản gốc trong trình duyệt...
+bản gốc đã được giải mã vào trình soạn thảo; bản fork sẽ có khóa mới và liên kết riêng
+đang giải mã trong trình duyệt...
+đã giải mã trong trình duyệt; khóa chưa bao giờ rời khỏi nó
+đang hiện dòng đầu tiên trong tổng số dòng; sao chép hoặc dùng cli để lấy toàn bộ văn bản
+đang giải mã cả hai phiên bản và so sánh trong trình duyệt...
+không thể so sánh
+thêm dòng
+xóa dòng
+giữ nguyên dòng
+hai phiên bản có cùng văn bản
+thay đổi quá lớn để so sánh từng dòng, nên toàn bộ văn bản được hiển thị là đã thay thế
+phép so sánh dừng sau 5000 dòng
+- đánh dấu dòng bị xóa và + dòng được thêm; từ thay đổi được gạch chân
+mã của bản dán đã mã hóa cần khóa từ liên kết, nên được tạo ngay tại đây trong trình duyệt của bạn
+được tạo trong trình duyệt từ liên kết; không có gì được gửi
+tải svg ]
+không thể tạo mã cho liên kết này
+trình duyệt sẽ hỏi khóa truy cập của bạn
+đang chờ khóa truy cập của bạn...
+đã xác nhận khóa truy cập; đang gửi...
+đã xác nhận khóa truy cập; giờ bạn có thể gửi biểu mẫu
+yêu cầu khóa truy cập đã bị hủy hoặc hết giờ; hãy thử lại
+trình duyệt này không dùng được khóa truy cập ở đây
+trang này quá cũ để dùng khóa truy cập; hãy tải lại và thử lại
+không dùng được khóa truy cập; hãy thử lại
+đang giải mã bằng khóa xem xét của người báo cáo...
+đã giải mã trong trình duyệt bằng khóa xem xét của người báo cáo
+khóa xem xét không mở được nội dung này
+đang tải từng tệp và so sánh mã băm...
+không khớp ]
+không truy cập được ]
+(không có integrity)
+mọi tệp đều khớp với mã băm đã công bố, và mọi script và stylesheet của trang này đều được ghim bằng chúng
+kiểm tra thất bại; đừng tin client này
+digest không khớp với các tệp đã liệt kê; đừng tin client này
+danh sách tệp trên trang này bị sai định dạng
+trình duyệt này không tính được mã băm ở đây (cần webcrypto trên kết nối an toàn)
+sao chép ]
+đã chép ]
+nhấn ctrl+c để sao chép
+đã khôi phục bản nháp chưa gửi của bạn
+còn ký tự
+vượt giới hạn ký tự
+mật khẩu không khớp
+mật khẩu cần ít nhất ký tự
+mật khẩu dài hơn ký tự
+mật khẩu chứa ký tự điều khiển
+mật khẩu không được trùng tên người dùng
+chuyển đến nội dung
+văn bản thuần. không màu mè.
+menu chính
+trang chủ
+lưu trữ
+tìm kiếm
+thịnh hành
+hôm nay
+điều khoản
+quyền riêng tư
+liên hệ
+thống kê
+trang đầu
+trang sau
+trang trước
+người đọc
+chưa có gì ở đây.
+chọn ngôn ngữ giao diện. bản dán, tiêu đề và bình luận không bao giờ được dịch.
+ngôn ngữ hiện tại:
+bằng chứng công việc: cần javascript, biểu mẫu được gửi mà không có nó (áp dụng giới hạn chặt hơn)
+về trang chủ
+yêu cầu sai
+không thể hiểu yêu cầu.
+bạn không được phép làm việc đó.
+không tìm thấy
+không có gì ở địa chỉ này. có thể nó chưa từng tồn tại, hoặc bạn không được xem.
+phương thức không được phép
+địa chỉ này không nhận loại yêu cầu đó.
+xung đột
+không thể thực hiện thao tác đó ở trạng thái hiện tại.
+không còn
+bản dán này không còn nữa.
+quá lớn
+yêu cầu lớn hơn mức cho phép.
+trang đã hết hạn
+biểu mẫu đã hết hạn hoặc không đến từ trang này. hãy quay lại, tải lại trang và thử lại.
+không hợp lệ
+yêu cầu không hợp lệ.
+chậm lại
+quá nhiều yêu cầu. thử lại sau giây.
+bị chặn
+nội dung này đã bị người kiểm duyệt chặn.
+lỗi máy chủ
+có gì đó hỏng phía chúng tôi. lỗi đã được ghi lại.
+không khả dụng
+dịch vụ hiện không khả dụng. thử lại sau một phút.
+lỗi yêu cầu
+không thể hoàn tất yêu cầu.
+bản dán này đã hết hạn.
+bản dán này đã tự hủy sau khi được đọc.
+bản dán này đã bị tác giả xóa.
+bản dán này đã bị người kiểm duyệt gỡ bỏ.
+bản dán này đã được mở đủ số lần tác giả cho phép.
+phiên bản này đã bị gỡ khỏi lịch sử.
+quyền truy cập doxland của bạn đã bị đình chỉ.
+bạn không thể xóa bản dán này.
+bạn không thể báo cáo bản dán của chính mình.
+không thể tải bản dán đã mã hóa từ máy chủ; hãy giải mã trong trình duyệt hoặc bằng cli.
+không thể tải bản dán đọc 1 lần; chúng chỉ được đọc một lần.
+hãy mở khóa bản dán này bằng mật khẩu trước.
+bản dán này đã đóng bình luận.
+bản dán này không thể sửa nữa: nó không hoạt động, sắp hết hạn hoặc tự hủy, hoặc đã có 100 phiên bản.
+bản dán này không thể fork: bản dán tự hủy sau khi đọc, giới hạn lượt xem và khóa mật khẩu chỉ thuộc về tác giả.
+bản dán tự hủy sau khi đọc và giới hạn lượt xem không thể fork.
+không thể so sánh các phiên bản này trên máy chủ.
+bản dán này không thể thêm vào bộ sưu tập.
+bản dán này không có quyết định kiểm duyệt nào để kháng nghị.
+đã có kháng nghị cho quyết định này.
+bản dán đã thay đổi trong lúc đó. hãy tải lại và sửa phiên bản hiện tại.
+không có gì thay đổi nên không lưu phiên bản nào.
+đã đạt giới hạn. hãy gỡ bớt thứ gì đó trước.
+bản dán này chỉ mở được một số lần giới hạn. hãy mở từ trang của nó.
+bản dán này sẽ bị hủy khi được đọc. hãy mở từ trang của nó.
+máy chủ đang bận với các phép so sánh khác. hãy thử lại sau giây lát.
+yêu cầu mất quá lâu và đã bị dừng. hãy thử lại.
+nếu đây là bản dán của bạn, bạn có thể kháng nghị quyết định từ danh sách bản dán của mình.
+bản dán và kháng nghị của tôi
+doxland: bản dán gần đây
+các bản dán công khai mới nhất
+doxland: bản dán của
+các bản dán công khai mới nhất của
+doxland:
+một bộ sưu tập của
+không có nguồn cấp nào ở địa chỉ này.
+nguồn cấp hiện không khả dụng. hãy thử lại sau một phút.
+xem trên doxland
+ở đây chỉ hiện dòng đầu tiên.
+bản dán này không tồn tại hoặc không thể nhúng.
+quá nhiều yêu cầu. hãy thử lại sau một phút.
+doxland hiện không khả dụng.
+văn bản thuần
+công khai
+không công khai
+riêng tư
+không bao giờ
+không hết hạn
+fork từ pb
+fork từ một bản dán không còn khả dụng
+(tự động)
+bản dán mới nhất
+chưa có bản dán công khai nào. hãy là người đầu tiên.
+xem thêm trong lưu trữ
+đang thịnh hành
+kho lưu trữ trống.
+truy vấn
+tìm trong tiêu đề và nội dung của các bản dán công khai. bản dán không công khai, riêng tư, có mật khẩu, đọc 1 lần và đã mã hóa không bao giờ tìm được. từ 2 đến 100 ký tự.
+tìm kiếm:
+không có bản dán công khai nào khớp.
+không có từ nào khớp chính xác. đang hiển thị các tiêu đề tương tự.
+tham gia
+bản dán công khai của
+không có bản dán công khai.
+dán văn bản của bạn vào đây
+(không bắt buộc)
+tạo bản dán
+bản dán ẩn danh nhận một mã xóa dùng một lần. hãy đăng nhập để quản lý bản dán và đăng bản dán riêng tư.
+văn bản, tiêu đề và cài đặt được mã hóa trong trình duyệt của bạn trước khi gửi. máy chủ chỉ lưu phong bì đã mã hóa và không bao giờ đọc được. ai có liên kết đầy đủ đều đọc được bản dán, trừ khi còn cần cụm mật khẩu.
+mã hóa trong trình duyệt (cần javascript)
+(không bắt buộc, chỉ khi mã hóa)
+thời hạn
+cho phép bình luận
+mã hóa
+mã hóa trong trình duyệt
+tự nhận diện
+bản dán chưa được tạo. hãy sửa các trường được đánh dấu bên dưới.
+bằng chứng công việc không được chấp nhận. nó đã được làm mới; hãy gửi lại.
+quá nhiều bản dán từ địa chỉ của bạn. thử lại sau giây. văn bản của bạn vẫn ở bên dưới.
+nội dung này nằm trong danh sách chặn và không thể đăng.
+bộ máy bản dán không khả dụng. văn bản của bạn vẫn ở bên dưới; thử lại sau một phút.
+bản dán không được chấp nhận.
+bản dán bạn dùng làm gốc không thể fork nữa.
+đến 1000 lượt xem, sau đó bản dán biến mất.
+bảo vệ
+khóa trong liên kết
+khóa trong liên kết và cụm mật khẩu
+chỉ cụm mật khẩu
+ai có liên kết đầy đủ đều đọc được bản dán.
+chỉ liên kết thôi chưa đủ: hãy chia sẻ cụm mật khẩu bằng cách khác.
+liên kết không chứa khóa. hãy dùng ít nhất 12 ký tự; ai có liên kết cũng có thể thử đoán một cụm mật khẩu yếu.
+không bao giờ được gửi hay lưu lại. cụm mật khẩu bị quên không thể khôi phục.
+độ mạnh
+tiêu chuẩn
+mạnh (chậm hơn)
+mạnh nhất (chậm hơn nhiều, cần nhiều bộ nhớ hơn)
+mức độ khó đoán cụm mật khẩu bằng cách thử vét cạn. thiết lập mạnh hơn khiến việc mở lâu hơn trên mọi thiết bị.
+gỡ khóa khỏi thanh địa chỉ sau khi tạo
+bản dán này đã bị hủy. đây là lần duy nhất nó được hiển thị; tải lại trang sẽ không mang nó trở lại.
+bản dán này đã bị người kiểm duyệt ẩn. chỉ bạn và ban quản trị xem được.
+bản dán này đã bị người kiểm duyệt gỡ bỏ (chế độ xem quản trị).
+bản dán này được mã hóa đầu cuối. chỉ đọc được bằng javascript và liên kết đầy đủ, kể cả phần sau
+giải mã
+đang hiện dòng đầu trong dòng. dùng hoặc để xem toàn bộ.
+tải xuống
+lịch sử
+chia sẻ
+bỏ dấu trang
+thêm vào bộ sưu tập
+bình luận (:count)
+xóa bình luận này?
+chưa có bình luận nào.
+thêm bình luận
+gửi bình luận
+(đăng nhập để bình luận)
+đã thêm bình luận.
+bình luận về
+quay lại bản dán
+bình luận đã mã hóa]
+bình luận của bạn được mã hóa trong trình duyệt bằng khóa của bản dán này. chỉ người có liên kết mới đọc được.
+bình luận trên bản dán đã mã hóa cần javascript.
+cần mật khẩu
+bản dán này được bảo vệ bằng mật khẩu.
+mở khóa
+bản dán này sẽ bị hủy sau khi bạn đọc.
+nó chỉ đọc được đúng một lần. sau khi bạn tiếp tục, không ai, kể cả bạn, có thể mở lại. hãy sao chép những gì cần trước khi rời trang.
+đọc và hủy
+để sau
+bản dán này đã bị hủy. trang này còn có thể tải lại trong giây; sau đó không ai mở được nữa.
+mã xóa
+đã tạo bản dán.
+hãy lưu mã xóa này ngay. nó chỉ hiện một lần và không thể khôi phục.
+sao chép mã
+để xóa bản dán sau này, mở địa chỉ này và nhập mã:
+mã xóa của bản dán này đã được hiển thị. không thể hiển thị lại.
+địa chỉ bản dán:
+xem bản dán
+xóa bản dán
+nhập mã xóa bạn nhận được khi tạo bản dán.
+bạn là chủ bản dán này. không thể hoàn tác việc xóa.
+xóa bản dán này? không thể hoàn tác.
+đã xóa bản dán.
+báo cáo bản dán
+báo cáo bình luận
+bản dán:
+chọn lý do
+dữ liệu cá nhân của người khác
+báo cáo được gửi đến người kiểm duyệt là con người. hãy nói điều gì sai và ở đâu; đừng chép lại dữ liệu cá nhân từ bản dán.
+gửi báo cáo
+đã gửi báo cáo. cảm ơn bạn; người kiểm duyệt sẽ xem xét.
+bạn đã báo cáo mục này rồi. người kiểm duyệt sẽ xem xét.
+cho phép người kiểm duyệt đọc phiên bản này
+cho phép người kiểm duyệt đọc bình luận này
+người kiểm duyệt không đọc được bản dán đã mã hóa. đánh dấu ô này sẽ đính kèm các khóa chỉ mở đúng phiên bản này, chỉ dành cho người kiểm duyệt. chúng không bao giờ chứa liên kết của bạn hay cụm mật khẩu, và bị xóa khi báo cáo được đóng.
+người kiểm duyệt không đọc được bình luận đã mã hóa. đánh dấu ô này sẽ đính kèm một khóa mở được bình luận của bản dán này, chỉ dành cho người kiểm duyệt. khóa bị xóa khi báo cáo được đóng.
+bản dán này đã được mã hóa. người kiểm duyệt chỉ đọc được nếu bạn đính kèm khóa, việc này cần javascript và liên kết đầy đủ.
+báo cáo bộ sưu tập
+bộ sưu tập:
+báo cáo được gửi đến người kiểm duyệt là con người. bộ sưu tập không được gom thông tin về người khác. hãy nói điều gì sai; đừng chép lại dữ liệu cá nhân.
+quá nhiều lần thử. thử lại sau giây.
+mã xóa đó không hợp lệ cho bản dán này.
+hãy viết gì đó trước.
+bình luận dài tối đa ký tự.
+bình luận không được chấp nhận.
+bình luận đã mã hóa không được chấp nhận; hãy tải lại trang và thử lại.
+bản dán này đã đạt giới hạn bình luận.
+bình luận trên bản dán này phải được mã hóa trong trình duyệt; hãy bật javascript và tải lại trang.
+bản dán đã thay đổi khi bạn đang viết; hãy tải lại trang và gửi lại bình luận.
+hãy chọn lý do.
+chi tiết phải là văn bản thuần.
+chi tiết dài tối đa ký tự.
+báo cáo không được chấp nhận.
+hãy tìm từ 2 đến 100 ký tự.
+khóa đính kèm không khớp với bản dán này. hãy tải lại trang và thử lại, hoặc gửi báo cáo mà không kèm khóa.
+doxland có một api json nhỏ cho script và cli. mọi việc trang web làm với bản dán thì api cũng làm được, trừ kiểm duyệt.
+url gốc:
+tài liệu openapi
+endpoint
+phương thức
+đường dẫn
+xác thực
+chức năng
+trường
+quy tắc
+khóa tùy chọn
+khóa của chủ sở hữu hoặc mã xóa
+khóa chủ sở hữu
+kiểm tra còn hoạt động
+id và tên cú pháp
+một thử thách bằng chứng công việc cho bản dán ẩn danh, báo cáo và đăng ký
+siêu dữ liệu và nội dung của bản dán; tính một lượt xem (bản dán giới hạn lượt xem cần
+đọc bản dán có mật khẩu
+đọc bản dán tự hủy sau khi đọc hoặc giới hạn lượt xem; dùng một lượt xem và trả về quyền 60 giây để đọc lại
+xóa bản dán (header X-Delete-Token cho bản dán ẩn danh)
+kho lưu trữ công khai, mới nhất trước
+mọi bản dán của chủ khóa
+api này dưới dạng tài liệu openapi
+các byte đã lưu dưới dạng
+lịch sử phiên bản, mới nhất trước
+một phiên bản kèm nội dung
+lưu phiên bản mới (bắt buộc
+xóa vĩnh viễn một phiên bản cũ
+so sánh hai phiên bản từng dòng
+các bản fork công khai của bản dán
+phiên bản đã mã hóa có id phong bì này (liên kết đã ghim)
+một bộ sưu tập công khai hoặc không công khai, 50 mục mỗi trang
+ảnh chụp thịnh hành
+thống kê công khai hằng ngày
+một phiên bản dạng
+mọi trường đều bắt buộc; trường lạ bị từ chối. pow có thể là null.
+các trường
+chuỗi, tối đa 120 ký tự sau khi bỏ ký tự điều khiển và bidi; để trống thì hiện là không tiêu đề
+chuỗi, từ 1 byte đến 2 MiB không có nul; lưu nguyên từng byte
+một id từ hoặc auto để tự nhận diện; text khi mã hóa
+never, (30 ngày) hoặc
+public, unlisted hoặc private (cần khóa)
+boolean; bản dán bị hủy ở lần đọc đầu tiên qua
+null hoặc từ 6 đến 128 ký tự; người đọc cần nó để mở khóa
+boolean; khi đó content phải là phong bì mã hóa đầu cuối định dạng
+boolean; luôn là false với bản dán đọc 1 lần
+null, hoặc khi đăng ẩn danh
+null hoặc 1 đến 1000; bản dán biến mất sau chừng ấy lần đọc qua không dùng với
+null hoặc bản fork không bao giờ hiển thị rộng hơn bản gốc
+null; mọi thứ cần cho mã hóa đều nằm trong phong bì
+bằng chứng công việc
+giới hạn tốc độ
+mỗi phản hồi api cho biết giới hạn nào được áp dụng và còn lại bao nhiêu. phản hồi 429 có thêm retry-after tính bằng giây.
+lỗi là json với một mã ổn định. message là một câu tiếng anh ngắn; fields liệt kê mã trường khi có lỗi xác thực dữ liệu.
+bản dán đã mã hóa do client mã hóa; máy chủ chỉ lưu và trả về phong bì (định dạng theo khối 64 kib, cam kết khóa, cụm mật khẩu tùy chọn). khóa chỉ đi trong phần của liên kết, cụm mật khẩu thì không bao giờ. phiên bản và bình luận của bản dán đã mã hóa cũng được mã hóa.
+chỉnh sửa
+doxland cũng là một client dòng lệnh. nó đăng, sửa và đọc bản dán, giải bằng chứng công việc thay bạn và mã hóa cùng định dạng với trình duyệt.
+biên dịch
+trình khách là một tệp nhị phân go duy nhất trong thư mục cli của mã nguồn.
+cách dùng
+ý nghĩa
+tạo bản dán từ đầu vào chuẩn hoặc từ từng tệp ("-" là đầu vào chuẩn)
+in một bản dán hoặc, với --rev, một phiên bản; giải mã khi url có khóa
+xóa bản dán bằng khóa api hoặc bằng mã xóa ẩn danh của nó
+liệt kê bản dán của bạn (khi có khóa api) hoặc kho lưu trữ công khai
+liệt kê các id cú pháp
+xem hoặc đổi cấu hình; khóa api không bao giờ được in ra và không bao giờ lấy từ đối số
+in phiên bản hoặc toàn bộ trợ giúp
+lưu phiên bản mới từ tệp hoặc đầu vào chuẩn; bản dán đã mã hóa được mã hóa lại bằng khóa từ url
+liệt kê các phiên bản của bản dán
+so sánh hai phiên bản; chỉ tô màu trong terminal và không bao giờ khi có
+tạo bản sao riêng của một bản dán hoặc một phiên bản
+hiện các bản dán thịnh hành
+hiện thống kê công khai
+vẽ mã qr của liên kết trong terminal; liên kết không bao giờ rời máy của bạn
+so sánh các script mà một phiên bản máy chủ cung cấp với bản dựng tái lập được của riêng bạn
+cờ của paste
+tiêu đề (mặc định: tên tệp)
+id cú pháp từ doxland langs, hoặc auto (mặc định: theo phần mở rộng tệp, nếu không thì text)
+never, hoặc (mặc định never)
+public, unlisted hoặc private (private cần khóa api)
+hủy bản dán sau khi được đọc một lần
+bảo vệ bằng mật khẩu phía máy chủ, được hỏi trên terminal
+đọc mật khẩu đó từ dòng đầu tiên của đầu vào chuẩn
+mã hóa đầu cuối; khóa chỉ có trong url được in ra
+yêu cầu thêm cụm mật khẩu, được hỏi trên terminal (bao hàm --encrypt)
+đọc cụm mật khẩu đó từ dòng đầu tiên của đầu vào chuẩn (bao hàm --encrypt)
+bỏ qua bằng chứng công việc cho bản dán ẩn danh (áp dụng giới hạn chặt hơn)
+cho phép N lượt xem (1 đến 1000), sau đó bản dán biến mất
+môi trường
+máy chủ doxland (mặc định
+khóa api; khi đó bản dán thuộc tài khoản của bạn và có thể đăng bản dán riêng tư
+mã xóa cho doxland delete
+ví dụ
+mã thoát
+thất bại
+lỗi cách dùng
+không tìm thấy hoặc không còn
+chưa xác thực hoặc bị cấm
+bị giới hạn tốc độ
+bị máy chủ từ chối
+máy chủ hoặc mạng không khả dụng
+giải mã thất bại hoặc thiếu khóa
+tùy chọn sửa và fork
+tiêu đề mới
+id cú pháp mới, hoặc auto
+chế độ hiển thị mới; bản fork không bao giờ hiển thị rộng hơn bản gốc
+thời hạn mới tính từ bây giờ, hoặc keep
+thông điệp một dòng cho lịch sử (không dùng cho bản dán đã mã hóa)
+phiên bản để đọc hoặc fork
+điều khoản dịch vụ
+doxland là nơi dành cho văn bản: mã nguồn, log, ghi chú, cấu hình. khi đăng bài, bạn đồng ý với các điều khoản này. chúng được viết ngắn có chủ ý.
+nội dung bị cấm
+bộ sưu tập, bản fork và nhúng
+nội dung của bạn
+không bảo đảm
+doxland lưu càng ít càng tốt. không có công cụ phân tích, không có script bên thứ ba, không có phông chữ hay hình ảnh từ trang khác và không có quảng cáo.
+những gì được lưu
+địa chỉ ip
+cookie
+bản dán đã mã hóa
+với báo cáo lạm dụng, yêu cầu gỡ nội dung và thông báo pháp lý, hãy viết đến:
+lạm dụng và gỡ bỏ:
+phiên bản máy chủ này chưa cấu hình địa chỉ liên hệ. hãy dùng trên bản dán.
+cần gửi kèm
+điều cần biết
+cách nhanh nhất để báo cáo một bản dán, bình luận hoặc bộ sưu tập là liên kết của nó; báo cáo đi thẳng vào hàng đợi kiểm duyệt.
+bản dán này được mã hóa đầu cuối. nó mở trong trình duyệt của bạn bằng khóa từ liên kết.
+bản dán này được mã hóa đầu cuối và cần khóa từ liên kết cùng một cụm mật khẩu.
+bản dán này được mã hóa đầu cuối bằng cụm mật khẩu.
+đọc bản dán đã mã hóa cần javascript. máy chủ không thể giải mã thay bạn.
+cụm mật khẩu chỉ được kiểm tra trong trình duyệt của bạn.
+sao chép liên kết
+ẩn khóa
+liên kết chứa khóa: ai nhận được nó đều đọc được bản dán này. gỡ khóa khỏi thanh địa chỉ và lịch sử của thẻ này.
+xác minh client này
+kiểm tra rằng mã đang mã hóa trong trình duyệt của bạn là bản dựng đã công bố.
+bản dán giới hạn lượt xem
+bản dán này còn mở được lần. mỗi lần mở dùng một lượt.
+mọi lần mở đều được tính, dù ai mở. sau lần cuối, bản dán biến mất vĩnh viễn. hãy sao chép những gì bạn cần trước khi rời trang.
+mở (dùng một lượt xem)
+bạn là tác giả: mở với tư cách tác giả không tốn lượt xem.
+bạn là tác giả: việc bạn đọc không tốn lượt xem.
+còn lượt xem. tải lại trang này trong vòng giây không tốn thêm lượt.
+đó là lượt xem cuối cùng. trang này còn có thể tải lại trong giây; sau đó bản dán biến mất.
+mỗi lần sửa giữ lại phiên bản trước. phiên bản đã gỡ bị xóa vĩnh viễn.
+mỗi lần sửa giữ lại phiên bản trước. gỡ một phiên bản để xóa vĩnh viễn nội dung, tiêu đề và thông điệp của nó, chẳng hạn sau khi lỡ dán một bí mật.
+thông điệp
+gỡ vĩnh viễn phiên bản nội dung, tiêu đề và thông điệp của nó sẽ bị xóa.
+hãy xác nhận rằng phiên bản cần được gỡ.
+không thể gỡ phiên bản đó: nó là phiên bản hiện tại hoặc đã bị gỡ.
+đã gỡ phiên bản
+người kiểm duyệt đã gỡ
+phiên bản của
+phiên bản trên
+so với hiện tại
+fork phiên bản này
+thông điệp:
+thay đổi từ pb đến pb
+diff pb đến
++:count dòng
+-:count dòng
+không đổi
+hai phiên bản có cùng nội dung. chỉ tiêu đề hoặc cài đặt thay đổi.
+các phiên bản này khác nhau quá nhiều để so sánh từng dòng. mỗi dòng thay đổi được hiển thị là bị xóa và được thêm.
+phép so sánh dài hơn 5000 dòng và đã bị cắt. số đếm ở trên bao gồm toàn bộ.
+dòng bị xóa màu đỏ, dòng được thêm màu xanh, từ thay đổi được gạch chân. đánh dấu ký tự vô hình và ký tự hướng.
+bản dán này được mã hóa đầu cuối, nên cả hai phiên bản được so sánh trong trình duyệt của bạn.
+so sánh các phiên bản đã mã hóa cần javascript.
+sửa bản dán
+còn có thể tạo phiên bản
+giữ nguyên
+không bắt buộc, một dòng, tối đa 200 ký tự. hiện trong lịch sử.
+lưu sẽ tạo một phiên bản mới; phiên bản trước vẫn ở trong lịch sử. mật khẩu, bình luận, tự hủy sau khi đọc và giới hạn lượt xem không thể thay đổi.
+lưu phiên bản
+đã lưu phiên bản
+bản dán này đã thay đổi khi bạn đang sửa; giờ nó ở phiên bản văn bản của bạn vẫn được giữ bên dưới. cho thấy những gì đã thay đổi. lưu lần nữa sẽ thay thế phiên bản hiện tại.
+xem các thay đổi
+phiên bản hiện tại được giải mã trong trình duyệt của bạn trước khi bạn có thể sửa.
+sửa bản dán đã mã hóa cần javascript.
+bản dán đã mã hóa không có thông điệp chỉnh sửa: một thông điệp sẽ cho máy chủ biết điều gì đã thay đổi.
+chưa lưu phiên bản. hãy sửa các trường được đánh dấu bên dưới.
+bản dán đã thay đổi trong lúc đó.
+bản dán này không thể sửa nữa.
+bản dán này có 100 phiên bản, mức tối đa. hãy fork để tiếp tục.
+sửa quá nhiều. hãy thử lại sau giây. văn bản của bạn vẫn được giữ bên dưới.
+phiên bản không được chấp nhận.
+đang fork pb bản dán mới thuộc về bạn và bắt đầu là một bản sao.
+hủy fork
+bản gốc được giải mã trong trình duyệt của bạn và bản fork được mã hóa lại bằng khóa mới.
+bản fork
+chỉ hiện các bản fork được liệt kê công khai, cùng các bản của bạn.
+không có bản fork nào.
+liên kết
+địa chỉ ở trên không có khóa. hãy chia sẻ liên kết đầy đủ từ trang bản dán, hoặc mã bên dưới, được tạo trong trình duyệt của bạn từ khóa.
+dán đoạn này vào một trang web để hiển thị bản dán trong khung. khung hiện 1000 dòng đầu và không chạy script nào.
+sao chép mã nhúng
+mã qr
+quét bằng camera điện thoại. cả hai mã chứa cùng một liên kết.
+ký tự khối
+ascii thường
+tải svg
+mã của bản dán đã mã hóa được tạo trong trình duyệt của bạn từ khóa trong liên kết.
+không có javascript thì không vẽ được mã, vì khóa không bao giờ đến máy chủ.
+mã chứa khóa: ai quét được đều đọc được bản dán.
+bộ sưu tập của bạn
+đã có
+thêm bộ sưu tập khác
+bộ sưu tập mới với bản dán này
+tạo và thêm
+bạn có 100 bộ sưu tập, mức tối đa.
+ghi chú (không bắt buộc)
+ghi chú cho bản dán này trong
+đã thêm vào bộ sưu tập.
+bản dán này đã có trong bộ sưu tập đó.
+bạn chỉ có thể thêm vào bộ sưu tập của mình.
+hãy chọn một bộ sưu tập.
+bạn có dấu trang, mức tối đa. hãy gỡ bớt một cái trước.
+đã thêm vào dấu trang.
+đã bỏ dấu trang.
+cập nhật
+nguồn cấp atom của
+bộ sưu tập này bị người kiểm duyệt ẩn. chỉ bạn và ban quản trị xem được.
+không còn khả dụng
+bộ sưu tập này trống.
+bộ sưu tập của
+bộ sưu tập công khai chỉ cho người khác thấy bản dán công khai; bộ sưu tập không công khai còn cho người có liên kết thấy các bản dán không công khai của bạn; bộ sưu tập riêng tư chỉ bạn thấy.
+di chuyển
+chuyển mục lên
+chuyển mục xuống
+vị trí mới cho mục
+gỡ bản dán này khỏi bộ sưu tập? bản thân bản dán không bị đụng đến.
+cập nhật mỗi 5 phút; lần cuối
+chưa được tính.
+hiện chưa có gì thịnh hành.
+các bản dán công khai có nhiều người đọc khác nhau nhất trong những ngày gần đây, lượt xem mới hơn được tính nặng hơn. tác giả, ban quản trị và người tạo không được tính, và bản dán có báo cáo hoặc cờ của trình quét đang mở bị loại.
+mức độ sử dụng doxland, đếm mỗi ngày một lần. không có gì ở đây nói về một người: không có số liệu theo người dùng, địa chỉ hay bản dán.
+tính lúc
+bản dán mới mỗi ngày, 30 ngày qua
+mọi bản dán được tạo trong ngày đó, công khai hay không.
+chưa có số liệu theo ngày.
+cú pháp phổ biến, 30 ngày qua
+chỉ bản dán công khai không mã hóa; không tính văn bản thường.
+chưa có số liệu cú pháp.
+bản dán công khai
+bản dán, 24 giờ qua
+bản dán, 30 ngày qua
+bộ sưu tập công khai
+số liệu là tổng hằng ngày và được giữ 400 ngày.
+bạn có thể yêu cầu người kiểm duyệt xem xét lại quyết định này.
+người kiểm duyệt đã ẩn bản dán này. bạn vẫn xem được.
+người kiểm duyệt đã gỡ bản dán này. nó sẽ bị xóa vĩnh viễn 30 ngày sau quyết định, trừ khi kháng nghị được chấp nhận.
+hãy giải thích cho người kiểm duyệt vì sao quyết định nên thay đổi. họ sẽ xem kháng nghị của bạn bên cạnh các báo cáo và cờ đã dẫn đến quyết định.
+bạn có thể kháng nghị mỗi quyết định một lần.
+chỉ bạn và ban quản trị thấy kháng nghị và kết quả.
+đến ký tự.
+gửi kháng nghị
+quyết định này không còn kháng nghị được.
+kháng nghị của tôi
+ghi chú của người kiểm duyệt:
+kháng nghị ngày của bạn đang chờ người kiểm duyệt.
+kháng nghị của bạn đã được chấp nhận lúc
+kháng nghị của bạn đã bị bác lúc
+kháng nghị của bạn đã được đóng lúc vì bản dán đã thay đổi.
+đã gửi kháng nghị. người kiểm duyệt sẽ xem xét.
+bạn đã kháng nghị quyết định này.
+hãy viết từ đến ký tự.
+hãy viết từ đến ký tự văn bản thường.
+mã mã hóa bản dán chạy trong trình duyệt của bạn, và máy chủ là bên cung cấp nó. trang này liệt kê mọi script và stylesheet của bản dựng này kèm mã băm, để bạn kiểm tra rằng thứ mình nhận được là thứ đã công bố.
+phiên bản máy chủ này không có tệp kê khai bản dựng, nên không thể kiểm tra gì.
+bản dựng
+commit
+dựng lúc
+digest
+khớp với danh sách
+không khớp với danh sách
+đang kiểm tra từng tệp trong trình duyệt của bạn...
+việc kiểm tra chạy trong trình duyệt của bạn và cần javascript. vẫn có thể so sánh mã băm bằng tay.
+chưa kiểm tra
+các giá trị integrity mà chính trang này đã dùng khi tải:
+tái lập bản dựng
+checkout commit, dựng client rồi so sánh mã băm:
+hoặc để client dòng lệnh so sánh một phiên bản máy chủ với bản dựng của riêng bạn:
+một máy chủ bị xâm nhập cũng có thể thay đổi trang này. hãy so sánh digest với giá trị được công bố cùng bản phát hành, bên ngoài trang web này.
+trường “:field” là bắt buộc.
+trường “:field” quá dài.
+trường “:field” quá ngắn.
+trường “:field” không hợp lệ.
+trường “:field” phải là văn bản hợp lệ.
+trường “:field” không được chứa ký tự nul.
+chọn một cú pháp trong danh sách.
+chọn một thời hạn trong danh sách.
+chọn một chế độ hiển thị trong danh sách.
+bản dán riêng tư cần tài khoản. hãy đăng nhập, hoặc chọn không công khai.
+nội dung mã hóa bị hỏng. tải lại trang và thử lại.
+bản dán mã hóa luôn dùng văn bản thuần.
+biểu mẫu này đã hết hạn hoặc đã được gửi. kiểm tra văn bản và gửi lại.
+lần gửi đầu tiên của biểu mẫu này vẫn đang được lưu. đợi một chút, rồi xem các bản dán của bạn trước khi thử lại.
+hãy đánh dấu ô xác nhận trước.
+giới hạn lượt xem không thể dùng chung với tự hủy sau khi đọc.
+bản fork không thể hiển thị rộng hơn bản dán gốc.
+bản fork của một bản dán đã mã hóa cũng phải được mã hóa.
+đã đạt giới hạn.
+không có gì thay đổi.
+bản dán này không thể sửa.
+bản dán này không thể fork.
+quyết định này đã bị kháng nghị.
+không có quyết định nào để kháng nghị.
+bạn đã có 10 khóa truy cập. hãy xóa bớt một khóa trước.
+khóa truy cập này không thể đăng nhập không cần mật khẩu. hãy thêm nó mà không bật tùy chọn đó, hoặc dùng khóa khác.
+khóa truy cập này bị tạm ngưng vì bộ đếm của nó chạy lùi. hãy xóa và thêm lại.
+định dạng mã hóa này không còn được chấp nhận. hãy tải lại trang; trình duyệt sẽ mã hóa bằng định dạng hiện tại.
+phiên bản đã mã hóa không nối tiếp phiên bản hiện tại. hãy tải lại trang và sửa lại.
+bản dán đã thay đổi khi bạn đang viết. hãy tải lại trang và đăng bình luận lại.
+bình luận trên bản dán này phải được mã hóa trong trình duyệt, việc này cần javascript.
+tiêu đề của bản dán đã mã hóa được mã hóa cùng với nó.
+bản dán đã mã hóa không có thông điệp chỉnh sửa.
+bình luận của bạn đã được đăng.
+phiên bản này đã được lưu.
+bộ sưu tập này đã được tạo.
+kháng nghị này đã được gửi.

@@ -1,0 +1,2 @@
+ALTER TABLE staged_uploads VALIDATE CONSTRAINT staged_uploads_purpose_check;
+ALTER TABLE staged_uploads VALIDATE CONSTRAINT staged_uploads_avatar_variants;

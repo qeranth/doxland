@@ -1,0 +1,15 @@
+# Why we stopped using spreadsheets for the rota
+
+For six years the volunteer rota lived in one shared spreadsheet. It worked, mostly, until it did not.
+
+The problems were small but constant: someone sorted one column and not the others, two people edited the same week at the same time, and nobody could find out **who** had changed what.
+
+## What we use now
+
+A tiny web page with one table per month. Each volunteer can only change their own name, and every change is kept in a history.
+
+> It is less flexible, and that is exactly why it works.
+
+---
+
+*Comments are welcome at the next meeting.*

@@ -1,0 +1,16 @@
+diff --git a/lib/wow-addon.lua b/lib/wow-addon.lua
+index 18b3205..1e64176 100644
+--- a/lib/wow-addon.lua
++++ b/lib/wow-addon.lua
+@@ -1,10 +1,10 @@
+ local frame = CreateFrame("Frame")
+ frame:RegisterEvent("PLAYER_LOGIN")
+ frame:RegisterEvent("PLAYER_LEVEL_UP")
+-
+ frame:SetScript("OnEvent", function(self, event, ...)
+   if event == "PLAYER_LOGIN" then
+     print("welcome back")
++  -- reviewed for the parking release
+   elseif event == "PLAYER_LEVEL_UP" then
+     local level = ...
+     print(string.format("reached level %d", level))

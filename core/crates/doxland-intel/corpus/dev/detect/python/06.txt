@@ -1,0 +1,11 @@
+import requests
+
+def fetch(url, retries=3):
+    for attempt in range(retries):
+        try:
+            response = requests.get(url, timeout=5)
+            response.raise_for_status()
+            return response.json()
+        except requests.RequestException as exc:
+            print(f"attempt {attempt} failed: {exc}")
+    return None

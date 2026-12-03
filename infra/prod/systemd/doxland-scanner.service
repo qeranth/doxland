@@ -1,0 +1,58 @@
+[Unit]
+Description=doxland content scanner
+After=network-online.target doxland-valkey.service doxland-core@blue.service doxland-core@green.service doxland-child-safety.socket
+Wants=doxland-child-safety.socket
+PartOf=doxland.target
+
+[Service]
+Type=exec
+User=doxland-scanner
+Group=doxland-scanner
+SupplementaryGroups=doxland-child-safety-clients
+EnvironmentFile=/etc/doxland/scanner.env
+Environment=PYTHON_JIT=0 PYTHONDONTWRITEBYTECODE=1 PYTHONSAFEPATH=1
+WorkingDirectory=/opt/doxland/current/scanner
+ExecStart=/opt/doxland/current/scanner/.venv/bin/python -I -m doxland_scanner
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=30
+KillMode=mixed
+UMask=0077
+LimitNOFILE=4096
+MemoryMax=512M
+TasksMax=64
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+PrivateIPC=yes
+PrivateUsers=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+ProtectProc=invisible
+ProcSubset=pid
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+SystemCallFilter=~@privileged
+SystemCallErrorNumber=EPERM
+CapabilityBoundingSet=
+AmbientCapabilities=
+IPAddressDeny=any
+IPAddressAllow=localhost
+DevicePolicy=closed
+KeyringMode=private
+RemoveIPC=yes
+
+[Install]
+WantedBy=doxland.target

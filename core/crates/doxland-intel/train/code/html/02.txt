@@ -1,0 +1,10 @@
+<form action="/subscribe" method="post">
+  <label for="topic">Topic</label>
+  <select id="topic" name="topic">
+    <option value="seeds">seeds</option>
+    <option value="tools">tools</option>
+  </select>
+  <input type="checkbox" id="weekly" name="weekly" checked>
+  <label for="weekly">weekly digest</label>
+  <button type="submit">subscribe</button>
+</form>

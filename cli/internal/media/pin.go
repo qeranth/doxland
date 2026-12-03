@@ -1,0 +1,3 @@
+package media
+
+const ModuleSHA256 = "ddcafbe4aa8102d47fa0e77e8040273298bab11bfe58b8af4baa9b3451bc6211"

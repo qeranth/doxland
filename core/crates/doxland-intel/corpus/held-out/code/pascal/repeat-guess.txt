@@ -1,0 +1,18 @@
+program Guess;
+var
+  Secret, Attempt, Tries: Integer;
+begin
+  Randomize;
+  Secret := Random(100) + 1;
+  Tries := 0;
+  repeat
+    Write('Your guess: ');
+    ReadLn(Attempt);
+    Inc(Tries);
+    if Attempt < Secret then
+      WriteLn('Too low')
+    else if Attempt > Secret then
+      WriteLn('Too high');
+  until Attempt = Secret;
+  WriteLn('Correct after ', Tries, ' tries');
+end.

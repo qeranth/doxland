@@ -1,0 +1,1 @@
+Petite astuce : si votre Wi-Fi coupe sans arrêt sous Ubuntu, désactivez la gestion d'énergie de la carte. Il suffit d'ouvrir le fichier de configuration de NetworkManager, de mettre wifi.powersave à 2, puis de redémarrer le service avec sudo systemctl restart NetworkManager. Chez moi, plus aucune coupure depuis.

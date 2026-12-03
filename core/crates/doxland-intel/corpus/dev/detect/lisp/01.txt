@@ -1,0 +1,6 @@
+(defun hello (name)
+  (format t "Hello, ~a!~%" name))
+
+(hello "doxland")
+
+;; prints a greeting

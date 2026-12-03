@@ -1,0 +1,5 @@
+<?php
+$name = $_GET['name'] ?? 'doxland';
+echo 'Hello, ' . htmlspecialchars($name);
+echo PHP_EOL;
+$count = count($_GET);

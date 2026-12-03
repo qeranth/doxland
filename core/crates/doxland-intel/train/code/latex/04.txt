@@ -1,0 +1,14 @@
+\begin{itemize}
+  \item water every morning
+  \item add compost in \textbf{spring}
+  \item cut back in \emph{autumn}
+\end{itemize}
+
+\subsection{Results}
+See Figure~\ref{fig:beds} and Table~\ref{tab:growth}.
+
+\begin{figure}[ht]
+  \includegraphics[width=0.8\linewidth]{beds.png}
+  \caption{The raised beds}
+  \label{fig:beds}
+\end{figure}

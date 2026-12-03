@@ -1,0 +1,14 @@
+Magandang araw po. Gumawa ako ng maliit na programa para kuwentahin ang
+bayad sa paradahan, pero may bayad pa rin kahit wala pang labinlimang
+minuto ang sasakyan.
+
+```python
+def bayad(minuto):
+    oras = minuto // 60 + 1
+    return oras * 40
+
+print(bayad(10))
+```
+
+Dapat libre ang unang labinlimang minuto. Saan ko po ilalagay ang
+kondisyong iyon? Salamat po sa tulong.

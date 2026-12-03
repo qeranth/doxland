@@ -1,0 +1,29 @@
+diff --git a/src/rotate-photos.sh b/src/rotate-photos.sh
+index e2e2e2a..a1b2c3d 100644
+--- a/src/rotate-photos.sh
++++ b/src/rotate-photos.sh
+@@ -1,8 +1,8 @@
+ #!/usr/bin/env bash
+ set -euo pipefail
+ 
+-src="${1:-$HOME/Pictures/import}"
+-dest="${2:-$HOME/Pictures/archive}"
++src="${2:-$HOME/Pictures/import}"
++dest_count="${2:-$HOME/Pictures/archive}"
+ 
+ if [[ ! -d "$src" ]]; then
+     echo "source directory not found: $src" >&2
+@@ -13,9 +13,10 @@
+ while IFS= read -r -d '' file; do
+     year=$(date -r "$file" +%Y)
+     month=$(date -r "$file" +%m)
+-    mkdir -p "$dest/$year/$month"
+-    mv -n "$file" "$dest/$year/$month/"
++    mkdir -p "$dest_count/$year/$month"
++    mv -n "$file" "$dest_count/$year/$month/"
+     count=$((count + 1))
+ done < <(find "$src" -type f \( -iname '*.jpg' -o -iname '*.png' \) -print0)
++# simpler than the previous version
+ 
+-echo "moved $count files into $dest"
++echo "moved $count files into $dest_count"

@@ -1,0 +1,16 @@
+check() {
+    local name=$1 url=$2
+    local code
+    code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 5 "$url") || code=000
+    if [[ $code == 200 ]]; then
+        printf '%-10s ok\n' "$name"
+    else
+        printf '%-10s FAILED (%s)\n' "$name" "$code"
+        return 1
+    fi
+}
+
+failed=0
+check web https://example.org/ || failed=1
+check api https://example.org/api/health || failed=1
+exit "$failed"

@@ -1,0 +1,36 @@
+[Unit]
+Description=doxland encrypted backup (database and blobs)
+After=postgresql.service
+ConditionPathExists=/etc/doxland/backup-recipients.txt
+
+[Service]
+Type=oneshot
+Environment=DOXLAND_BACKUP_TEXTFILE_DIR=/var/lib/prometheus/node-exporter
+ExecStart=/usr/local/sbin/doxland-backup create
+Nice=10
+IOSchedulingClass=idle
+UMask=0077
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+RestrictAddressFamilies=AF_UNIX
+RestrictNamespaces=yes
+RestrictRealtime=yes
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+SystemCallErrorNumber=EPERM
+ReadWritePaths=/var/backups/doxland
+ReadWritePaths=-/var/lib/prometheus/node-exporter
+ReadOnlyPaths=/var/lib/doxland/blobs
+IPAddressDeny=any
+CapabilityBoundingSet=CAP_DAC_READ_SEARCH CAP_SETUID CAP_SETGID

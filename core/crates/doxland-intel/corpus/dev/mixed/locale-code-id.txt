@@ -1,0 +1,16 @@
+Saya sedang mengerjakan proyek parkir dan bagian ini berperilaku
+aneh. Berjalan tanpa error, tetapi angkanya tidak cocok dengan
+spreadsheet.
+
+```haskell
+module Fee (Ticket (..), fee, describe) where
+
+data Ticket = Ticket
+  { plate   :: String
+  , minutes :: Int
+  , weekend :: Bool
+  }
+```
+
+Ada yang tahu apa yang terlewat? Saya bisa membagikan kode lainnya
+kalau perlu.

@@ -1,0 +1,6 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <bean id="store" class="org.example.Store">
+    <property name="size" value="10"/>
+  </bean>
+</beans>

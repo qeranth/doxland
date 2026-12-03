@@ -1,0 +1,8 @@
+| plant  | days | sun     |
+|--------|-----:|---------|
+| tomato |   70 | full    |
+| basil  |   30 | partial |
+
+- [x] order seeds
+- [ ] build the trellis
+- [ ] fix the hose

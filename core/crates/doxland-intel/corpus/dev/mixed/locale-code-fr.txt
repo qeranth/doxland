@@ -1,0 +1,17 @@
+Je travaille sur le projet du parking et cette partie se comporte
+bizarrement. Elle tourne sans erreur, mais les chiffres ne
+correspondent pas au tableur.
+
+```go
+package shortener
+
+import (
+	"crypto/rand"
+	"encoding/base32"
+	"errors"
+	"strings"
+	"sync"
+```
+
+Une idée de ce qui m'échappe ? Je peux partager plus de code si
+besoin.

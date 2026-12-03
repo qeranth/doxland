@@ -1,0 +1,6 @@
+def names = ['ada', 'grace', 'linus']
+names.each { name ->
+    println "hello ${name.capitalize()}"
+}
+def lengths = names.collect { it.length() }
+println lengths

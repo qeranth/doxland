@@ -1,0 +1,5 @@
+words = ["alpha", "beta", "gamma", "delta"]
+lengths = {w: len(w) for w in words}
+long_words = [w for w in words if len(w) > 4]
+print(lengths)
+print(sorted(long_words, key=lambda w: w[::-1]))

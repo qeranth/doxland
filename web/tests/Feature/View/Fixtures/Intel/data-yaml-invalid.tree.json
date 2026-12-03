@@ -1,0 +1,107 @@
+[
+    "div",
+    {
+        "class": "doc",
+        "data-kind": "data",
+        "data-user-content": "",
+        "data-view": "auto",
+        "dir": "ltr",
+        "id": "doc"
+    },
+    [
+        "figure",
+        {
+            "class": "b-data",
+            "data-format": "yaml"
+        },
+        [
+            "figcaption",
+            {
+                "class": "b-head"
+            },
+            [
+                "span",
+                {
+                    "class": "b-label"
+                },
+                "YAML"
+            ],
+            [
+                "span",
+                {
+                    "class": "b-meta"
+                },
+                " · 4 lines · ",
+                [
+                    "a",
+                    {
+                        "href": "#L3"
+                    },
+                    "error at line 3, column 1: tab in the indentation"
+                ]
+            ],
+            " ",
+            [
+                "button",
+                {
+                    "class": "linkish b-copy",
+                    "data-copy-lines": "1-4",
+                    "hidden": "",
+                    "type": "button"
+                },
+                "[ copy ]"
+            ]
+        ],
+        [
+            "pre",
+            {
+                "aria-label": "scrolls sideways",
+                "class": "b-body",
+                "data-cue": "<- scroll ->",
+                "data-scroll-box": "",
+                "dir": "ltr",
+                "role": "region",
+                "tabindex": "0"
+            },
+            [
+                "code",
+                {},
+                [
+                    "span",
+                    {
+                        "class": "ln-t",
+                        "id": "L1"
+                    },
+                    "server:"
+                ],
+                "\n",
+                [
+                    "span",
+                    {
+                        "class": "ln-t",
+                        "id": "L2"
+                    },
+                    "  port: 80"
+                ],
+                "\n",
+                [
+                    "span",
+                    {
+                        "class": "ln-t err",
+                        "id": "L3"
+                    },
+                    "\thost: x"
+                ],
+                "\n",
+                [
+                    "span",
+                    {
+                        "class": "ln-t",
+                        "id": "L4"
+                    },
+                    "  port: 81"
+                ]
+            ]
+        ]
+    ]
+]

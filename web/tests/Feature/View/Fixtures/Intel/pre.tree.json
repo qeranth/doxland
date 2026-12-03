@@ -1,0 +1,146 @@
+[
+    "div",
+    {
+        "class": "doc",
+        "data-kind": "art",
+        "data-user-content": "",
+        "data-view": "auto",
+        "dir": "ltr",
+        "id": "doc"
+    },
+    [
+        "div",
+        {
+            "aria-label": "scrolls sideways",
+            "class": "b-pre",
+            "data-cue": "<- scroll ->",
+            "data-role": "art",
+            "data-scroll-box": "",
+            "dir": "ltr",
+            "role": "region",
+            "tabindex": "0"
+        },
+        [
+            "pre",
+            {
+                "class": "b-body"
+            },
+            [
+                "span",
+                {
+                    "class": "ln-t",
+                    "id": "L1"
+                },
+                "    _______"
+            ],
+            "\n",
+            [
+                "span",
+                {
+                    "class": "ln-t",
+                    "id": "L2"
+                },
+                "   /       \\    see you"
+            ],
+            "\n",
+            [
+                "span",
+                {
+                    "class": "ln-t",
+                    "id": "L3"
+                },
+                "  |  o   o  |   at nine"
+            ],
+            "\n",
+            [
+                "span",
+                {
+                    "class": "ln-t",
+                    "id": "L4"
+                },
+                "   \\_______/"
+            ]
+        ]
+    ],
+    [
+        "div",
+        {
+            "aria-label": "scrolls sideways",
+            "class": "b-pre",
+            "data-cue": "<- scroll ->",
+            "data-role": "table",
+            "data-scroll-box": "",
+            "dir": "ltr",
+            "role": "region",
+            "tabindex": "0"
+        },
+        [
+            "pre",
+            {
+                "class": "b-body"
+            },
+            [
+                "span",
+                {
+                    "class": "ln-t",
+                    "id": "L6"
+                },
+                "day    from   to"
+            ],
+            "\n",
+            [
+                "span",
+                {
+                    "class": "ln-t",
+                    "id": "L7"
+                },
+                "mon    09:00  17:00"
+            ],
+            "\n",
+            [
+                "span",
+                {
+                    "class": "ln-t",
+                    "id": "L8"
+                },
+                "tue    10:00  18:00"
+            ]
+        ]
+    ],
+    [
+        "div",
+        {
+            "aria-label": "scrolls sideways",
+            "class": "b-pre",
+            "data-cue": "<- scroll ->",
+            "data-role": "indent",
+            "data-scroll-box": "",
+            "dir": "ltr",
+            "role": "region",
+            "tabindex": "0"
+        },
+        [
+            "pre",
+            {
+                "class": "b-body"
+            },
+            [
+                "span",
+                {
+                    "class": "ln-t",
+                    "id": "L10"
+                },
+                "  - step one"
+            ],
+            "\n",
+            [
+                "span",
+                {
+                    "class": "ln-t",
+                    "id": "L11"
+                },
+                "      - nested"
+            ]
+        ]
+    ]
+]

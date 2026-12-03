@@ -1,0 +1,6 @@
+CREATE TABLE comments (
+    id uuid PRIMARY KEY,
+    paste_id text NOT NULL REFERENCES pastes (id) ON DELETE CASCADE,
+    body text NOT NULL,
+    FOREIGN KEY (author_id) REFERENCES users (id)
+);

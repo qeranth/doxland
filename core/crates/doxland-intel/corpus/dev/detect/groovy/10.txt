@@ -1,0 +1,6 @@
+def user = [profile: [city: 'Ankara']]
+println user?.profile?.city
+println user?.address?.street ?: 'unknown'
+def list = []
+list << 'a' << 'b'
+println list.join(', ')

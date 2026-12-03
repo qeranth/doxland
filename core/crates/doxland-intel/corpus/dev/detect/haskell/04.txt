@@ -1,0 +1,8 @@
+safeDiv :: Int -> Int -> Maybe Int
+safeDiv _ 0 = Nothing
+safeDiv a b = Just (a `div` b)
+
+main :: IO ()
+main = do
+  print (safeDiv 10 2)
+  print (safeDiv 1 0)

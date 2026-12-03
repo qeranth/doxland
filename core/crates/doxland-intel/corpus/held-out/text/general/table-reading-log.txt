@@ -1,0 +1,11 @@
+Books finished this year so far
+
+month     title                    pages  rating
+--------  -----------------------  -----  ------
+January   The Salt Road            312    4/5
+February  Winter Orchard           208    3/5
+March     A Field Guide to Clouds  164    5/5
+April     The Night Ferry          390    4/5
+May       Small Engines            256    2/5
+
+Goal for the year is twenty books. Behind schedule, as usual.

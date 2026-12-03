@@ -1,0 +1,5 @@
+data = rand(1, 1000);
+m = mean(data);
+s = std(data);
+fprintf('mean %.3f, std %.3f\n', m, s);
+histogram(data, 20);

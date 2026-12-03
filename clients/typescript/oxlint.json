@@ -1,0 +1,42 @@
+{
+    "plugins": [
+        "typescript",
+        "unicorn",
+        "oxc",
+        "import",
+        "promise",
+        "vitest"
+    ],
+    "categories": {
+        "correctness": "error"
+    },
+    "rules": {
+        "eslint/eqeqeq": [
+            "error",
+            "always",
+            {
+                "null": "ignore"
+            }
+        ],
+        "eslint/no-console": "error",
+        "eslint/no-eval": "error",
+        "eslint/no-implied-eval": "error",
+        "eslint/no-new-func": "error",
+        "eslint/no-var": "error",
+        "eslint/no-param-reassign": "error",
+        "eslint/no-empty": "error",
+        "typescript/no-explicit-any": "error",
+        "typescript/no-non-null-assertion": "error",
+        "typescript/ban-ts-comment": "error",
+        "import/no-cycle": "error",
+        "import/no-duplicates": "error",
+        "eslint/no-control-regex": "off",
+        "eslint/no-misleading-character-class": "off",
+        "unicorn/no-useless-spread": "off",
+        "unicorn/no-new-array": "off",
+        "vitest/valid-expect": "off",
+        "vitest/require-mock-type-parameters": "off",
+        "vitest/no-conditional-expect": "off",
+        "vitest/require-to-throw-message": "off"
+    }
+}

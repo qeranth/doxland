@@ -1,0 +1,20 @@
+type
+  TCounter = class
+  private
+    FValue: Integer;
+  public
+    constructor Create(AStart: Integer);
+    procedure Increment;
+    property Value: Integer read FValue;
+  end;
+
+constructor TCounter.Create(AStart: Integer);
+begin
+  inherited Create;
+  FValue := AStart;
+end;
+
+procedure TCounter.Increment;
+begin
+  Inc(FValue);
+end;

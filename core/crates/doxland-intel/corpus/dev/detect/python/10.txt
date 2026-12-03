@@ -1,0 +1,8 @@
+#!/usr/bin/env python3
+import os
+
+total = 0
+for root, dirs, files in os.walk("."):
+    for name in files:
+        total += os.path.getsize(os.path.join(root, name))
+print(total)

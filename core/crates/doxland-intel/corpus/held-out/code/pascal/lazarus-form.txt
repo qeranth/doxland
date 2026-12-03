@@ -1,0 +1,13 @@
+procedure TForm1.ButtonAddClick(Sender: TObject);
+var
+  Value: Integer;
+begin
+  if TryStrToInt(EditValue.Text, Value) then
+  begin
+    ListBoxValues.Items.Add(IntToStr(Value));
+    LabelTotal.Caption := 'Total: ' + IntToStr(SumOfList);
+    EditValue.Clear;
+  end
+  else
+    ShowMessage('Please enter a whole number.');
+end;

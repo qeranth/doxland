@@ -1,0 +1,6 @@
+product;price;stock
+pencil;0.50;120
+notebook;2.30;45
+eraser;0.25;300
+ruler;1.10;80
+stapler;6.90;12

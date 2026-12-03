@@ -1,0 +1,10 @@
+module StringMap = Map.Make (String)
+
+let count_words text =
+  String.split_on_char ' ' text
+  |> List.filter (fun w -> w <> "")
+  |> List.fold_left
+       (fun m w ->
+         let n = try StringMap.find w m with Not_found -> 0 in
+         StringMap.add w (n + 1) m)
+       StringMap.empty

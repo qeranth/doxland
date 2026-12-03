@@ -1,0 +1,12 @@
+so the deploy script stopped working after the server upgrade, it
+just prints permission denied and exits. I am pasting the part that
+I think matters, the rest is only echo lines and comments.
+
+#!/bin/bash
+set -e
+rsync -az --delete ./public/ deploy@web:/srv/site/
+ssh deploy@web 'sudo systemctl reload nginx'
+
+the rsync part works fine when I run it by hand, so I guess it is
+the sudo on the other side. did the upgrade reset the sudoers file?
+I really do not want to give the deploy user a full shell.

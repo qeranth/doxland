@@ -1,0 +1,13 @@
+{
+  "title": "zakupy na urodziny",
+  "items": [
+    "chipsy, paluszki i orzeszki",
+    "bagietki, wędlina i ser na kanapki",
+    "duży tort czekoladowy",
+    "świeczki w kształcie cyfr",
+    "soki, woda gazowana i dużo lodu",
+    "serwetki, kubeczki i talerzyki",
+    "kolorowe balony"
+  ],
+  "done": []
+}

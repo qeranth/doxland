@@ -1,0 +1,6 @@
+module type QUEUE = sig
+  type 'a t
+  val empty : 'a t
+  val push : 'a -> 'a t -> 'a t
+end
+(* a queue interface *)

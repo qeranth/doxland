@@ -1,0 +1,10 @@
+Fix crash when the import file is empty
+
+Opening an empty CSV made the importer read past the end of the header
+buffer and crash with a null dereference. We now check the length before
+parsing and show "The file is empty" instead.
+
+Also adds a regression test and removes the unused retry option that
+nobody has set since 2023.
+
+Closes #812

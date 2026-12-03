@@ -1,0 +1,7 @@
+my $config = {
+    host => 'localhost',
+    port => 8080,
+    tags => [qw(web api)],
+};
+print "$config->{host}:$config->{port}\n";
+print join(',', @{ $config->{tags} }), "\n";

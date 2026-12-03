@@ -1,0 +1,24 @@
+Hi all, my small script that reads the garden sensor config started
+failing after I moved it to the new pi. It worked fine on my laptop
+and I have not changed anything in the code, as far as I remember.
+
+```python
+import json
+
+with open("sensors.json") as fh:
+    cfg = json.load(fh)
+
+for name, sensor in cfg["sensors"].items():
+    print(name, sensor["pin"], sensor["interval"])
+```
+
+The error is below. I suspect the file on the pi is an older
+version, but I would like to understand how to make the script tell
+me which sensor is missing the key instead of just crashing.
+
+Traceback (most recent call last):
+  File "/home/pi/read_sensors.py", line 7, in <module>
+    print(name, sensor["pin"], sensor["interval"])
+KeyError: 'interval'
+
+Thanks in advance, any pointers welcome.

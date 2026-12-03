@@ -1,0 +1,13 @@
+struct Parser<'a> {
+    input: &'a str,
+    pos: usize,
+}
+
+impl<'a> Parser<'a> {
+    fn next_word(&mut self) -> Option<&'a str> {
+        let rest = &self.input[self.pos..];
+        let word = rest.split_whitespace().next()?;
+        self.pos += rest.find(word)? + word.len();
+        Some(word)
+    }
+}

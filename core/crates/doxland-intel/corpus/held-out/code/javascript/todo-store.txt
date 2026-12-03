@@ -1,0 +1,32 @@
+export class TodoStore {
+  #items = [];
+  #listeners = new Set();
+
+  add(text) {
+    const item = { id: crypto.randomUUID(), text: text.trim(), done: false };
+    if (!item.text) {
+      throw new Error('empty todo');
+    }
+    this.#items.push(item);
+    this.#emit();
+    return item.id;
+  }
+
+  toggle(id) {
+    const item = this.#items.find((i) => i.id === id);
+    if (item) {
+      item.done = !item.done;
+      this.#emit();
+    }
+  }
+
+  subscribe(fn) {
+    this.#listeners.add(fn);
+    return () => this.#listeners.delete(fn);
+  }
+
+  #emit() {
+    const snapshot = this.#items.map((i) => ({ ...i }));
+    this.#listeners.forEach((fn) => fn(snapshot));
+  }
+}

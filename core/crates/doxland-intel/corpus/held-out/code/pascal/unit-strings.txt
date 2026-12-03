@@ -1,0 +1,29 @@
+unit TextUtils;
+
+interface
+
+function Reverse(const S: string): string;
+function CountChar(const S: string; C: Char): Integer;
+
+implementation
+
+function Reverse(const S: string): string;
+var
+  I: Integer;
+begin
+  Result := '';
+  for I := Length(S) downto 1 do
+    Result := Result + S[I];
+end;
+
+function CountChar(const S: string; C: Char): Integer;
+var
+  I: Integer;
+begin
+  Result := 0;
+  for I := 1 to Length(S) do
+    if S[I] = C then
+      Inc(Result);
+end;
+
+end.

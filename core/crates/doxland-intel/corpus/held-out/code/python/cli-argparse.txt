@@ -1,0 +1,23 @@
+import argparse
+import sys
+
+
+def parse_args(argv=None):
+    parser = argparse.ArgumentParser(description="Resize images in a folder")
+    parser.add_argument("folder")
+    parser.add_argument("--width", type=int, default=1280)
+    parser.add_argument("--dry-run", action="store_true")
+    return parser.parse_args(argv)
+
+
+def main(argv=None):
+    args = parse_args(argv)
+    if args.width <= 0:
+        print("width must be positive", file=sys.stderr)
+        return 2
+    print(f"resizing {args.folder} to {args.width}px", "(dry run)" if args.dry_run else "")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

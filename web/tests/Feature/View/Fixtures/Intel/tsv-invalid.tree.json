@@ -1,0 +1,150 @@
+[
+    "div",
+    {
+        "class": "doc",
+        "data-kind": "data",
+        "data-user-content": "",
+        "data-view": "auto",
+        "dir": "ltr",
+        "id": "doc"
+    },
+    [
+        "figure",
+        {
+            "class": "b-data",
+            "data-format": "tsv"
+        },
+        [
+            "figcaption",
+            {
+                "class": "b-head"
+            },
+            [
+                "span",
+                {
+                    "class": "b-label"
+                },
+                "TSV"
+            ],
+            [
+                "span",
+                {
+                    "class": "b-meta"
+                },
+                " · 4 rows · 3 columns · delimiter tab"
+            ],
+            " ",
+            [
+                "button",
+                {
+                    "class": "linkish b-copy",
+                    "data-copy-lines": "1-4",
+                    "hidden": "",
+                    "type": "button"
+                },
+                "[ copy ]"
+            ]
+        ],
+        [
+            "div",
+            {
+                "class": "b-table"
+            },
+            [
+                "table",
+                {
+                    "class": "data-preview sticky"
+                },
+                [
+                    "tbody",
+                    {},
+                    [
+                        "tr",
+                        {},
+                        [
+                            "td",
+                            {},
+                            "a"
+                        ],
+                        [
+                            "td",
+                            {},
+                            "b"
+                        ],
+                        [
+                            "td",
+                            {},
+                            "c"
+                        ]
+                    ],
+                    [
+                        "tr",
+                        {},
+                        [
+                            "td",
+                            {},
+                            "1"
+                        ],
+                        [
+                            "td",
+                            {},
+                            "2"
+                        ],
+                        [
+                            "td",
+                            {},
+                            "3"
+                        ]
+                    ],
+                    [
+                        "tr",
+                        {},
+                        [
+                            "td",
+                            {},
+                            "4"
+                        ],
+                        [
+                            "td",
+                            {},
+                            "5"
+                        ]
+                    ],
+                    [
+                        "tr",
+                        {},
+                        [
+                            "td",
+                            {},
+                            "<x>"
+                        ],
+                        [
+                            "td",
+                            {},
+                            "\"y\""
+                        ],
+                        [
+                            "td",
+                            {},
+                            "&z"
+                        ]
+                    ]
+                ]
+            ]
+        ],
+        [
+            "p",
+            {
+                "class": "b-more meta"
+            },
+            "error at line 3, column 4: wrong number of fields · ",
+            [
+                "a",
+                {
+                    "href": "/p/Fixture00001/as/code"
+                },
+                "[ show as code ]"
+            ]
+        ]
+    ]
+]

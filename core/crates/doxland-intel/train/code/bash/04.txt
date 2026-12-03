@@ -1,0 +1,13 @@
+retries=5
+until curl -fsS http://127.0.0.1:8080/health > /dev/null; do
+    retries=$((retries - 1))
+    if [ "$retries" -le 0 ]; then
+        echo "service did not come up" >&2
+        exit 1
+    fi
+    sleep 2
+done
+export APP_READY=1
+grep -v '^#' settings.conf | while read -r key value; do
+    echo "setting $key to $value"
+done

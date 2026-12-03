@@ -1,0 +1,31 @@
+{
+  "v": 1,
+  "crates": {
+    "vodozemac": {
+      "version": "0.11.2",
+      "sha256": "cafdb6875115a436251b280d741286a9cec7fc4daab0588ea26481dd8e2bab2f",
+      "baseline": "0.1.0",
+      "baseline_rule": "oldest_published",
+      "verdict": "accepted",
+      "date": "2026-11-09",
+      "reviewer": "doxland messaging-crypto builder, round 8"
+    },
+    "hpke": {
+      "version": "0.14.1",
+      "sha256": "a5324110b02044183df000f0bd7d2d7e61f1000631508627e77f63983b6fdffb",
+      "baseline": "0.1.1",
+      "baseline_rule": "oldest_published",
+      "verdict": "accepted",
+      "date": "2026-11-09",
+      "reviewer": "doxland messaging-crypto builder, round 8"
+    }
+  },
+  "vectors": {
+    "sha256": "5735f6321d01c61cc9f157a2bd94fad4d38f825a06e57a575acf38fb9efc97c6",
+    "rederived": "pass"
+  },
+  "olm_interop": {
+    "result": "pass",
+    "reason": null
+  }
+}

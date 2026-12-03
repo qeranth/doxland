@@ -1,0 +1,12 @@
+Index: src/tariff.c
+===================================================================
+--- src/tariff.c	(revision 412)
++++ src/tariff.c	(working copy)
+@@ -10,7 +10,7 @@
+ int fee_cents(int minutes)
+ {
+-    if (minutes < 15)
++    if (minutes <= 15)
+         return 0;
+     return ((minutes + 59) / 60) * 250;
+ }

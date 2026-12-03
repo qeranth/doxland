@@ -1,0 +1,5 @@
+\begin{itemize}
+  \item First point
+  \item Second point with \textbf{bold} text
+  \item Third point
+\end{itemize}

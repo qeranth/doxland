@@ -1,0 +1,13 @@
+#include <stdlib.h>
+#include <stdio.h>
+
+int main(int argc, char **argv)
+{
+    if (argc < 2) {
+        fprintf(stderr, "usage: %s N\n", argv[0]);
+        return 1;
+    }
+    long n = strtol(argv[1], NULL, 10);
+    printf("%ld squared is %ld\n", n, n * n);
+    return 0;
+}

@@ -1,0 +1,5 @@
+How the queue at the clinic works now:
+
+arrive -> take a ticket at the machine -> wait for your number on the screen -> go to the desk it shows.
+
+If you have an appointment, skip the machine and go straight to desk 3 (the one with the green sign). Children under 5 => desk 1. Prescriptions only => the small window on the left. Waiting time today was about 25 min [much better than last year].

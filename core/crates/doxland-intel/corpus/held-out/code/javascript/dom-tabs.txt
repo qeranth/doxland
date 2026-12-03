@@ -1,0 +1,13 @@
+document.querySelectorAll('[data-tabs]').forEach((root) => {
+  const buttons = root.querySelectorAll('[role="tab"]');
+  const panels = root.querySelectorAll('[role="tabpanel"]');
+
+  buttons.forEach((button, index) => {
+    button.addEventListener('click', () => {
+      buttons.forEach((b) => b.setAttribute('aria-selected', 'false'));
+      panels.forEach((p) => (p.hidden = true));
+      button.setAttribute('aria-selected', 'true');
+      panels[index].hidden = false;
+    });
+  });
+});

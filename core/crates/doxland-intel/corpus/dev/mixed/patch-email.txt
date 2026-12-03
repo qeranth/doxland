@@ -1,0 +1,18 @@
+Hello, here is the fix for the double counting we saw when a car
+moves between levels. The handler created a new stay before
+closing the old one, so for a moment the car was on two levels.
+
+--- a/app/stays.py
++++ b/app/stays.py
+@@ -31,8 +31,8 @@ def move(plate, new_level):
+     stay = open_stay(plate)
+-    create_stay(plate, new_level)
+-    close_stay(stay)
++    close_stay(stay)
++    create_stay(plate, new_level)
+     audit("move", plate, new_level)
+
+Both calls run in the same transaction, so the order only
+matters for the live counter, which reads uncommitted state from
+the cache. Tested on staging with the replay of yesterday's
+traffic.

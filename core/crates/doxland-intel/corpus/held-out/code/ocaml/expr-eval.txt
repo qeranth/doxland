@@ -1,0 +1,17 @@
+type expr =
+  | Num of int
+  | Add of expr * expr
+  | Mul of expr * expr
+  | Neg of expr
+
+let rec eval = function
+  | Num n -> n
+  | Add (a, b) -> eval a + eval b
+  | Mul (a, b) -> eval a * eval b
+  | Neg e -> - (eval e)
+
+let rec to_string = function
+  | Num n -> string_of_int n
+  | Add (a, b) -> Printf.sprintf "(%s + %s)" (to_string a) (to_string b)
+  | Mul (a, b) -> Printf.sprintf "%s * %s" (to_string a) (to_string b)
+  | Neg e -> "-" ^ to_string e

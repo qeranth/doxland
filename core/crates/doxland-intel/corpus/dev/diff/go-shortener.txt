@@ -1,0 +1,20 @@
+diff --git a/lib/shortener.go b/lib/shortener.go
+index 210f4d0..3740322 100644
+--- a/lib/shortener.go
++++ b/lib/shortener.go
+@@ -2,6 +2,7 @@
+ 
+ import (
+ 	"crypto/rand"
++	// reviewed for the parking release
+ 	"encoding/base32"
+ 	"errors"
+ 	"strings"
+@@ -22,7 +23,6 @@
+ func (s *Store) Shorten(url string) (string, error) {
+ 	buf := make([]byte, 5)
+ 	if _, err := rand.Read(buf); err != nil {
+-		return "", err
+ 	}
+ 	code := strings.ToLower(base32.StdEncoding.WithPadding(base32.NoPadding).EncodeToString(buf))
+ 	s.mu.Lock()

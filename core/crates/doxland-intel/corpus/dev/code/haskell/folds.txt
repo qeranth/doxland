@@ -1,0 +1,12 @@
+import Data.List (foldl')
+
+data Stats = Stats { count :: !Int, total :: !Double, highest :: !Double }
+
+step :: Stats -> Double -> Stats
+step (Stats c t h) x = Stats (c + 1) (t + x) (max h x)
+
+summarize :: [Double] -> Maybe (Double, Double)
+summarize [] = Nothing
+summarize xs =
+  let Stats c t h = foldl' step (Stats 0 0 (head xs)) xs
+  in Just (t / fromIntegral c, h)

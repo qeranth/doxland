@@ -1,0 +1,31 @@
+unit Shapes;
+
+interface
+
+type
+  TShape = class
+  public
+    function Area: Double; virtual; abstract;
+  end;
+
+  TSquare = class(TShape)
+  private
+    FSide: Double;
+  public
+    constructor Create(ASide: Double);
+    function Area: Double; override;
+  end;
+
+implementation
+
+constructor TSquare.Create(ASide: Double);
+begin
+  FSide := ASide;
+end;
+
+function TSquare.Area: Double;
+begin
+  Result := FSide * FSide;
+end;
+
+end.

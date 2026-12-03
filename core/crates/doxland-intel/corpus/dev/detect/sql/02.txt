@@ -1,0 +1,7 @@
+SELECT u.name, COUNT(p.id) AS pastes
+FROM users u
+LEFT JOIN pastes p ON p.owner_id = u.id
+WHERE u.created_at > now() - interval '30 days'
+GROUP BY u.name
+ORDER BY pastes DESC
+LIMIT 10;

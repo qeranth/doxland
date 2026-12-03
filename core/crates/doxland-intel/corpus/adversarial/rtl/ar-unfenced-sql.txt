@@ -1,0 +1,10 @@
+عندي جدول طلبات وأريد معرفة أكثر عشرة منتجات مبيعاً في الشهر الماضي. جربت هذا الاستعلام:
+
+SELECT product_id, SUM(quantity) AS total
+FROM orders
+WHERE created_at >= '2026-10-01' AND created_at < '2026-11-01'
+GROUP BY product_id
+ORDER BY total DESC
+LIMIT 10;
+
+النتيجة صحيحة لكن الاستعلام بطيء جداً، الجدول فيه حوالي خمسة ملايين صف. هل أحتاج إلى فهرس على عمود التاريخ؟

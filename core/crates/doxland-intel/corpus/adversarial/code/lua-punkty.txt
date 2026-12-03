@@ -1,0 +1,34 @@
+-- Prosty licznik punktów do gry planszowej
+local Gra = {}
+Gra.__index = Gra
+
+function Gra.nowa(gracze)
+  local g = setmetatable({}, Gra)
+  g.punkty = {}
+  for _, kolor in ipairs(gracze) do
+    g.punkty[kolor] = 0
+  end
+  return g
+end
+
+-- dodaje punkty; ujemne wartości są dozwolone (kary)
+function Gra:dodaj(gracz, ile)
+  assert(self.punkty[gracz] ~= nil, "nieznany gracz: " .. tostring(gracz))
+  self.punkty[gracz] = self.punkty[gracz] + ile
+end
+
+function Gra:prowadzi()
+  local najlepszy, max = nil, -math.huge
+  for gracz, pkt in pairs(self.punkty) do
+    if pkt > max then
+      najlepszy, max = gracz, pkt
+    end
+  end
+  return najlepszy, max
+end
+
+local gra = Gra.nowa({"czerwony", "niebieski", "zielony"})
+gra:dodaj("czerwony", 12)
+gra:dodaj("zielony", 15)
+gra:dodaj("czerwony", -2)
+print(gra:prowadzi())

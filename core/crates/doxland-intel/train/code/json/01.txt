@@ -1,0 +1,12 @@
+{
+  "name": "garden-planner",
+  "version": "1.4.0",
+  "private": true,
+  "scripts": {
+    "build": "vite build",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "date-fns": "3.6.0"
+  }
+}

@@ -1,0 +1,5 @@
+(->> (range 100)
+     (filter even?)
+     (map #(* % %))
+     (reduce +)
+     (println "sum of even squares:"))

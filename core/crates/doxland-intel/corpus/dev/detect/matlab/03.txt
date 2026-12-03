@@ -1,0 +1,5 @@
+A = [1 2; 3 4];
+B = inv(A);
+disp(B);
+I = A * B;
+fprintf('identity check: %d\n', isequal(round(I), eye(2)));

@@ -1,0 +1,1 @@
+my brother asked how to see hidden files on his mac. told him: open Terminal, type defaults write com.apple.finder AppleShowAllFiles true, then killall Finder, and they show up. or just press cmd+shift+. in the finder window which is way easier and I wish I'd known it years ago

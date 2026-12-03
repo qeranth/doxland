@@ -1,0 +1,16 @@
+retry() {
+    local attempts=$1
+    shift
+    local n=1
+    until "$@"; do
+        if (( n >= attempts )); then
+            echo "giving up after $n attempts: $*" >&2
+            return 1
+        fi
+        sleep $(( n * 2 ))
+        n=$(( n + 1 ))
+    done
+}
+
+retry 5 curl -fsS https://example.org/health -o /dev/null
+retry 3 rsync -a ./build/ backup:/srv/site/

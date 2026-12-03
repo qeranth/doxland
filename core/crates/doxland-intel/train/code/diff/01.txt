@@ -1,0 +1,10 @@
+diff --git a/notes.txt b/notes.txt
+index 3b18e51..a9c4f2d 100644
+--- a/notes.txt
++++ b/notes.txt
+@@ -1,4 +1,4 @@
+ shopping for saturday
+-milk
++oat milk
+ bread
+ apples

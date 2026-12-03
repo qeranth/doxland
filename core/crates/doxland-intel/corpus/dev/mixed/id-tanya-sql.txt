@@ -1,0 +1,11 @@
+Halo, saya perlu daftar mobil yang parkir lebih dari dua puluh empat
+jam, tetapi query saya juga menampilkan mobil yang sudah keluar.
+
+```sql
+SELECT plate, entered_at
+FROM stays
+WHERE entered_at < now() - interval '24 hours';
+```
+
+Sepertinya saya juga harus memeriksa kolom waktu keluar. Apakah
+cukup menambahkan syarat nilai kosong?

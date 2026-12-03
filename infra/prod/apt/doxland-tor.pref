@@ -1,0 +1,7 @@
+Package: *
+Pin: release o=TorProject
+Pin-Priority: 1
+
+Package: tor
+Pin: release o=TorProject
+Pin-Priority: 990

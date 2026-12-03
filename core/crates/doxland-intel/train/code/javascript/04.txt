@@ -1,0 +1,14 @@
+const express = require('express');
+const app = express();
+
+app.use(express.json());
+
+app.get('/api/notes/:id', (req, res) => {
+  const note = notes.find((n) => n.id === Number(req.params.id));
+  if (!note) {
+    return res.status(404).json({ error: 'not found' });
+  }
+  res.json(note);
+});
+
+app.listen(3000, () => console.log('listening'));

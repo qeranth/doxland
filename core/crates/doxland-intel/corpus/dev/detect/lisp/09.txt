@@ -1,0 +1,6 @@
+(loop for i from 1 to 10
+      when (evenp i)
+        collect (* i i))
+
+(loop for x in '(a b c)
+      do (format t "~a " x))

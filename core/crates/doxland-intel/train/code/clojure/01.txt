@@ -1,0 +1,13 @@
+(ns garden.planner
+  (:require [clojure.string :as str]))
+
+(defn parse-line [line]
+  (let [[plant days] (str/split line #",")]
+    {:plant (str/trim plant)
+     :days (Integer/parseInt (str/trim days))}))
+
+(defn ready-soon [plants limit]
+  (->> plants
+       (filter #(<= (:days %) limit))
+       (sort-by :days)
+       (map :plant)))

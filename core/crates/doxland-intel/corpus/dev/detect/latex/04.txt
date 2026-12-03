@@ -1,0 +1,11 @@
+\begin{table}[h]
+  \centering
+  \begin{tabular}{|l|r|}
+    \hline
+    Name & Score \\
+    \hline
+    Ada & 98 \\
+    \hline
+  \end{tabular}
+  \caption{Results}
+\end{table}

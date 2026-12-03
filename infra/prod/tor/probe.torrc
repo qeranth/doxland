@@ -1,0 +1,7 @@
+SocksPort unix:/run/tor-instances/probe/socks GroupWritable RelaxDirModeCheck ExtendedErrors
+ClientOnly 1
+Sandbox 1
+NoExec 1
+AvoidDiskWrites 1
+KeepBindCapabilities 0
+CompiledProofOfWorkHash 0

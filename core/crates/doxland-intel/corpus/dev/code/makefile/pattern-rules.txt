@@ -1,0 +1,14 @@
+SVGS := $(wildcard icons/*.svg)
+PNGS := $(SVGS:icons/%.svg=build/icons/%.png)
+.PHONY: all clean
+all: $(PNGS)
+
+build/icons/%.png: icons/%.svg | build/icons
+	@echo "icon $<"
+	rsvg-convert -w 64 -h 64 -o $@ $<
+
+build/icons:
+	mkdir -p $@
+
+clean:
+	rm -rf build/icons

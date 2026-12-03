@@ -1,0 +1,21 @@
+import std.stdio;
+import std.algorithm;
+import std.array;
+import std.string;
+
+void main(string[] args)
+{
+    size_t[string] counts;
+    foreach (line; stdin.byLine)
+    {
+        foreach (word; line.split)
+        {
+            counts[word.toLower.idup]++;
+        }
+    }
+    auto sorted = counts.byKeyValue.array.sort!((a, b) => a.value > b.value);
+    foreach (kv; sorted.take(10))
+    {
+        writefln("%6d %s", kv.value, kv.key);
+    }
+}

@@ -1,0 +1,10 @@
+@interface ViewController : UIViewController
+@property (weak, nonatomic) IBOutlet UILabel *label;
+@end
+
+@implementation ViewController
+- (void)viewDidLoad {
+    [super viewDidLoad];
+    self.label.text = @"Ready";
+}
+@end

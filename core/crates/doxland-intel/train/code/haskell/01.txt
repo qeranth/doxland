@@ -1,0 +1,14 @@
+module Main where
+
+import Data.List (sortBy)
+import Data.Ord (comparing)
+
+data Task = Task { title :: String, priority :: Int }
+
+ordered :: [Task] -> [Task]
+ordered = sortBy (comparing priority)
+
+main :: IO ()
+main = mapM_ (putStrLn . title) (ordered tasks)
+  where
+    tasks = [Task "water plants" 2, Task "pay rent" 1]

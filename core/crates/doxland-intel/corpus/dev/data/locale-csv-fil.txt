@@ -1,0 +1,8 @@
+item,qty
+"chichirya, mani at kropek",3
+"tinapay, keso at hotdog para sa sandwich",5
+"isang malaking chocolate cake",2
+"kandilang hugis numero",4
+"juice, tubig at maraming yelo",1
+"tisyu, baso at platong papel",3
+"makukulay na lobo",5

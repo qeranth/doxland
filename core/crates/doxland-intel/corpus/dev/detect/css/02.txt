@@ -1,0 +1,12 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.sidebar {
+  width: 240px;
+  border-right: 1px solid #333;
+}

@@ -1,0 +1,6 @@
+서버에 접속한 다음 아래 두 줄만 실행하면 됩니다.
+
+sudo systemctl restart nginx
+sudo systemctl status nginx
+
+상태가 active (running)으로 나오면 정상입니다. 혹시 실패하면 오류 메시지를 그대로 복사해서 보내 주세요.

@@ -1,0 +1,6 @@
+{
+  "port": 8080,
+  "workers": 4,
+  "features": ["booking", "waitlist",],
+  "debug": false
+}

@@ -1,0 +1,28 @@
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.25rem;
+  padding: 1rem;
+}
+
+.card {
+  border: 1px solid var(--line, #ccc);
+  border-radius: 6px;
+  padding: 1rem;
+  background: var(--surface, #fff);
+}
+
+.card h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.1rem;
+}
+
+.card:hover {
+  border-color: var(--accent, #3366cc);
+}
+
+@media (max-width: 480px) {
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+}

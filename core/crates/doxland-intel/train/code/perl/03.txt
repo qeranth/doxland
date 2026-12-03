@@ -1,0 +1,10 @@
+open(my $fh, '<', 'access.log') or die "cannot open: $!";
+my @errors;
+while (<$fh>) {
+    if (/\s(5\d\d)\s/) {
+        push @errors, $1;
+    }
+}
+close $fh;
+print scalar(@errors), " server errors\n";
+my @unique = do { my %s; grep { !$s{$_}++ } @errors };

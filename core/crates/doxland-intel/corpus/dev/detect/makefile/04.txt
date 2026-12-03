@@ -1,0 +1,8 @@
+IMAGE ?= doxland/app
+TAG ?= latest
+
+image:
+	docker build -t $(IMAGE):$(TAG) .
+
+push: image
+	docker push $(IMAGE):$(TAG)

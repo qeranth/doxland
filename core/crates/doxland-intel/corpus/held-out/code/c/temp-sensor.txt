@@ -1,0 +1,19 @@
+#include "sensor.h"
+
+static int16_t last_reading = INT16_MIN;
+
+int16_t sensor_read_celsius(const sensor_t *s)
+{
+    uint16_t raw = i2c_read16(s->bus, s->addr, REG_TEMP);
+    int16_t value = (int16_t)(raw >> 4);
+    if (value & 0x800) {
+        value |= 0xF000;
+    }
+    last_reading = value / 16;
+    return last_reading;
+}
+
+int sensor_changed(int16_t now)
+{
+    return last_reading == INT16_MIN || abs(now - last_reading) >= 1;
+}

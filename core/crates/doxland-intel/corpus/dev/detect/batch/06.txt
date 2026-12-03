@@ -1,0 +1,5 @@
+rem remove temporary files
+del /q /f "%TEMP%\*.tmp"
+rd /s /q "%~dp0build"
+echo Cleaned at %TIME%
+exit /b 0

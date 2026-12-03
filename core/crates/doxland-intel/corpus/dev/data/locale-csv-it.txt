@@ -1,0 +1,8 @@
+item,qty
+"patatine, olive e taralli",2
+"pizzette e focaccia dal forno sotto casa",4
+"una torta grande al cioccolato",1
+"candeline a forma di numero",3
+"bibite, acqua frizzante e tanto ghiaccio",5
+"tovaglioli, bicchieri e piatti di carta",2
+"palloncini colorati",4

@@ -1,0 +1,10 @@
+trait Greeter {
+  def name: String
+  def greet(): String = s"hello, $name"
+}
+
+class Friendly(val name: String) extends Greeter
+
+val people = Vector("ana", "ben").map(new Friendly(_))
+for (p <- people if p.name.length > 2) yield p.greet()
+lazy val config = sys.env.getOrElse("APP_MODE", "dev")

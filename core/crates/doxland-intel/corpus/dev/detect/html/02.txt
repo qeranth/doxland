@@ -1,0 +1,5 @@
+<div class="card">
+  <h2>Title</h2>
+  <p>Some <strong>bold</strong> text and a <a href="/more">link</a>.</p>
+</div>
+<div class="card"><p>second</p></div>

@@ -1,0 +1,5 @@
+"name","round 1","round 2","total"
+"Team A",12,15,27
+"Team B",9,18,27
+"Team C",14,10,24
+"Team D",7,8,15

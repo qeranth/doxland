@@ -1,0 +1,13 @@
+month,station_a_mm,station_b_mm
+jan,84,133
+feb,83,28
+mar,118,31
+apr,33,97
+may,37,126
+jun,48,43
+jul,42,62
+aug,121,118
+sep,110,43
+oct,40,112
+nov,76,68
+dec,25,67

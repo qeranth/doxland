@@ -1,0 +1,351 @@
+rule_files:
+  - ../rules/doxland-onion.yml
+
+evaluation_interval: 30s
+
+tests:
+  - name: a healthy onion raises nothing
+    interval: 1m
+    input_series:
+      - series: 'up{job="tor",instance="127.0.0.1:21084"}'
+        values: '1x120'
+      - series: 'doxland_onion_enabled{instance="127.0.0.1:9100"}'
+        values: '1x120'
+      - series: 'doxland_onion_probe_ok{path="local",instance="127.0.0.1:9100"}'
+        values: '1x120'
+      - series: 'doxland_onion_probe_ok{path="tor",instance="127.0.0.1:9100"}'
+        values: '1x120'
+      - series: 'doxland_onion_descriptor_ok{onion="x",instance="127.0.0.1:9100"}'
+        values: '1x120'
+      - series: 'doxland_onion_descriptor_timestamp_seconds{onion="x",instance="127.0.0.1:9100"}'
+        values: '0+60x120'
+      - series: 'doxland_onion_probe_timestamp_seconds{instance="127.0.0.1:9100"}'
+        values: '0+60x120'
+      - series: 'doxland_onion_cap_rejects_total{instance="127.0.0.1:9100"}'
+        values: '0x120'
+      - series: 'doxland_tor_egress_rejects_total{instance="127.0.0.1:9100"}'
+        values: '0x120'
+      - series: 'tor_hs_pow_suggested_effort{onion="x",instance="127.0.0.1:21084"}'
+        values: '0x120'
+      - series: 'doxland_edge_rejected_total{reason="onion_client",instance="127.0.0.1:21083"}'
+        values: '0x120'
+      - series: 'doxland_dns_ok{name="archive.ubuntu.com",instance="127.0.0.1:9100"}'
+        values: '1x120'
+      - series: 'doxland_dns_tls_ok{instance="127.0.0.1:9100"}'
+        values: '1x120'
+      - series: 'node_textfile_mtime_seconds{file="/var/lib/prometheus/node-exporter/doxland_dns.prom",instance="127.0.0.1:9100"}'
+        values: '0+60x120'
+      - series: 'doxland_apt_update_age_seconds{instance="127.0.0.1:9100"}'
+        values: '3600x120'
+      - series: 'doxland_apt_key_expiry_timestamp_seconds{key="torproject",instance="127.0.0.1:9100"}'
+        values: '31536000x120'
+      - series: 'node_timex_sync_status{instance="127.0.0.1:9100"}'
+        values: '1x120'
+    alert_rule_test:
+      - eval_time: 119m
+        alertname: DoxlandTorDown
+        exp_alerts: []
+      - eval_time: 119m
+        alertname: DoxlandOnionLocalDown
+        exp_alerts: []
+      - eval_time: 119m
+        alertname: DoxlandOnionUnreachable
+        exp_alerts: []
+      - eval_time: 119m
+        alertname: DoxlandOnionDescriptorMissing
+        exp_alerts: []
+      - eval_time: 119m
+        alertname: DoxlandOnionDescriptorUnchecked
+        exp_alerts: []
+      - eval_time: 119m
+        alertname: DoxlandOnionProbeStale
+        exp_alerts: []
+      - eval_time: 119m
+        alertname: DoxlandOnionUnderPressure
+        exp_alerts: []
+      - eval_time: 119m
+        alertname: DoxlandOnionClientRejected
+        exp_alerts: []
+      - eval_time: 119m
+        alertname: DoxlandTorEgressRefused
+        exp_alerts: []
+      - eval_time: 119m
+        alertname: DoxlandDnsFailing
+        exp_alerts: []
+      - eval_time: 119m
+        alertname: DoxlandDnsCheckStale
+        exp_alerts: []
+      - eval_time: 119m
+        alertname: DoxlandAptStale
+        exp_alerts: []
+      - eval_time: 119m
+        alertname: DoxlandAptKeyExpiring
+        exp_alerts: []
+      - eval_time: 119m
+        alertname: DoxlandClockUnsynced
+        exp_alerts: []
+
+  - name: Tor down pages only while the onion is enabled
+    interval: 1m
+    input_series:
+      - series: 'up{job="tor",instance="127.0.0.1:21084"}'
+        values: '0x30'
+      - series: 'doxland_onion_enabled{instance="127.0.0.1:9100"}'
+        values: '0x10 1x20'
+    alert_rule_test:
+      - eval_time: 9m
+        alertname: DoxlandTorDown
+        exp_alerts: []
+      - eval_time: 14m
+        alertname: DoxlandTorDown
+        exp_alerts: []
+      - eval_time: 16m
+        alertname: DoxlandTorDown
+        exp_alerts:
+          - exp_labels:
+              severity: page
+              job: tor
+              instance: 127.0.0.1:21084
+            exp_annotations:
+              summary: "the Tor instance that publishes the onion service does not answer"
+              description: "Prometheus cannot scrape tor@doxland on 127.0.0.1:21084 while the onion vhost is enabled."
+              runbook: "docs/OPERATIONS.md section 28.6"
+
+  - name: a failing local probe pages after two runs, a failing Tor path after half an hour
+    interval: 5m
+    input_series:
+      - series: 'doxland_onion_probe_ok{path="local",instance="127.0.0.1:9100"}'
+        values: '1 0 0 0 0 0 0 0 0'
+      - series: 'doxland_onion_probe_ok{path="tor",instance="127.0.0.1:9100"}'
+        values: '1 0 0 0 0 0 0 0 0'
+      - series: 'doxland_onion_descriptor_ok{onion="x",instance="127.0.0.1:9100"}'
+        values: '1 0 0 0 0 0 0 0 0'
+    alert_rule_test:
+      - eval_time: 10m
+        alertname: DoxlandOnionLocalDown
+        exp_alerts: []
+      - eval_time: 15m
+        alertname: DoxlandOnionLocalDown
+        exp_alerts:
+          - exp_labels:
+              severity: page
+              path: local
+              instance: 127.0.0.1:9100
+            exp_annotations:
+              summary: "the onion vhost does not serve the onion origin"
+              description: "Two probe runs in a row failed a PROXY-protocol request to 127.0.0.1:21082 (status, headers, cookies or onion URLs); see journalctl -u doxland-onion-probe."
+              runbook: "docs/OPERATIONS.md section 28.6"
+      - eval_time: 30m
+        alertname: DoxlandOnionUnreachable
+        exp_alerts: []
+      - eval_time: 35m
+        alertname: DoxlandOnionUnreachable
+        exp_alerts:
+          - exp_labels:
+              severity: page
+              path: tor
+              instance: 127.0.0.1:9100
+            exp_annotations:
+              summary: "the onion address is not reachable through the Tor network"
+              description: "The probe's Tor client has not loaded /onion and / over a fresh circuit for 30 minutes."
+              runbook: "docs/OPERATIONS.md section 28.6"
+      - eval_time: 35m
+        alertname: DoxlandOnionDescriptorMissing
+        exp_alerts:
+          - exp_labels:
+              severity: page
+              onion: x
+              instance: 127.0.0.1:9100
+            exp_annotations:
+              summary: "the directories do not return the onion descriptor"
+              description: "A fresh descriptor fetch for x through tor@probe has failed for 30 minutes."
+              runbook: "docs/OPERATIONS.md section 28.6"
+
+  - name: an old or missing descriptor result raises a ticket while the onion is enabled
+    interval: 5m
+    input_series:
+      - series: 'doxland_onion_enabled{instance="127.0.0.1:9100"}'
+        values: '1x40'
+      - series: 'doxland_onion_descriptor_timestamp_seconds{onion="x",instance="127.0.0.1:9100"}'
+        values: '0x40'
+    alert_rule_test:
+      - eval_time: 70m
+        alertname: DoxlandOnionDescriptorUnchecked
+        exp_alerts: []
+      - eval_time: 80m
+        alertname: DoxlandOnionDescriptorUnchecked
+        exp_alerts:
+          - exp_labels:
+              severity: ticket
+            exp_annotations:
+              summary: "no descriptor fetch has concluded for an hour"
+              description: "Tor's limit of one request per directory every 15 minutes has kept the probe from fetching the descriptor; something else is fetching it repeatedly."
+              runbook: "docs/OPERATIONS.md section 28.6"
+
+  - name: no descriptor result at all while enabled raises the same ticket, and nothing while off
+    interval: 5m
+    input_series:
+      - series: 'doxland_onion_enabled{instance="127.0.0.1:9100"}'
+        values: '1x10 0x30'
+    alert_rule_test:
+      - eval_time: 20m
+        alertname: DoxlandOnionDescriptorUnchecked
+        exp_alerts:
+          - exp_labels:
+              severity: ticket
+            exp_annotations:
+              summary: "no descriptor fetch has concluded for an hour"
+              description: "Tor's limit of one request per directory every 15 minutes has kept the probe from fetching the descriptor; something else is fetching it repeatedly."
+              runbook: "docs/OPERATIONS.md section 28.6"
+      - eval_time: 120m
+        alertname: DoxlandOnionDescriptorUnchecked
+        exp_alerts: []
+
+  - name: a stopped probe timer raises a ticket
+    interval: 5m
+    input_series:
+      - series: 'doxland_onion_probe_timestamp_seconds{instance="127.0.0.1:9100"}'
+        values: '0x20'
+    alert_rule_test:
+      - eval_time: 30m
+        alertname: DoxlandOnionProbeStale
+        exp_alerts: []
+      - eval_time: 40m
+        alertname: DoxlandOnionProbeStale
+        exp_alerts:
+          - exp_labels:
+              severity: ticket
+              instance: 127.0.0.1:9100
+            exp_annotations:
+              summary: "the onion probe has not run for 30 minutes"
+              description: "doxland-onion-probe.timer is stopped or the probe fails before writing its results."
+              runbook: "docs/OPERATIONS.md section 28.6"
+
+  - name: proof of work or the connection ceiling raise a ticket after ten minutes
+    interval: 1m
+    input_series:
+      - series: 'tor_hs_pow_suggested_effort{onion="x",instance="127.0.0.1:21084"}'
+        values: '0x5 40x20'
+      - series: 'doxland_onion_cap_rejects_total{instance="127.0.0.1:9100"}'
+        values: '0x60 0+3x20'
+    alert_rule_test:
+      - eval_time: 12m
+        alertname: DoxlandOnionUnderPressure
+        exp_alerts: []
+      - eval_time: 17m
+        alertname: DoxlandOnionUnderPressure
+        exp_alerts:
+          - exp_labels:
+              severity: ticket
+            exp_annotations:
+              summary: "the onion service is defending itself against a flood"
+              description: "Tor asks clients for proof of work or the 128-connection ceiling to the onion vhost refuses connections."
+              runbook: "docs/OPERATIONS.md section 28.8"
+      - eval_time: 75m
+        alertname: DoxlandOnionUnderPressure
+        exp_alerts:
+          - exp_labels:
+              severity: ticket
+              instance: 127.0.0.1:9100
+            exp_annotations:
+              summary: "the onion service is defending itself against a flood"
+              description: "Tor asks clients for proof of work or the 128-connection ceiling to the onion vhost refuses connections."
+              runbook: "docs/OPERATIONS.md section 28.8"
+
+  - name: an onion client refusal at the edge and refused Tor egress raise tickets at once
+    interval: 1m
+    input_series:
+      - series: 'doxland_edge_rejected_total{reason="onion_client",instance="127.0.0.1:21083"}'
+        values: '0x5 1x10'
+      - series: 'doxland_tor_egress_rejects_total{instance="127.0.0.1:9100"}'
+        values: '0x5 2x10'
+    alert_rule_test:
+      - eval_time: 7m
+        alertname: DoxlandOnionClientRejected
+        exp_alerts:
+          - exp_labels:
+              severity: ticket
+              reason: onion_client
+              instance: 127.0.0.1:21083
+            exp_annotations:
+              summary: "the edge refused requests whose origin and client address disagree"
+              description: "An onion Host without a circuit address or a circuit address on the clearnet reached the edge; only a misconfigured vhost or edge causes this."
+              runbook: "docs/OPERATIONS.md section 28.6"
+      - eval_time: 7m
+        alertname: DoxlandTorEgressRefused
+        exp_alerts:
+          - exp_labels:
+              severity: ticket
+              instance: 127.0.0.1:9100
+            exp_annotations:
+              summary: "a Tor instance tried to reach something nftables keeps from it"
+              description: "tor@doxland or tor@probe opened a connection to loopback, a private range or over UDP."
+              runbook: "docs/OPERATIONS.md section 28.6"
+
+  - name: resolver, package list, archive key and clock problems raise tickets
+    interval: 5m
+    input_series:
+      - series: 'doxland_dns_ok{name="archive.ubuntu.com",instance="127.0.0.1:9100"}'
+        values: '0x20'
+      - series: 'doxland_dns_tls_ok{instance="127.0.0.1:9100"}'
+        values: '1x20'
+      - series: 'node_textfile_mtime_seconds{file="doxland_dns.prom",instance="127.0.0.1:9100"}'
+        values: '0x20'
+      - series: 'doxland_apt_update_age_seconds{instance="127.0.0.1:9100"}'
+        values: '200000x20'
+      - series: 'doxland_apt_key_expiry_timestamp_seconds{key="torproject",instance="127.0.0.1:9100"}'
+        values: '86400x20'
+      - series: 'node_timex_sync_status{instance="127.0.0.1:9100"}'
+        values: '0x20'
+    alert_rule_test:
+      - eval_time: 35m
+        alertname: DoxlandDnsFailing
+        exp_alerts:
+          - exp_labels:
+              severity: ticket
+            exp_annotations:
+              summary: "names do not resolve through DNS over TLS"
+              description: "systemd-resolved fails a lookup or no longer uses DNS over TLS for its global servers; apt and unattended upgrades depend on it."
+              runbook: "docs/OPERATIONS.md section 28.5"
+      - eval_time: 80m
+        alertname: DoxlandDnsCheckStale
+        exp_alerts:
+          - exp_labels:
+              severity: ticket
+              file: doxland_dns.prom
+              instance: 127.0.0.1:9100
+            exp_annotations:
+              summary: "the resolver check has not run for an hour"
+              description: "doxland-dns-check.timer is stopped or the check fails before writing its results."
+              runbook: "docs/OPERATIONS.md section 28.5"
+      - eval_time: 65m
+        alertname: DoxlandAptStale
+        exp_alerts:
+          - exp_labels:
+              severity: ticket
+              instance: 127.0.0.1:9100
+            exp_annotations:
+              summary: "the package lists have not been refreshed for two days"
+              description: "apt-daily has not completed a package list update for 2d 7h 33m 20s; security updates stall."
+              runbook: "docs/OPERATIONS.md section 28.5"
+      - eval_time: 65m
+        alertname: DoxlandAptKeyExpiring
+        exp_alerts:
+          - exp_labels:
+              severity: ticket
+              key: torproject
+              instance: 127.0.0.1:9100
+            exp_annotations:
+              summary: "a pinned archive signing key expires within 60 days"
+              description: "The torproject signing key expires soon; run provision.sh --steps tor to fetch the extended key."
+              runbook: "docs/OPERATIONS.md section 28.5"
+      - eval_time: 35m
+        alertname: DoxlandClockUnsynced
+        exp_alerts:
+          - exp_labels:
+              severity: ticket
+              instance: 127.0.0.1:9100
+            exp_annotations:
+              summary: "the host clock is not synchronised"
+              description: "Tor refuses consensus documents and descriptors when the clock is off; check systemd-timesyncd."
+              runbook: "docs/OPERATIONS.md section 28.6"

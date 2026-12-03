@@ -1,0 +1,12 @@
+Cześć, piszę mały program w Ruście, który liczy opłaty parkingowe, i
+kompilator nie pozwala mi zwrócić referencji do napisu z funkcji. Nie
+rozumiem, o co mu chodzi.
+
+```rust
+fn level_name(id: u8) -> &str {
+    let name = format!("level {id}");
+    &name
+}
+```
+
+Czy powinienem zwracać String zamiast referencji? Dzięki za pomoc.

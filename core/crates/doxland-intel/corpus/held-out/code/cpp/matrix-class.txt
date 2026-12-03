@@ -1,0 +1,31 @@
+#pragma once
+#include <vector>
+#include <stdexcept>
+
+template <typename T>
+class Matrix {
+public:
+    Matrix(std::size_t rows, std::size_t cols)
+        : rows_(rows), cols_(cols), data_(rows * cols) {}
+
+    T& operator()(std::size_t r, std::size_t c) {
+        return data_.at(r * cols_ + c);
+    }
+
+    Matrix operator*(const Matrix& other) const {
+        if (cols_ != other.rows_) {
+            throw std::invalid_argument("dimension mismatch");
+        }
+        Matrix result(rows_, other.cols_);
+        for (std::size_t i = 0; i < rows_; ++i)
+            for (std::size_t j = 0; j < other.cols_; ++j)
+                for (std::size_t k = 0; k < cols_; ++k)
+                    result.data_[i * other.cols_ + j] +=
+                        data_[i * cols_ + k] * other.data_[k * other.cols_ + j];
+        return result;
+    }
+
+private:
+    std::size_t rows_, cols_;
+    std::vector<T> data_;
+};

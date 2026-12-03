@@ -1,0 +1,13 @@
+include config.mk
+
+TARGETS = server client
+all: $(TARGETS)
+
+server: server.o common.o
+	$(LD) -o $@ $^ $(LDLIBS)
+
+client: client.o common.o
+	$(LD) -o $@ $^ $(LDLIBS)
+
+install: all
+	install -m 755 $(TARGETS) $(DESTDIR)$(PREFIX)/bin

@@ -1,0 +1,37 @@
+package main
+
+import (
+	"fmt"
+	"time"
+)
+
+// پیام خوش‌آمد بسته به ساعت روز
+func greeting(t time.Time) string {
+	switch h := t.Hour(); {
+	case h < 12:
+		return "صبح بخیر"
+	case h < 18:
+		return "عصر بخیر"
+	default:
+		return "شب بخیر"
+	}
+}
+
+type visitor struct {
+	count int
+	last  time.Time
+}
+
+func (v *visitor) visit(now time.Time) string {
+	v.count++
+	v.last = now
+	return fmt.Sprintf("%s! این بازدید شمارهٔ %d است.", greeting(now), v.count)
+}
+
+func main() {
+	v := &visitor{}
+	for _, h := range []int{8, 14, 21} {
+		now := time.Date(2026, 11, 2, h, 0, 0, 0, time.Local)
+		fmt.Println(v.visit(now))
+	}
+}

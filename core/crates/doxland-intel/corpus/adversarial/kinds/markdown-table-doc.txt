@@ -1,0 +1,13 @@
+# Bake sale results
+
+Thanks to everyone who baked, sold and bought!
+
+| Item | Sold | Income |
+|---|---|---|
+| Lemon loaf | 14 | 42.00 |
+| Brownies | 30 | 45.00 |
+| Scones | 22 | 33.00 |
+
+- Total income: **120.00**
+- Costs: 31.50 (ingredients, napkins)
+- Profit goes to the *library roof* fund

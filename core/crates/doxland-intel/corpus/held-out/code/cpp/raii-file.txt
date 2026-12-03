@@ -1,0 +1,14 @@
+#include <cstdio>
+#include <utility>
+
+class File {
+    std::FILE* f_ = nullptr;
+public:
+    explicit File(const char* path, const char* mode) : f_(std::fopen(path, mode)) {}
+    ~File() { if (f_) std::fclose(f_); }
+    File(const File&) = delete;
+    File& operator=(const File&) = delete;
+    File(File&& o) noexcept : f_(std::exchange(o.f_, nullptr)) {}
+    explicit operator bool() const { return f_ != nullptr; }
+    std::FILE* get() const { return f_; }
+};

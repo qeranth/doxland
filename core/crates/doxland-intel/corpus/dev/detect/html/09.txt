@@ -1,0 +1,8 @@
+<article>
+  <h1>Release notes</h1>
+  <p>Version <em>2.0</em> adds editing.</p>
+  <ol>
+    <li>Revisions</li>
+    <li>Diffs</li>
+  </ol>
+</article>

@@ -1,0 +1,21 @@
+-- Rapport mensuel des ventes par magasin et par catégorie
+WITH ventes_mois AS (
+    SELECT
+        v.magasin_id,
+        p.categorie,
+        SUM(v.quantite * v.prix_unitaire) AS chiffre_affaires,
+        COUNT(DISTINCT v.ticket_id)       AS nombre_tickets
+    FROM ventes v
+    JOIN produits p ON p.id = v.produit_id
+    WHERE v.date_vente >= DATE '2026-10-01'
+      AND v.date_vente <  DATE '2026-11-01'
+    GROUP BY v.magasin_id, p.categorie
+)
+SELECT
+    m.ville,
+    vm.categorie,
+    vm.chiffre_affaires,
+    ROUND(vm.chiffre_affaires / NULLIF(vm.nombre_tickets, 0), 2) AS panier_moyen
+FROM ventes_mois vm
+JOIN magasins m ON m.id = vm.magasin_id
+ORDER BY m.ville, vm.chiffre_affaires DESC;

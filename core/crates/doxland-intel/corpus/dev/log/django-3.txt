@@ -1,0 +1,30 @@
+[02/Nov/2026 09:15:09] WARNING django.request: Not Found: /favicon.ico
+[02/Nov/2026 09:15:14] INFO django.server: "POST /parking/enter HTTP/1.1" 302 0
+[02/Nov/2026 09:15:20] ERROR django.request: Internal Server Error: /parking/report
+[02/Nov/2026 09:15:21] ERROR django.request: Internal Server Error: /parking/report
+[02/Nov/2026 09:15:24] INFO django.server: "POST /parking/enter HTTP/1.1" 302 0
+[02/Nov/2026 09:15:25] INFO django.server: "GET /parking/ HTTP/1.1" 200 371
+[02/Nov/2026 09:15:28] INFO django.server: "POST /parking/enter HTTP/1.1" 302 0
+[02/Nov/2026 09:15:32] WARNING django.request: Not Found: /favicon.ico
+[02/Nov/2026 09:15:40] INFO django.server: "POST /parking/enter HTTP/1.1" 302 0
+[02/Nov/2026 09:15:47] ERROR django.request: Internal Server Error: /parking/report
+[02/Nov/2026 09:15:50] DEBUG django.db.backends: (0.%03d) SELECT "parking_stay"."id" FROM "parking_stay"; args=()
+[02/Nov/2026 09:15:55] INFO django.server: "POST /parking/enter HTTP/1.1" 302 0
+[02/Nov/2026 09:15:58] INFO django.server: "POST /parking/enter HTTP/1.1" 302 0
+[02/Nov/2026 09:15:59] ERROR django.request: Internal Server Error: /parking/report
+[02/Nov/2026 09:16:03] WARNING django.request: Not Found: /favicon.ico
+[02/Nov/2026 09:16:05] INFO django.server: "POST /parking/enter HTTP/1.1" 302 0
+[02/Nov/2026 09:16:08] INFO django.server: "GET /parking/ HTTP/1.1" 200 563
+[02/Nov/2026 09:16:16] ERROR django.request: Internal Server Error: /parking/report
+[02/Nov/2026 09:16:18] WARNING django.request: Not Found: /favicon.ico
+[02/Nov/2026 09:16:26] ERROR django.request: Internal Server Error: /parking/report
+[02/Nov/2026 09:16:29] INFO django.server: "POST /parking/enter HTTP/1.1" 302 0
+[02/Nov/2026 09:16:32] DEBUG django.db.backends: (0.%03d) SELECT "parking_stay"."id" FROM "parking_stay"; args=()
+[02/Nov/2026 09:16:39] WARNING django.request: Not Found: /favicon.ico
+[02/Nov/2026 09:16:40] DEBUG django.db.backends: (0.%03d) SELECT "parking_stay"."id" FROM "parking_stay"; args=()
+[02/Nov/2026 09:16:47] INFO django.server: "POST /parking/enter HTTP/1.1" 302 0
+[02/Nov/2026 09:16:52] WARNING django.request: Not Found: /favicon.ico
+[02/Nov/2026 09:17:00] DEBUG django.db.backends: (0.%03d) SELECT "parking_stay"."id" FROM "parking_stay"; args=()
+[02/Nov/2026 09:17:08] INFO django.server: "POST /parking/enter HTTP/1.1" 302 0
+[02/Nov/2026 09:17:15] WARNING django.request: Not Found: /favicon.ico
+[02/Nov/2026 09:17:18] ERROR django.request: Internal Server Error: /parking/report

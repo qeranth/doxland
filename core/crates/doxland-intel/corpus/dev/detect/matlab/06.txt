@@ -1,0 +1,7 @@
+clc;
+clear all;
+close all;
+%% load data
+load('measurements.mat');
+n = numel(values);
+disp(['samples: ' num2str(n)]);

@@ -1,0 +1,1 @@
+Fun fact I learned today: cat access.log | grep 404 | wc -l tells you how many "not found" errors you had, and if you swap wc -l for sort | uniq -c you get a count per line. Unix people really did think of everything in the seventies.

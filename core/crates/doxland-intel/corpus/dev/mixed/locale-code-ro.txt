@@ -1,0 +1,16 @@
+Lucrez la proiectul parcării și partea aceasta se comportă ciudat.
+Rulează fără erori, dar cifrele nu se potrivesc cu tabelul.
+
+```pascal
+program TemperatureTable;
+
+var
+  Celsius: Integer;
+  Fahrenheit: Real;
+
+begin
+  WriteLn('Celsius   Fahrenheit');
+```
+
+Are cineva vreo idee ce îmi scapă? Pot trimite mai mult cod dacă e
+nevoie.

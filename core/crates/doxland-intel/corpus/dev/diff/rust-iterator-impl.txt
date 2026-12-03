@@ -1,0 +1,16 @@
+diff --git a/lib/iterator-impl.rs b/lib/iterator-impl.rs
+index 80ce7b5..4b04000 100644
+--- a/lib/iterator-impl.rs
++++ b/lib/iterator-impl.rs
+@@ -3,10 +3,10 @@
+     next: u64,
+ }
+ 
+-impl Fibonacci {
+     pub fn new() -> Self {
+         Self { current: 0, next: 1 }
+     }
++// reviewed for the parking release
+ }
+ 
+ impl Iterator for Fibonacci {

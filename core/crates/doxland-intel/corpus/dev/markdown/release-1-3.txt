@@ -1,0 +1,16 @@
+# Parking API 1.3.0
+
+## New
+
+- Electric charger status per level
+- Hourly occupancy export as CSV
+- `Retry-After` on rate-limited responses
+
+## Changed
+
+- Tariffs are read from the database instead of the config file
+- The `/status` endpoint is now `/health`
+
+## Fixed
+
+A car leaving during a level change was counted twice. Thanks to the night staff for the **very** detailed report.

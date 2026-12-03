@@ -1,0 +1,33 @@
+[Unit]
+Description=load the Telegram address ranges the bot may reach
+After=nftables.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/doxland-telegram-ranges
+UMask=0022
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+PrivateIPC=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+RestrictAddressFamilies=AF_UNIX AF_NETLINK
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+SystemCallErrorNumber=EPERM
+KeyringMode=private
+IPAddressDeny=any
+ReadWritePaths=/etc/nftables.d
+CapabilityBoundingSet=CAP_NET_ADMIN

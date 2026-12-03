@@ -1,0 +1,16 @@
+public static class TextTools
+{
+    public static string Reverse(this string input)
+    {
+        var chars = input.ToCharArray();
+        Array.Reverse(chars);
+        return new string(chars);
+    }
+
+    public static IEnumerable<string> LongWords(string text, int min)
+    {
+        return text.Split(' ')
+                   .Where(w => w.Length >= min)
+                   .OrderBy(w => w);
+    }
+}

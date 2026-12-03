@@ -1,0 +1,16 @@
+local counts = {}
+for line in io.lines("notes.txt") do
+  for word in line:lower():gmatch("%a+") do
+    counts[word] = (counts[word] or 0) + 1
+  end
+end
+
+local words = {}
+for w in pairs(counts) do
+  words[#words + 1] = w
+end
+table.sort(words, function(a, b) return counts[a] > counts[b] end)
+
+for i = 1, math.min(10, #words) do
+  print(words[i], counts[words[i]])
+end

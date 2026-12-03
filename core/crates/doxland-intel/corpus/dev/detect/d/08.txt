@@ -1,0 +1,8 @@
+import std.exception;
+import std.file;
+
+ubyte[] load(string path)
+{
+    enforce(exists(path), "missing file: " ~ path);
+    return cast(ubyte[]) read(path);
+}

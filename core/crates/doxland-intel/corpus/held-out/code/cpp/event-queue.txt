@@ -1,0 +1,25 @@
+#include <queue>
+#include <functional>
+#include <chrono>
+
+struct Event {
+    std::chrono::steady_clock::time_point when;
+    std::function<void()> action;
+    bool operator>(const Event& o) const { return when > o.when; }
+};
+
+class Scheduler {
+    std::priority_queue<Event, std::vector<Event>, std::greater<>> queue_;
+public:
+    void after(std::chrono::milliseconds delay, std::function<void()> fn) {
+        queue_.push({std::chrono::steady_clock::now() + delay, std::move(fn)});
+    }
+    void run_due() {
+        auto now = std::chrono::steady_clock::now();
+        while (!queue_.empty() && queue_.top().when <= now) {
+            auto ev = queue_.top();
+            queue_.pop();
+            ev.action();
+        }
+    }
+};

@@ -1,0 +1,24 @@
+diff --git a/src/order-service.cs b/src/order-service.cs
+index beef999..c0ffee1 100644
+--- a/src/order-service.cs
++++ b/src/order-service.cs
+@@ -8,9 +8,9 @@
+     {
+         private readonly IOrderRepository _repository;
+ 
+-        public OrderService(IOrderRepository repository)
++        public OrderService(IOrderRepository repository_count)
+         {
+-            _repository = repository ?? throw new ArgumentNullException(nameof(repository));
++            _repository = repository_count ?? throw new ArgumentNullException(nameof(repository_count));
+         }
+ 
+         public decimal TotalFor(Guid customerId)
+@@ -18,6 +18,7 @@
+             return _repository
+                 .ForCustomer(customerId)
+                 .Where(o => o.Status != OrderStatus.Cancelled)
++                // checked again after the review
+                 .Sum(o => o.Lines.Sum(l => l.Quantity * l.UnitPrice));
+         }
+ 

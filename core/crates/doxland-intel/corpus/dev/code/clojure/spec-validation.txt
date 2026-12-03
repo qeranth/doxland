@@ -1,0 +1,11 @@
+(require '[clojure.spec.alpha :as s])
+
+(s/def ::id pos-int?)
+(s/def ::qty (s/and int? #(<= 1 % 99)))
+(s/def ::sku (s/and string? #(re-matches #"[A-Z]{2}-\d{3}" %)))
+(s/def ::line (s/keys :req-un [::sku ::qty]))
+(s/def ::order (s/keys :req-un [::id] :opt-un [::lines]))
+(s/def ::lines (s/coll-of ::line :min-count 1))
+
+(s/valid? ::order {:id 7 :lines [{:sku "AB-123" :qty 2}]})
+(s/explain-str ::order {:id 0 :lines []})

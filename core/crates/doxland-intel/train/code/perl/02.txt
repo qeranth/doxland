@@ -1,0 +1,15 @@
+package Inventory;
+
+sub new {
+    my ($class, %args) = @_;
+    my $self = { items => {}, owner => $args{owner} // 'nobody' };
+    return bless $self, $class;
+}
+
+sub add {
+    my ($self, $name, $qty) = @_;
+    $self->{items}{$name} += $qty;
+    return $self->{items}{$name};
+}
+
+1;

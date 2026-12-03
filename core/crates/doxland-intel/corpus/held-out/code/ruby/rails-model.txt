@@ -1,0 +1,13 @@
+class Event < ApplicationRecord
+  belongs_to :venue
+  has_many :tickets, dependent: :destroy
+
+  validates :title, presence: true, length: { maximum: 120 }
+  validates :starts_at, presence: true
+
+  scope :upcoming, -> { where('starts_at >= ?', Time.current).order(:starts_at) }
+
+  def sold_out?
+    tickets.count >= venue.capacity
+  end
+end

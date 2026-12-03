@@ -1,0 +1,242 @@
+.nav-ink,
+.tabs-ink {
+    position: absolute;
+    inset: 0;
+    background: var(--doxland-title);
+    pointer-events: none;
+    user-select: none;
+    visibility: hidden;
+}
+
+.site-head .nav-main > ul.nav-ink,
+.tabs > ul.tabs-ink {
+    margin: 0;
+}
+
+@media (min-width: 640px) {
+    .site-head .nav-main > ul.nav-ink {
+        inset-inline: -1ch;
+    }
+}
+
+.nav-main:is([data-gliding], [data-settling]) > ul:not(.nav-ink) a[data-nav],
+.tabs:is([data-gliding], [data-settling]) > ul:not(.tabs-ink) > li > a {
+    transition: none;
+}
+
+@media (hover: hover) {
+    .nav-main:has(> ul:not(.nav-ink) > li:nth-child(1) > a:hover) > .nav-ink > li:nth-child(1) > a,
+    .nav-main:has(> ul:not(.nav-ink) > li:nth-child(2) > a:hover) > .nav-ink > li:nth-child(2) > a,
+    .nav-main:has(> ul:not(.nav-ink) > li:nth-child(3) > a:hover) > .nav-ink > li:nth-child(3) > a {
+        background: var(--doxland-accent);
+    }
+}
+
+@media (hover: none) {
+    .nav-main[data-box="new"] a[data-nav="new"]:hover:not(:focus-visible),
+    .nav-main[data-box="browse"] a[data-nav="browse"]:hover:not(:focus-visible),
+    .nav-main[data-box="search"] a[data-nav="search"]:hover:not(:focus-visible) {
+        background: var(--doxland-title);
+    }
+
+    .nav-main a[data-nav]:hover:not(:focus-visible) .nav-t,
+    :is(.site-head, .site-foot) a:hover:not(:focus-visible, [aria-current="page"]) {
+        text-decoration: none;
+    }
+
+    .brand:hover:not(:focus-visible) .banner {
+        color: var(--doxland-title);
+    }
+}
+
+.nav-main[data-gliding] > ul:not(.nav-ink) a[data-nav] {
+    background: none;
+    color: var(--doxland-title);
+    font-weight: normal;
+    text-shadow: var(--doxland-glow);
+}
+
+@media (max-width: 639.98px) {
+    .nav-main[data-gliding] > ul:not(.nav-ink) a[data-nav] {
+        border-color: var(--doxland-border-strong);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .nav-main[data-gliding] > ul:not(.nav-ink) a[data-nav],
+    .tabs[data-gliding] > ul:not(.tabs-ink) a[aria-current="page"] {
+        transition-property: background-color, color, border-color;
+        transition-duration: var(--doxland-reduced);
+        transition-timing-function: var(--doxland-fade-ease);
+    }
+}
+
+.tabs-ink > li > a {
+    background: var(--doxland-title);
+    color: var(--doxland-bg);
+    border-color: var(--doxland-title);
+    text-shadow: none;
+}
+
+.tabs[data-gliding] > ul:not(.tabs-ink) a[aria-current="page"] {
+    background: none;
+    color: var(--doxland-accent);
+    border-color: var(--doxland-border-strong);
+    text-shadow: var(--doxland-glow);
+}
+
+.nav-progress {
+    position: fixed;
+    inset-block-start: 0;
+    inset-inline: 0;
+    z-index: 46;
+    block-size: 2px;
+    background: var(--doxland-accent);
+    transform: scaleX(0);
+    transform-origin: 0 50%;
+    opacity: 0;
+    pointer-events: none;
+}
+
+[dir="rtl"] .nav-progress {
+    transform-origin: 100% 50%;
+}
+
+.menu > .menu-list {
+    transform-origin: 100% 0;
+    transition: opacity var(--doxland-reduced) var(--doxland-fade-ease);
+}
+
+[dir="rtl"] .menu > .menu-list,
+.menu.menu-start > .menu-list {
+    transform-origin: 0 0;
+}
+
+[dir="rtl"] .menu.menu-start > .menu-list {
+    transform-origin: 100% 0;
+}
+
+.menu.menu-up > .menu-list {
+    transform-origin: 100% 100%;
+}
+
+.menu:not([open]) > .menu-list {
+    opacity: 0;
+}
+
+.menu::details-content {
+    transition: content-visibility var(--doxland-reduced) allow-discrete;
+}
+
+dialog {
+    opacity: 0;
+    transition: opacity var(--doxland-reduced) var(--doxland-fade-ease), overlay var(--doxland-reduced) allow-discrete, display var(--doxland-reduced) allow-discrete;
+}
+
+dialog[open] {
+    opacity: 1;
+}
+
+dialog::backdrop {
+    transition: opacity var(--doxland-reduced) var(--doxland-fade-ease), overlay var(--doxland-reduced) allow-discrete, display var(--doxland-reduced) allow-discrete;
+}
+
+dialog:not([open])::backdrop {
+    opacity: 0;
+}
+
+@starting-style {
+    .menu[open] > .menu-list,
+    dialog[open],
+    dialog[open]::backdrop {
+        opacity: 0;
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .menu > .menu-list,
+    dialog {
+        scale: 0.98;
+        transition-property: opacity, scale, overlay, display;
+        transition-duration: 120ms;
+        transition-timing-function: var(--doxland-fade-ease);
+        transition-behavior: allow-discrete;
+    }
+
+    .menu[open] > .menu-list,
+    dialog[open] {
+        scale: 1;
+        transition-duration: 160ms;
+        transition-timing-function: var(--doxland-nav-ease);
+    }
+
+    .menu::details-content {
+        transition-duration: 120ms;
+    }
+
+    @starting-style {
+        .menu[open] > .menu-list,
+        dialog[open] {
+            scale: 0.96;
+        }
+    }
+}
+
+.caret {
+    display: inline-block;
+}
+
+:is(details, .menu) > summary:has(> .caret) {
+    column-gap: 0;
+}
+
+[open] > summary .caret {
+    rotate: 180deg;
+}
+
+header.site-head::after {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    inset-block-end: -1px;
+    block-size: 1px;
+    background: var(--doxland-border);
+    pointer-events: none;
+}
+
+html:active-view-transition-type(nav):not(:active-view-transition-type(nav-head))::view-transition-old(site-head),
+html:active-view-transition-type(nav):not(:active-view-transition-type(nav-head))::view-transition-old(banner),
+html:active-view-transition-type(nav):not(:active-view-transition-type(nav-head))::view-transition-old(nav-main),
+html:active-view-transition-type(nav):not(:active-view-transition-type(nav-head))::view-transition-old(nav-acct),
+html:active-view-transition-type(nav)::view-transition-old(nav-tabs),
+html:active-view-transition-type(nav-head)::view-transition-old(nav-main),
+html:active-view-transition-type(nav-head)::view-transition-old(nav-acct) {
+    animation: none;
+    opacity: 0;
+}
+
+html:active-view-transition-type(nav-head)::view-transition-group(site-head),
+html:active-view-transition-type(nav-head)::view-transition-group(banner),
+html:active-view-transition-type(nav-head)::view-transition-group(nav-main),
+html:active-view-transition-type(nav-head)::view-transition-group(nav-acct),
+html:active-view-transition-type(nav-head)::view-transition-group(main) {
+    transform-origin: 0 0;
+}
+
+html:active-view-transition-type(nav-head)::view-transition-old(*),
+html:active-view-transition-type(nav-head)::view-transition-new(*) {
+    inline-size: 100%;
+    block-size: auto;
+}
+
+html[data-theme-switching] *,
+html[data-theme-switching] *::before,
+html[data-theme-switching] *::after {
+    transition: none !important;
+}
+
+html[data-theme-switching]::view-transition-group(root),
+html[data-theme-switching]::view-transition-old(root),
+html[data-theme-switching]::view-transition-new(root) {
+    animation: none;
+}

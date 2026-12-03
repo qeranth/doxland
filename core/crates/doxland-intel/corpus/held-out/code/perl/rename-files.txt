@@ -1,0 +1,11 @@
+use File::Find;
+use File::Basename;
+
+my $dir = shift // '.';
+find(sub {
+    return unless -f && /\.JPG$/;
+    my $new = $_;
+    $new =~ s/\.JPG$/.jpg/;
+    $new =~ s/\s+/_/g;
+    rename $_, $new or warn "cannot rename $_: $!\n";
+}, $dir);

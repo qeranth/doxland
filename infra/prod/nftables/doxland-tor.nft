@@ -1,0 +1,15 @@
+add counter inet doxland onion_cap_rejects
+add counter inet doxland tor_egress_rejects
+add set inet doxland onion_conns { type ipv4_addr; size 16; flags dynamic; }
+add chain inet doxland tor_out
+add rule inet doxland tor_out ct state established,related accept
+add rule inet doxland tor_out meta skuid @UID_TOR_DOXLAND@ oif "lo" ip daddr 127.0.0.1 tcp dport 21082 ct state new add @onion_conns { ip daddr ct count over 128 } counter name "onion_cap_rejects" reject with tcp reset
+add rule inet doxland tor_out meta skuid @UID_TOR_DOXLAND@ oif "lo" ip daddr 127.0.0.1 tcp dport 21082 accept
+add rule inet doxland tor_out oif "lo" counter name "tor_egress_rejects" reject
+add rule inet doxland tor_out ip daddr @nonpublic_v4 counter name "tor_egress_rejects" reject
+add rule inet doxland tor_out ip6 daddr @nonpublic_v6 counter name "tor_egress_rejects" reject
+add rule inet doxland tor_out meta l4proto tcp accept
+add rule inet doxland tor_out counter name "tor_egress_rejects" reject
+insert rule inet doxland output oif "lo" tcp dport 21082 meta skuid != { 0, @UID_TOR_DOXLAND@ } counter reject with tcp reset
+insert rule inet doxland output meta skuid { @UID_TOR_DOXLAND@, @UID_TOR_PROBE@ } jump tor_out
+insert rule inet doxland output meta skuid @UID_DEBIAN_TOR@ counter reject

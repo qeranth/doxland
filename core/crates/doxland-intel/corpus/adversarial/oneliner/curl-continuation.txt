@@ -1,0 +1,3 @@
+curl -sS -X POST https://api.example.org/v1/items \
+  -H 'Content-Type: application/json' \
+  -d '{"name": "desk lamp", "qty": 2}'

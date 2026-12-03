@@ -1,0 +1,11 @@
+--- a/a.py
++++ b/a.py
+@@ -1,2 +1,2 @@
+-import os
++import os, sys
+ print(os.getcwd())
+--- a/b.py
++++ b/b.py
+@@ -5,3 +5,3 @@
+-    return 1
++    return 2

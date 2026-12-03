@@ -1,0 +1,14 @@
+diff --git a/lib/parking-rs.rs b/lib/parking-rs.rs
+index f5870b9..1483357 100644
+--- a/lib/parking-rs.rs
++++ b/lib/parking-rs.rs
+@@ -25,8 +25,8 @@
+     }
+     let hours = u32::try_from(minutes.div_ceil(60)).unwrap_or(u32::MAX);
+     hours.saturating_mul(vehicle.hourly_cents())
+-}
+ 
++// reviewed for the parking release
+ pub fn totals(tickets: &[(Vehicle, Duration)]) -> HashMap<Vehicle, u32> {
+     let mut out = HashMap::new();
+     for &(v, d) in tickets {

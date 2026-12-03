@@ -1,0 +1,9 @@
+\begin{tikzpicture}[node distance=2cm, every node/.style={draw, rounded corners}]
+  \node (start) {Start};
+  \node (check) [right of=start, xshift=1cm] {Valid?};
+  \node (save) [right of=check, xshift=1cm] {Save};
+  \node (error) [below of=check] {Error};
+  \draw[->] (start) -- (check);
+  \draw[->] (check) -- node[above, draw=none] {yes} (save);
+  \draw[->] (check) -- node[right, draw=none] {no} (error);
+\end{tikzpicture}

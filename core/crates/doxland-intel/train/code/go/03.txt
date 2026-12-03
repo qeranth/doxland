@@ -1,0 +1,22 @@
+func fetchAll(ctx context.Context, urls []string) []int {
+	results := make([]int, len(urls))
+	var wg sync.WaitGroup
+	for i, url := range urls {
+		wg.Add(1)
+		go func(i int, url string) {
+			defer wg.Done()
+			req, err := http.NewRequestWithContext(ctx, http.MethodGet, url, nil)
+			if err != nil {
+				return
+			}
+			resp, err := http.DefaultClient.Do(req)
+			if err != nil {
+				return
+			}
+			defer resp.Body.Close()
+			results[i] = resp.StatusCode
+		}(i, url)
+	}
+	wg.Wait()
+	return results
+}

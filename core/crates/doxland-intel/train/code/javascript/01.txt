@@ -1,0 +1,14 @@
+const items = document.querySelectorAll('.item');
+
+function toggle(event) {
+  const target = event.currentTarget;
+  target.classList.toggle('done');
+  localStorage.setItem(target.dataset.id, target.classList.contains('done'));
+}
+
+items.forEach((item) => {
+  item.addEventListener('click', toggle);
+  if (localStorage.getItem(item.dataset.id) === 'true') {
+    item.classList.add('done');
+  }
+});

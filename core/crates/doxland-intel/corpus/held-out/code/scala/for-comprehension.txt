@@ -1,0 +1,12 @@
+def parsePort(s: String): Option[Int] =
+  s.toIntOption.filter(p => p > 0 && p < 65536)
+
+def parseHost(s: String): Option[String] =
+  Option(s).map(_.trim).filter(_.nonEmpty)
+
+val address = for {
+  host <- parseHost(" example.org ")
+  port <- parsePort("8443")
+} yield s"$host:$port"
+
+println(address.getOrElse("invalid address"))

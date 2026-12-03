@@ -1,0 +1,10 @@
+#!/bin/sh
+git fetch --prune origin
+current=$(git rev-parse --abbrev-ref HEAD)
+for branch in $(git branch --merged main | sed 's/^[* ]*//'); do
+    case "$branch" in
+        main|develop|"$current") continue ;;
+    esac
+    echo "deleting $branch"
+    git branch -d "$branch"
+done

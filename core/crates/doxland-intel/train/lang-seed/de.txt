@@ -1,0 +1,1360 @@
+aktionen
+kontobereiche
+profil
+meine pastes
+api-schlüssel
+sitzungen
+zwei-faktor
+passwort
+konto löschen
+sammlungen
+lesezeichen
+einsprüche
+passkeys
+anmelden
+benutzername
+kein konto?
+registrieren
+ungültige zugangsdaten
+zu viele versuche. versuch es in min noch einmal.
+dieses konto ist gesperrt.
+die anmeldung hat zu lange gedauert. fang noch einmal an.
+zu viele falsche codes. fang noch einmal an.
+ungültiger code
+zwei-faktor-code
+gib den code aus deiner authenticator-app ein oder einen deiner wiederherstellungscodes.
+dieser schritt bleibt 5 minuten offen, nachdem dein passwort akzeptiert wurde.
+wiederherstellungscodes sehen aus wie xxxx-xxxx-xxxx und funktionieren einmal.
+prüfen
+neu anfangen
+gib einen deiner wiederherstellungscodes ein oder nutze unten einen passkey.
+oder ohne passwort:
+mit passkey anmelden
+hier funktionieren nur passkeys, für die du die anmeldung ohne passwort erlaubt hast. dein gerät fragt nach seiner eigenen sperre (fingerabdruck, gesicht oder pin).
+bis 24 zeichen: a-z, 0-9 und er lässt sich später nicht ändern.
+bis 128 zeichen. gängige passwörter werden abgelehnt.
+wiederholen
+eine e-mail-adresse wird weder gebraucht noch gespeichert. es gibt kein zurücksetzen des passworts, also pass gut darauf auf.
+konto erstellen
+schon registriert?
+der proof of work wurde nicht akzeptiert. sende das formular noch einmal.
+zu viele registrierungen aus deinem netz. versuch es in min noch einmal.
+konto erstellt. du bist angemeldet.
+benutzernamen haben 3 bis 24 zeichen aus a-z, 0-9 und
+dieser benutzername ist reserviert.
+dieser benutzername ist vergeben.
+das passwort muss mindestens 10 zeichen haben.
+das passwort darf höchstens 128 zeichen haben.
+das passwort enthält unzulässige zeichen.
+das passwort darf nicht dein benutzername sein.
+dieses passwort ist zu gängig.
+die passwörter stimmen nicht überein.
+das neue passwort muss sich vom aktuellen unterscheiden.
+wähle eine sprache aus der liste.
+deine sitzung ist beendet. melde dich erneut an.
+team-konten brauchen eine zwei-faktor-authentifizierung, bevor sie das admin-panel nutzen.
+melde dich erneut mit deinem authenticator-code an, um das admin-panel zu nutzen.
+erstellt
+letzte anmeldung
+sprache
+die sprache jeder seite, solange du angemeldet bist, auf jedem gerät.
+öffentliche seite
+speichern
+verwalten
+einstellungen gespeichert.
+nutzer
+moderator
+passwort bestätigen
+diese aktion braucht noch einmal dein passwort. die bestätigung gilt 15 minuten.
+bestätigen
+abbrechen
+falsches passwort.
+oder mit einem passkey bestätigen:
+mit passkey bestätigen
+passwort ändern
+nach der änderung werden alle anderen sitzungen abgemeldet.
+neues passwort
+passwort geändert. andere sitzungen wurden abgemeldet.
+zu viele passwortänderungen. versuch es in min noch einmal.
+zwei-faktor-authentifizierung
+einrichtung begonnen, nicht bestätigt
+status
+die zwei-faktor-authentifizierung fragt nach deinem passwort einen code aus einer authenticator-app ab (totp, rfc 6238).
+deine rolle verlangt zwei-faktor-authentifizierung.
+einrichten
+bestätige dein passwort, wenn du es vor mehr als 15 minuten eingegeben hast.
+scanne den qr-code mit einer authenticator-app oder tippe den schlüssel von hand ein.
+gib den code aus der app ein, um zwei-faktor einzuschalten.
+zwei-faktor einrichten
+scanne diesen code mit deiner authenticator-app.
+qr-code für deine authenticator-app
+oder tippe diesen schlüssel von hand ein:
+zeitbasiert, 6 stellen, 30 sekunden.
+bestätige dein passwort, um den einrichtungsschlüssel noch einmal zu sehen.
+die 6 ziffern, die deine app gerade zeigt.
+einrichtung abbrechen
+der unbestätigte schlüssel wird gelöscht.
+einrichtung abbrechen und den unbestätigten schlüssel löschen?
+zwei-faktor-authentifizierung ist an. andere sitzungen wurden abgemeldet.
+zwei-faktor-authentifizierung ist aus.
+ausschalten
+zwei-faktor ausschalten
+ohne zweiten faktor schützt nur dein passwort das konto.
+gib einen aktuellen code oder einen wiederherstellungscode ein, um zwei-faktor auszuschalten.
+zwei-faktor-authentifizierung ausschalten?
+team-konten können die zwei-faktor-authentifizierung nicht ausschalten.
+zwei-faktor-authentifizierung ist bereits an.
+zwei-faktor-authentifizierung ist nicht an.
+ungültiger code.
+zu viele codes probiert. versuch es in min noch einmal.
+wiederherstellungscodes
+deine neuen wiederherstellungscodes
+noch unbenutzter wiederherstellungscode.
+noch unbenutzte wiederherstellungscodes.
+code, jeder funktioniert einmal.
+codes, jeder funktioniert einmal.
+jeder code meldet dich einmal an, wenn du die app nicht nutzen kannst.
+speichere diese codes jetzt. sie werden nur dieses eine mal angezeigt.
+neue wiederherstellungscodes
+alle wiederherstellungscodes ersetzen? die alten funktionieren dann nicht mehr.
+gib einen aktuellen code oder einen wiederherstellungscode ein, um neue wiederherstellungscodes zu erstellen.
+neue wiederherstellungscodes erstellt. die alten funktionieren nicht mehr.
+kopieren
+passkeys funktionieren auch als zweiter faktor, neben oder statt der authenticator-app.
+die authenticator-app ist der einzige zweite faktor dieses team-kontos und lässt sich daher nicht abschalten. füg zuerst einen passkey hinzu.
+geräte, die in deinem konto angemeldet sind. sitzungen enden nach 12 stunden oder nach 2 stunden ohne nutzung.
+begonnen
+zuletzt aktiv
+browser
+unbekannt
+diese sitzung
+abmelden
+die sitzung von abmelden?
+alle anderen sitzungen abmelden
+jede andere sitzung abmelden?
+überall abmelden
+jede sitzung abmelden, auch diese?
+nutze das, wenn ein gerät verloren ging oder jemand anderes dein passwort kennen könnte.
+sitzung abgemeldet.
+andere sitzungen abgemeldet:
+alle sitzungen abgemeldet.
+diese sitzung gibt es nicht oder sie ist bereits beendet.
+keine sitzungen.
+mit schlüsseln handeln api und cli in deinem namen. sie bekommen nie moderatorrechte. höchstens 10 schlüssel können aktiv sein.
+eine bezeichnung für dich, zum beispiel der rechner, der ihn nutzt.
+neuer schlüssel
+schlüssel
+zuletzt genutzt
+schlüssel erstellen
+kopiere den schlüssel jetzt. er wird nur dieses eine mal angezeigt.
+widerrufen
+den schlüssel „:name“ widerrufen? programme, die ihn nutzen, funktionieren dann nicht mehr.
+schlüssel widerrufen.
+keine aktiven schlüssel.
+namen haben 1 bis 64 zeichen in einer zeile.
+du hast schon 10 aktive schlüssel. widerrufe zuerst einen.
+zu viele schlüssel erstellt. versuch es in min noch einmal.
+diesen schlüssel gibt es nicht oder er wurde bereits widerrufen.
+sende ihn in diesem header:
+zwei-faktor ist an: gib einen aktuellen code oder einen wiederherstellungscode ein, um einen schlüssel zu erstellen.
+alle pastes, die du erstellt hast, auch ungelistete, private und versteckte.
+du hast noch keine pastes.
+neuer paste
+endgültig löschen
+wenn du dein konto löschst, werden jeder paste, den du erstellt hast, deine kommentare, sammlungen und lesezeichen gelöscht, deine api-schlüssel widerrufen und du wirst abgemeldet. dein benutzername kann nie wieder verwendet werden. das lässt sich nicht rückgängig machen.
+gib deinen benutzernamen ein
+gib zur bestätigung genau ein.
+mir ist klar, dass das nicht rückgängig zu machen ist
+mein konto löschen
+dein konto und alle deine pastes löschen?
+gib zur bestätigung deinen benutzernamen ein und setz das häkchen.
+bisher gelöschte pastes: sende in min erneut, um fortzufahren.
+einige pastes konnten nicht gelöscht werden. kontaktiere die seite, bevor du das konto löschst.
+dein konto und deine pastes wurden gelöscht.
+team-konten können nicht gelöscht werden. bitte zuerst einen admin, deine rolle zu ändern.
+dieses konto hat eine moderationshistorie und kann nicht gelöscht werden. kontaktiere die seite.
+kommentare, die du unter anderen pastes geschrieben hast, werden ebenfalls gelöscht.
+deine sammlungen, lesezeichen, passkeys und offenen einsprüche gehen mit dem konto.
+pastes, die die moderatoren entfernt haben, bleiben als beweis bis zu ihrer endgültigen löschung.
+bei vielen pastes läuft die löschung in schüben; bricht sie vorzeitig ab, sende das formular erneut, um weiterzumachen.
+oder nutze einen passkey:
+passkey verwenden
+jeder passkey dieses kontos funktioniert als zweiter faktor.
+stattdessen einen passkey verwenden
+gruppiere pastes nach thema und teile die gruppe über ihren link. höchstens 100 sammlungen mit je 500 pastes.
+neue sammlung
+du hast noch keine sammlungen.
+sammlungen dürfen keine pastes oder informationen über eine person zusammentragen. jeder kann eine sammlung melden.
+beschreibung
+sichtbarkeit
+optional, bis zu 1000 zeichen.
+sammlung anlegen
+alle sammlungen
+pastes
+paste hinzufügen
+eine paste-id oder ihre vollständige adresse. deine eigenen pastes und öffentliche pastes anderer lassen sich hinzufügen.
+optional, eine zeile, höchstens 200 zeichen.
+hinzufügen
+einstellungen
+sammlung löschen
+die sammlung und ihre liste werden gelöscht; die pastes bleiben unberührt.
+ich will diese sammlung löschen
+die sammlung „:title“ löschen?
+zum löschen wird dein passwort erneut abgefragt, wenn du es vor mehr als 15 minuten eingegeben hast.
+sammlung angelegt.
+sammlung gespeichert.
+sammlung gelöscht.
+paste hinzugefügt.
+paste verschoben.
+paste aus der sammlung entfernt.
+setz den haken zur bestätigung.
+du kannst nur deine eigenen sammlungen ändern.
+diese sammlung gibt es nicht.
+es gibt keinen lesbaren paste mit dieser id.
+gib eine paste-id oder die adresse eines pastes ein.
+das limit sind sammlungen mit je pastes.
+titel haben 1 bis zeichen in einer zeile.
+beschreibungen haben höchstens zeichen reinen text.
+notizen haben höchstens zeichen in einer zeile.
+positionen sind ganze zahlen von 1 bis
+wähl eine sichtbarkeit aus der liste.
+pastes mit lesezeichen. nur du siehst diese liste. höchstens 1000.
+syntax
+gespeichert
+für dich nicht mehr verfügbar
+entfernen
+noch keine lesezeichen. nutze bei einem paste.
+deine einsprüche gegen moderationsentscheidungen und ihr ergebnis.
+entscheidung
+eingereicht
+ergebnis
+versteckt
+entfernt
+wartet
+stattgegeben
+abgelehnt
+geschlossen
+wartet auf einen moderator
+keine einsprüche.
+ein versteckter oder entfernter paste von dir zeigt in deiner paste-liste
+ein passkey ist ein schlüsselpaar, das dein gerät oder dein passwortmanager aufbewahrt. doxland speichert nur die öffentliche hälfte. passkeys dienen als zweiter faktor, zum bestätigen deines passworts und, wenn du es erlaubst, zur anmeldung ohne passwort.
+passkeys sind auf dieser instanz nicht verfügbar: ihre adresse ist eine nackte ip-adresse, und die akzeptieren passkeys nicht.
+zum hinzufügen eines passkeys braucht es javascript.
+noch keine passkeys.
+du hast passkeys, mehr geht nicht. lösch zuerst einen.
+hinzugefügt
+anmeldung
+synchronisiert
+gerätegebunden
+ohne passwort
+nur zweiter faktor
+anmeldung ohne passwort erlauben
+mit diesem passkey ist keine anmeldung ohne passwort möglich.
+gesperrt
+gesperrt, weil sein zähler zurückgesprungen ist; das passiert, wenn ein schlüssel kopiert wurde. er lässt sich nur noch löschen.
+umbenennen
+neuer name für
+löschen
+den passkey „:name“ löschen?
+code zum löschen von
+zum löschen braucht es einen aktuellen authenticator- oder wiederherstellungscode oder einen anderen passkey. team-konten behalten mindestens einen zweiten faktor.
+passkey hinzufügen
+ein name für dich, zum beispiel das gerät oder der passwortmanager.
+anmeldung mit diesem passkey ohne passwort erlauben
+braucht einen passkey, den dein gerät selbst finden kann.
+zwei-faktor ist an: gib einen aktuellen code oder einen wiederherstellungscode ein, oder bestätige mit einem vorhandenen passkey.
+die zwei-faktor-authentifizierung ist jetzt an. speichere diese wiederherstellungscodes; sie werden nur dieses eine mal gezeigt.
+höchstens 10 passkeys. zum hinzufügen und löschen eines passkeys wird dein passwort erneut abgefragt, wenn du es vor mehr als 15 minuten eingegeben hast.
+der passkey ließ sich nicht prüfen. versuch es noch einmal.
+der letzte zweite faktor eines team-kontos lässt sich nicht löschen.
+bestätige, dass der passkey gelöscht werden soll.
+passkey gelöscht.
+namen haben 1 bis zeichen in einer zeile.
+passkey hinzugefügt.
+passkey umbenannt.
+team-konten behalten mindestens einen zweiten faktor. füg zuerst einen weiteren hinzu.
+zu viele passkeys hinzugefügt. versuch es in einer stunde noch einmal.
+admin-bereiche
+übersicht
+meldungen
+hinweise
+sperrliste
+sperren
+filter
+eine zeile, höchstens 500 zeichen. er wird im audit-log gespeichert.
+optional, eine zeile, höchstens 500 zeichen. sie wird mit der entscheidung gespeichert.
+ich bestätige diese aktion
+anonym
+den paste gibt es nicht mehr.
+mit * markierte admin-aktionen fragen erneut nach deinem passwort, wenn es vor mehr als 15 minuten eingegeben wurde.
+jeder balken ist auf den größten wert seiner gruppe skaliert.
+inhalte
+warteschlangen
+moderation
+konten
+dienste
+aktive pastes
+öffentliche pastes, letzte 24 h
+versteckte pastes
+entfernte pastes
+offene meldungen
+offene scanner-hinweise
+aktive sperren
+gesperrte hashes
+registriert, letzte 24 h
+scanner
+neue pastes werden auf lecks, links, spam und persönliche daten geprüft.
+neue pastes werden nicht geprüft, bis der scanner wieder läuft; nichts geht verloren.
+offene einsprüche
+versteckte sammlungen
+meldung
+zurück zu den offenen meldungen
+zurück zu den erledigten meldungen
+zurück zu den abgewiesenen meldungen
+erledigt
+abgewiesen
+malware
+phishing
+persönliche daten
+urheberrecht
+belästigung
+illegale inhalte
+sonstiges
+hohe priorität
+mittlere priorität
+niedrige priorität
+priorität nach grund: illegale inhalte, persönliche daten, malware und phishing; belästigung und urheberrecht; spam und sonstiges.
+kommentar
+betrifft
+details
+meldender
+sammlung
+den paste
+einen kommentar
+anonym (ip-hash)
+erledigen, wenn etwas unternommen wurde, abweisen, wenn nichts nötig war. moderiere zuerst den paste, wenn er sich ändern muss.
+erledigen
+abweisen
+meldung erledigt.
+meldung abgewiesen.
+keine meldungen.
+die sammlung
+schlüssel angehängt
+die meldende person hat einen schlüssel angehängt, der genau die gemeldete version oder den gemeldeten kommentar öffnet. er wird gelöscht, wenn die meldung geschlossen wird.
+verschlüsselter inhalt
+der gemeldete inhalt ist ende-zu-ende-verschlüsselt. er wird erst auf deinen wunsch mit dem angehängten schlüssel in deinem browser entschlüsselt; das ansehen wird im audit-log vermerkt.
+zur prüfung entschlüsseln
+zum entschlüsseln braucht es javascript.
+scanner-hinweise
+hinweis
+zurück zu den offenen hinweisen
+zurück zu den bestätigten hinweisen
+zurück zu den abgewiesenen hinweisen
+bestätigt
+geheimnis-leck
+schädlicher link
+gesperrter inhalt
+niedrig
+mittel
+kritisch
+die skala reicht von niedrig bis kritisch.
+schwere
+detektor
+zusammenfassung
+gefunden
+inhalts-hash
+versionen
+belege (vom scanner geschwärzt)
+keine belege gespeichert.
+bestätigen, wenn der hinweis stimmte, abweisen, wenn nicht. ein hinweis ändert den paste nie von selbst.
+hinweis bestätigt.
+hinweis abgewiesen.
+keine hinweise.
+hinweise sind anhaltspunkte für menschliche prüfung. der scanner ändert nie einen paste.
+der markierte inhalt steckt in diesen versionen; entferne die älteren auf der paste-seite, um ihn aus dem verlauf zu löschen.
+gelöscht
+abgelaufen
+nach dem lesen vernichtet
+vom autor gelöscht
+mit seinem lösch-token gelöscht
+von einem admin endgültig gelöscht
+aufruflimit erreicht
+metadaten
+aufrufe
+kommentare
+läuft ab
+status geändert
+angeheftet
+eigenschaften
+ip-hash des erstellers
+version
+bearbeitet
+fork von
+aufruflimit
+zeilen
+ende-zu-ende-verschlüsselt
+nach dem lesen vernichten
+kommentare aus
+einmal
+ohne komm.
+gespeichert (eine sperre des erstellers ist möglich)
+nicht mehr gespeichert
+vorschau
+maskierter reiner text, erste 200 zeilen. ein einmal lesbarer paste wird hier beim ansehen nicht vernichtet, das ansehen wird protokolliert.
+vorschau gekürzt.
+ende-zu-ende-verschlüsselt: der server kann den inhalt nicht anzeigen.
+kein inhalt: der paste ist gelöscht.
+meldungen zu diesem paste
+scanner-hinweise zu diesem paste
+keine kommentare.
+moderieren
+verstecken behält den paste für seinen autor; entfernen nimmt ihn für alle offline und löscht ihn nach 30 tagen endgültig; wiederherstellen macht beides rückgängig.
+der paste ist gelöscht; es gibt nichts mehr zu moderieren.
+verstecken
+wiederherstellen
+anheften
+admin-aktionen
+endgültig löschen vernichtet den inhalt sofort. sperren trägt seine exakten und normalisierten hashes in die sperrliste ein. ersteller sperren sperrt den ip-hash, von dem er kam.
+endgültig löschen *
+hashes sperren *
+ersteller sperren *
+sperren für
+gilt nur für ersteller sperren.
+unbefristet
+paste vor allen außer seinem autor verstecken?
+paste für alle entfernen? er wird nach 30 tagen endgültig gelöscht.
+paste wiederherstellen?
+paste jetzt endgültig löschen? das lässt sich nicht rückgängig machen.
+die inhalts-hashes von paste in die sperrliste eintragen?
+den ip-hash sperren, der paste erstellt hat?
+grund für die moderation des kommentars von
+diesen kommentar von verstecken?
+diesen kommentar von wiederherstellen?
+diesen kommentar von löschen? das lässt sich nicht rückgängig machen.
+keine pastes.
+noch von aufrufen
+einspruch
+suchen
+anfang des benutzernamens
+a-z, 0-9 und ab dem anfang des namens verglichen.
+suche mit 1 bis 24 zeichen aus a-z, 0-9 und
+beginnt mit „:query“
+höchstens 50 treffer werden angezeigt.
+alle nutzer
+kein benutzername beginnt so.
+zustand
+passwort geändert
+aktive sitzungen
+sperre
+gesperrt von
+sperrgrund
+anmeldeversuche, letzte 30 tage
+keine anmeldeversuche gespeichert.
+angemeldet
+falsches passwort
+abgelehnt (gesperrt)
+gedrosselt
+code verlangt
+falscher code
+code akzeptiert
+mit passkey angemeldet
+passkey abgelehnt
+passkey gesperrt
+passkey als zweiter faktor akzeptiert
+neueste pastes
+sperren *
+sperre aufheben *
+eine sperre meldet den nutzer überall ab, widerruft seine api-schlüssel und verhindert, dass er noch etwas schreibt.
+nach dem aufheben kann sich der nutzer wieder anmelden und schreiben; widerrufene api-schlüssel bleiben widerrufen.
+sperren und überall abmelden?
+die sperre von aufheben?
+rolle ändern *
+eine rollenänderung meldet den nutzer überall ab. team-rollen brauchen zwei-faktor-authentifizierung, bevor sie das admin-panel nutzen.
+die rolle von ändern und den nutzer überall abmelden?
+das ist dein eigenes konto; rolle und sperre lassen sich nicht ändern.
+du kannst weder deine eigene rolle ändern noch dich selbst sperren.
+dieser nutzer ist bereits gesperrt.
+nutzer gesperrt und überall abgemeldet.
+sperre aufgehoben.
+der nutzer hat diese rolle bereits.
+rolle geändert. der nutzer wurde überall abgemeldet.
+keine nutzer.
+neue pastes, deren exakter inhalts-hash eingetragen ist, werden abgelehnt. normalisierte treffer werden zur prüfung markiert.
+quell-paste
+normalisiert
+eintrag hinzufügen
+exakt lehnt dieselben bytes ab; normalisiert markiert kopien, die sich nur in oder leerraum unterscheiden.
+hex-zeichen
+zur sperrliste hinzufügen *
+diesen hash zur sperrliste hinzufügen?
+entfernen *
+grund für das entfernen von
+aus der sperrliste entfernen?
+wähle eine art, gib einen hex-hash mit 64 zeichen und einen grund ein und bestätige.
+eintrag hinzugefügt.
+dieser hash steht bereits auf der sperrliste.
+eintrag entfernt.
+diesen eintrag gibt es nicht mehr.
+die sperrliste ist leer.
+nutzersperren blockieren ein konto; ip-hash-sperren blockieren das netz, aus dem ein paste kam. abgelaufene sperren enden von selbst.
+ip-hash
+aufheben *
+grund für das aufheben der sperre von
+diese sperre ist nicht aktiv.
+keine aktiven sperren.
+wartend
+laufend
+jobs, bei denen jeder versuch fehlgeschlagen ist. starte einen erneut, wenn die ursache behoben ist; er beginnt mit frischen versuchen.
+jobs, die auf ihre startzeit warten, einschließlich wiederholungen mit back-off.
+jobs, auf die gerade ein core-prozess eine lease hält.
+versuche
+letzter fehler
+start um
+fehlgeschlagen
+der ausführende prozess wurde beendet, bevor er fertig war.
+valkey war nicht erreichbar; der job läuft erneut, sobald es wieder da ist.
+die datenbank war nicht erreichbar oder hat die arbeit abgelehnt.
+ein aufbewahrungsschritt ist fehlgeschlagen; nach diesem schritt wurde nichts gelöscht.
+das löschen nicht referenzierter inhalte ist fehlgeschlagen; die dateien bleiben bis zum nächsten lauf.
+diese core-version kennt die job-art nicht; sie wurde von einer anderen version eingereiht.
+der trend-snapshot ließ sich nicht berechnen; der vorherige bleibt.
+die tagesstatistik ließ sich nicht zusammenfassen; die zahlen können einen tag hinterherhinken.
+erneut versuchen *
+job (:kind) erneut versuchen?
+job wieder eingereiht.
+nur tote jobs können erneut versucht werden.
+diesen job gibt es nicht mehr.
+keine toten jobs.
+keine wartenden jobs.
+keine laufenden jobs.
+audit-log
+admin-panel
+core-moderation
+jede admin-aktion in diesem panel. nur erweiterbar; jeder eintrag hasht den vorherigen.
+jede moderationsänderung, die core aufzeichnet, in derselben transaktion wie die änderung.
+akteur
+aktion
+kettenstatus
+diese seite
+kette des admin-panels
+core-kette
+vollständige prüfung
+auf dieser seite gibt es keine verknüpfungen zu prüfen.
+verknüpfung zum vorherigen eintrag stimmt.
+alle verknüpfungen zu den vorherigen einträgen stimmen.
+die verknüpfung zum vorherigen eintrag stimmt bei nr. nicht.
+in dieser sitzung nicht ausgeführt. sie berechnet jeden hash beider ketten neu.
+beide ketten prüfen
+berechnet jeden hash neu; die prüfung selbst wird protokolliert.
+starte die vollständige prüfung beider ketten im log des admin-panels.
+beide audit-ketten geprüft.
+eine audit-kette hat die prüfung nicht bestanden.
+gebrochen
+intakt
+erster fehlerhafter eintrag bei nr.
+ein eintrag konnte nicht gelesen werden
+eintrag geprüft
+einträge geprüft
+dieser eintrag ist nicht mit dem darunter verknüpft
+neueste
+ältere
+keine einträge.
+paste versteckt.
+paste entfernt.
+paste wiederhergestellt.
+paste endgültig gelöscht.
+paste angeheftet.
+paste gelöst.
+inhalts-hashes zur sperrliste hinzugefügt.
+version aus dem verlauf entfernt.
+ersteller gesperrt.
+kommentar versteckt.
+kommentar wiederhergestellt.
+kommentar gelöscht.
+gib einen grund an (1 bis 500 zeichen, eine zeile) und setz das häkchen zur bestätigung.
+wähle eine rolle und setz das häkchen zur bestätigung.
+notizen haben höchstens 500 zeichen in einer zeile.
+dieser eintrag wurde bereits geschlossen.
+diesen kommentar gibt es nicht mehr oder er lässt sich so nicht ändern.
+der paste lässt sich aus seinem aktuellen zustand nicht so ändern.
+nur aktive öffentliche pastes können angeheftet werden.
+höchstens 10 pastes können angeheftet sein.
+der ip-hash des erstellers wird für diesen paste nicht mehr gespeichert.
+das ist bereits vorhanden.
+die aktion steht im widerspruch zum aktuellen zustand.
+änderungen
+aktuell
+vom autor entfernt
+vom team entfernt
+version entfernen
+grund für das entfernen von version
+version von paste endgültig entfernen? inhalt, titel und nachricht werden gelöscht.
+das entfernen einer version löscht ihren inhalt, titel und ihre nachricht; nummer und zeiten bleiben im verlauf. die aktuelle version lässt sich nicht entfernen.
+keine versionen.
+autoren bitten darum, eine moderationsentscheidung zu überprüfen. stattgeben stellt den paste wieder her; ablehnen braucht eine notiz, die der autor sieht.
+zurück zu den offenen einsprüchen
+zurück zu den stattgegebenen einsprüchen
+zurück zu den abgelehnten einsprüchen
+zurück zu den geschlossenen einsprüchen
+entschieden
+paste für die vorschau öffnen
+stattgeben stellt den paste für alle wieder her; ablehnen lässt die entscheidung stehen. der autor sieht ergebnis und notiz, nie deinen namen.
+pflicht beim ablehnen, optional beim stattgeben, höchstens 1000 zeichen. der autor sieht sie.
+stattgeben
+ablehnen
+dem einspruch stattgeben und paste wiederherstellen?
+den einspruch für paste ablehnen?
+einspruch stattgegeben; der paste ist wiederhergestellt.
+einspruch abgelehnt.
+wähl stattgeben oder ablehnen, schreib beim ablehnen eine notiz und setz den haken zur bestätigung.
+keine offenen einsprüche.
+keine stattgegebenen einsprüche.
+keine abgelehnten einsprüche.
+keine geschlossenen einsprüche.
+moderationsnotizen
+notizen sieht nur das team. sie bleiben beim paste, konto oder bei der sammlung.
+keine notizen.
+neue notiz
+bis zu 2000 zeichen; wird ohne den text im audit-log vermerkt.
+notiz hinzufügen
+grund für das löschen der notiz von
+diese notiz von löschen?
+notiz hinzugefügt.
+notiz gelöscht.
+notizen haben 1 bis zeichen reinen text.
+diese notiz gibt es nicht mehr.
+mit dieser id gibt es nichts, woran sich eine notiz hängen ließe.
+sammlungen lassen sich wie pastes melden. versteck eine, um sie für alle außer ihrem besitzer auszublenden, oder entferne sie endgültig.
+besitzer
+angelegt
+aktualisiert
+pastes in der sammlung
+meldungen zu dieser sammlung
+verstecken behält die sammlung für ihren besitzer; entfernen löscht sie samt liste endgültig; wiederherstellen hebt ein verstecken auf. die pastes bleiben immer unberührt.
+zum entfernen wird dein passwort erneut abgefragt, wenn du es vor mehr als 15 minuten eingegeben hast.
+sammlung für alle außer ihrem besitzer verstecken?
+sammlung wiederherstellen?
+sammlung endgültig entfernen?
+sammlung versteckt.
+sammlung wiederhergestellt.
+sammlung entfernt.
+diese sammlung gibt es nicht mehr.
+keine sammlungen.
+massenaktion
+aktion wählen
+auswählen
+zeilen anhaken, aktion wählen und vorschau ansehen. nichts ändert sich, bevor du auf der nächsten seite bestätigst. höchstens 100 auf einmal.
+pastes verstecken
+pastes entfernen
+pastes wiederherstellen
+pastes endgültig löschen *
+kommentare verstecken
+meldungen erledigen
+meldungen abweisen
+hinweise bestätigen
+hinweise abweisen
+massen-id
+würden sich ändern, würden übersprungen
+geändert, übersprungen
+ergebnisse
+das ist eine vorschau: noch hat sich nichts geändert.
+fertig: geändert. jede änderung steht mit dieser massen-id im audit-log.
+geändert
+würde sich ändern
+übersprungen
+es kann sich aus seinem aktuellen zustand nicht so ändern.
+es existiert nicht.
+es ist schon weg.
+deine rolle darf das nicht.
+die zeit war um; mach für den rest eine neue vorschau.
+anwenden
+wendet die aktion einmal auf die ziele an, die mit „würde sich ändern“ markiert sind.
+auf ziele anwenden?
+nichts würde sich ändern.
+diese vorschau lässt sich bis anwenden.
+massenaktion fertig: geändert, übersprungen.
+wähl eine aktion.
+hak 1 bis zeilen an.
+gib einen grund an (1 bis 500 zeichen, eine zeile).
+nur admins dürfen endgültig löschen, nachdem sie ihr passwort bestätigt haben.
+zu viele moderationsaktionen. versuch es in einer minute noch einmal.
+zu viele vorschauen. versuch es in min noch einmal.
+diese vorschau wurde schon angewendet oder ist abgelaufen.
+proof of work: wird gelöst...
+proof of work: wird gelöst... das formular wird danach gesendet
+proof of work: hole eine neue aufgabe...
+proof of work: fertig
+proof of work: gestoppt, das formular wird ohne gesendet (es gelten strengere limits)
+proof of work: nicht verfügbar, das formular wird ohne gesendet (es gelten strengere limits)
+stopp ]
+neu starten ]
+· · über dem limit von bytes
+verschlüssle im browser...
+im browser verschlüsselt; wird gesendet...
+verschlüsselte pastes sind auf bytes text begrenzt
+dieser paste lässt sich nicht entschlüsseln: schlüssel oder passphrase sind falsch, oder die daten wurden verändert
+verschlüsselung fehlgeschlagen, nichts wurde gesendet
+dieser paste ist ende-zu-ende-verschlüsselt und der link enthält keinen schlüssel; frag den autor nach dem vollständigen link
+dieser link ist unvollständig: ein paste nur mit passphrase braucht den vollständigen link mit und die passphrase
+der schlüsselteil des links ist fehlerhaft
+dieser paste ist mit einer passphrase geschützt; gib sie zum entschlüsseln ein
+dieses gerät konnte den speicher nicht bereitstellen, den der passphrase-schutz braucht
+die vom autor gesetzte ablaufzeit dieses pastes ist vorbei, daher wird er nicht angezeigt
+dieser browser kann hier nicht sicher ende-zu-ende verschlüsseln (er braucht webcrypto, web worker und webassembly über eine sichere verbindung)
+aus dieser eingabe ließ sich die verschlüsselung nicht vorbereiten
+der text lässt sich nicht verschlüsseln: er muss gültiger text ohne NUL-zeichen sein und darf höchstens bytes haben
+der titel lässt sich nicht verschlüsseln: höchstens 120 zeichen, ohne steuer- oder richtungszeichen
+diese syntax lässt sich nicht mit dem paste verschlüsseln
+diese ablaufzeit lässt sich nicht mit dem paste verschlüsseln
+der kommentar braucht 1 bis 2000 zeichen, ohne steuer- oder richtungszeichen
+die passphrase muss 1 bis bytes lang sein
+ein paste nur mit passphrase braucht eine passphrase mit mindestens zeichen
+diese passphrase-stärke ist nicht verfügbar
+die passphrase wird gehärtet (:memory MiB, durchläufe); das kann dauern...
+prüfe den schlüssel...
+entschlüssle... von
+verschlüssle... von
+prüfe das verschlüsselte ergebnis...
+entschlüssle kommentare... von
+prüfe die versionskette... von
+abbrechen ]
+noch einmal ]
+entschlüsseln ]
+gestoppt; nichts wurde entschlüsselt
+gestoppt; nichts wurde gesendet
+ohne titel
+syntax:
+ablauf laut autor: UTC
+als „nach dem lesen vernichten“ versiegelt
+verschlüsselte version
+der autor hat diesen paste als „nach dem lesen vernichten“ versiegelt, aber der server zeigt ihn als gewöhnlichen paste
+dieser link ist auf version festgelegt, daher wird diese version gezeigt
+link zu dieser version ]
+der schlüssel wurde aus der adressleiste entfernt; kopiert weiterhin den vollständigen link, ein neuladen braucht den link aber erneut
+die passphrase ist nie teil des links: teile sie getrennt
+gib eine passphrase für diesen schutz ein
+die passphrasen stimmen nicht überein
+standard: MiB, durchläufe
+stark: MiB, durchläufe
+maximum: MiB, durchläufe (kann auf handys scheitern)
+passphrase
+das formular kam mit deinem verschlüsselten text zurück; er wird wieder in den editor entschlüsselt...
+das formular kam zurück; dein text wurde wieder in den editor entschlüsselt
+das formular kam mit verschlüsseltem text zurück, aber die adressleiste enthält seinen schlüssel nicht mehr
+dieser kommentar lässt sich nicht entschlüsseln
+dieser kommentar gehört zu einer version, die sich nicht prüfen ließ
+verschlüssle deinen kommentar im browser...
+der paste muss erst entschlüsselt werden, bevor du kommentieren kannst
+erstelle den prüfschlüssel im browser...
+der prüfschlüssel ist angehängt: die moderatoren können genau diese version lesen
+der prüfschlüssel ist angehängt: die moderatoren können genau diesen kommentar lesen
+gib die passphrase ein, um den prüfschlüssel anzuhängen
+der prüfschlüssel ist noch nicht fertig; nimm den haken raus, um ohne ihn zu melden
+kein prüfschlüssel angehängt
+entschlüssle die aktuelle version im browser...
+verschlüssle die neue version mit demselben schlüssel...
+entschlüsselt; deine änderungen werden beim speichern mit demselben schlüssel verschlüsselt
+der paste muss erst entschlüsselt werden, bevor er sich bearbeiten lässt
+entschlüssle die quelle im browser...
+die quelle wurde in den editor entschlüsselt; der fork bekommt einen neuen schlüssel und einen eigenen link
+entschlüssle im browser...
+im browser entschlüsselt; der schlüssel hat ihn nie verlassen
+die ersten von zeilen werden angezeigt; kopieren oder die cli liefern den ganzen text
+entschlüssle beide versionen und vergleiche sie im browser...
+der vergleich ließ sich nicht erstellen
+zeile hinzugefügt
+zeilen hinzugefügt
+zeile entfernt
+zeilen entfernt
+zeile unverändert
+zeilen unverändert
+beide versionen haben denselben text
+die änderung ist zu groß für einen zeilenweisen vergleich, daher wird der ganze text als ersetzt gezeigt
+der vergleich endet nach 5000 zeilen
+- markiert entfernte zeilen und + hinzugefügte; geänderte wörter sind unterstrichen
+der code eines verschlüsselten pastes braucht den schlüssel aus dem link, deshalb wird er hier in deinem browser erstellt
+in deinem browser aus dem link erstellt; nichts wurde gesendet
+svg herunterladen ]
+für diesen link ließ sich kein code erstellen
+dein browser fragt gleich nach deinem passkey
+warte auf deinen passkey...
+passkey bestätigt; wird gesendet...
+passkey bestätigt; du kannst das formular jetzt absenden
+die passkey-abfrage wurde abgebrochen oder ist abgelaufen; versuch es noch einmal
+dieser browser kann hier keine passkeys verwenden
+diese seite ist zu alt für einen passkey; lade sie neu und versuch es noch einmal
+der passkey ließ sich nicht verwenden; versuch es noch einmal
+entschlüssle mit dem prüfschlüssel der meldung...
+im browser mit dem prüfschlüssel der meldung entschlüsselt
+der prüfschlüssel öffnet diesen inhalt nicht
+lade jede datei und vergleiche ihre hashes...
+abweichung ]
+nicht erreichbar ]
+(keine integrität)
+jede datei passt zu den veröffentlichten hashes, und jedes skript und stylesheet dieser seite ist durch sie festgelegt
+prüfung fehlgeschlagen; vertrau diesem client nicht
+prüfungen fehlgeschlagen; vertrau diesem client nicht
+der digest passt nicht zu den gelisteten dateien; vertrau diesem client nicht
+die dateiliste auf dieser seite ist fehlerhaft
+dieser browser kann hier keine hashes berechnen (er braucht webcrypto über eine sichere verbindung)
+kopieren ]
+kopiert ]
+drück strg+c zum kopieren
+dein nicht gesendeter entwurf wurde wiederhergestellt
+verwerfen ]
+noch zeichen
+zeichen über dem limit
+die passwörter stimmen nicht überein
+das passwort braucht mindestens zeichen
+das passwort ist länger als zeichen
+das passwort enthält steuerzeichen
+das passwort darf nicht dein benutzername sein
+zum inhalt springen
+reiner text. ohne schnörkel.
+hauptmenü
+archiv
+im trend
+nutzungsbedingungen
+datenschutz
+kontakt
+statistik
+seiten
+erste seite
+nächste seite
+vorherige seite
+hier ist noch nichts.
+wähle die sprache der oberfläche. pastes, titel und kommentare werden nie übersetzt.
+aktuelle sprache:
+proof of work: braucht javascript, das formular wird ohne gesendet (es gelten strengere limits)
+zurück zur startseite
+ungültige anfrage
+die anfrage konnte nicht verstanden werden.
+verboten
+das darfst du nicht.
+nicht gefunden
+unter dieser adresse gibt es nichts. vielleicht gab es sie nie, oder sie ist für dich nicht sichtbar.
+methode nicht erlaubt
+diese adresse nimmt diese art von anfrage nicht an.
+konflikt
+diese aktion ist im aktuellen zustand nicht möglich.
+nicht mehr da
+dieser paste ist nicht mehr da.
+zu groß
+die anfrage ist größer als erlaubt.
+seite abgelaufen
+das formular ist abgelaufen oder kam nicht von dieser seite. geh zurück, lade die seite neu und versuch es noch einmal.
+ungültig
+die anfrage war nicht gültig.
+langsamer
+zu viele anfragen. versuch es in s noch einmal.
+dieser inhalt wurde von den moderatoren gesperrt.
+serverfehler
+bei uns ist etwas kaputtgegangen. der fehler wurde protokolliert.
+nicht verfügbar
+der dienst ist gerade nicht verfügbar. versuch es in einer minute noch einmal.
+anfragefehler
+die anfrage konnte nicht abgeschlossen werden.
+dieser paste ist abgelaufen.
+dieser paste wurde nach dem lesen vernichtet.
+dieser paste wurde von seinem autor gelöscht.
+dieser paste wurde von den moderatoren entfernt.
+dieser paste wurde so oft geöffnet, wie sein autor es erlaubt hat.
+diese version wurde aus dem verlauf entfernt.
+dein zugang zu doxland wurde gesperrt.
+du kannst diesen paste nicht löschen.
+du kannst deinen eigenen paste nicht melden.
+verschlüsselte pastes lassen sich nicht vom server herunterladen; entschlüssle sie im browser oder mit der cli.
+pastes, die nach dem lesen vernichtet werden, lassen sich nicht herunterladen; sie können nur einmal gelesen werden.
+entsperre diesen paste zuerst mit seinem passwort.
+bei diesem paste sind kommentare geschlossen.
+dieser paste lässt sich nicht mehr bearbeiten: er ist nicht aktiv, läuft ab oder wird vernichtet, oder er hat schon 100 versionen.
+dieser paste lässt sich nicht forken: pastes mit vernichtung nach dem lesen, aufruflimit oder passwort bleiben bei ihrem autor.
+pastes mit vernichtung nach dem lesen oder aufruflimit lassen sich nicht forken.
+diese versionen lassen sich auf dem server nicht vergleichen.
+dieser paste lässt sich keiner sammlung hinzufügen.
+für diesen paste gibt es keine moderationsentscheidung, gegen die du einspruch einlegen kannst.
+gegen diese entscheidung wurde schon einspruch eingelegt.
+der paste wurde inzwischen geändert. lade ihn neu und bearbeite die aktuelle version.
+nichts wurde geändert, also wurde keine version gespeichert.
+ein limit ist erreicht. entferne zuerst etwas.
+dieser paste lässt sich nur begrenzt oft öffnen. öffne ihn über seine seite.
+dieser paste wird beim lesen vernichtet. öffne ihn über seine seite.
+der server ist mit anderen vergleichen beschäftigt. versuch es gleich noch einmal.
+die anfrage hat zu lange gedauert und wurde abgebrochen. versuch es noch einmal.
+wenn das dein paste war, kannst du über deine paste-liste einspruch gegen die entscheidung einlegen.
+meine pastes und einsprüche
+doxland: neue pastes
+die neuesten öffentlichen pastes
+doxland: pastes von
+die neuesten öffentlichen pastes von
+doxland:
+eine sammlung von
+unter dieser adresse gibt es keinen feed.
+der feed ist gerade nicht verfügbar. versuch es in einer minute noch einmal.
+auf doxland ansehen
+hier wird nur die erste zeile gezeigt.
+hier werden nur die ersten zeilen gezeigt.
+diesen paste gibt es nicht, oder er lässt sich nicht einbetten.
+zu viele anfragen. versuch es in einer minute noch einmal.
+doxland ist gerade nicht verfügbar.
+reiner text
+öffentlich
+ungelistet
+privat
+minuten
+stunde
+aufruf
+läuft nie ab
+fork von rev.
+fork eines pastes, der nicht verfügbar ist
+noch aufruf
+noch aufrufe
+noch keine öffentlichen pastes. sei der erste.
+mehr im archiv
+gerade im trend
+das archiv ist leer.
+suchbegriff
+durchsucht titel und text öffentlicher pastes. ungelistete, private, passwortgeschützte, einmal lesbare und verschlüsselte pastes sind nie durchsuchbar. 2 bis 100 zeichen.
+kein öffentlicher paste passt.
+keine exakten worttreffer. ähnliche titel werden angezeigt.
+dabei seit
+öffentliche pastes von
+keine öffentlichen pastes.
+füg deinen text hier ein
+(optional)
+paste erstellen
+anonyme pastes bekommen einen einmaligen lösch-token. melde dich an, um deine pastes zu verwalten und private zu posten.
+text, titel und einstellungen werden in deinem browser verschlüsselt, bevor sie gesendet werden. der server speichert nur den verschlüsselten umschlag und kann ihn nie lesen. wer den vollständigen link hat, kann den paste lesen, sofern nicht zusätzlich eine passphrase nötig ist.
+im browser verschlüsseln (braucht javascript)
+(optional, nur mit verschlüsselung)
+inhalt
+ablauf
+kommentare erlauben
+verschlüsselung
+im browser verschlüsseln
+automatisch erkennen
+der paste wurde nicht erstellt. korrigiere die unten markierten felder.
+der proof of work wurde nicht akzeptiert. er wurde erneuert; sende noch einmal.
+zu viele pastes von deiner adresse. versuch es in s noch einmal. dein text bleibt unten erhalten.
+dieser inhalt steht auf der sperrliste und kann nicht gepostet werden.
+die paste-engine ist nicht verfügbar. dein text bleibt unten erhalten; versuch es in einer minute noch einmal.
+der paste wurde nicht angenommen.
+der paste, von dem du ausgegangen bist, lässt sich nicht mehr forken.
+bis 1000 aufrufe, danach ist der paste weg.
+schutz
+schlüssel im link
+schlüssel im link und eine passphrase
+nur passphrase
+wer den vollständigen link hat, kann den paste lesen.
+der link allein reicht nicht: teile die passphrase auf einem anderen weg.
+der link enthält keinen schlüssel. nimm mindestens 12 zeichen; jeder mit dem link kann versuchen, eine schwache passphrase zu erraten.
+wird nie gesendet und nie gespeichert. vergessene passphrasen lassen sich nicht wiederherstellen.
+stärke
+standard
+stark (langsamer)
+am stärksten (viel langsamer, braucht mehr speicher)
+wie schwer sich die passphrase durch durchprobieren erraten lässt. stärkere einstellungen brauchen auf jedem gerät länger zum öffnen.
+schlüssel nach dem erstellen aus der adressleiste entfernen
+dieser paste wurde vernichtet. du siehst ihn jetzt zum einzigen mal; neu laden bringt ihn nicht zurück.
+dieser paste wurde von den moderatoren versteckt. nur du und das team können ihn sehen.
+dieser paste wurde von den moderatoren entfernt (ansicht für das team).
+dieser paste ist ende-zu-ende-verschlüsselt. er lässt sich nur mit javascript und dem vollständigen link lesen, einschließlich des teils hinter
+entschlüsseln
+die erste von zeile wird gezeigt. für den ganzen paste nutze oder
+die ersten von zeilen werden gezeigt. für den ganzen paste nutze oder
+herunterladen
+melden
+forken
+verlauf
+teilen
+lesezeichen entfernen
+zur sammlung hinzufügen
+bearbeiten
+kommentare (:count)
+diesen kommentar löschen?
+noch keine kommentare.
+kommentar schreiben
+kommentar senden
+(zum kommentieren anmelden)
+kommentar hinzugefügt.
+kommentare zu
+zurück zum paste
+verschlüsselter kommentar]
+dein kommentar wird in deinem browser mit dem schlüssel dieses pastes verschlüsselt. nur wer den link hat, kann ihn lesen.
+zum kommentieren eines verschlüsselten pastes braucht es javascript.
+passwort nötig
+dieser paste ist mit einem passwort geschützt.
+entsperren
+dieser paste wird vernichtet, sobald du ihn gelesen hast.
+er kann genau einmal gelesen werden. wenn du fortfährst, kann ihn niemand mehr öffnen, auch du nicht. kopiere, was du brauchst, bevor du die seite verlässt.
+lesen und vernichten
+nicht jetzt
+dieser paste ist vernichtet. diese seite lässt sich noch sekunden neu laden; danach kann ihn niemand mehr öffnen.
+lösch-token
+paste erstellt.
+speichere diesen lösch-token jetzt. er wird nur einmal angezeigt und lässt sich nicht wiederherstellen.
+token kopieren
+um den paste später zu löschen, öffne diese adresse und gib den token ein:
+der lösch-token für diesen paste wurde bereits angezeigt. er kann nicht noch einmal angezeigt werden.
+adresse des paste:
+paste ansehen
+paste löschen
+gib den lösch-token ein, den du beim erstellen des paste bekommen hast.
+dieser paste gehört dir. das löschen lässt sich nicht rückgängig machen.
+diesen paste löschen? das lässt sich nicht rückgängig machen.
+paste gelöscht.
+paste melden
+kommentar melden
+wähle einen grund
+persönliche daten anderer
+meldungen gehen an menschliche moderatoren. sag, was falsch ist und wo; wiederhole keine persönlichen daten aus dem paste.
+meldung senden
+meldung eingegangen. danke; ein moderator sieht sie sich an.
+du hast das bereits gemeldet. ein moderator sieht es sich an.
+moderatoren diese version lesen lassen
+moderatoren diesen kommentar lesen lassen
+moderatoren können verschlüsselte pastes nicht lesen. mit dem haken hängst du schlüssel an, die genau diese version öffnen, nur für moderatoren. sie enthalten nie deinen link oder eine passphrase und werden gelöscht, wenn die meldung geschlossen wird.
+moderatoren können verschlüsselte kommentare nicht lesen. mit dem haken hängst du einen schlüssel an, der die kommentare dieses pastes öffnet, nur für moderatoren. er wird gelöscht, wenn die meldung geschlossen wird.
+dieser paste ist verschlüsselt. moderatoren können ihn nur lesen, wenn du den schlüssel anhängst; dafür braucht es javascript und den vollständigen link.
+sammlung melden
+sammlung:
+meldungen gehen an menschliche moderatoren. sammlungen dürfen keine informationen über personen zusammentragen. sag, was falsch ist; wiederhole keine persönlichen daten.
+zu viele versuche. versuch es in s noch einmal.
+dieser lösch-token gilt nicht für diesen paste.
+schreib zuerst etwas.
+kommentare dürfen höchstens zeichen lang sein.
+der kommentar wurde nicht angenommen.
+der verschlüsselte kommentar wurde nicht angenommen; lade die seite neu und versuch es noch einmal.
+dieser paste hat sein kommentarlimit erreicht.
+kommentare zu diesem paste müssen in deinem browser verschlüsselt werden; aktiviere javascript und lade die seite neu.
+der paste hat sich geändert, während du geschrieben hast; lade die seite neu und schick den kommentar noch einmal.
+wähle einen grund.
+die details müssen reiner text sein.
+details dürfen höchstens zeichen lang sein.
+die meldung wurde nicht angenommen.
+suche nach 2 bis 100 zeichen.
+der angehängte schlüssel passt nicht zu diesem paste. lade die seite neu und versuch es noch einmal, oder sende die meldung ohne ihn.
+doxland hat eine kleine json-api für skripte und die cli. alles, was die seite mit pastes macht, kann auch die api, außer moderation.
+basis-url:
+endpunkte
+methode
+funktion
+schlüssel optional
+schlüssel des besitzers oder lösch-token
+besitzer-schlüssel
+lebenszeichen
+syntax-ids und namen
+eine proof-of-work-aufgabe für anonyme pastes, meldungen und registrierungen
+einen paste erstellen
+metadaten und inhalt eines pastes; zählt einen aufruf (pastes mit aufruflimit brauchen
+einen passwortgeschützten paste lesen
+einen paste mit vernichtung nach dem lesen oder aufruflimit lesen; verbraucht einen aufruf und liefert eine zum erneuten lesen
+einen paste löschen (header X-Delete-Token für anonyme pastes)
+das öffentliche archiv, neueste zuerst
+alle pastes des schlüsselbesitzers
+diese api als openapi-dokument
+die gespeicherten bytes als
+der versionsverlauf, neueste zuerst
+eine version mit ihrem inhalt
+eine neue version speichern nötig)
+eine ältere version endgültig löschen
+zwei versionen zeilenweise vergleichen
+öffentliche forks eines pastes
+die verschlüsselte version mit dieser umschlag-id (festgelegte links)
+eine öffentliche oder ungelistete sammlung, 50 einträge pro seite
+der trend-snapshot
+tägliche öffentliche statistik
+eine version als
+jedes feld ist pflicht; unbekannte felder werden abgelehnt. pow darf null sein.
+felder
+string, bis zu 120 zeichen nach entfernen von steuer- und bidi-zeichen; leer wird als ohne titel angezeigt
+string, 1 byte bis 2 MiB ohne nul; byte für byte gespeichert
+eine id aus oder auto zum erkennen; text bei verschlüsselung
+never, (30 tage) oder
+public, unlisted oder private (braucht einen schlüssel)
+boolean; der paste wird beim ersten lesen über vernichtet
+null oder 6 bis 128 zeichen; leser brauchen es zum entsperren
+boolean; content muss dann ein ende-zu-ende-umschlag im format sein
+boolean; bei einmal lesbaren pastes immer false
+null oder für anonymes posten
+null oder 1 bis 1000; der paste ist nach so vielen lesevorgängen über weg. nicht mit
+null oder der fork ist nie sichtbarer als seine quelle
+null; alles, was die verschlüsselung braucht, steckt im umschlag
+proof of work
+rate-limits
+jede api-antwort sagt, welches limit galt und wie viel übrig ist. eine enthält zusätzlich retry-after in sekunden.
+fehler
+fehler sind json mit einem stabilen code. message ist ein kurzer englischer satz; fields listet feldcodes bei validierungsfehlern.
+ende-zu-ende-verschlüsselung
+verschlüsselte pastes werden vom client verschlüsselt; der server speichert und liefert nur den umschlag (format in ein schlüssel-commitment, optionale der schlüssel reist nur im teil des links, eine passphrase nie. versionen und kommentare eines verschlüsselten pastes werden ebenfalls verschlüsselt.
+aufruflimits
+doxland ist auch ein kommandozeilen-client. er veröffentlicht, bearbeitet und liest pastes, löst den proof of work für dich und verschlüsselt im selben format wie der browser.
+der client ist ein einzelnes go-binary im verzeichnis cli der quellen.
+befehle
+befehl
+variable
+bedeutung
+einen paste aus der standardeingabe oder aus jeder datei erstellen ("-" ist die standardeingabe)
+einen paste ausgeben oder mit --rev eine version; entschlüsselt, wenn die url den schlüssel enthält
+einen paste mit deinem api-schlüssel oder seinem anonymen lösch-token löschen
+deine pastes (mit api-schlüssel) oder das öffentliche archiv auflisten
+die syntax-ids auflisten
+konfiguration anzeigen oder ändern; der api-schlüssel wird nie ausgegeben und nie aus argumenten gelesen
+die version oder die volle hilfe ausgeben
+eine neue version aus einer datei oder der standardeingabe speichern; verschlüsselte pastes werden mit dem schlüssel aus der url neu verschlüsselt
+die versionen eines pastes auflisten
+zwei versionen vergleichen; farbe nur im terminal und nie mit
+eine eigene kopie eines pastes oder einer version anlegen
+pastes im trend zeigen
+die öffentliche statistik zeigen
+einen qr-code eines links im terminal zeichnen; der link verlässt deinen rechner nie
+die skripte einer instanz mit deinem eigenen reproduzierbaren build vergleichen
+flags für paste
+titel (standard: der dateiname)
+syntax-id aus doxland langs oder auto (standard: aus der dateiendung, sonst text)
+never, oder (standard never)
+public, unlisted oder private (private braucht einen api-schlüssel)
+den paste nach dem ersten lesen vernichten
+kommentare abschalten
+mit einem serverseitigen passwort schützen, das im terminal abgefragt wird
+dieses passwort aus der ersten zeile der standardeingabe lesen
+ende zu ende verschlüsseln; der schlüssel steht nur in der ausgegebenen url
+zusätzlich eine passphrase verlangen, die im terminal abgefragt wird (impliziert --encrypt)
+diese passphrase aus der ersten zeile der standardeingabe lesen (impliziert --encrypt)
+den proof of work für anonyme pastes überspringen (es gelten strengere limits)
+N aufrufe erlauben (1 bis 1000), danach ist der paste weg
+umgebung
+die doxland-instanz (standard
+api-schlüssel; pastes gehören dann deinem konto, und private pastes werden möglich
+lösch-token für doxland delete
+beispiele
+exit-codes
+falscher aufruf
+nicht gefunden oder nicht mehr da
+nicht angemeldet oder verboten
+rate-limit erreicht
+vom server abgelehnt
+server oder netzwerk nicht verfügbar
+entschlüsselung fehlgeschlagen oder schlüssel fehlt
+optionen für bearbeiten und forken
+neuer titel
+neue syntax-id oder auto
+neue sichtbarkeit; ein fork ist nie sichtbarer als seine quelle
+neue ablaufzeit ab jetzt, oder keep
+einzeilige nachricht für den verlauf (nicht für verschlüsselte pastes)
+die version zum lesen oder forken
+doxland ist ein ort für text: code, logs, notizen, konfigurationen. mit dem posten stimmst du diesen bedingungen zu. sie sind absichtlich kurz.
+verbotene inhalte
+sammlungen, forks und einbettungen
+deine inhalte
+keine gewährleistung
+doxland speichert so wenig wie möglich. es gibt keine analyse, keine skripte von dritten, keine schriften oder bilder von anderen seiten und keine werbung.
+was gespeichert wird
+ip-adressen
+cookies
+verschlüsselte pastes
+für missbrauchsmeldungen, löschanträge und rechtliche hinweise schreib an:
+missbrauch und löschung:
+auf dieser instanz ist keine kontaktadresse eingerichtet. nutze stattdessen beim paste.
+was du angeben solltest
+was dich erwartet
+der schnellste weg, einen einzelnen paste, kommentar oder eine sammlung zu melden, ist der link
+verschlüsselter paste
+dieser paste ist ende-zu-ende-verschlüsselt. er öffnet sich in deinem browser mit dem schlüssel aus dem link.
+dieser paste ist ende-zu-ende-verschlüsselt und braucht den schlüssel aus dem link und eine passphrase.
+dieser paste ist mit einer passphrase ende-zu-ende-verschlüsselt.
+zum lesen eines verschlüsselten pastes braucht es javascript. der server kann ihn nicht für dich entschlüsseln.
+die passphrase wird nur in deinem browser geprüft.
+link kopieren
+schlüssel verbergen
+der link enthält den schlüssel: jeder, dem du ihn gibst, kann diesen paste lesen. entfernt ihn aus der adressleiste und dem verlauf dieses tabs.
+diesen client prüfen
+prüfen, ob der code, der in deinem browser verschlüsselt, der veröffentlichte build ist.
+paste mit aufruflimit
+dieser paste lässt sich noch mal öffnen. jedes öffnen verbraucht einen aufruf.
+jedes öffnen zählt, egal wer öffnet. nach dem letzten ist der paste endgültig weg. kopier, was du brauchst, bevor du die seite verlässt.
+öffnen (verbraucht einen aufruf)
+du bist der autor: als autor verbraucht das öffnen keinen aufruf.
+du bist der autor: dein lesen verbraucht keinen aufruf.
+noch aufruf übrig. ein neuladen dieser seite innerhalb von s verbraucht keinen weiteren.
+noch aufrufe übrig. ein neuladen dieser seite innerhalb von s verbraucht keinen weiteren.
+das war der letzte aufruf. diese seite lässt sich noch sekunden neu laden; danach ist der paste weg.
+jede bearbeitung behält die vorherige version. entfernte versionen sind endgültig gelöscht.
+jede bearbeitung behält die vorherige version. entferne eine version, um ihren inhalt, titel und ihre nachricht endgültig zu löschen, etwa wenn du versehentlich ein geheimnis eingefügt hast.
+nachricht
+ansehen
+version endgültig entfernen? inhalt, titel und nachricht werden gelöscht.
+bestätige, dass die version entfernt werden soll.
+diese version lässt sich nicht entfernen: sie ist die aktuelle oder schon entfernt.
+version entfernt.
+von den moderatoren entfernt
+version von
+mit aktueller vergleichen
+diese version forken
+nachricht:
+änderungen von rev. zu rev.
+diff rev. zu
++:count zeile
++:count zeilen
+-:count zeile
+-:count zeilen
+unverändert
+beide versionen haben denselben inhalt. nur der titel oder die einstellungen haben sich geändert.
+diese versionen unterscheiden sich zu stark für einen zeilenweisen vergleich. jede geänderte zeile wird als entfernt und hinzugefügt gezeigt.
+der vergleich ist länger als 5000 zeilen und wurde gekürzt. die zahlen oben erfassen ihn ganz.
+entfernte zeilen sind rot, hinzugefügte grün, geänderte wörter unterstrichen. markiert unsichtbare und richtungszeichen.
+dieser paste ist ende-zu-ende-verschlüsselt, daher werden beide versionen in deinem browser verglichen.
+zum vergleichen verschlüsselter versionen braucht es javascript.
+paste bearbeiten
+noch version möglich
+noch versionen möglich
+beibehalten
+optional, eine zeile, höchstens 200 zeichen. steht im verlauf.
+speichern erzeugt eine neue version; die vorherige bleibt im verlauf. passwort, kommentare, vernichtung nach dem lesen und aufruflimit lassen sich nicht ändern.
+version speichern
+version gespeichert.
+dieser paste hat sich geändert, während du bearbeitet hast; er steht jetzt bei version dein text bleibt unten erhalten. zeigt, was sich geändert hat. erneutes speichern ersetzt die aktuelle version.
+änderungen ansehen
+die aktuelle version wird in deinem browser entschlüsselt, bevor du sie bearbeiten kannst.
+zum bearbeiten eines verschlüsselten pastes braucht es javascript.
+verschlüsselte pastes haben keine änderungsnachrichten: eine nachricht würde dem server verraten, was sich geändert hat.
+die version wurde nicht gespeichert. korrigiere die unten markierten felder.
+der paste wurde inzwischen geändert.
+dieser paste lässt sich nicht mehr bearbeiten.
+dieser paste hat 100 versionen, mehr geht nicht. forke ihn, um weiterzumachen.
+zu viele bearbeitungen. versuch es in s noch einmal. dein text bleibt unten erhalten.
+die version wurde nicht angenommen.
+fork von rev. der neue paste gehört dir und beginnt als kopie.
+fork abbrechen
+die quelle wird in deinem browser entschlüsselt und der fork mit einem neuen schlüssel neu verschlüsselt.
+gezeigt werden nur öffentlich gelistete forks und deine eigenen.
+keine forks.
+die adresse oben enthält keinen schlüssel. teile den vollständigen link von der paste-seite oder den code unten, der in deinem browser aus dem schlüssel erstellt wird.
+einbetten
+füg das in eine webseite ein, um den paste in einem rahmen zu zeigen. der rahmen zeigt die ersten 1000 zeilen und führt kein skript aus.
+einbettungscode kopieren
+qr-code
+mit der handykamera scannen. beide codes enthalten denselben link.
+blockzeichen
+reines ascii
+svg herunterladen
+der code eines verschlüsselten pastes wird in deinem browser aus dem schlüssel in deinem link erstellt.
+ohne javascript lässt sich der code nicht zeichnen, weil der schlüssel nie den server erreicht.
+der code enthält den schlüssel: jeder, der ihn scannt, kann den paste lesen.
+deine sammlungen
+schon drin
+weitere sammlungen
+neue sammlung mit diesem paste
+anlegen und hinzufügen
+du hast 100 sammlungen, mehr geht nicht.
+notiz (optional)
+notiz zu diesem paste in
+zur sammlung hinzugefügt.
+dieser paste ist schon in dieser sammlung.
+du kannst nur zu deinen eigenen sammlungen hinzufügen.
+wähl eine sammlung.
+du hast lesezeichen, mehr geht nicht. entferne zuerst eines.
+zu den lesezeichen hinzugefügt.
+lesezeichen entfernt.
+einträge
+atom-feed von
+diese sammlung wurde von den moderatoren versteckt. nur du und das team können sie sehen.
+nicht mehr verfügbar
+diese sammlung ist leer.
+sammlungen von
+öffentliche sammlungen zeigen anderen nur öffentliche pastes; ungelistete zeigen leuten mit dem link auch deine eigenen ungelisteten pastes; private siehst nur du.
+runter
+verschieben
+eintrag nach oben
+eintrag nach unten
+neue position für eintrag
+diesen paste aus der sammlung entfernen? der paste selbst bleibt unberührt.
+wird alle 5 minuten aktualisiert; letzte aktualisierung
+noch nicht berechnet.
+gerade ist nichts im trend.
+öffentliche pastes mit den meisten verschiedenen lesern der letzten tage, neuere aufrufe zählen mehr. autoren, team und ersteller zählen nicht, und pastes mit offenen meldungen oder scanner-hinweisen bleiben außen vor.
+wie viel doxland genutzt wird, einmal am tag gezählt. nichts hier betrifft eine person: es gibt keine zahlen pro benutzer, pro adresse oder pro paste.
+berechnet
+neue pastes pro tag, letzte 30 tage
+jeder paste, der an dem tag erstellt wurde, öffentlich oder nicht.
+noch keine tageszahlen.
+häufigste syntaxen, letzte 30 tage
+nur öffentliche, unverschlüsselte pastes; reiner text bleibt außen vor.
+noch keine syntax-zahlen.
+summen
+öffentliche pastes
+pastes, letzte 24 h
+pastes, letzte 30 tage
+öffentliche sammlungen
+die zahlen sind tagessummen und werden 400 tage aufbewahrt.
+einspruch einlegen
+du kannst die moderatoren bitten, diese entscheidung zu überprüfen.
+die moderatoren haben diesen paste versteckt. für dich ist er weiterhin sichtbar.
+die moderatoren haben diesen paste entfernt. er wird 30 tage nach der entscheidung endgültig gelöscht, sofern keinem einspruch stattgegeben wird.
+erklär den moderatoren, warum sich die entscheidung ändern sollte. sie sehen deinen einspruch neben den meldungen und hinweisen, die zu ihr geführt haben.
+gegen jede entscheidung kannst du einmal einspruch einlegen.
+den einspruch und sein ergebnis sehen nur du und das team.
+bis zeichen.
+gegen diese entscheidung ist kein einspruch mehr möglich.
+meine einsprüche
+notiz der moderatoren:
+dein einspruch vom wartet auf einen moderator.
+deinem einspruch wurde stattgegeben.
+dein einspruch wurde abgelehnt.
+dein einspruch wurde geschlossen, weil sich der paste geändert hat.
+einspruch eingelegt. ein moderator sieht ihn sich an.
+gegen diese entscheidung hast du schon einspruch eingelegt.
+schreib bis zeichen.
+schreib bis zeichen reinen text.
+der code, der pastes verschlüsselt, läuft in deinem browser, und der server liefert ihn aus. diese seite listet jedes skript und stylesheet dieses builds mit seinem hash, damit du prüfen kannst, ob du bekommen hast, was veröffentlicht wurde.
+diese instanz hat kein build-manifest, daher lässt sich nichts prüfen.
+commit
+gebaut
+digest
+passt zur liste
+passt nicht zur liste
+prüfe jede datei in deinem browser...
+die prüfung läuft in deinem browser und braucht javascript. die hashes lassen sich trotzdem von hand vergleichen.
+dateien
+nicht geprüft
+die integritätswerte, mit denen diese seite selbst geladen wurde:
+den build reproduzieren
+den commit auschecken, den client bauen und die hashes vergleichen:
+oder lass den kommandozeilen-client eine instanz mit deinem eigenen build vergleichen:
+ein kompromittierter server könnte auch diese seite verändern. vergleiche den digest mit dem, der mit dem release außerhalb dieser seite veröffentlicht wurde.
+ist erforderlich.
+ist zu lang.
+ist zu kurz.
+ist ungültig.
+muss gültiger sein.
+darf keine nul-zeichen enthalten.
+wähle eine syntax aus der liste.
+wähle eine ablaufzeit aus der liste.
+wähle eine sichtbarkeit aus der liste.
+private pastes brauchen ein konto. melde dich an oder wähle ungelistet.
+der verschlüsselte inhalt ist beschädigt. lade die seite neu und versuch es noch einmal.
+verschlüsselte pastes verwenden immer reinen text.
+dieses formular ist abgelaufen oder wurde schon gesendet. prüf den text und sende ihn noch einmal.
+das erste absenden dieses formulars wird noch gespeichert. warte einen moment und sieh dann in deinen pastes nach, bevor du es noch einmal versuchst.
+setz zuerst das häkchen zur bestätigung.
+ein aufruflimit lässt sich nicht mit vernichtung nach dem lesen kombinieren.
+ein fork kann nicht sichtbarer sein als der paste, von dem er stammt.
+der fork eines verschlüsselten pastes muss ebenfalls verschlüsselt sein.
+hat sein limit erreicht.
+nichts wurde geändert.
+dieser paste lässt sich nicht bearbeiten.
+dieser paste lässt sich nicht forken.
+es gibt keine entscheidung, gegen die du einspruch einlegen kannst.
+du hast schon 10 passkeys. lösch zuerst einen.
+mit diesem passkey kannst du dich nicht ohne passwort anmelden. füg ihn ohne diese option hinzu oder nimm einen anderen.
+dieser passkey ist gesperrt, weil sein zähler zurückgesprungen ist. lösch ihn und füg ihn neu hinzu.
+dieses verschlüsselungsformat wird nicht mehr angenommen. lade die seite neu; dein browser verschlüsselt dann mit dem aktuellen.
+die verschlüsselte version schließt nicht an die aktuelle an. lade die seite neu und bearbeite noch einmal.
+der paste hat sich geändert, während du geschrieben hast. lade die seite neu und schick den kommentar noch einmal.
+kommentare zu diesem paste müssen im browser verschlüsselt werden, dafür braucht es javascript.
+der titel eines verschlüsselten pastes wird mit ihm verschlüsselt.
+verschlüsselte pastes haben keine änderungsnachricht.
+dein kommentar wurde bereits veröffentlicht.
+diese version wurde schon gespeichert.
+diese sammlung wurde schon angelegt.
+dieser einspruch wurde schon eingelegt.

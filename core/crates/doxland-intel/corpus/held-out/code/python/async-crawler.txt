@@ -1,0 +1,21 @@
+import asyncio
+
+import aiohttp
+
+
+async def check(session, url):
+    try:
+        async with session.head(url, timeout=aiohttp.ClientTimeout(total=10)) as resp:
+            return url, resp.status
+    except aiohttp.ClientError as exc:
+        return url, str(exc)
+
+
+async def main(urls):
+    async with aiohttp.ClientSession() as session:
+        results = await asyncio.gather(*(check(session, u) for u in urls))
+    for url, status in results:
+        print(status, url)
+
+
+asyncio.run(main(["https://example.org/", "https://example.org/missing"]))

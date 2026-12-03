@@ -1,0 +1,12 @@
+2026-10-22 03:14:07.442 ERROR 2214 --- [pool-3-thread-2] o.e.billing.InvoiceJob : invoice run failed for batch 118
+java.lang.IllegalStateException: currency missing for line 4
+	at org.example.billing.Invoice.total(Invoice.java:88)
+	at org.example.billing.InvoiceJob.process(InvoiceJob.java:51)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.NullPointerException: Cannot invoke "String.length()" because "code" is null
+	at org.example.billing.Currency.of(Currency.java:23)
+	... 4 more
+2026-10-22 03:14:07.450  WARN 2214 --- [pool-3-thread-2] o.e.billing.InvoiceJob : batch 118 will be retried in 300 s
+2026-10-22 03:19:07.461  INFO 2214 --- [pool-3-thread-1] o.e.billing.InvoiceJob : retrying batch 118
+2026-10-22 03:19:08.019  INFO 2214 --- [pool-3-thread-1] o.e.billing.InvoiceJob : batch 118 done, 42 invoices

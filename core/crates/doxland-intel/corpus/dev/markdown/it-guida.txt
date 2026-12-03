@@ -1,0 +1,11 @@
+# Guida rapida al parcheggio
+
+Il parcheggio è aperto dalle sei a mezzanotte. Il ticket si paga alla cassa automatica o all'uscita con la **carta**.
+
+## Tariffe
+
+- auto: 2,50 euro la prima ora
+- moto: 1 euro la prima ora
+- furgoni: 4 euro la prima ora
+
+> In caso di smarrimento del ticket si paga la tariffa giornaliera massima.

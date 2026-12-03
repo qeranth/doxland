@@ -1,0 +1,11 @@
+Our webhook receiver rejects this payload with "invalid signature", but only when the note contains non-ASCII text. This is exactly what arrives:
+
+{
+  "event": "note.created",
+  "id": "n_7f3a",
+  "text": "Café opening times changed",
+  "created_at": "2026-10-31T10:12:00Z",
+  "author": {"id": "u_19", "role": "editor"}
+}
+
+My guess is that we compute the signature over a re-encoded body instead of the raw bytes. Does that sound right, and is there a safe way to check without logging the secret?

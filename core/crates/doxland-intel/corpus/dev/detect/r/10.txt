@@ -1,0 +1,5 @@
+fit <- lm(mpg ~ wt + hp, data = mtcars)
+summary(fit)
+predict(fit, newdata = data.frame(wt = 3, hp = 120))
+plot(fit)
+anova(fit)

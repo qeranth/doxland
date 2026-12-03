@@ -1,0 +1,8 @@
+item,qty
+"chipsy, paluszki i orzeszki",2
+"bagietki, wędlina i ser na kanapki",4
+"duży tort czekoladowy",1
+"świeczki w kształcie cyfr",3
+"soki, woda gazowana i dużo lodu",5
+"serwetki, kubeczki i talerzyki",2
+"kolorowe balony",4

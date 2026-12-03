@@ -1,0 +1,1 @@
+Okay, here's what fixed it for me. First cd into the project folder, then run make clean && make again - the old object files were the problem. If it still complains, try sudo make install once (only once!), then log out and back in so the PATH change sticks.

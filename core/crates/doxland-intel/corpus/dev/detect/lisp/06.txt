@@ -1,0 +1,8 @@
+(defmacro while (test &body body)
+  `(loop (unless ,test (return))
+         ,@body))
+
+(let ((i 0))
+  (while (< i 3)
+    (print i)
+    (incf i)))

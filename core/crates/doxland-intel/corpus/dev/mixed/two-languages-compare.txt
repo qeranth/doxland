@@ -1,0 +1,25 @@
+We are porting the fee calculation from the old PHP service to
+Python. Here are both versions side by side, to make sure the
+rounding stays the same.
+
+```php
+function fee(int $minutes): float {
+    if ($minutes <= 15) return 0.0;
+    return ceil($minutes / 60) * 2.5;
+}
+```
+
+And the new one:
+
+```python
+def fee(minutes: int) -> float:
+    if minutes <= 15:
+        return 0.0
+    return math.ceil(minutes / 60) * 2.5
+
+
+print(fee(61))
+```
+
+Both should give 5.0 for 61 minutes. The tests compare them on every
+value from 0 to 1440.

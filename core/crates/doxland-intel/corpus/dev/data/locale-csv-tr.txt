@@ -1,0 +1,8 @@
+item,qty
+"iki ekmek ve biraz simit",3
+"beyaz peynir, zeytin, domates, salatalık",5
+"haşlanmış yumurta, akşamdan hazırlanacak",2
+"karpuz, eğer çok ağır değilse",4
+"çay için semaver ve bardaklar",1
+"ıslak mendil ve çöp poşeti",3
+"çocuklar için top ve uçurtma",5

@@ -1,0 +1,6 @@
+type Store interface {
+	Get(ctx context.Context, id string) ([]byte, error)
+	Put(ctx context.Context, id string, data []byte) error
+}
+
+var ErrNotFound = errors.New("not found")

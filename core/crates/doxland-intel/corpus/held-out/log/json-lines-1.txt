@@ -1,0 +1,12 @@
+{"level":"info","ts":"2026-10-24T07:30:23Z","msg":"request","path":"/health","status":200}
+{"level":"error","ts":"2026-10-24T07:30:28Z","msg":"upstream failed","err":"connection reset"}
+{"level":"info","ts":"2026-10-24T07:30:36Z","msg":"request","path":"/health","status":200}
+{"level":"debug","ts":"2026-10-24T07:30:42Z","msg":"config loaded","workers":4}
+{"level":"info","ts":"2026-10-24T07:30:49Z","msg":"request","path":"/health","status":200}
+{"level":"debug","ts":"2026-10-24T07:30:50Z","msg":"config loaded","workers":4}
+{"level":"info","ts":"2026-10-24T07:30:50Z","msg":"listening","addr":":8080"}
+{"level":"warn","ts":"2026-10-24T07:30:51Z","msg":"retrying upstream","attempt":2}
+{"level":"error","ts":"2026-10-24T07:30:56Z","msg":"upstream failed","err":"connection reset"}
+{"level":"info","ts":"2026-10-24T07:30:58Z","msg":"request","path":"/health","status":200}
+{"level":"info","ts":"2026-10-24T07:31:00Z","msg":"request","path":"/health","status":200}
+{"level":"warn","ts":"2026-10-24T07:31:06Z","msg":"retrying upstream","attempt":2}

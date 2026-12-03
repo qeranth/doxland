@@ -1,0 +1,11 @@
+非同期処理について質問です。下のコードで、データを取得してから画面に表示したいのですが、いつも空の配列が表示されてしまいます。
+
+```javascript
+let items = [];
+fetch('/api/items')
+  .then((res) => res.json())
+  .then((data) => { items = data; });
+render(items);
+```
+
+render を then の中に移せば動くのは分かっていますが、async/await で書き直すとどうなりますか？

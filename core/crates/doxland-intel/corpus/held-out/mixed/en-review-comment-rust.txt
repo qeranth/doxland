@@ -1,0 +1,17 @@
+A few notes after reading the parser change. Overall it looks good
+and the tests cover the new cases, but one thing worries me in the
+error path.
+
+When the input ends in the middle of a number, this branch returns
+the partial value instead of an error:
+
+```rust
+Some(c) if c.is_ascii_digit() => {
+    value = value * 10 + c.to_digit(10).unwrap();
+}
+None => return Ok(value),
+```
+
+I think `None` should only be fine when we have seen at least one
+digit and are not inside a quoted field. Could you add a test with
+an unterminated quote as well?

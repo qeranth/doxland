@@ -1,0 +1,6 @@
+---
+level: upper
+slots: 55
+open: true
+closes: "23:00"
+chargers: 0

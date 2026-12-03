@@ -1,0 +1,13 @@
+#include <map>
+#include <string>
+#include <sstream>
+
+std::map<std::string, int> count_words(const std::string& text) {
+    std::map<std::string, int> counts;
+    std::istringstream stream(text);
+    std::string word;
+    while (stream >> word) {
+        ++counts[word];
+    }
+    return counts;
+}

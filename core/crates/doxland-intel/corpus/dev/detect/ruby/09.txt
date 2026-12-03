@@ -1,0 +1,7 @@
+class Paste < ApplicationRecord
+  belongs_to :user, optional: true
+  has_many :comments, dependent: :destroy
+  validates :content, presence: true
+
+  scope :recent, -> { order(created_at: :desc).limit(20) }
+end

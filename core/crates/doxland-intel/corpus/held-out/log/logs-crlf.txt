@@ -1,0 +1,12 @@
+2026-10-21 14:02:06,570 INFO    worker.queue: job 372 finished in 555 ms
+2026-10-21 14:02:09,126 INFO    worker.queue: picked up job resize-image id=900
+2026-10-21 14:02:09,793 ERROR   worker.queue: job 8060 failed: timeout after 3280 s
+2026-10-21 14:02:15,770 INFO    worker.queue: picked up job resize-image id=5133
+2026-10-21 14:02:16,202 INFO    worker.queue: picked up job resize-image id=1876
+2026-10-21 14:02:18,769 INFO    worker.health: heartbeat ok, 5191 jobs in queue
+2026-10-21 14:02:22,717 INFO    worker.queue: picked up job resize-image id=645
+2026-10-21 14:02:28,976 DEBUG   worker.storage: cache hit for thumbnail 6605
+2026-10-21 14:02:30,288 INFO    worker.queue: job 3754 finished in 5058 ms
+2026-10-21 14:02:35,083 ERROR   worker.queue: job 1810 failed: timeout after 5631 s
+2026-10-21 14:02:35,802 DEBUG   worker.storage: cache hit for thumbnail 7396
+2026-10-21 14:02:40,043 WARNING worker.storage: slow write to bucket, took 1383 ms

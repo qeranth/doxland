@@ -1,0 +1,13 @@
+ExecutorService pool = Executors.newFixedThreadPool(4);
+List<Future<Integer>> results = new ArrayList<>();
+
+for (Path file : files) {
+    results.add(pool.submit(() -> countLines(file)));
+}
+
+int total = 0;
+for (Future<Integer> f : results) {
+    total += f.get(30, TimeUnit.SECONDS);
+}
+pool.shutdown();
+System.out.println("lines: " + total);

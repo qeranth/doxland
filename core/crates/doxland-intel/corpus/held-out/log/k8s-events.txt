@@ -1,0 +1,6 @@
+2026-10-30T10:14:01Z Normal  Scheduled  pod/booking-api-6d9f8-xk2lp  Successfully assigned default/booking-api-6d9f8-xk2lp to node-2
+2026-10-30T10:14:03Z Normal  Pulling    pod/booking-api-6d9f8-xk2lp  Pulling image "registry.example.org/booking-api:2.3.2"
+2026-10-30T10:14:09Z Normal  Pulled     pod/booking-api-6d9f8-xk2lp  Successfully pulled image in 6.1s
+2026-10-30T10:14:10Z Normal  Started    pod/booking-api-6d9f8-xk2lp  Started container api
+2026-10-30T10:14:41Z Warning Unhealthy  pod/booking-api-6d9f8-xk2lp  Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-10-30T10:15:11Z Normal  Killing    pod/booking-api-6d9f8-xk2lp  Container api failed liveness probe, will be restarted

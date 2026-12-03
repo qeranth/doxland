@@ -1,0 +1,22 @@
+export function throttle(fn, interval) {
+  let last = 0;
+  let timer = null;
+  return function (...args) {
+    const now = Date.now();
+    const remaining = interval - (now - last);
+    if (remaining <= 0) {
+      last = now;
+      fn.apply(this, args);
+    } else if (!timer) {
+      timer = setTimeout(() => {
+        last = Date.now();
+        timer = null;
+        fn.apply(this, args);
+      }, remaining);
+    }
+  };
+}
+
+window.addEventListener('scroll', throttle(() => {
+  document.body.classList.toggle('scrolled', window.scrollY > 40);
+}, 100));

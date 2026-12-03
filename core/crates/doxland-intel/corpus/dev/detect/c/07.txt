@@ -1,0 +1,18 @@
+#include <signal.h>
+#include <unistd.h>
+
+static volatile sig_atomic_t stop = 0;
+
+static void on_term(int sig)
+{
+    (void)sig;
+    stop = 1;
+}
+
+int main(void)
+{
+    signal(SIGTERM, on_term);
+    while (!stop)
+        sleep(1);
+    return 0;
+}

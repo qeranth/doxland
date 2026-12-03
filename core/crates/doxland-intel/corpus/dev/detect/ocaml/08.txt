@@ -1,0 +1,7 @@
+let counts = Hashtbl.create 16
+
+let add word =
+  let n = try Hashtbl.find counts word with Not_found -> 0 in
+  Hashtbl.replace counts word (n + 1)
+
+let () = List.iter add ["a"; "b"; "a"]

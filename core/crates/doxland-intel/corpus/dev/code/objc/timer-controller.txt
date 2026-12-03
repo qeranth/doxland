@@ -1,0 +1,35 @@
+#import "TimerViewController.h"
+
+@interface TimerViewController ()
+@property (nonatomic, strong) NSTimer *timer;
+@property (nonatomic, assign) NSInteger seconds;
+@end
+
+@implementation TimerViewController
+
+- (void)viewDidLoad {
+    [super viewDidLoad];
+    self.seconds = 0;
+    [self updateLabel];
+}
+
+- (IBAction)start:(id)sender {
+    [self.timer invalidate];
+    self.timer = [NSTimer scheduledTimerWithTimeInterval:1.0
+                                                  target:self
+                                                selector:@selector(tick)
+                                                userInfo:nil
+                                                 repeats:YES];
+}
+
+- (void)tick {
+    self.seconds += 1;
+    [self updateLabel];
+}
+
+- (void)updateLabel {
+    self.label.text = [NSString stringWithFormat:@"%02ld:%02ld",
+                       (long)(self.seconds / 60), (long)(self.seconds % 60)];
+}
+
+@end

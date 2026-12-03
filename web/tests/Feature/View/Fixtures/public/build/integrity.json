@@ -1,0 +1,13 @@
+{
+  "version": "fixture",
+  "commit": "0000000000000000000000000000000000000000",
+  "built_at": "2026-11-11T00:00:00Z",
+  "assets": [
+    {
+      "path": "/build/assets/doxland-mono-latin-400-fixture.woff2",
+      "sha256": "61d782deb518e76c7b23117f7bb9978917d8b5c1e0d36693aaac77ed65a7ad21",
+      "sri": "sha384-LHJByLj58NZ7GgqnNA//vPw71ELvONHHpcLElZXiiUGKxnt6/nQJu1gD7sHW7B8B"
+    }
+  ],
+  "digest": "4e67ba3e41336fb5daf725f83e5dbf9eda349d6ee23868b2cf3451e9296f4c7e"
+}

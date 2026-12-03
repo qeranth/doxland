@@ -1,0 +1,10 @@
+--- a/lib/regexp-parse.tcl
++++ b/lib/regexp-parse.tcl
+@@ -3,2 +3,3 @@
+ 2026-10-01 09:40 OUT AB12
++# reviewed for the parking release
+ 2026-10-01 10:03 IN CD34
+@@ -8,3 +9,2 @@
+     if {[regexp {^(\S+) (\d+):(\d+) (IN|OUT) (\w+)$} $line -> day h m dir plate]} {
+-        lappend events($plate) [list $dir [expr {$h * 60 + [scan $m %d]}]]
+     }

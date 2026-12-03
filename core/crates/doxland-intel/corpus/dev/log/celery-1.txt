@@ -1,0 +1,14 @@
+[2026-11-02 23:50:29,550: INFO/ForkPoolWorker-1] Task parking.tasks.send_receipt[b1065d82-c38e] succeeded in 0.169s: None
+[2026-11-02 23:50:31,274: INFO/ForkPoolWorker-1] Task parking.tasks.close_day[c0a649b5-eee4] succeeded in 0.978s: None
+[2026-11-02 23:50:34,723: INFO/ForkPoolWorker-1] Task parking.tasks.sync_levels[683dba0c-6155] succeeded in 1.107s: None
+[2026-11-02 23:50:35,629: ERROR/ForkPoolWorker-2] Task parking.tasks.send_receipt[df90d18f-a8b8] raised unexpected: TimeoutError()
+[2026-11-02 23:50:39,194: INFO/ForkPoolWorker-1] Task parking.tasks.send_receipt[5361238d-8390] succeeded in 1.160s: None
+[2026-11-02 23:50:46,037: INFO/ForkPoolWorker-1] Task parking.tasks.send_receipt[1b8bfca9-bc9e] succeeded in 0.936s: None
+[2026-11-02 23:50:47,718: INFO/ForkPoolWorker-1] Task parking.tasks.send_receipt[aa49ca37-6411] succeeded in 0.437s: None
+[2026-11-02 23:50:51,277: INFO/ForkPoolWorker-1] Task parking.tasks.send_receipt[4f5ca283-d93e] succeeded in 0.048s: None
+[2026-11-02 23:50:55,338: INFO/ForkPoolWorker-1] Task parking.tasks.send_receipt[155062b4-4c6e] succeeded in 0.410s: None
+[2026-11-02 23:51:01,863: INFO/ForkPoolWorker-1] Task parking.tasks.sync_levels[d71181ed-8931] succeeded in 0.284s: None
+[2026-11-02 23:51:05,184: INFO/ForkPoolWorker-1] Task parking.tasks.send_receipt[a926861c-7a4a] succeeded in 0.504s: None
+[2026-11-02 23:51:05,182: ERROR/ForkPoolWorker-2] Task parking.tasks.send_receipt[c68d2964-272f] raised unexpected: TimeoutError()
+[2026-11-02 23:51:11,772: ERROR/ForkPoolWorker-2] Task parking.tasks.close_day[cfe728ab-c49e] raised unexpected: TimeoutError()
+[2026-11-02 23:51:11,192: INFO/ForkPoolWorker-1] Task parking.tasks.send_receipt[c34aa64c-674f] succeeded in 1.976s: None

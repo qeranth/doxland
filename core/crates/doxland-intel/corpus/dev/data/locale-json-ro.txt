@@ -1,0 +1,13 @@
+{
+  "title": "cumpărături pentru petrecere",
+  "items": [
+    "chipsuri, alune și covrigei",
+    "pâine, cașcaval și salam pentru sandvișuri",
+    "un tort mare de ciocolată",
+    "lumânări în formă de cifre",
+    "suc, apă minerală și multă gheață",
+    "șervețele, pahare și farfurii de carton",
+    "baloane colorate"
+  ],
+  "done": []
+}

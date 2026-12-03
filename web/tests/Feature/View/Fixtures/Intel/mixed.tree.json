@@ -1,0 +1,438 @@
+[
+    "div",
+    {
+        "class": "doc",
+        "data-kind": "mixed",
+        "data-user-content": "",
+        "data-view": "auto",
+        "dir": "ltr",
+        "id": "doc"
+    },
+    [
+        "p",
+        {
+            "class": "b-p",
+            "dir": "ltr",
+            "lang": "en"
+        },
+        [
+            "span",
+            {
+                "class": "ln-t",
+                "id": "L1"
+            },
+            "the importer stops at row two, see ",
+            [
+                "a",
+                {
+                    "href": "https://example.org/issues/12",
+                    "rel": "nofollow ugc noopener noreferrer"
+                },
+                "https://example.org/issues/12"
+            ]
+        ],
+        [
+            "br",
+            {}
+        ],
+        [
+            "span",
+            {
+                "class": "ln-t",
+                "id": "L2"
+            },
+            "this is the loop:"
+        ]
+    ],
+    [
+        "figure",
+        {
+            "class": "b-code",
+            "data-lang": "python"
+        },
+        [
+            "figcaption",
+            {
+                "class": "b-head"
+            },
+            [
+                "span",
+                {
+                    "class": "b-label"
+                },
+                "Python"
+            ],
+            [
+                "span",
+                {
+                    "class": "b-meta"
+                },
+                " · 2 lines"
+            ],
+            " ",
+            [
+                "button",
+                {
+                    "class": "linkish b-copy",
+                    "data-copy-lines": "4-5",
+                    "hidden": "",
+                    "type": "button"
+                },
+                "[ copy ]"
+            ]
+        ],
+        [
+            "pre",
+            {
+                "aria-label": "scrolls sideways",
+                "class": "b-body",
+                "data-cue": "<- scroll ->",
+                "data-scroll-box": "",
+                "dir": "ltr",
+                "role": "region",
+                "tabindex": "0"
+            },
+            [
+                "code",
+                {},
+                [
+                    "span",
+                    {
+                        "class": "ln-t",
+                        "id": "L4"
+                    },
+                    [
+                        "span",
+                        {
+                            "class": "t-kw"
+                        },
+                        "def"
+                    ],
+                    " ",
+                    [
+                        "span",
+                        {
+                            "class": "t-fn"
+                        },
+                        "load"
+                    ],
+                    [
+                        "span",
+                        {
+                            "class": "t-pu"
+                        },
+                        "(path):"
+                    ]
+                ],
+                "\n",
+                [
+                    "span",
+                    {
+                        "class": "ln-t",
+                        "id": "L5"
+                    },
+                    "    ",
+                    [
+                        "span",
+                        {
+                            "class": "t-kw"
+                        },
+                        "return"
+                    ],
+                    " ",
+                    [
+                        "span",
+                        {
+                            "class": "t-fn"
+                        },
+                        "open"
+                    ],
+                    [
+                        "span",
+                        {
+                            "class": "t-pu"
+                        },
+                        "("
+                    ],
+                    [
+                        "span",
+                        {
+                            "class": "t-va"
+                        },
+                        "path"
+                    ],
+                    [
+                        "span",
+                        {
+                            "class": "t-pu"
+                        },
+                        ")"
+                    ]
+                ]
+            ]
+        ]
+    ],
+    [
+        "figure",
+        {
+            "class": "b-code",
+            "data-lang": "text"
+        },
+        [
+            "figcaption",
+            {
+                "class": "b-head"
+            },
+            [
+                "span",
+                {
+                    "class": "b-label"
+                },
+                "conf"
+            ],
+            [
+                "span",
+                {
+                    "class": "b-meta"
+                },
+                " · 1 line"
+            ],
+            " ",
+            [
+                "button",
+                {
+                    "class": "linkish b-copy",
+                    "data-copy-lines": "9-9",
+                    "hidden": "",
+                    "type": "button"
+                },
+                "[ copy ]"
+            ]
+        ],
+        [
+            "pre",
+            {
+                "aria-label": "scrolls sideways",
+                "class": "b-body",
+                "data-cue": "<- scroll ->",
+                "data-scroll-box": "",
+                "dir": "ltr",
+                "role": "region",
+                "tabindex": "0"
+            },
+            [
+                "code",
+                {},
+                [
+                    "span",
+                    {
+                        "class": "ln-t",
+                        "id": "L9"
+                    },
+                    "retries = 3"
+                ]
+            ]
+        ]
+    ],
+    [
+        "figure",
+        {
+            "class": "b-code",
+            "data-lang": "sql"
+        },
+        [
+            "figcaption",
+            {
+                "class": "b-head"
+            },
+            [
+                "span",
+                {
+                    "class": "b-label"
+                },
+                "SQL"
+            ],
+            [
+                "span",
+                {
+                    "class": "b-meta"
+                },
+                " · 1 line (auto)"
+            ],
+            " ",
+            [
+                "button",
+                {
+                    "class": "linkish b-copy",
+                    "data-copy-lines": "12-12",
+                    "hidden": "",
+                    "type": "button"
+                },
+                "[ copy ]"
+            ]
+        ],
+        [
+            "pre",
+            {
+                "aria-label": "scrolls sideways",
+                "class": "b-body",
+                "data-cue": "<- scroll ->",
+                "data-scroll-box": "",
+                "dir": "ltr",
+                "role": "region",
+                "tabindex": "0"
+            },
+            [
+                "code",
+                {},
+                [
+                    "span",
+                    {
+                        "class": "ln-t",
+                        "id": "L12"
+                    },
+                    "    ",
+                    [
+                        "span",
+                        {
+                            "class": "t-kw"
+                        },
+                        "SELECT"
+                    ],
+                    " id ",
+                    [
+                        "span",
+                        {
+                            "class": "t-kw"
+                        },
+                        "FROM"
+                    ],
+                    " t",
+                    [
+                        "span",
+                        {
+                            "class": "t-pu"
+                        },
+                        ";"
+                    ]
+                ]
+            ]
+        ]
+    ],
+    [
+        "figure",
+        {
+            "class": "b-log"
+        },
+        [
+            "figcaption",
+            {
+                "class": "b-head"
+            },
+            [
+                "span",
+                {
+                    "class": "b-label"
+                },
+                "log"
+            ],
+            [
+                "span",
+                {
+                    "class": "b-meta"
+                },
+                " · 3 lines · 1 error"
+            ],
+            " ",
+            [
+                "button",
+                {
+                    "class": "linkish b-copy",
+                    "data-copy-lines": "14-16",
+                    "hidden": "",
+                    "type": "button"
+                },
+                "[ copy ]"
+            ]
+        ],
+        [
+            "pre",
+            {
+                "class": "b-body",
+                "dir": "ltr"
+            },
+            [
+                "span",
+                {
+                    "class": "ln-t",
+                    "id": "L14"
+                },
+                [
+                    "span",
+                    {
+                        "class": "lg-ts"
+                    },
+                    "2026-11-02T09:14:01Z"
+                ],
+                " ",
+                [
+                    "span",
+                    {
+                        "class": "lg-lv lv-info"
+                    },
+                    "INFO"
+                ],
+                "  import started"
+            ],
+            "\n",
+            [
+                "span",
+                {
+                    "class": "ln-t",
+                    "id": "L15"
+                },
+                [
+                    "span",
+                    {
+                        "class": "lg-ts"
+                    },
+                    "2026-11-02T09:14:03Z"
+                ],
+                " ",
+                [
+                    "span",
+                    {
+                        "class": "lg-lv lv-error"
+                    },
+                    "ERROR"
+                ],
+                " row 2: bad quote"
+            ],
+            "\n",
+            [
+                "span",
+                {
+                    "class": "ln-t",
+                    "id": "L16"
+                },
+                "    at parse_row (importer.py:41)"
+            ]
+        ]
+    ],
+    [
+        "p",
+        {
+            "class": "b-p",
+            "dir": "ltr",
+            "lang": "en"
+        },
+        [
+            "span",
+            {
+                "class": "ln-t",
+                "id": "L18"
+            },
+            "thanks"
+        ]
+    ]
+]

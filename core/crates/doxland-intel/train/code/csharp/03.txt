@@ -1,0 +1,17 @@
+public interface IRepository<T>
+{
+    T Find(int id);
+    void Save(T item);
+}
+
+public sealed class MemoryRepository<T> : IRepository<T> where T : class
+{
+    private readonly Dictionary<int, T> store = new();
+
+    public T Find(int id) => store.TryGetValue(id, out var item) ? item : null;
+
+    public void Save(T item)
+    {
+        store[store.Count + 1] = item;
+    }
+}

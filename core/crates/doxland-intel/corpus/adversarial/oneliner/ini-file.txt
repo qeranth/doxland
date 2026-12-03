@@ -1,0 +1,11 @@
+[database]
+host = db.example.org
+port = 5432
+name = inventory
+
+[cache]
+backend = memory
+size_mb = 256
+
+[mail]
+enabled = false

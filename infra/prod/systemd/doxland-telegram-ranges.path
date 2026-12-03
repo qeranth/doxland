@@ -1,0 +1,9 @@
+[Unit]
+Description=reload the Telegram address ranges when the operator changes them
+
+[Path]
+PathChanged=/etc/doxland/telegram-ranges.txt
+Unit=doxland-telegram-ranges.service
+
+[Install]
+WantedBy=multi-user.target

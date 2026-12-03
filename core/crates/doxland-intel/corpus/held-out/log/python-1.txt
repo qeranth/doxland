@@ -1,0 +1,16 @@
+2026-10-21 14:02:46,662 INFO    worker.health: heartbeat ok, 6285 jobs in queue
+2026-10-21 14:02:48,460 INFO    worker.health: heartbeat ok, 6992 jobs in queue
+2026-10-21 14:02:49,290 INFO    worker.queue: picked up job resize-image id=563
+2026-10-21 14:02:55,839 WARNING worker.storage: slow write to bucket, took 716 ms
+2026-10-21 14:02:59,238 DEBUG   worker.storage: cache hit for thumbnail 1438
+2026-10-21 14:03:04,933 INFO    worker.queue: picked up job resize-image id=8750
+2026-10-21 14:03:05,294 INFO    worker.health: heartbeat ok, 768 jobs in queue
+2026-10-21 14:03:06,997 INFO    worker.health: heartbeat ok, 8441 jobs in queue
+2026-10-21 14:03:12,136 INFO    worker.health: heartbeat ok, 2405 jobs in queue
+2026-10-21 14:03:13,798 WARNING worker.storage: slow write to bucket, took 5549 ms
+2026-10-21 14:03:14,148 ERROR   worker.queue: job 4344 failed: timeout after 3805 s
+2026-10-21 14:03:15,794 DEBUG   worker.storage: cache hit for thumbnail 3250
+2026-10-21 14:03:16,526 INFO    worker.health: heartbeat ok, 1538 jobs in queue
+2026-10-21 14:03:20,029 INFO    worker.queue: picked up job resize-image id=6295
+2026-10-21 14:03:22,564 INFO    worker.queue: job 5112 finished in 8213 ms
+2026-10-21 14:03:26,307 ERROR   worker.queue: job 2068 failed: timeout after 1949 s

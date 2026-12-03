@@ -1,0 +1,26 @@
+# Analisi delle temperature giornaliere di una stazione meteo
+library(stats)
+
+leggi_temperature <- function(percorso) {
+  dati <- read.csv(percorso, sep = ";", dec = ",")
+  dati$data <- as.Date(dati$data, format = "%d/%m/%Y")
+  dati[!is.na(dati$temperatura), ]
+}
+
+media_mensile <- function(dati) {
+  mese <- format(dati$data, "%Y-%m")
+  aggregate(temperatura ~ mese, data = cbind(dati, mese = mese), FUN = mean)
+}
+
+dati <- leggi_temperature("stazione.csv")
+medie <- media_mensile(dati)
+
+# grafico semplice: una barra per mese
+barplot(medie$temperatura,
+        names.arg = medie$mese,
+        col = "steelblue",
+        main = "Temperatura media mensile",
+        ylab = "°C")
+
+# mese più caldo
+print(medie[which.max(medie$temperatura), ])

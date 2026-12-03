@@ -1,0 +1,13 @@
+{
+  "title": "đồ mua cho sinh nhật",
+  "items": [
+    "bim bim, đậu phộng và bánh phồng tôm",
+    "bánh mì, chả lụa và pa tê để làm bánh mì kẹp",
+    "một cái bánh kem sô cô la thật to",
+    "nến hình con số",
+    "nước ngọt, nước suối và thật nhiều đá",
+    "khăn giấy, ly nhựa và đĩa giấy",
+    "bong bóng nhiều màu"
+  ],
+  "done": []
+}

@@ -1,0 +1,9 @@
+import std.stdio;
+
+void process(string path)
+{
+    auto f = File(path, "r");
+    scope(exit) f.close();
+    foreach (line; f.byLine)
+        writeln(line.idup);
+}

@@ -1,0 +1,6 @@
+class Describable a where
+  describe :: a -> String
+
+instance Describable Bool where
+  describe True = "yes"
+  describe False = "no"

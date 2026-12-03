@@ -1,0 +1,8 @@
+tent           2.1 kg
+sleeping bag   1.3 kg
+stove          0.4 kg
+food for two   3.0 kg
+water          2.0 kg
+clothes        1.5 kg
+
+Total is a bit over ten kilos, so we should share the tent between the two backpacks.

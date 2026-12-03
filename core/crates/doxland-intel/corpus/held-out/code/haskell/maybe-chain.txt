@@ -1,0 +1,15 @@
+import qualified Data.Map as M
+
+users :: M.Map Int String
+users = M.fromList [(1, "admin"), (2, "guest")]
+
+roles :: M.Map String [String]
+roles = M.fromList [("admin", ["read", "write"]), ("guest", ["read"])]
+
+permissions :: Int -> Maybe [String]
+permissions uid = do
+  name <- M.lookup uid users
+  M.lookup name roles
+
+main :: IO ()
+main = mapM_ (print . permissions) [1, 2, 3]

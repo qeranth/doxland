@@ -1,0 +1,5 @@
+val ages: Map[String, Int] = Map("ada" -> 36, "linus" -> 28)
+val older = ages.map { case (k, v) => k -> (v + 1) }
+older.foreach { case (name, age) => println(s"$name: $age") }
+lazy val total: Int = ages.values.sum
+println(total)

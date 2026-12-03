@@ -1,0 +1,20 @@
+;;; Simpleng talaan ng gastos sa bahay
+(defparameter *mga-gastos* '())
+
+(defun idagdag-gastos (kategorya halaga)
+  "Idinadagdag ang isang gastos sa talaan."
+  (push (list kategorya halaga) *mga-gastos*)
+  halaga)
+
+(defun kabuuan (&optional kategorya)
+  "Kabuuang gastos, o para lamang sa isang kategorya."
+  (loop for (k h) in *mga-gastos*
+        when (or (null kategorya) (eq k kategorya))
+          sum h))
+
+(idagdag-gastos :pagkain 1250)
+(idagdag-gastos :kuryente 2300)
+(idagdag-gastos :pagkain 640)
+
+(format t "Pagkain: ~a~%" (kabuuan :pagkain))
+(format t "Lahat: ~a~%" (kabuuan))

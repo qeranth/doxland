@@ -1,0 +1,12 @@
+module StringSet = Set.Make (String)
+
+let words text =
+  String.split_on_char ' ' text
+  |> List.filter (fun w -> w <> "")
+  |> List.map String.lowercase_ascii
+  |> StringSet.of_list
+
+let () =
+  let a = words "the quick brown fox" in
+  let b = words "the lazy brown dog" in
+  StringSet.inter a b |> StringSet.iter print_endline

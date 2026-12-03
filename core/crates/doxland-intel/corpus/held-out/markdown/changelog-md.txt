@@ -1,0 +1,15 @@
+# Changelog
+
+## 1.4.0
+
+- New `export` command
+- Faster startup on large folders
+
+## 1.3.1
+
+- Fix crash when the config file is empty
+- Document the `--quiet` flag
+
+## 1.3.0
+
+First release with *plugins*. See the [plugin guide](https://example.org/plugins) for examples.

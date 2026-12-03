@@ -1,0 +1,8 @@
+\documentclass{article}
+\usepackage{amsmath}
+\title{Notes}
+\begin{document}
+\maketitle
+\section{Introduction}
+Some text.
+\end{document}

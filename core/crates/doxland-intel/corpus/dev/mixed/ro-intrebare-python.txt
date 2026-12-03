@@ -1,0 +1,14 @@
+Salut, am scris o funcție care calculează taxa de parcare, dar
+se percepe taxă și pentru opriri mai scurte de cincisprezece
+minute.
+
+```python
+def taxa(minute):
+    ore = minute // 60 + 1
+    return ore * 5
+
+print(taxa(10))
+```
+
+Primele cincisprezece minute ar trebui să fie gratuite. Unde și
+cum adaug această condiție? Mulțumesc frumos.

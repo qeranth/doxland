@@ -1,0 +1,24 @@
+from dataclasses import dataclass, field
+from decimal import Decimal
+
+
+@dataclass
+class Line:
+    sku: str
+    price: Decimal
+    qty: int = 1
+
+    @property
+    def total(self) -> Decimal:
+        return self.price * self.qty
+
+
+@dataclass
+class Cart:
+    lines: list[Line] = field(default_factory=list)
+
+    def add(self, sku: str, price: str, qty: int = 1) -> None:
+        self.lines.append(Line(sku, Decimal(price), qty))
+
+    def total(self) -> Decimal:
+        return sum((line.total for line in self.lines), Decimal("0"))

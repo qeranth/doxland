@@ -1,0 +1,19 @@
+pub trait Store {
+    fn get(&self, key: &str) -> Option<&str>;
+    fn put(&mut self, key: String, value: String);
+}
+
+#[derive(Default)]
+pub struct MemoryStore {
+    entries: std::collections::BTreeMap<String, String>,
+}
+
+impl Store for MemoryStore {
+    fn get(&self, key: &str) -> Option<&str> {
+        self.entries.get(key).map(String::as_str)
+    }
+
+    fn put(&mut self, key: String, value: String) {
+        self.entries.insert(key, value);
+    }
+}

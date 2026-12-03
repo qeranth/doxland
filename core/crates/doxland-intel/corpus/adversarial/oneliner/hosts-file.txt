@@ -1,0 +1,5 @@
+127.0.0.1   localhost
+::1         localhost ip6-localhost
+192.0.2.10  printer.lan
+192.0.2.20  nas.lan nas
+198.51.100.7  staging.example.org

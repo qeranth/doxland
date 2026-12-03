@@ -1,0 +1,5 @@
+function r = rms(v)
+% RMS root mean square of a vector
+r = sqrt(mean(v.^2));
+end
+% usage: r = rms([1 2 3]);

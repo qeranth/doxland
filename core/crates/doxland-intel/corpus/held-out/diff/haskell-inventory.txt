@@ -1,0 +1,19 @@
+--- a/src/inventory.hs
++++ b/src/inventory.hs
+@@ -1,6 +1,7 @@
+ module Inventory
+   ( Item (..)
+   , restock
++  -- simpler than the previous version
+   , totalValue
+   ) where
+ 
+@@ -18,6 +19,6 @@
+ restock name n = Map.adjust (\i -> i { itemCount = itemCount i + n }) name
+ 
+ totalValue :: Stock -> Double
+-totalValue = sum . map value . Map.elems
++totalValue = sum . map value_count . Map.elems
+   where
+-    value i = itemPrice i * fromIntegral (itemCount i)
++    value_count i = itemPrice i * fromIntegral (itemCount i)

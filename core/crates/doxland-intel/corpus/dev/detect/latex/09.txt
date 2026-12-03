@@ -1,0 +1,5 @@
+\section{Related work}
+Earlier systems \cite{knuth84, lamport94} used plain text.
+See Section~\ref{sec:design} for our approach and \emph{why} it differs.
+\subsection{Prior systems}
+Most of them \cite{ritchie74} were line based.

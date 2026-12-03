@@ -1,0 +1,1 @@
+(function(){var e=document.querySelectorAll(".nav a"),t=0;for(;t<e.length;t++)e[t].addEventListener("click",function(n){n.preventDefault();var r=this.getAttribute("href");document.querySelector(r).scrollIntoView({behavior:"smooth"})})})();

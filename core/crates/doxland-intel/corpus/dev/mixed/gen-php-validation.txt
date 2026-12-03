@@ -1,0 +1,17 @@
+Estou trabalhando no projeto do estacionamento e essa parte está
+estranha. Roda sem erro, mas os números não batem com a planilha.
+
+```php
+<?php
+function validateBooking(array $input): array
+{
+    $errors = [];
+    $slot = filter_var($input['slot'] ?? null, FILTER_VALIDATE_INT, ['options' => ['min_range' => 1]]);
+    if ($slot === false) {
+        $errors['slot'] = 'Choose a valid slot.';
+    }
+    $date = DateTimeImmutable::createFromFormat('Y-m-d', $input['date'] ?? '');
+```
+
+Alguém sabe o que estou deixando passar? Posso mandar mais código se
+precisar.

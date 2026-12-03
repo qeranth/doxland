@@ -1,0 +1,15 @@
+namespace eval ::queue {
+    variable items {}
+    proc push {value} {
+        variable items
+        lappend items $value
+    }
+    proc pop {} {
+        variable items
+        set first [lindex $items 0]
+        set items [lrange $items 1 end]
+        return $first
+    }
+}
+::queue::push one
+puts [::queue::pop]

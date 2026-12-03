@@ -1,0 +1,13 @@
+let count_lines path =
+  let ic = open_in path in
+  let rec loop n =
+    match input_line ic with
+    | _ -> loop (n + 1)
+    | exception End_of_file -> close_in ic; n
+  in
+  loop 0
+
+let () =
+  Array.iteri
+    (fun i path -> if i > 0 then Printf.printf "%s: %d\n" path (count_lines path))
+    Sys.argv

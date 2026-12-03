@@ -1,0 +1,9 @@
+<rss version="2.0">
+  <channel>
+    <title>doxland</title>
+    <item>
+      <title>first</title>
+      <link>https://example.org/p/1</link>
+    </item>
+  </channel>
+</rss>

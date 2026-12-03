@@ -1,0 +1,17 @@
+# Contributing
+
+Thanks for helping. Please read this short page before opening a pull request.
+
+## Code style
+
+- run `npm run lint` before committing
+- keep functions small
+- name things after what they mean
+
+## Commit messages
+
+Write the summary in the imperative mood, for example `Add waitlist offers`, and explain **why** in the body.
+
+---
+
+By contributing you agree that your work is published under the project licence.
